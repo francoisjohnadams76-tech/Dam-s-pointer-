@@ -51,6 +51,18 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
    anvan nou ajoute lòt sèvis oswa plis detay (deteksyon obstak pa kamera,
    pa egzanp, ki ta ka vin nan yon vèsyon pita).
 
+## Nouvo nan dezyèm vèsyon an
+
+- **Ekran byenveni** ak yon ti animasyon radar (5-6 segon) lè app la louvri.
+- **Vrè ikòn PNG** (192/512/maskable + apple-touch-icon) pou app la ka enstale kòm PWA
+  reyèl sou Android ak iOS (icon SVG dinamik yo pa t ap pase kritè enstalasyon Chrome).
+- **Sib/bullseye 2D** pou mòd antèn fiks: yon pwen ki montre erè Azimit (gòch/dwat) ak
+  Elevasyon (anwo/anba) ansanm, pi fasil pou aliyen pase 2 bar separe.
+- **Kadran Skew** ki montre vizyèlman ki wotasyon pou bay LNB a.
+- **Mòd "Idantifye Satelit nan Syèl la"**: montre tout pozisyon (jewostasyonè) ki vizib
+  kounye a apati pozisyon GPS ou, epi make pozisyon ki pi pre direksyon w ap vize a — itil
+  pou idantifye oswa verifye yon pwen nan syèl la.
+
 ## Deplwaman
 
 App sa a pa bezwen okenn backend/sèvè — li ka ale dirèkteman sou **GitHub

@@ -63,6 +63,9 @@ function selectService(svc) {
       state.satellites.find((s) => s.id === svc.satelliteId) || state.satellites[0];
     showScreen("screen-satellite");
     renderSatellitePicker();
+  } else if (svc.mode === "scan") {
+    showScreen("screen-scan");
+    startScanMode();
   } else {
     showScreen("screen-sky");
     startSkyMode();
@@ -248,6 +251,18 @@ async function startDishMode() {
 function onOrientationTick() {
   if ($("#screen-dish").classList.contains("active")) renderDishResult();
   if ($("#screen-sky").classList.contains("active")) renderSkyResult();
+  if ($("#screen-scan").classList.contains("active")) renderScanResult();
+}
+
+/* Degre erè pa pwojte sou plan 2D (sib/bullseye), limite a yon reyon maks. */
+function placeBullseye(dotEl, azDiffSigned, elDiffSigned, maxDeg, faceSize) {
+  const r = faceSize / 2 - 10; // mete yon ti maj pou pwen an pa soti deyò
+  const nx = Math.max(-1, Math.min(1, azDiffSigned / maxDeg));
+  const ny = Math.max(-1, Math.min(1, -elDiffSigned / maxDeg));
+  const x = faceSize / 2 + nx * r;
+  const y = faceSize / 2 + ny * r;
+  dotEl.style.left = x + "px";
+  dotEl.style.top = y + "px";
 }
 
 function renderDishResult() {
@@ -263,31 +278,36 @@ function renderDishResult() {
   $("#el-target").textContent = elevation.toFixed(1) + "°";
   $("#skew-target").textContent = (skew >= 0 ? "+" : "") + skew.toFixed(1) + "°";
 
+  const needle = $("#skew-needle");
+  if (needle) needle.style.transform = `rotate(${skew}deg)`;
+
   if (!visible) {
     $("#dish-visibility-warning").hidden = false;
   } else {
     $("#dish-visibility-warning").hidden = true;
   }
 
+  let azOk = false;
+  let elOk = false;
+
   if (state.heading !== null) {
     $("#heading-current").textContent = Math.round(state.heading) + "°";
-    const needle = $("#compass-needle");
-    needle.style.transform = `rotate(${state.heading}deg)`;
-    const target = $("#compass-target");
-    target.style.transform = `rotate(${azimuth}deg)`;
-
-    let diff = Math.abs(((azimuth - state.heading + 540) % 360) - 180);
-    const azOk = diff <= 3;
-    $("#az-diff").textContent = Math.round(diff) + "°";
+    let diff = ((azimuth - state.heading + 540) % 360) - 180; // -180..180
+    azOk = Math.abs(diff) <= 3;
+    $("#az-diff").textContent = Math.round(Math.abs(diff)) + "°";
     setAligned("#az-align", azOk);
-  }
 
-  if (state.tilt !== null) {
-    $("#tilt-current").textContent = Math.round(state.tilt) + "°";
-    let tiltDiff = Math.abs(state.tilt - elevation);
-    const elOk = tiltDiff <= 2;
-    $("#el-diff").textContent = Math.round(tiltDiff) + "°";
-    setAligned("#el-align", elOk);
+    if (state.tilt !== null) {
+      $("#tilt-current").textContent = Math.round(state.tilt) + "°";
+      let elDiff = state.tilt - elevation;
+      elOk = Math.abs(elDiff) <= 2;
+      $("#el-diff").textContent = Math.round(Math.abs(elDiff)) + "°";
+      setAligned("#el-align", elOk);
+
+      const dot = $("#target-dot");
+      placeBullseye(dot, diff, elDiff, 25, 200);
+      dot.classList.toggle("ok", azOk && elOk);
+    }
   }
 }
 
@@ -349,6 +369,90 @@ function renderSkyMap() {
     seg.style.transform = `rotate(${i * 10}deg)`;
     wrap.appendChild(seg);
   });
+}
+
+/* ---------- Idantifye Satelit nan Syèl la (scan) ---------- */
+
+async function startScanMode() {
+  $("#scan-status").textContent = "N ap chèche pozisyon GPS ou...";
+  $("#scan-result").hidden = true;
+  try {
+    const coords = await requestLocation();
+    state.position = coords;
+    $("#scan-status").textContent =
+      "Pozisyon jwenn. Vire telefòn ou nan syèl la pou idantifye pozisyon yo.";
+    $("#scan-result").hidden = false;
+    if (state.watchId) navigator.geolocation.clearWatch(state.watchId);
+    state.watchId = watchLocation((c) => {
+      state.position = c;
+      renderScanResult();
+    });
+    await enableOrientation();
+    renderScanResult();
+  } catch (err) {
+    $("#scan-status").textContent =
+      "Pa ka jwenn GPS/bousòl: " + (err.message || err) + ".";
+  }
+}
+
+function visibleSatellites() {
+  if (!state.position) return [];
+  return state.satellites
+    .filter((s) => s.id !== "custom")
+    .map((s) => ({
+      ...s,
+      ...calcLookAngles(state.position.latitude, state.position.longitude, s.longitude),
+    }))
+    .filter((s) => s.visible)
+    .sort((a, b) => a.azimuth - b.azimuth);
+}
+
+function renderScanResult() {
+  if (!state.position) return;
+  const sats = visibleSatellites();
+
+  if (state.heading !== null) {
+    $("#scan-current-az").textContent = Math.round(state.heading) + "°";
+  }
+  if (state.tilt !== null) {
+    $("#scan-current-el").textContent = Math.round(state.tilt) + "°";
+  }
+
+  const list = $("#scan-list");
+  list.innerHTML = "";
+  sats.forEach((s) => {
+    const row = document.createElement("div");
+    row.className = "scan-list-item";
+    row.innerHTML = `<span class="name">${s.name}</span><span class="az-el">${s.azimuth.toFixed(
+      0
+    )}° Az · ${s.elevation.toFixed(0)}° El</span>`;
+    list.appendChild(row);
+  });
+
+  if (state.heading === null || state.tilt === null) return;
+
+  let best = null;
+  let bestDist = Infinity;
+  sats.forEach((s) => {
+    const azDiff = Math.abs(((s.azimuth - state.heading + 540) % 360) - 180);
+    const elDiff = Math.abs(s.elevation - state.tilt);
+    const dist = Math.hypot(azDiff, elDiff);
+    if (dist < bestDist) {
+      bestDist = dist;
+      best = s;
+    }
+  });
+
+  const matchBox = $("#scan-match");
+  if (best && bestDist <= 6) {
+    matchBox.hidden = false;
+    $("#scan-match-name").textContent = best.name;
+    $("#scan-match-sub").textContent = `${best.longitude}° · Az ${best.azimuth.toFixed(
+      0
+    )}° · El ${best.elevation.toFixed(0)}°`;
+  } else {
+    matchBox.hidden = true;
+  }
 }
 
 /* ---------- Navigasyon jeneral ---------- */

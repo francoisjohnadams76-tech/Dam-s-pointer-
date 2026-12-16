@@ -365,4 +365,244 @@ p.lead { color: var(--fg-dim); font-size: 14px; margin: 0 0 20px; }
   padding: 8px;
 }
 
+/* ---------- Wòdmak: "Pwenter" ak yon ti antèn nan plas pwen "i" a ---------- */
+
+.antenna-i {
+  position: relative;
+  display: inline-block;
+  width: 0.5em;
+  height: 1em;
+  vertical-align: baseline;
+}
+.antenna-i .antenna-mast {
+  position: absolute;
+  left: 50%;
+  bottom: 0.08em;
+  width: 2px;
+  height: 0.62em;
+  background: currentColor;
+  transform: translateX(-50%);
+}
+.antenna-i .antenna-dot {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 0.34em;
+  height: 0.34em;
+  border-radius: 50%;
+  background: var(--accent-2);
+  transform: translateX(-50%);
+}
+.antenna-i.small { height: 0.9em; }
+
+/* ---------- Ekran byenveni (splash) ---------- */
+
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: radial-gradient(circle at 50% 38%, var(--bg-elev), var(--bg) 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  transition: opacity 0.6s ease;
+}
+.splash.hide { opacity: 0; pointer-events: none; }
+
+.splash-radar {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.splash-radar-ring {
+  position: absolute;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+.splash-radar-ring.r1 { inset: 12%; }
+.splash-radar-ring.r2 { inset: 28%; }
+.splash-radar-ring.r3 { inset: 44%; }
+
+.splash-radar-sweep {
+  position: absolute;
+  inset: 0;
+  background: conic-gradient(from 0deg, rgba(61, 214, 255, 0.55), rgba(61, 214, 255, 0) 35%);
+  animation: radar-spin 1.6s linear infinite;
+}
+
+.splash-radar-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin: -3px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+@keyframes radar-spin {
+  to { transform: rotate(360deg); }
+}
+
+.splash-word {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.splash-sub {
+  font-size: 14px;
+  color: var(--fg-dim);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-radar-sweep { animation: none; }
+}
+
+/* ---------- Sib/bullseye pou aliyman Az+El an 2D ---------- */
+
+.target-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 8px auto 18px;
+}
+
+.target-face {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+}
+
+.target-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+.ring-outer { inset: 6%; }
+.ring-mid { inset: 30%; border-color: rgba(255,138,61,0.35); }
+.ring-inner { inset: 54%; border-color: var(--ok); }
+
+.target-cross {
+  position: absolute;
+  background: var(--border);
+}
+.target-cross.h { left: 4%; right: 4%; top: 50%; height: 1px; margin-top: -0.5px; }
+.target-cross.v { top: 4%; bottom: 4%; left: 50%; width: 1px; margin-left: -0.5px; }
+
+.target-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  margin: -9px;
+  border-radius: 50%;
+  background: var(--accent-2);
+  box-shadow: 0 0 0 4px rgba(61, 214, 255, 0.2);
+  transition: left 0.12s linear, top 0.12s linear, background 0.15s linear, box-shadow 0.15s linear;
+}
+.target-dot.ok {
+  background: var(--ok);
+  box-shadow: 0 0 0 6px rgba(55, 214, 122, 0.25);
+}
+
+.target-caption {
+  font-size: 12px;
+  color: var(--fg-dim);
+}
+
+/* ---------- Kadran Skew (LNB) ---------- */
+
+.skew-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 20px;
+}
+.skew-info { flex: 1; min-width: 0; }
+
+.skew-dial {
+  width: 70px;
+  height: 70px;
+  flex: none;
+}
+.skew-dial-face {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+}
+.skew-dial-zero {
+  position: absolute;
+  left: 50%;
+  top: 4%;
+  bottom: 50%;
+  width: 1px;
+  margin-left: -0.5px;
+  background: var(--border);
+}
+.skew-dial-needle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 2px;
+  height: 46%;
+  margin-left: -1px;
+  margin-top: -46%;
+  background: var(--accent);
+  border-radius: 2px;
+  transform-origin: bottom center;
+  transition: transform 0.15s linear;
+}
+
+/* ---------- Idantifye satelit (scan) ---------- */
+
+.scan-match {
+  background: var(--card);
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin: 12px 0 18px;
+  text-align: center;
+}
+.scan-match-name { font-weight: 700; font-size: 16px; }
+.scan-match-sub { font-size: 12px; color: var(--fg-dim); margin-top: 2px; }
+
+.scan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.scan-list-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+.scan-list-item .name { font-weight: 600; }
+.scan-list-item .az-el { color: var(--fg-dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
 [hidden] { display: none !important; }

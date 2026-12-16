@@ -7,15 +7,36 @@
   <meta name="description" content="Zouti pou jwenn direksyon ak pozisyon kòrèk pou enstale Starlink, Canal+ ak lòt antèn, san pèdi tan ap chèche siyal." />
   <meta name="theme-color" content="#0b1220" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b1220'/%3E%3Ctext x='50' y='62' font-size='40' text-anchor='middle' fill='%23ff8a3d' font-family='sans-serif' font-weight='700'%3EDP%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="icons/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- EKRAN BYENVENI (splash, radar k ap vire) -->
+  <div id="splash" class="splash">
+    <div class="splash-radar">
+      <div class="splash-radar-sweep"></div>
+      <div class="splash-radar-ring r1"></div>
+      <div class="splash-radar-ring r2"></div>
+      <div class="splash-radar-ring r3"></div>
+      <div class="splash-radar-dot"></div>
+    </div>
+    <div class="splash-word">Dam's P<span class="antenna-i" aria-hidden="true"><span class="antenna-mast"></span><span class="antenna-dot"></span></span>nter</div>
+    <div class="splash-sub">Byenveni</div>
+  </div>
+
   <div class="app">
     <header class="topbar">
-      <div class="logo">DP</div>
+      <div class="logo">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0b1220" stroke-width="2" stroke-linecap="round">
+          <path d="M4 10 Q12 3 20 10" />
+          <circle cx="12" cy="10" r="1.6" fill="#0b1220" stroke="none" />
+          <path d="M12 11.5 V18" />
+          <path d="M8.5 18 H15.5" />
+        </svg>
+      </div>
       <div>
-        <div class="brand">Dam's Pointer</div>
+        <div class="brand">Dam's P<span class="antenna-i small" aria-hidden="true"><span class="antenna-mast"></span><span class="antenna-dot"></span></span>nter</div>
         <div class="brand-sub">Jwenn direksyon antèn nan vit</div>
       </div>
     </header>
@@ -25,6 +46,11 @@
       <span style="font-size:13px">Enstale app la sou ekran akèy ou pou aksè pi rapid.</span>
       <button id="install-btn">Enstale</button>
       <button class="dismiss" id="install-dismiss">✕</button>
+    </div>
+    <div id="ios-install-hint" class="install-banner" hidden>
+      <span>📲</span>
+      <span style="font-size:13px">Pou enstale: tape bouton pataje a (⬆️) anba a, epi chwazi "Ajoute sou Ekran Akèy".</span>
+      <button class="dismiss" id="ios-install-dismiss">✕</button>
     </div>
 
     <main>
@@ -49,7 +75,7 @@
         </div>
       </section>
 
-      <!-- EKRAN: antèn fiks — kalkil Az/El/Skew + bousòl -->
+      <!-- EKRAN: antèn fiks — kalkil Az/El/Skew + bousòl + sib (bullseye) -->
       <section id="screen-dish" class="screen">
         <button class="back-btn">← Retounen</button>
         <h2 id="dish-sat-name">—</h2>
@@ -59,13 +85,16 @@
         </div>
 
         <div id="dish-result" hidden>
-          <div class="compass-wrap">
-            <div class="compass-face">
-              <div class="compass-n">N</div>
-              <div class="compass-target" id="compass-target"></div>
-              <div class="compass-needle" id="compass-needle"></div>
-              <div class="compass-center"></div>
+          <div class="target-wrap">
+            <div class="target-face" id="target-face">
+              <div class="target-ring ring-outer"></div>
+              <div class="target-ring ring-mid"></div>
+              <div class="target-ring ring-inner"></div>
+              <div class="target-cross h"></div>
+              <div class="target-cross v"></div>
+              <div class="target-dot" id="target-dot"></div>
             </div>
+            <div class="target-caption">Mete pwen an nan sant la pou aliyen</div>
           </div>
 
           <div class="readout-grid">
@@ -81,10 +110,19 @@
               <div class="readout-sub">Ou: <span id="tilt-current">—</span> · diferans <span id="el-diff">—</span></div>
               <span class="align-pill pending" id="el-align">Ajiste</span>
             </div>
-            <div class="readout-card" style="grid-column: span 2">
-              <div class="readout-label">Skew (wotasyon LNB)</div>
+          </div>
+
+          <div class="skew-card">
+            <div class="skew-info">
+              <div class="readout-label">Skew — wotasyon LNB</div>
               <div class="readout-value" id="skew-target">—</div>
-              <div class="readout-sub">Egzanp apwoksimatif — fen-ajiste ak mezirè siyal la si disponib.</div>
+              <div class="readout-sub">Vire tèt LNB a (ki fikse sou bra antèn nan) jiskaske mak la rive sou liy oranj lan.</div>
+            </div>
+            <div class="skew-dial">
+              <div class="skew-dial-face">
+                <div class="skew-dial-zero"></div>
+                <div class="skew-dial-needle" id="skew-needle"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -112,6 +150,33 @@
         <div class="sky-map" id="sky-map"></div>
         <p class="lead" style="text-align:center">🟩 Louvri · 🟥 Bloke · Vèt ak gri = poko verifye</p>
       </section>
+
+      <!-- EKRAN: idantifye satelit nan syèl la -->
+      <section id="screen-scan" class="screen">
+        <button class="back-btn">← Retounen</button>
+        <h2>Idantifye Satelit</h2>
+        <div id="scan-status" class="status-line">N ap chèche pozisyon GPS ou...</div>
+
+        <div id="scan-result" hidden>
+          <div class="target-wrap" style="width:160px;height:160px">
+            <div class="target-face" style="width:160px;height:160px">
+              <div class="target-cross h"></div>
+              <div class="target-cross v"></div>
+            </div>
+          </div>
+          <p class="lead" style="text-align:center">Ou ap vize: <strong id="scan-current-az">—°</strong> Az · <strong id="scan-current-el">—°</strong> El</p>
+
+          <div id="scan-match" class="scan-match" hidden>
+            <div class="scan-match-name" id="scan-match-name">—</div>
+            <div class="scan-match-sub" id="scan-match-sub">—</div>
+          </div>
+
+          <h2 style="margin-top:20px;font-size:14px;color:var(--fg-dim);text-transform:uppercase;letter-spacing:.04em">
+            Pozisyon ki vizib kounye a
+          </h2>
+          <div id="scan-list" class="scan-list"></div>
+        </div>
+      </section>
     </main>
   </div>
 
@@ -119,10 +184,13 @@
   <script>
     // Bannye enstalasyon PWA (menm estil ak paryajlakay.com)
     let deferredPrompt;
+    const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+
     window.addEventListener("beforeinstallprompt", (e) => {
       e.preventDefault();
       deferredPrompt = e;
-      if (localStorage.getItem("dp_pointer_banner_dismissed") !== "1") {
+      if (!isStandalone && localStorage.getItem("dp_pointer_banner_dismissed") !== "1") {
         document.getElementById("install-banner").hidden = false;
       }
     });
@@ -137,6 +205,24 @@
       document.getElementById("install-banner").hidden = true;
       try { localStorage.setItem("dp_pointer_banner_dismissed", "1"); } catch (e) {}
     });
+
+    if (isIOS && !isStandalone && localStorage.getItem("dp_pointer_ios_dismissed") !== "1") {
+      document.getElementById("ios-install-hint").hidden = false;
+    }
+    document.getElementById("ios-install-dismiss").addEventListener("click", () => {
+      document.getElementById("ios-install-hint").hidden = true;
+      try { localStorage.setItem("dp_pointer_ios_dismissed", "1"); } catch (e) {}
+    });
+
+    // Ekran byenveni — rete 5.5s, oswa disparèt lè moun tape sou li
+    const splash = document.getElementById("splash");
+    function hideSplash() {
+      if (!splash || splash.classList.contains("hide")) return;
+      splash.classList.add("hide");
+      setTimeout(() => splash.remove(), 600);
+    }
+    setTimeout(hideSplash, 5500);
+    splash.addEventListener("click", hideSplash);
   </script>
 </body>
 </html>

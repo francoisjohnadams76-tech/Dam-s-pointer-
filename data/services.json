@@ -14,6 +14,12 @@
     "desc": "Antèn fiks pou Canal+. Chwazi oswa antre pozisyon satelit la pou kalkile Azimit, Elevasyon ak Skew."
   },
   {
+    "id": "scan",
+    "name": "Idantifye Satelit nan Syèl la",
+    "mode": "scan",
+    "desc": "Vire telefòn ou nan syèl la pou wè ki pozisyon satelit (jewostasyonè) ki toupre kote w ap vize a — itil pou idantifye oswa verifye yon pwen."
+  },
+  {
     "id": "custom-dish",
     "name": "Lòt antèn fiks (jenerik)",
     "mode": "dish",

@@ -28,5 +28,41 @@
     "name": "NSS-806 (egzanp)",
     "longitude": -40.5,
     "note": "EGZANP — pozisyon pou referans sèlman."
+  },
+  {
+    "id": "ref-m100",
+    "name": "Pozisyon referans -100°",
+    "longitude": -100.0,
+    "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la. Pa gen non founisè konfime."
+  },
+  {
+    "id": "ref-m84",
+    "name": "Pozisyon referans -84°",
+    "longitude": -84.0,
+    "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
+  },
+  {
+    "id": "ref-m72",
+    "name": "Pozisyon referans -72°",
+    "longitude": -72.0,
+    "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
+  },
+  {
+    "id": "ref-m50",
+    "name": "Pozisyon referans -50°",
+    "longitude": -50.0,
+    "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
+  },
+  {
+    "id": "ref-m30",
+    "name": "Pozisyon referans -30°",
+    "longitude": -30.0,
+    "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
+  },
+  {
+    "id": "ref-m10",
+    "name": "Pozisyon referans -10°",
+    "longitude": -10.0,
+    "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
   }
 ]

@@ -7,6 +7,10 @@ const ASSETS = [
   "./manifest.json",
   "./data/services.json",
   "./data/satellites.json",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/icon-512-maskable.png",
+  "./icons/apple-touch-icon.png",
 ];
 
 self.addEventListener("install", (event) => {
