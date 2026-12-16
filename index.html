@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ht">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dam's Pointer</title>
+  <meta name="description" content="Zouti pou jwenn direksyon ak pozisyon kòrèk pou enstale Starlink, Canal+ ak lòt antèn, san pèdi tan ap chèche siyal." />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b1220'/%3E%3Ctext x='50' y='62' font-size='40' text-anchor='middle' fill='%23ff8a3d' font-family='sans-serif' font-weight='700'%3EDP%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">DP</div>
+      <div>
+        <div class="brand">Dam's Pointer</div>
+        <div class="brand-sub">Jwenn direksyon antèn nan vit</div>
+      </div>
+    </header>
+
+    <div id="install-banner" class="install-banner" hidden>
+      <span>📲</span>
+      <span style="font-size:13px">Enstale app la sou ekran akèy ou pou aksè pi rapid.</span>
+      <button id="install-btn">Enstale</button>
+      <button class="dismiss" id="install-dismiss">✕</button>
+    </div>
+
+    <main>
+      <!-- EKRAN AKÈY: chwazi sèvis -->
+      <section id="screen-home" class="screen">
+        <h1>Ki sèvis w ap enstale?</h1>
+        <p class="lead">Chwazi sèvis la pou kòmanse. Nou ka ajoute lòt sèvis nan lis la pita.</p>
+        <div id="service-list" class="service-list"></div>
+      </section>
+
+      <!-- EKRAN: chwazi satelit (pou antèn fiks) -->
+      <section id="screen-satellite" class="screen">
+        <button class="back-btn">← Retounen</button>
+        <h2 id="satellite-title">Antèn Fiks</h2>
+        <p class="lead">Chwazi pozisyon satelit la. Si w pa sèten, mande founisè sèvis la ki longitid pou itilize.</p>
+        <div id="satellite-list"></div>
+        <div id="custom-lon-wrap" class="custom-lon-wrap" hidden>
+          <div style="font-size:13px;color:var(--fg-dim)">Longitid satelit la (egzanp: -65 pou 65° Lwès, 19 pou 19° Lès)</div>
+          <input id="custom-lon-input" type="number" step="0.1" placeholder="ekzanp: -65" />
+          <div id="custom-lon-error" class="error-text" hidden>Antre yon chif valab.</div>
+          <button id="custom-lon-confirm" class="btn-primary">Konfime pozisyon</button>
+        </div>
+      </section>
+
+      <!-- EKRAN: antèn fiks — kalkil Az/El/Skew + bousòl -->
+      <section id="screen-dish" class="screen">
+        <button class="back-btn">← Retounen</button>
+        <h2 id="dish-sat-name">—</h2>
+        <div id="dish-status" class="status-line">N ap chèche pozisyon GPS ou...</div>
+        <div id="dish-visibility-warning" class="warning-box" hidden>
+          ⚠️ Satelit la anba orizon an pou pozisyon sa a — verifye longitid la ankò.
+        </div>
+
+        <div id="dish-result" hidden>
+          <div class="compass-wrap">
+            <div class="compass-face">
+              <div class="compass-n">N</div>
+              <div class="compass-target" id="compass-target"></div>
+              <div class="compass-needle" id="compass-needle"></div>
+              <div class="compass-center"></div>
+            </div>
+          </div>
+
+          <div class="readout-grid">
+            <div class="readout-card">
+              <div class="readout-label">Azimit vize</div>
+              <div class="readout-value" id="az-target">—</div>
+              <div class="readout-sub">Ou: <span id="heading-current">—</span> · diferans <span id="az-diff">—</span></div>
+              <span class="align-pill pending" id="az-align">Ajiste</span>
+            </div>
+            <div class="readout-card">
+              <div class="readout-label">Elevasyon vize</div>
+              <div class="readout-value" id="el-target">—</div>
+              <div class="readout-sub">Ou: <span id="tilt-current">—</span> · diferans <span id="el-diff">—</span></div>
+              <span class="align-pill pending" id="el-align">Ajiste</span>
+            </div>
+            <div class="readout-card" style="grid-column: span 2">
+              <div class="readout-label">Skew (wotasyon LNB)</div>
+              <div class="readout-value" id="skew-target">—</div>
+              <div class="readout-sub">Egzanp apwoksimatif — fen-ajiste ak mezirè siyal la si disponib.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EKRAN: mòd syèl louvri (Starlink) -->
+      <section id="screen-sky" class="screen">
+        <button class="back-btn">← Retounen</button>
+        <h2 id="sky-service-name">—</h2>
+        <div id="sky-status" class="status-line">N ap aktive bousòl ak enklinèz telefòn nan...</div>
+        <p class="lead">Minimòm elevasyon rekòmande: <strong id="sky-min-el">—</strong>°. Vire kò w dousman pou wè ki direksyon ki gen syèl louvri.</p>
+
+        <div id="sky-badge" class="sky-badge warn">—</div>
+
+        <div class="sky-gauge-wrap">
+          <div class="sky-arc"><div class="sky-arc-fill" id="sky-arc-fill" style="height:0%"></div></div>
+          <div>
+            <div class="readout-label">Direksyon (bousòl)</div>
+            <div class="readout-value" id="sky-heading">—</div>
+            <div class="readout-label" style="margin-top:10px">Elevasyon telefòn</div>
+            <div class="readout-value" id="sky-tilt">—</div>
+          </div>
+        </div>
+
+        <div class="sky-map" id="sky-map"></div>
+        <p class="lead" style="text-align:center">🟩 Louvri · 🟥 Bloke · Vèt ak gri = poko verifye</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    // Bannye enstalasyon PWA (menm estil ak paryajlakay.com)
+    let deferredPrompt;
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      if (localStorage.getItem("dp_pointer_banner_dismissed") !== "1") {
+        document.getElementById("install-banner").hidden = false;
+      }
+    });
+    document.getElementById("install-btn").addEventListener("click", async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      document.getElementById("install-banner").hidden = true;
+    });
+    document.getElementById("install-dismiss").addEventListener("click", () => {
+      document.getElementById("install-banner").hidden = true;
+      try { localStorage.setItem("dp_pointer_banner_dismissed", "1"); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

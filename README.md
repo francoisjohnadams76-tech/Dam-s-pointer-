@@ -1,0 +1,57 @@
+# Dam's Pointer
+
+Zouti rapid ki ede teknisyen jwenn bon direksyon ak bon pozisyon pou enstale
+antèn Starlink, Canal+ ak lòt sèvis, san yo pa pèdi tan ap chèche siyal.
+
+Tout kalkil fèt **lokalman nan telefòn lan** (JavaScript pi, GPS + bousòl
+telefòn nan) — done sèvis/satelit yo chaje soti nan fichye JSON lokal yo,
+donk app la kontinye mache menm lè koneksyon entènèt fèb.
+
+## Estrikti
+
+- `index.html` — paj prensipal la (ekran chwa sèvis, chwa satelit, ekran
+  antèn fiks, ekran syèl louvri).
+- `style.css` — estil app la (tèm fonse, responsive, estil PWA).
+- `app.js` — tout lojik: chaje done, GPS, bousòl/oryantasyon telefòn, kalkil
+  Azimit/Elevasyon/Skew.
+- `data/services.json` — lis sèvis yo (Starlink, Canal+, elatriye) — fasil
+  pou ajoute jiska 20 sèvis.
+- `data/satellites.json` — lis pozisyon satelit (jewostasyonè) yo, ak yon
+  opsyon "pozisyon manyèl" pou antre longitid egzat la.
+- `manifest.json` + `sw.js` — fè app la enstalab kòm PWA (Add to Home
+  Screen) ak yon mòd offline debaz.
+
+## Fonksyone (premye vèsyon)
+
+1. **Ekran chwa sèvis** — itilizatè a chwazi ki sèvis l ap enstale.
+2. **Antèn fiks (Canal+, elatriye)** — kalkil Azimit, Elevasyon ak Skew
+   apati pozisyon GPS itilizatè a ak longitid satelit la (metòd vektè
+   ECEF→ENU, pi solid pase fòmil klasik yo kont erè quadran). Yon bousòl
+   vizyèl montre direksyon aktyèl la (ble) kont direksyon pou vize a
+   (oranj), ak yon endikasyon "Aliyen ✓" lè diferans lan piti ase.
+3. **Starlink / syèl louvri** — paske Starlink se yon rezo satelit ki pa
+   gen yon pozisyon fiks, mòd sa a sèlman ede teknisyen an jwenn yon kote
+   ki gen ase syèl louvri (bousòl + enklinèz telefòn, ak yon ti "kat" 360°
+   ki make ki direksyon ki klè/bloke pandan l ap vire kò l).
+
+## Egzanp done — IMPÒTAN
+
+Valè longitid satelit yo nan `data/satellites.json` (eksepte opsyon "Lòt
+pozisyon") se **egzanp sèlman**. Verifye ak founisè sèvis la (Canal+, elatriye)
+ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
+"Lòt pozisyon" pou antre valè a dirèkteman.
+
+## 3 pwochen etap
+
+1. **Verifye baz la** — relouvri `data/services.json` / `data/satellites.json`
+   ak `app.js` pou konfime fòmil kalkil yo ak lis sèvis yo bon.
+2. **Teste deyò sou telefòn** — tcheke lekti GPS, degre bousòl la, ak
+   kalibrasyon (lwen metal/fil elektrik).
+3. **Pibliye yon ti vèsyon estab** — kenbe sèlman fonksyon ki mache online
+   anvan nou ajoute lòt sèvis oswa plis detay (deteksyon obstak pa kamera,
+   pa egzanp, ki ta ka vin nan yon vèsyon pita).
+
+## Deplwaman
+
+App sa a pa bezwen okenn backend/sèvè — li ka ale dirèkteman sou **GitHub
+Pages** (ebèjman gratis, HTTPS enkli), oswa nenpòt lòt ebèjman estatik.

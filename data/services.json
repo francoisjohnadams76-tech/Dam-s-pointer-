@@ -1,0 +1,23 @@
+[
+  {
+    "id": "starlink",
+    "name": "Starlink",
+    "mode": "sky",
+    "minElevation": 25,
+    "desc": "Antèn Starlink bezwen yon gwo moso syèl louvri. Sèvi ak mòd 'Chèche Syèl Louvri' pou wè ki kote pa gen pyebwa, kay oswa fil ki bloke."
+  },
+  {
+    "id": "canalplus",
+    "name": "Canal+",
+    "mode": "dish",
+    "satelliteId": "custom",
+    "desc": "Antèn fiks pou Canal+. Chwazi oswa antre pozisyon satelit la pou kalkile Azimit, Elevasyon ak Skew."
+  },
+  {
+    "id": "custom-dish",
+    "name": "Lòt antèn fiks (jenerik)",
+    "mode": "dish",
+    "satelliteId": "custom",
+    "desc": "Pou nenpòt lòt sèvis ki itilize yon antèn fiks ak yon satelit jewostasyonè. Antre longitid satelit la."
+  }
+]
