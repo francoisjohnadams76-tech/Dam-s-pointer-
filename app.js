@@ -77,14 +77,21 @@ function showScreen(id) {
   $(`#${id}`).classList.add("active");
 }
 
+const SERVICE_ICONS = {
+  sky: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.5 2.5M16.5 16.5L19 19M19 5l-2.5 2.5M7.5 16.5L5 19"/><circle cx="12" cy="12" r="4"/></svg>`,
+  dish: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15a9 9 0 0 1 9-9"/><path d="M3 15l7 7"/><path d="M8 15a4 4 0 0 1 4-4"/><circle cx="3" cy="15" r="1.4" fill="currentColor" stroke="none"/><path d="M12 11l6 6"/><path d="M18 17v4M16 19h4"/></svg>`,
+  scan: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><path d="M12 3v2M12 19v2M21 12h-2M5 12H3"/></svg>`,
+};
+
 function renderServiceList() {
   const list = $("#service-list");
   list.innerHTML = "";
   state.services.forEach((svc) => {
     const btn = document.createElement("button");
     btn.className = "service-card";
+    const icon = SERVICE_ICONS[svc.mode] || SERVICE_ICONS.dish;
     btn.innerHTML = `
-      <div class="service-card-icon">${svc.mode === "sky" ? "🛰️" : "📡"}</div>
+      <div class="service-card-icon">${icon}</div>
       <div class="service-card-body">
         <div class="service-card-name">${svc.name}</div>
         <div class="service-card-desc">${svc.desc}</div>
@@ -279,8 +286,9 @@ const GEO_SPEED_KMS = 3.07; // km/s, apwoksimasyon estanda pou òbit jewostasyon
 /* ---------- Mòd Antèn Fiks (Canal+, elatriye) ---------- */
 
 async function startDishMode() {
-  $("#dish-status").textContent = "N ap chèche pozisyon GPS ou...";
+  $("#dish-status").innerHTML = `<span class="spinner"></span> N ap chèche pozisyon GPS ou...`;
   $("#dish-result").hidden = true;
+  wasAligned = false;
   try {
     const coords = await requestLocation();
     state.position = coords;
@@ -371,9 +379,21 @@ function renderDishResult() {
 
       const dot = $("#target-dot");
       placeBullseye(dot, diff, elDiff, 25, 200);
-      dot.classList.toggle("ok", azOk && elOk);
+      const nowAligned = azOk && elOk;
+      dot.classList.toggle("ok", nowAligned);
+      notifyAlignment(nowAligned);
     }
   }
+}
+
+let wasAligned = false;
+function notifyAlignment(nowAligned) {
+  if (nowAligned && !wasAligned && "vibrate" in navigator) {
+    try {
+      navigator.vibrate([40, 40, 80]);
+    } catch (e) {}
+  }
+  wasAligned = nowAligned;
 }
 
 function setAligned(sel, ok) {
@@ -490,7 +510,7 @@ function resetSkyScan() {
 /* ---------- Idantifye Satelit nan Syèl la (scan) ---------- */
 
 async function startScanMode() {
-  $("#scan-status").textContent = "N ap chèche pozisyon GPS ou...";
+  $("#scan-status").innerHTML = `<span class="spinner"></span> N ap chèche pozisyon GPS ou...`;
   $("#scan-result").hidden = true;
   try {
     const coords = await requestLocation();

@@ -94,6 +94,14 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
   Pa gen swivi an tan reyèl (TLE) pou kounye a; sa rete pou yon pwochen faz
   si gen bezwen swiv satelit ki pa jewostasyonè.
 
+## Etap 5 — Entèfas pwofesyonèl
+
+- Ikòn SVG konsistan (pa emoji) pou chak sèvis sou ekran akèy la.
+- Animasyon chajman (spinner) pandan n ap chèche GPS/bousòl.
+- Ti tranzisyon (fade) ant ekran yo pou yon santiman pi fliyid.
+- **Vibrasyon** lè antèn nan fenk rive aliyen (Azimit + Elevasyon ansanm),
+  sou aparèy ki sipòte sa.
+
 ## Deplwaman
 
 App sa a pa bezwen okenn backend/sèvè — li ka ale dirèkteman sou **GitHub
