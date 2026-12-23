@@ -102,6 +102,30 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
 - **Vibrasyon** lè antèn nan fenk rive aliyen (Azimit + Elevasyon ansanm),
   sou aparèy ki sipòte sa.
 
+## Etap 6 — Nouvo meni prensipal (kategori)
+
+- Ekran akèy la chanje: li pa yon senp lis sèvis ankò, se kounye a yon
+  **meni prensipal ak 11 gwo kategori** (jan sa te espesifye):
+  🛰️ Satellite Explorer, 🛠️ Installation & Device Center,
+  📱 Device Knowledge Center, ⚙️ Component Knowledge Center,
+  🔍 Smart Tech Diagnosis, 💻 Computer & Software Center,
+  🌐 Network Center, 🛡️ Cybersecurity Center, 🎓 Tech Academy,
+  🎧 Technical Support, ➕ More Services.
+- **Satellite Explorer** ak **Installation & Device Center** mennen dirèkteman
+  nan fonksyon reyèl yo deja genyen (chèche satelit, chwazi sèvis Starlink/
+  Canal+/antèn pèsonalize).
+- 9 lòt kategori yo se "**Vini talè**" pou kounye a — yo montre yon tit, yon
+  kout deskripsyon, ak yon lis fonksyon ki planifye pou yo, san nou pa bati
+  fo fonksyon. Sa fèt espre: chak kategori sa yo (Academy, AI Chatbot, QR
+  Scanner, elatriye) ap mande yon vrè backend/sèvè pou videyo, kont itilizatè
+  ak lòt done — yo ap vin aktive pita, etap pa etap.
+- Chak kategori louvri nan **pwòp paj li** ak yon bouton "← Retounen" ki
+  mennen tounen kote li te ye anvan an (egzanp: nan ekran chwa satelit, bouton
+  retounen an mennen tounen nan Installation & Device Center, pa dirèkteman
+  nan meni prensipal la).
+- **Sant Administrasyon pa fè pati meni prensipal la** — li rete separe,
+  jan sa te mande a.
+
 ## Deplwaman
 
 App sa a pa bezwen okenn backend/sèvè — li ka ale dirèkteman sou **GitHub

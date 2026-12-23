@@ -68,16 +68,35 @@
     </div>
 
     <main>
-      <!-- EKRAN AKÈY: chwazi sèvis -->
+      <!-- EKRAN AKÈY: meni prensipal la -->
       <section id="screen-home" class="screen">
-        <h1>Ki sèvis w ap enstale?</h1>
+        <h1>Ki sa w bezwen jodi a?</h1>
+        <p class="lead">Chwazi yon gwo kategori pou kòmanse.</p>
+        <div id="main-menu" class="main-menu"></div>
+      </section>
+
+      <!-- EKRAN: Installation & Device Center (lis sèvis pou pwente antèn) -->
+      <section id="screen-install-menu" class="screen">
+        <button class="back-btn" data-back="screen-home">← Retounen</button>
+        <h2>🛠️ Installation &amp; Device Center</h2>
         <p class="lead">Chwazi sèvis la pou kòmanse. Nou ka ajoute lòt sèvis nan lis la pita.</p>
         <div id="service-list" class="service-list"></div>
       </section>
 
+      <!-- EKRAN: kategori ki poko gen kontni (plasholder) -->
+      <section id="screen-placeholder" class="screen">
+        <button class="back-btn" data-back="screen-home">← Retounen</button>
+        <h2 id="placeholder-title">—</h2>
+        <div class="placeholder-card">
+          <div class="placeholder-badge">Vini talè</div>
+          <p class="lead" id="placeholder-desc" style="margin-top:8px">—</p>
+          <ul class="placeholder-list" id="placeholder-list"></ul>
+        </div>
+      </section>
+
       <!-- EKRAN: chwazi satelit (pou antèn fiks) -->
       <section id="screen-satellite" class="screen">
-        <button class="back-btn">← Retounen</button>
+        <button class="back-btn" data-back="screen-install-menu">← Retounen</button>
         <h2 id="satellite-title">Antèn Fiks</h2>
         <p class="lead">Chwazi pozisyon satelit la. Si w pa sèten, mande founisè sèvis la ki longitid pou itilize.</p>
         <div id="satellite-list"></div>
@@ -91,7 +110,7 @@
 
       <!-- EKRAN: antèn fiks — kalkil Az/El/Skew + bousòl + sib (bullseye) -->
       <section id="screen-dish" class="screen">
-        <button class="back-btn">← Retounen</button>
+        <button class="back-btn" data-back="screen-satellite">← Retounen</button>
         <h2 id="dish-sat-name">—</h2>
         <div id="dish-status" class="status-line">N ap chèche pozisyon GPS ou...</div>
         <div id="dish-visibility-warning" class="warning-box" hidden>
@@ -148,7 +167,7 @@
 
       <!-- EKRAN: mòd syèl louvri (Starlink) -->
       <section id="screen-sky" class="screen">
-        <button class="back-btn">← Retounen</button>
+        <button class="back-btn" data-back="screen-home">← Retounen</button>
         <h2 id="sky-service-name">—</h2>
         <div id="sky-status" class="status-line">N ap aktive bousòl ak enklinèz telefòn nan...</div>
         <p class="lead">Minimòm elevasyon rekòmande: <strong id="sky-min-el">—</strong>°. Vire kò w dousman pou wè ki direksyon ki gen syèl louvri.</p>
@@ -173,7 +192,7 @@
 
       <!-- EKRAN: idantifye satelit nan syèl la -->
       <section id="screen-scan" class="screen">
-        <button class="back-btn">← Retounen</button>
+        <button class="back-btn" data-back="screen-home">← Retounen</button>
         <h2>Idantifye Satelit</h2>
         <div id="scan-status" class="status-line">N ap chèche pozisyon GPS ou...</div>
 

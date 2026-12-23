@@ -77,6 +77,136 @@ function showScreen(id) {
   $(`#${id}`).classList.add("active");
 }
 
+/* ---------- Meni prensipal (dashboard) ---------- */
+
+const MAIN_CATEGORIES = [
+  {
+    id: "satellite-explorer",
+    icon: "🛰️",
+    title: "Satellite Explorer",
+    desc: "Idantifye satelit (jewostasyonè) ki vizib nan syèl la apati kote w ye a.",
+    action: "scan",
+  },
+  {
+    id: "install-device-center",
+    icon: "🛠️",
+    title: "Installation & Device Center",
+    desc: "Pwente Starlink, Canal+ ak lòt antèn fiks.",
+    action: "install-menu",
+  },
+  {
+    id: "device-knowledge",
+    icon: "📱",
+    title: "Device Knowledge Center",
+    desc: "Enfo ak gid sou aparèy (routeur, dekodè, modèm, elatriye).",
+    action: "placeholder",
+    planned: ["Rekonesans modèl aparèy atravè QR Code", "Fich teknik pou chak aparèy", "Gid ki ka konsilte offline"],
+  },
+  {
+    id: "component-knowledge",
+    icon: "⚙️",
+    title: "Component Knowledge Center",
+    desc: "Konprann pyès ak kòmpozan ekipman rezo/satelit yo.",
+    action: "placeholder",
+    planned: ["Katalòg pyès ak eksplikasyon chak youn", "Konbinezon pyès ak aparèy"],
+  },
+  {
+    id: "smart-tech-diagnosis",
+    icon: "🔍",
+    title: "Smart Tech Diagnosis",
+    desc: "Dyagnostik pwoblèm aparèy ak koneksyon.",
+    action: "placeholder",
+    planned: ["Dyagnostik pwoblèm aparèy", "Tès koneksyon pa-a-pa", "Rekòmandasyon repare"],
+  },
+  {
+    id: "computer-software",
+    icon: "💻",
+    title: "Computer & Software Center",
+    desc: "Aprann enfòmatik ak lojisyèl debaz.",
+    action: "placeholder",
+    planned: ["Kou enfòmatik konplè (Computer Academy)", "Gid lojisyèl debaz"],
+  },
+  {
+    id: "network-center",
+    icon: "🌐",
+    title: "Network Center",
+    desc: "Ekipman rezo, wifi ak koneksyon entènèt.",
+    action: "placeholder",
+    planned: ["Konfigirasyon routeur/wifi", "Dyagnostik rezo lakay/biznis"],
+  },
+  {
+    id: "cybersecurity-center",
+    icon: "🛡️",
+    title: "Cybersecurity Center",
+    desc: "Pwoteksyon kont pirataj ak bon pratik sekirite.",
+    action: "placeholder",
+    planned: ["Konsèy sekirite debaz", "Deteksyon risk kouran"],
+  },
+  {
+    id: "tech-academy",
+    icon: "🎓",
+    title: "Tech Academy",
+    desc: "Kou videyo ak leson sou teknoloji.",
+    action: "placeholder",
+    planned: ["Videyo Academy nan plizyè lang", "Kontinye gade kote w te kanpe", "Quiz ak sètifika"],
+  },
+  {
+    id: "technical-support",
+    icon: "🎧",
+    title: "Technical Support",
+    desc: "Jwenn èd ak yon teknisyen oswa asistan.",
+    action: "placeholder",
+    planned: ["Chatbot asistans (AI Assistant)", "Kontak dirèk ak teknisyen"],
+  },
+  {
+    id: "more-services",
+    icon: "➕",
+    title: "More Services",
+    desc: "Lòt sèvis k ap vini pita.",
+    action: "placeholder",
+    planned: ["Nouvo sèvis ap ajoute isit la"],
+  },
+];
+
+function renderMainMenu() {
+  const wrap = $("#main-menu");
+  wrap.innerHTML = "";
+  MAIN_CATEGORIES.forEach((cat) => {
+    const btn = document.createElement("button");
+    btn.className = "menu-card";
+    btn.innerHTML = `
+      <div class="menu-card-icon">${cat.icon}</div>
+      <div class="menu-card-title">${cat.title}</div>
+    `;
+    btn.addEventListener("click", () => openCategory(cat));
+    wrap.appendChild(btn);
+  });
+}
+
+function openCategory(cat) {
+  if (cat.action === "scan") {
+    showScreen("screen-scan");
+    startScanMode();
+  } else if (cat.action === "install-menu") {
+    showScreen("screen-install-menu");
+  } else {
+    openPlaceholder(cat);
+  }
+}
+
+function openPlaceholder(cat) {
+  $("#placeholder-title").textContent = `${cat.icon} ${cat.title}`;
+  $("#placeholder-desc").textContent = cat.desc;
+  const list = $("#placeholder-list");
+  list.innerHTML = "";
+  (cat.planned || []).forEach((item) => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    list.appendChild(li);
+  });
+  showScreen("screen-placeholder");
+}
+
 const SERVICE_ICONS = {
   sky: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.5 2.5M16.5 16.5L19 19M19 5l-2.5 2.5M7.5 16.5L5 19"/><circle cx="12" cy="12" r="4"/></svg>`,
   dish: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15a9 9 0 0 1 9-9"/><path d="M3 15l7 7"/><path d="M8 15a4 4 0 0 1 4-4"/><circle cx="3" cy="15" r="1.4" fill="currentColor" stroke="none"/><path d="M12 11l6 6"/><path d="M18 17v4M16 19h4"/></svg>`,
@@ -666,9 +796,10 @@ if (scanSearchInput) {
 /* ---------- Navigasyon jeneral ---------- */
 
 document.addEventListener("click", (e) => {
-  if (e.target.closest(".back-btn")) {
+  const btn = e.target.closest(".back-btn");
+  if (btn) {
     stopSensors();
-    showScreen("screen-home");
+    showScreen(btn.dataset.back || "screen-home");
   }
 });
 
@@ -702,6 +833,7 @@ $("#declination-save").addEventListener("click", () => {
 
 (async function init() {
   await loadData();
+  renderMainMenu();
   renderServiceList();
   renderSkyMap();
   showScreen("screen-home");
