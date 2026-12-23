@@ -7,16 +7,56 @@ const Rs = 42164.17; // reyon òbit jewostasyonè (km, mezire soti nan sant tè 
 const DEG = 180 / Math.PI;
 const RAD = Math.PI / 180;
 
+/* Deklinezon mayetik apwoksimatif pou Ayiti (~18-20°N, 72°W), WMM 2025: anviwon
+   -4° a -6° (Lwès). Valè sa a chanje tou dousman chak ane — itilizatè a ka
+   ajiste l si yo gen yon valè pi presi pou zòn yo. */
+const DEFAULT_DECLINATION_HT = -5.0;
+
+function loadDeclination() {
+  try {
+    const v = parseFloat(localStorage.getItem("dp_declination"));
+    if (!Number.isNaN(v)) return v;
+  } catch (e) {}
+  return DEFAULT_DECLINATION_HT;
+}
+
+function saveDeclination(v) {
+  state.declination = v;
+  try {
+    localStorage.setItem("dp_declination", String(v));
+  } catch (e) {}
+}
+
+/* Mwayèn sikilè ak yon ti lisaj (filtraj) pou bousòl la pa tranble twòp. */
+function smoothHeading(prev, next, alpha) {
+  if (prev === null) return next;
+  const prevRad = prev * RAD;
+  const nextRad = next * RAD;
+  const x = Math.cos(prevRad) * (1 - alpha) + Math.cos(nextRad) * alpha;
+  const y = Math.sin(prevRad) * (1 - alpha) + Math.sin(nextRad) * alpha;
+  let deg = Math.atan2(y, x) * DEG;
+  if (deg < 0) deg += 360;
+  return deg;
+}
+
+function smoothLinear(prev, next, alpha) {
+  if (prev === null) return next;
+  return prev * (1 - alpha) + next * alpha;
+}
+
 const state = {
   services: [],
   satellites: [],
   service: null,
   satellite: null,
   position: null, // { lat, lon, accuracy }
-  heading: null, // degre, 0 = Nò
-  tilt: null, // degre elevasyon telefòn (0 = orizontal, 90 = vètikal anlè)
+  heading: null, // degre LISE/filtre, 0 = Nò (deja korije ak deklinezon)
+  tilt: null, // degre elevasyon telefòn (0 = orizontal, 90 = vètikal anlè), lise
+  rawHeading: null, // dènye lekti brit bousòl la (anvan filtraj ak deklinezon)
+  rawTilt: null,
   watchId: null,
   orientationActive: false,
+  declination: loadDeclination(), // deklinezon mayetik (degre, lès pozitif) pou konvèti bousòl -> Nò vrè
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -163,17 +203,23 @@ function handleOrientation(evt) {
   if (typeof evt.webkitCompassHeading === "number") {
     // iOS: deja mezire soti nan Nò mayetik
     heading = evt.webkitCompassHeading;
-  } else if (evt.absolute && evt.alpha !== null) {
-    heading = 360 - evt.alpha;
   } else if (evt.alpha !== null) {
+    // Android: 'alpha' mezire kont Nò MAYETIK (konpas), menm lè 'absolute' true —
+    // li PA konvèti pou deklinezon otomatikman sou pifò aparèy.
     heading = 360 - evt.alpha;
   }
   if (heading !== null) {
-    state.heading = (heading + 360) % 360;
+    const magHeading = (heading + 360) % 360;
+    state.rawHeading = magHeading;
+    // Korije ak deklinezon pou jwenn Nò VRE (menm referans ak Azimit kalkile a)
+    const trueHeading = (magHeading + state.declination + 360) % 360;
+    state.heading = smoothHeading(state.heading, trueHeading, 0.25);
   }
   // beta: enklinezon devan/dèyè (-180..180), 90 = telefòn kanpe dwat
   if (evt.beta !== null) {
-    state.tilt = 90 - evt.beta; // 0 = telefòn kouche plat, 90 = telefòn kanpe (vize orizon)
+    const tilt = 90 - evt.beta; // 0 = telefòn kouche plat, 90 = telefòn kanpe (vize orizon)
+    state.rawTilt = tilt;
+    state.tilt = smoothLinear(state.tilt, tilt, 0.3);
   }
   onOrientationTick();
 }
@@ -265,6 +311,8 @@ function placeBullseye(dotEl, azDiffSigned, elDiffSigned, maxDeg, faceSize) {
   dotEl.style.top = y + "px";
 }
 
+const GPS_ACCURACY_WARN_M = 20;
+
 function renderDishResult() {
   if (!state.position || !state.satellite) return;
   const { azimuth, elevation, skew, visible } = calcLookAngles(
@@ -285,6 +333,16 @@ function renderDishResult() {
     $("#dish-visibility-warning").hidden = false;
   } else {
     $("#dish-visibility-warning").hidden = true;
+  }
+
+  if (typeof state.position.accuracy === "number") {
+    const accTxt = Math.round(state.position.accuracy) + "m";
+    const accEl1 = $("#dish-accuracy-value");
+    const accEl2 = $("#dish-accuracy-value2");
+    if (accEl1) accEl1.textContent = accTxt;
+    if (accEl2) accEl2.textContent = accTxt;
+    const warn = $("#dish-accuracy-warning");
+    if (warn) warn.hidden = state.position.accuracy <= GPS_ACCURACY_WARN_M;
   }
 
   let azOk = false;
@@ -323,6 +381,7 @@ function setAligned(sel, ok) {
 async function startSkyMode() {
   $("#sky-service-name").textContent = state.service.name;
   $("#sky-min-el").textContent = state.service.minElevation;
+  resetSkyScan();
   try {
     await enableOrientation();
     $("#sky-status").textContent = "Vire telefòn ou dousman nan tout direksyon pou verifye syèl la.";
@@ -348,27 +407,77 @@ function renderSkyResult() {
   const pct = Math.max(0, Math.min(100, (state.tilt / 90) * 100));
   arc.style.height = pct + "%";
 
-  recordSkyDirection(state.heading, clear);
+  recordSkyDirection(state.heading, state.tilt, minEl);
 }
 
-const skySamples = new Array(36).fill(null); // 36 sektè, 10° chak
+/* Chak sektè (10°) kenbe pi ba ang kote itilizatè a te jwenn syèl LOUVRI
+   (openFrom) ak si yo janm jwenn yon ang BLOKE (tanp. pi ba pase minEl). Sa
+   bay yon apwoksimasyon "orizon obstak" pou chak direksyon, pa jis yon mak
+   vèt/wouj sou yon sèl lekti. Deteksyon obstak otomatik pa kamera rete pou
+   yon vèsyon pita (gade README). */
+const SKY_SECTORS = 36; // 10° chak
+let skySamples = makeEmptySkySamples();
 
-function recordSkyDirection(heading, clear) {
-  const idx = Math.floor(((heading % 360) + 360) % 360 / 10);
-  skySamples[idx] = clear;
-  renderSkyMap();
+function makeEmptySkySamples() {
+  return new Array(SKY_SECTORS).fill(null).map(() => ({
+    openFrom: null, // pi ba ang (elevasyon) ki te montre syèl louvri
+    sawBlocked: false, // yo janm jwenn yon ang ki anba minEl nan direksyon sa a
+    samples: 0,
+  }));
 }
 
-function renderSkyMap() {
+function recordSkyDirection(heading, tilt, minEl) {
+  const idx = Math.floor((((heading % 360) + 360) % 360) / (360 / SKY_SECTORS));
+  const sector = skySamples[idx];
+  sector.samples++;
+  if (tilt >= minEl) {
+    sector.openFrom = sector.openFrom === null ? tilt : Math.min(sector.openFrom, tilt);
+  } else {
+    sector.sawBlocked = true;
+  }
+  renderSkyMap(minEl);
+}
+
+function sectorStatus(sector) {
+  if (sector.samples === 0) return "unscanned";
+  if (sector.openFrom !== null) return "clear";
+  if (sector.sawBlocked) return "blocked";
+  return "unscanned";
+}
+
+function renderSkyMap(minEl) {
   const wrap = $("#sky-map");
   wrap.innerHTML = "";
-  skySamples.forEach((val, i) => {
+  skySamples.forEach((sector, i) => {
+    const status = sectorStatus(sector);
     const seg = document.createElement("div");
-    seg.className =
-      "sky-seg" + (val === true ? " clear" : val === false ? " blocked" : "");
-    seg.style.transform = `rotate(${i * 10}deg)`;
+    seg.className = "sky-seg" + (status === "clear" ? " clear" : status === "blocked" ? " blocked" : "");
+    seg.style.transform = `rotate(${i * (360 / SKY_SECTORS)}deg)`;
+    // Longè ba a montre maj la: pi ba 'openFrom' konpare ak minEl, pi gran maj la.
+    if (status === "clear" && typeof minEl === "number") {
+      const margin = Math.max(0, 90 - sector.openFrom) / Math.max(1, 90 - minEl);
+      seg.style.height = Math.max(0.22, Math.min(1, margin)) * 48 + "%";
+    }
     wrap.appendChild(seg);
   });
+
+  const total = skySamples.filter((s) => s.samples > 0).length;
+  const clearCount = skySamples.filter((s) => sectorStatus(s) === "clear").length;
+  const blockedCount = skySamples.filter((s) => sectorStatus(s) === "blocked").length;
+  const summary = $("#sky-summary");
+  if (summary) {
+    summary.textContent =
+      total === 0
+        ? "Poko gen direksyon eskane — vire kò w dousman pou kòmanse."
+        : `${clearCount}/${SKY_SECTORS} direksyon louvri · ${blockedCount} bloke · ${
+            SKY_SECTORS - total
+          } poko tcheke`;
+  }
+}
+
+function resetSkyScan() {
+  skySamples = makeEmptySkySamples();
+  renderSkyMap(state.service ? state.service.minElevation : undefined);
 }
 
 /* ---------- Idantifye Satelit nan Syèl la (scan) ---------- */
@@ -470,6 +579,25 @@ function stopSensors() {
     state.watchId = null;
   }
 }
+
+/* ---------- Paramèt (deklinezon mayetik) ---------- */
+
+$("#settings-btn").addEventListener("click", () => {
+  const panel = $("#settings-panel");
+  panel.hidden = !panel.hidden;
+  if (!panel.hidden) $("#declination-input").value = state.declination;
+});
+
+const skyResetBtn = $("#sky-reset-btn");
+if (skyResetBtn) skyResetBtn.addEventListener("click", resetSkyScan);
+
+$("#declination-save").addEventListener("click", () => {
+  const val = parseFloat($("#declination-input").value);
+  if (!Number.isNaN(val)) {
+    saveDeclination(val);
+    $("#settings-panel").hidden = true;
+  }
+});
 
 /* ---------- Demaraj ---------- */
 

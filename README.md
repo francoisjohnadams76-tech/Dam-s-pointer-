@@ -63,6 +63,26 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
   kounye a apati pozisyon GPS ou, epi make pozisyon ki pi pre direksyon w ap vize a — itil
   pou idantifye oswa verifye yon pwen nan syèl la.
 
+## Twazyèm vèsyon — Etap 2 ak 3
+
+**Etap 2 — Azimuth/Elevation/Skew verifye ak amelyore:**
+- Fòmil Az/El/Skew la verifye ak plizyè senaryo (mande/testaj nimerik).
+- Ajoute **koreksyon deklinezon mayetik**: bousòl telefòn nan vize Nò mayetik,
+  men Azimit kalkile a baze sou Nò vrè — san koreksyon sa a, ta gen yon erè
+  sistematik 4-6° nan Ayiti. Itilizatè a ka ajiste valè a nan ⚙️ Paramèt.
+- Ajoute **lisaj (smoothing)** pou bousòl ak enklinèz la, pou valè yo pa tranble.
+- Ajoute **presizyon GPS** vizib an tan reyèl ak yon avètisman si l twò fèb (>20m).
+
+**Etap 3 — Sky View amelyore:**
+- Chak direksyon (10°) kounye a kenbe pi ba ang kote syèl la te louvri, pa jis
+  yon mak vre/fo sou yon sèl lekti.
+- Grafik radyal la montre longè yon ba selon maj la (pi long = pi gwo maj
+  anwo minimòm elevasyon an).
+- Ajoute yon rezime (konbyen direksyon louvri/bloke/poko tcheke) ak yon bouton
+  "Rekòmanse Eskanaj la".
+- *Deteksyon obstak otomatik pa kamera rete pou yon vèsyon pita* — pou kounye
+  a, itilizatè a toujou gade ak je l pandan l ap swiv ang rekòmande a.
+
 ## Deplwaman
 
 App sa a pa bezwen okenn backend/sèvè — li ka ale dirèkteman sou **GitHub

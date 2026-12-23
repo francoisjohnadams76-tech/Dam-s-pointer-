@@ -35,11 +35,25 @@
           <path d="M8.5 18 H15.5" />
         </svg>
       </div>
-      <div>
+      <div style="flex:1;min-width:0">
         <div class="brand">Dam's P<span class="antenna-i small" aria-hidden="true"><span class="antenna-mast"></span><span class="antenna-dot"></span></span>nter</div>
         <div class="brand-sub">Jwenn direksyon antèn nan vit</div>
       </div>
+      <button id="settings-btn" class="settings-btn" aria-label="Paramèt bousòl">⚙️</button>
     </header>
+
+    <div id="settings-panel" class="settings-panel" hidden>
+      <div class="readout-label">Deklinezon mayetik (koreksyon bousòl)</div>
+      <p class="lead" style="margin:4px 0 10px">
+        Bousòl telefòn nan vize Nò mayetik, men kalkil Azimit la baze sou Nò vrè.
+        Valè default la se yon apwoksimasyon pou Ayiti — ajiste l si w gen yon
+        valè pi presi pou zòn ou (chèche "magnetic declination" + non vil ou).
+      </p>
+      <div style="display:flex;gap:8px;align-items:center">
+        <input id="declination-input" type="number" step="0.1" style="flex:1;padding:10px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--fg);font-size:15px" />
+        <button id="declination-save" class="btn-primary">Anrejistre</button>
+      </div>
+    </div>
 
     <div id="install-banner" class="install-banner" hidden>
       <span>📲</span>
@@ -83,6 +97,9 @@
         <div id="dish-visibility-warning" class="warning-box" hidden>
           ⚠️ Satelit la anba orizon an pou pozisyon sa a — verifye longitid la ankò.
         </div>
+        <div id="dish-accuracy-warning" class="warning-box" hidden>
+          ⚠️ Presizyon GPS fèb (<span id="dish-accuracy-value">—</span>). Soti deyò, lwen kay/pyebwa, tann kèk segonn pou GPS la amelyore.
+        </div>
 
         <div id="dish-result" hidden>
           <div class="target-wrap">
@@ -95,6 +112,7 @@
               <div class="target-dot" id="target-dot"></div>
             </div>
             <div class="target-caption">Mete pwen an nan sant la pou aliyen</div>
+            <div class="target-caption">Presizyon GPS: <span id="dish-accuracy-value2">—</span></div>
           </div>
 
           <div class="readout-grid">
@@ -148,7 +166,9 @@
         </div>
 
         <div class="sky-map" id="sky-map"></div>
-        <p class="lead" style="text-align:center">🟩 Louvri · 🟥 Bloke · Vèt ak gri = poko verifye</p>
+        <p class="lead" style="text-align:center" id="sky-summary">Poko gen direksyon eskane — vire kò w dousman pou kòmanse.</p>
+        <p class="lead" style="text-align:center">🟩 Louvri (pi long = pi gwo maj) · 🟥 Bloke · Gri = poko tcheke</p>
+        <button id="sky-reset-btn" class="btn-primary" style="display:block;margin:0 auto">Rekòmanse Eskanaj la</button>
       </section>
 
       <!-- EKRAN: idantifye satelit nan syèl la -->
