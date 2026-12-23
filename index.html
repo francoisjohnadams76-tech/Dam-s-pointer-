@@ -194,10 +194,56 @@
           <h2 style="margin-top:20px;font-size:14px;color:var(--fg-dim);text-transform:uppercase;letter-spacing:.04em">
             Pozisyon ki vizib kounye a
           </h2>
+          <input id="scan-search" type="search" class="search-input" placeholder="Chèche pa non (egzanp: Intelsat, -65)..." />
           <div id="scan-list" class="scan-list"></div>
         </div>
       </section>
     </main>
+  </div>
+
+  <!-- Paj detay satelit (Satellite Explorer) -->
+  <div id="sat-detail" class="sat-detail-overlay" hidden>
+    <div class="sat-detail-sheet">
+      <button id="sat-detail-close" class="sat-detail-close" aria-label="Fèmen">✕</button>
+      <div class="sat-detail-icon" id="sat-detail-icon"></div>
+      <div class="sat-detail-name" id="sat-detail-name">—</div>
+      <div class="sat-detail-note" id="sat-detail-note"></div>
+
+      <div class="sat-detail-grid">
+        <div class="sat-detail-item">
+          <div class="readout-label">Operatè</div>
+          <div class="sat-detail-value" id="sat-detail-operator">—</div>
+        </div>
+        <div class="sat-detail-item">
+          <div class="readout-label">Kalite òbit</div>
+          <div class="sat-detail-value" id="sat-detail-orbit">—</div>
+        </div>
+        <div class="sat-detail-item">
+          <div class="readout-label">Altitid</div>
+          <div class="sat-detail-value" id="sat-detail-altitude">—</div>
+        </div>
+        <div class="sat-detail-item">
+          <div class="readout-label">Vitès òbital</div>
+          <div class="sat-detail-value" id="sat-detail-speed">—</div>
+        </div>
+        <div class="sat-detail-item">
+          <div class="readout-label">Azimit</div>
+          <div class="sat-detail-value" id="sat-detail-az">—</div>
+        </div>
+        <div class="sat-detail-item">
+          <div class="readout-label">Elevasyon</div>
+          <div class="sat-detail-value" id="sat-detail-el">—</div>
+        </div>
+        <div class="sat-detail-item">
+          <div class="readout-label">Distans (soti kote w ye a)</div>
+          <div class="sat-detail-value" id="sat-detail-range">—</div>
+        </div>
+        <div class="sat-detail-item">
+          <div class="readout-label">Dènye mizajou</div>
+          <div class="sat-detail-value" id="sat-detail-updated">—</div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <script src="app.js"></script>

@@ -83,6 +83,17 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
 - *Deteksyon obstak otomatik pa kamera rete pou yon vèsyon pita* — pou kounye
   a, itilizatè a toujou gade ak je l pandan l ap swiv ang rekòmande a.
 
+## Etap 4 — Satellite Explorer
+
+- Bwat **rechèch** pou filtre pozisyon yo pa non, longitid oswa operatè.
+- Chak pozisyon ka klike pou louvri yon **paj detay** (ti ikòn satelit, non,
+  operatè, kalite òbit, altitid ak vitès òbital — konstan fizik pou GEO,
+  pa yon mezi an tan reyèl — Azimit, Elevasyon, distans, ak lè kalkil la fèt).
+- Done altitid/vitès yo se valè estanda pou **tout** satelit jewostasyonè
+  (~35 786 km, ~3.07 km/s) — se fizik òbit la, pa done espesifik chak satelit.
+  Pa gen swivi an tan reyèl (TLE) pou kounye a; sa rete pou yon pwochen faz
+  si gen bezwen swiv satelit ki pa jewostasyonè.
+
 ## Deplwaman
 
 App sa a pa bezwen okenn backend/sèvè — li ka ale dirèkteman sou **GitHub

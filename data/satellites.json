@@ -3,66 +3,88 @@
     "id": "custom",
     "name": "Lòt pozisyon (antre li manyèlman)",
     "longitude": 0,
+    "operator": null,
+    "orbit": null,
     "note": "Chwazi sa a si sèvis ou a pa nan lis la, epi antre longitid satelit la ou jwenn nan manyèl enstalasyon an."
   },
   {
     "id": "intelsat-21",
     "name": "Intelsat 21 (egzanp Karayib)",
     "longitude": -58.0,
+    "operator": "Intelsat (pa konfime pou zòn ou)",
+    "orbit": "GEO",
     "note": "EGZANP — verifye longitid reyèl la nan manyèl founisè sèvis la anvan w konfime."
   },
   {
     "id": "eutelsat-65wa",
     "name": "Eutelsat 65 West A (egzanp)",
     "longitude": -65.0,
+    "operator": "Eutelsat (pa konfime pou zòn ou)",
+    "orbit": "GEO",
     "note": "EGZANP — kèk sèvis DTH nan Karayib/Amerik Latin itilize pozisyon sa a. Verifye ak founisè a."
   },
   {
     "id": "ses-satmex-6",
     "name": "SES / Satmex 6 (egzanp)",
     "longitude": -113.0,
+    "operator": "SES (pa konfime pou zòn ou)",
+    "orbit": "GEO",
     "note": "EGZANP — pozisyon pou referans sèlman."
   },
   {
     "id": "nss-806",
     "name": "NSS-806 (egzanp)",
     "longitude": -40.5,
+    "operator": "SES (pa konfime pou zòn ou)",
+    "orbit": "GEO",
     "note": "EGZANP — pozisyon pou referans sèlman."
   },
   {
     "id": "ref-m100",
     "name": "Pozisyon referans -100°",
     "longitude": -100.0,
+    "operator": null,
+    "orbit": "GEO",
     "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la. Pa gen non founisè konfime."
   },
   {
     "id": "ref-m84",
     "name": "Pozisyon referans -84°",
     "longitude": -84.0,
+    "operator": null,
+    "orbit": "GEO",
     "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
   },
   {
     "id": "ref-m72",
     "name": "Pozisyon referans -72°",
     "longitude": -72.0,
+    "operator": null,
+    "orbit": "GEO",
     "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
   },
   {
     "id": "ref-m50",
     "name": "Pozisyon referans -50°",
     "longitude": -50.0,
+    "operator": null,
+    "orbit": "GEO",
     "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
   },
   {
     "id": "ref-m30",
     "name": "Pozisyon referans -30°",
     "longitude": -30.0,
+    "operator": null,
+    "orbit": "GEO",
     "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
   },
   {
     "id": "ref-m10",
     "name": "Pozisyon referans -10°",
     "longitude": -10.0,
+    "operator": null,
+    "orbit": "GEO",
     "note": "Pozisyon jenerik pou idantifye yon pwen nan syèl la."
   }
 ]

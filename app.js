@@ -258,6 +258,8 @@ function calcLookAngles(siteLatDeg, siteLonDeg, satLonDeg) {
   let azimuth = Math.atan2(east, north) * DEG;
   if (azimuth < 0) azimuth += 360;
 
+  const range = Math.sqrt(dx * dx + dy * dy + dz * dz); // distans nan km
+
   const deltaLon = satLon - lon;
   let skew;
   if (Math.abs(lat) < 1e-6) {
@@ -266,8 +268,13 @@ function calcLookAngles(siteLatDeg, siteLonDeg, satLonDeg) {
     skew = Math.atan(Math.sin(deltaLon) / Math.tan(lat)) * DEG;
   }
 
-  return { azimuth, elevation, skew, visible: elevation > 0 };
+  return { azimuth, elevation, skew, range, visible: elevation > 0 };
 }
+
+/* Pou satelit jewostasyonè (GEO), altitid ak vitès òbital se menm valè pou
+   tout satelit — se definisyon fizik òbit la, pa yon done espesifik satelit. */
+const GEO_ALTITUDE_KM = Rs - Re; // ~35 786 km
+const GEO_SPEED_KMS = 3.07; // km/s, apwoksimasyon estanda pou òbit jewostasyonè
 
 /* ---------- Mòd Antèn Fiks (Canal+, elatriye) ---------- */
 
@@ -516,9 +523,12 @@ function visibleSatellites() {
     .sort((a, b) => a.azimuth - b.azimuth);
 }
 
+let scanSearchTerm = "";
+
 function renderScanResult() {
   if (!state.position) return;
   const sats = visibleSatellites();
+  state.lastScanSats = sats; // kenbe pou detay/klik
 
   if (state.heading !== null) {
     $("#scan-current-az").textContent = Math.round(state.heading) + "°";
@@ -527,14 +537,31 @@ function renderScanResult() {
     $("#scan-current-el").textContent = Math.round(state.tilt) + "°";
   }
 
+  const term = scanSearchTerm.trim().toLowerCase();
+  const filtered = term
+    ? sats.filter(
+        (s) =>
+          s.name.toLowerCase().includes(term) ||
+          String(s.longitude).includes(term) ||
+          (s.operator || "").toLowerCase().includes(term)
+      )
+    : sats;
+
   const list = $("#scan-list");
   list.innerHTML = "";
-  sats.forEach((s) => {
+  if (filtered.length === 0) {
+    const empty = document.createElement("div");
+    empty.className = "lead";
+    empty.textContent = "Pa gen pozisyon ki koresponn ak rechèch la.";
+    list.appendChild(empty);
+  }
+  filtered.forEach((s) => {
     const row = document.createElement("div");
     row.className = "scan-list-item";
     row.innerHTML = `<span class="name">${s.name}</span><span class="az-el">${s.azimuth.toFixed(
       0
     )}° Az · ${s.elevation.toFixed(0)}° El</span>`;
+    row.addEventListener("click", () => openSatelliteDetail(s));
     list.appendChild(row);
   });
 
@@ -558,10 +585,62 @@ function renderScanResult() {
     $("#scan-match-name").textContent = best.name;
     $("#scan-match-sub").textContent = `${best.longitude}° · Az ${best.azimuth.toFixed(
       0
-    )}° · El ${best.elevation.toFixed(0)}°`;
+    )}° · El ${best.elevation.toFixed(0)}° · Tape pou plis detay`;
+    matchBox.onclick = () => openSatelliteDetail(best);
   } else {
     matchBox.hidden = true;
   }
+}
+
+/* ---------- Satellite Explorer: paj detay ---------- */
+
+function satelliteIconSVG() {
+  return `
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="27" y="26" width="10" height="12" rx="2" fill="var(--accent)" />
+      <rect x="2" y="24" width="18" height="16" rx="2" fill="none" stroke="var(--accent-2)" stroke-width="2" />
+      <line x1="20" y1="32" x2="27" y2="32" stroke="var(--accent-2)" stroke-width="2" />
+      <rect x="44" y="24" width="18" height="16" rx="2" fill="none" stroke="var(--accent-2)" stroke-width="2" />
+      <line x1="37" y1="32" x2="44" y2="32" stroke="var(--accent-2)" stroke-width="2" />
+      <line x1="32" y1="26" x2="32" y2="14" stroke="var(--fg-dim)" stroke-width="2" />
+      <circle cx="32" cy="12" r="3" fill="var(--ok)" />
+    </svg>
+  `;
+}
+
+function openSatelliteDetail(sat) {
+  $("#sat-detail-icon").innerHTML = satelliteIconSVG();
+  $("#sat-detail-name").textContent = sat.name;
+  $("#sat-detail-note").textContent = sat.note || "";
+  $("#sat-detail-operator").textContent = sat.operator || "Pa konfime";
+  $("#sat-detail-orbit").textContent = sat.orbit || "—";
+  $("#sat-detail-altitude").textContent =
+    sat.orbit === "GEO" ? Math.round(GEO_ALTITUDE_KM).toLocaleString("fr-FR") + " km" : "—";
+  $("#sat-detail-speed").textContent = sat.orbit === "GEO" ? GEO_SPEED_KMS + " km/s" : "—";
+  $("#sat-detail-az").textContent = sat.azimuth.toFixed(1) + "°";
+  $("#sat-detail-el").textContent = sat.elevation.toFixed(1) + "°";
+  $("#sat-detail-range").textContent = Math.round(sat.range).toLocaleString("fr-FR") + " km";
+  $("#sat-detail-updated").textContent = new Date().toLocaleTimeString("fr-FR", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+  });
+  $("#sat-detail").hidden = false;
+}
+
+$("#sat-detail-close").addEventListener("click", () => {
+  $("#sat-detail").hidden = true;
+});
+$("#sat-detail").addEventListener("click", (e) => {
+  if (e.target.id === "sat-detail") $("#sat-detail").hidden = true;
+});
+
+const scanSearchInput = $("#scan-search");
+if (scanSearchInput) {
+  scanSearchInput.addEventListener("input", (e) => {
+    scanSearchTerm = e.target.value;
+    renderScanResult();
+  });
 }
 
 /* ---------- Navigasyon jeneral ---------- */
