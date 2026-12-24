@@ -133,13 +133,14 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
 - **Estrikti konplè**: 30 modil, 300 tit leson (tout pwogram itilizatè a
   te bay la — gade `docs/tech-academy-curriculum.md` pou vèsyon konplè,
   tèks, ak pwochen etap yo).
-- **Kontni reyèl ekri pou Modil 1 rive Modil 10** (50 leson total): Baz
+- **Kontni reyèl ekri pou Modil 1 rive Modil 14** (90 leson total): Baz
   enfòmatik, Sistèm operasyon, Lojisyèl ak zouti biwo, Antretyen aparèy,
   Rezo ak entènèt, Pwogramasyon, Repwogramasyon/firmwèr, Entèlijans
-  atifisyèl, Chatbot, Opòtinite ekonomik — chak leson gen entwodiksyon,
-  mo kle ak definisyon, egzanp pratik, rezime, ak yon kesyon revizyon
-  (quiz) ak repons.
-- Tout lòt 250 leson yo (Modil 11 rive 30) parèt kòm "**Vini talè**" —
+  atifisyèl, Chatbot, Opòtinite ekonomik, Telefòn/mobil, Materyèl
+  enfòmatik, Entènèt/sèvis dijital, Grafik/konsepsyon dijital — chak
+  leson gen entwodiksyon, mo kle ak definisyon, egzanp pratik, rezime,
+  ak yon kesyon revizyon (quiz) ak repons.
+- Tout lòt 210 leson yo (Modil 15 rive 30) parèt kòm "**Vini talè**" —
   tit la deja rezève, men kontni an poko ekri. Sa evite fo fonksyonalite
   pandan n ap ranpli rès la pita, modil pa modil.
 - **Swiv pwogrè**: chak leson ka make "fini", konte pa modil, sove

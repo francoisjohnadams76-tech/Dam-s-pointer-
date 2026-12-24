@@ -1828,52 +1828,352 @@
         {
           "number": 51,
           "title": "Kijan yon smartphone fonksyone.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "phone",
+            "intro": "Yon smartphone se an reyalite yon ti òdinatè konplè: li gen pwòp CPU, memwa, ak sistèm operasyon (Android oswa iOS) ki fè l kapab fè apèl, navige entènèt, e fè kalkil avanse.",
+            "terms": [
+              {
+                "term": "Processeur mobil",
+                "def": "Ti pwosesè espesyal fèt pou konsome mwens enèji pase yon processeur òdinatè."
+              },
+              {
+                "term": "Ekran tactile",
+                "def": "Ekran ki detekte touche dwèt ou pou w kontwole telefòn nan san klavye/sourit."
+              },
+              {
+                "term": "Antèn",
+                "def": "Pati andedan telefòn nan ki resevwa/voye siyal (rezo mobil, Wi-Fi, GPS)."
+              }
+            ],
+            "example": "Lè w touche yon icon sou telefòn ou, ekran tactile a voye enfòmasyon an bay processeur a, ki chaje aplikasyon an soti nan memwa a — tout sa fèt an yon fraksyon segond.",
+            "summary": "Yon smartphone se yon ti òdinatè konplè ak processeur, memwa, ekran tactile, ak plizyè antèn pou konekte.",
+            "question": {
+              "q": "Kisa yon smartphone genyen ki fè l tankou yon \"ti òdinatè\"?",
+              "options": [
+                "Yon processeur, memwa, ak yon sistèm operasyon",
+                "Sèlman yon ekran san okenn lòt pyès",
+                "Yon kab Ethernet entegre",
+                "Yon enprimant entegre"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 52,
           "title": "Diferans ant Android ak iOS.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "android",
+            "intro": "Android ak iOS se de gran sistèm operasyon mobil ki gen diferans enpòtan nan fason yo fonksyone, ki magazen aplikasyon yo itilize, e ki telefòn yo enstale sou li.",
+            "terms": [
+              {
+                "term": "Open-source vs fèmen",
+                "def": "Android pi louvri (plizyè mak ka modifye l); iOS fèmen, sèlman Apple kontwole l."
+              },
+              {
+                "term": "Play Store / App Store",
+                "def": "Play Store se magazen Android; App Store se sèlman pou iPhone/iPad."
+              },
+              {
+                "term": "Pèsonalizasyon",
+                "def": "Android souvan ba ou plis libète pou chanje aparans/paramèt pase iOS."
+              }
+            ],
+            "example": "Yon moun ki gen yon Samsung ap itilize Android e telechaje app nan Play Store; yon moun ki gen yon iPhone ap itilize iOS e telechaje nan App Store — de app menm non an ka pa egziste nan toude plasfòm.",
+            "summary": "Android ofri plis libète ak chwa mak; iOS ofri yon sistèm pi fèmen men souvan trè konsistan ant aparèy Apple yo.",
+            "question": {
+              "q": "Ki magazen aplikasyon ki asosye ak iOS?",
+              "options": [
+                "App Store",
+                "Play Store",
+                "Windows Store",
+                "GitHub"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 53,
           "title": "Konprann ekran ak teknoloji tactile.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "touch",
+            "intro": "Ekran tactile modèn yo detekte touche dwèt ou atravè yon ti kouch elektrik sou ekran an (capacitive), ki pèmèt jès tankou glise, peze, ak zoume ak de dwèt.",
+            "terms": [
+              {
+                "term": "Ekran capacitive",
+                "def": "Kalite ekran tactile ki reyaji ak elektrisite nan po dwèt moun — se sa ki fè l pa reyaji ak gan."
+              },
+              {
+                "term": "Jès (gesture)",
+                "def": "Mouvman dwèt espesifik — glise, peze de fwa, zoume — ki deklanche yon aksyon."
+              },
+              {
+                "term": "Rezolisyon ekran",
+                "def": "Kantite ti pwen (piksèl) ki fè imaj ekran an — plis piksèl, imaj pi klè."
+              }
+            ],
+            "example": "Lè w \"zoume\" yon foto ak de dwèt pou gwosi l, ekran tactile a detekte distans ant de dwèt yo ap chanje, e li di aplikasyon an pou gwosi imaj la an konsekans.",
+            "summary": "Ekran tactile modèn yo itilize elektrisite nan po ou pou detekte e entèprete jès ou yo an kòmand.",
+            "question": {
+              "q": "Poukisa ekran tactile capacitive pa reyaji byen ak gan nòmal?",
+              "options": [
+                "Paske li bezwen detekte elektrisite nan po dwèt la",
+                "Paske gan yo twò lou",
+                "Paske li sèlman mache ak dwèt gòch",
+                "Paske gan yo kraze ekran an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 54,
           "title": "Konprann batri ak sistèm chaj.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "battery",
+            "intro": "Batri telefòn modèn yo se lityòm-ion, yon teknoloji ki ka kenbe anpil enèji nan yon ti espas, men ki bezwen bon pratik pou dire lontan san pèdi kapasite twò vit.",
+            "terms": [
+              {
+                "term": "Batri lityòm-ion",
+                "def": "Kalite batri rechaje ki pi itilize nan telefòn ak laptop jodi a."
+              },
+              {
+                "term": "Sik chaj",
+                "def": "Yon chaj konplè soti 0% rive 100% — chak batri gen yon limit sik anvan li pèdi kapasite."
+              },
+              {
+                "term": "Chaj rapid",
+                "def": "Teknoloji ki pèmèt chaje batri a pi vit pase yon chajè nòmal."
+              }
+            ],
+            "example": "Kite telefòn ou nan 100% tout tan branche, oswa kite l desann rive 0% souvan, ka fè batri a pèdi kapasite pi vit — rete ant 20% ak 80% souvan pi bon pou lavi batri a sou tan long.",
+            "summary": "Batri lityòm-ion dire pi lontan lè w evite ekstrèm yo (toujou 100% oswa toujou 0%) e w evite chalè twò fò.",
+            "question": {
+              "q": "Ki kalite batri ki pi itilize nan telefòn modèn yo?",
+              "options": [
+                "Lityòm-ion",
+                "Batri alkalin",
+                "Batri plon-asid",
+                "Batri solè sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 55,
           "title": "Diferan kalite pò USB.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "usb",
+            "intro": "Gen plizyè kalite pò USB ak kab, chak ak fòm ak vitès diferan — konnen yo ede w chwazi bon kab/chajè pou aparèy ou e evite achte sa ki pa konpatib.",
+            "terms": [
+              {
+                "term": "USB-C",
+                "def": "Pò modèn, ki ka antre nan de sans, itilize sou pifò telefòn Android ak laptop resan."
+              },
+              {
+                "term": "USB Micro",
+                "def": "Ansyen pò, pi piti, ki te itilize anpil sou ansyen telefòn Android."
+              },
+              {
+                "term": "Lightning",
+                "def": "Pò ki apateni sèlman ak Apple, itilize sou kèk vèsyon iPhone."
+              }
+            ],
+            "example": "Yon telefòn Android resan ak yon iPhone pa itilize menm kab chaje a — Android modèn yo itilize USB-C, iPhone yo ka itilize Lightning oswa USB-C selon vèsyon an.",
+            "summary": "Chak kalite pò USB (C, Micro, Lightning) gen fòm diferan — verifye kalite pò telefòn ou anvan w achte yon kab.",
+            "question": {
+              "q": "Ki kalite pò ki ka antre nan de sans e ki pi itilize sou Android modèn yo?",
+              "options": [
+                "USB-C",
+                "Lightning",
+                "USB Micro",
+                "HDMI"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 56,
           "title": "Jesyon espas depo telefòn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "storage",
+            "intro": "Chak telefòn gen yon kantite espas depo limite (32GB, 128GB, elatriye) — byen jere l evite mesaj \"memwa plen\" e kenbe telefòn nan ap mache byen.",
+            "terms": [
+              {
+                "term": "Depo entèn (storage)",
+                "def": "Espas anndan telefòn nan kote aplikasyon, foto, ak dokiman konsève."
+              },
+              {
+                "term": "Memwa vif (RAM)",
+                "def": "Diferan de depo — RAM se memwa tanporè ki itilize pandan telefòn nan ap mache."
+              },
+              {
+                "term": "Cache",
+                "def": "Ti fichye tanporè aplikasyon yo kreye — efase yo ka libere espas san pèdi done enpòtan."
+              }
+            ],
+            "example": "Lè yon telefòn di \"espas depo prèske plen\", ou ka efase videyo ki deja sove yon lòt kote, oswa vide cache aplikasyon yo, olye efase foto enpòtan.",
+            "summary": "Konnen diferans ant depo ak RAM, e netwaye cache regilyèman, ede jere espas telefòn ou san pèdi done enpòtan.",
+            "question": {
+              "q": "Kisa \"cache\" yon aplikasyon ye?",
+              "options": [
+                "Ti fichye tanporè ou ka efase san pèdi done enpòtan",
+                "Batri telefòn nan",
+                "Non magazen aplikasyon an",
+                "Yon kalite viris"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 57,
           "title": "Kijan GPS ak lokalizasyon fonksyone.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "gps",
+            "intro": "GPS (Global Positioning System) itilize siyal ki soti nan plizyè satelit pou kalkile pozisyon egzak telefòn ou sou latè — se sa ki fè yon kat ka montre ou kote w ye.",
+            "terms": [
+              {
+                "term": "GPS",
+                "def": "Sistèm satelit ki pèmèt yon aparèy kalkile pozisyon li (latitid/lonjitid) sou tè a."
+              },
+              {
+                "term": "Triangilasyon",
+                "def": "Metòd ki konbine siyal plizyè satelit pou kalkile yon sèl pozisyon egzak."
+              },
+              {
+                "term": "Jeolokalizasyon",
+                "def": "Itilizasyon pozisyon GPS la pou montre w sou yon kat oswa bay direksyon."
+              }
+            ],
+            "example": "Lè yon app tankou Google Maps montre w \"ou la a\" sou yon kat, telefòn ou te kalkile pozisyon li ak siyal li resevwa nan omwen 4 satelit diferan.",
+            "summary": "GPS kalkile pozisyon egzak ou atravè siyal satelit, e jeolokalizasyon itilize enfòmasyon sa a pou gide w sou yon kat.",
+            "question": {
+              "q": "Konbyen satelit yon telefòn bezwen siyal pou kalkile yon pozisyon egzak (triangilasyon)?",
+              "options": [
+                "Omwen 4",
+                "Toujou egzakteman 1",
+                "Okenn, li pa bezwen satelit",
+                "100"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 58,
           "title": "Bluetooth ak koneksyon san fil.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "bluetooth",
+            "intro": "Bluetooth se yon teknoloji san fil ki pèmèt de aparèy ki tou pre youn lòt (kèk mèt) konekte dirèkteman, san Wi-Fi — itil pou kazak san fil, wotpalè, oswa transfè fichye.",
+            "terms": [
+              {
+                "term": "Bluetooth",
+                "def": "Teknoloji san fil koup distans, pou konekte aparèy youn ak lòt dirèkteman."
+              },
+              {
+                "term": "Pairing (koupaj)",
+                "def": "Pwosesis pou konekte de aparèy Bluetooth pou premye fwa."
+              },
+              {
+                "term": "NFC",
+                "def": "Yon lòt teknoloji san fil, distans trè kout (kèk santimèt), itilize pou peman san kontak."
+              }
+            ],
+            "example": "Pou konekte yon kazak Bluetooth ak telefòn ou pou premye fwa, ou dwe fè \"pairing\": mete kazak la an mòd koupaj, epi chwazi li nan lis aparèy Bluetooth telefòn ou.",
+            "summary": "Bluetooth konekte aparèy ki tou pre san fil e san bezwen yon rezo Wi-Fi; NFC se pou distans ki pi kout toujou.",
+            "question": {
+              "q": "Kisa \"pairing\" vle di ak yon aparèy Bluetooth?",
+              "options": [
+                "Pwosesis pou konekte de aparèy Bluetooth pou premye fwa",
+                "Chanje batri aparèy la",
+                "Efase tout done telefòn nan",
+                "Enprime yon dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 59,
           "title": "Konprann kamera telefòn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "camera",
+            "intro": "Kamera telefòn itilize yon kapteur (sensor) ki tranfòme limyè an yon imaj dijital, konbine ak lojisyèl ki amelyore koulè, netete, ak limyè otomatikman.",
+            "terms": [
+              {
+                "term": "Kapteur imaj",
+                "def": "Pyès ki detekte limyè e tranfòme l an done dijital pou fè yon foto."
+              },
+              {
+                "term": "Mejapiksèl (MP)",
+                "def": "Inite ki mezire rezolisyon yon kamera — plis MP pa toujou vle di pi bon foto."
+              },
+              {
+                "term": "Ouvèti (aperture)",
+                "def": "Gwosè twou ki kite limyè antre nan kamera a — pi gwo ouvèti, pi bon nan fènwa."
+              }
+            ],
+            "example": "De telefòn ka gen menm kantite mejapiksèl, men youn ka pran pi bon foto nan fènwa paske lojisyèl li oswa ouvèti kamera li pi bon — kantite MP pa sèl bagay ki konte.",
+            "summary": "Yon bon kamera telefòn konbine yon bon kapteur, bon ouvèti, ak lojisyèl entelijan — pa sèlman kantite mejapiksèl.",
+            "question": {
+              "q": "Èske plis mejapiksèl (MP) toujou vle di pi bon foto?",
+              "options": [
+                "Non, lòt faktè tankou kapteur ak ouvèti konte tou",
+                "Wi, se sèl bagay ki konte",
+                "MP pa gen rapò ak foto ditou",
+                "MP se sèlman pou videyo, pa foto"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 60,
           "title": "Fè sovgad foto ak dokiman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "backup",
+            "intro": "Fè sovgad (backup) foto ak dokiman ou regilyèman pwoteje w kont pèt total si telefòn ou pèdi, vòlè, oswa domaje — kopi yo ka ale nan cloud oswa yon lòt aparèy.",
+            "terms": [
+              {
+                "term": "Sovgad cloud",
+                "def": "Kopi otomatik done ou sou entènèt (Google Photos, iCloud, elatriye), aksesib kote ou ye."
+              },
+              {
+                "term": "Sovgad lokal",
+                "def": "Kopi done ou sou yon lòt aparèy fizik — yon òdinatè oswa yon kle USB."
+              },
+              {
+                "term": "Senkronizasyon",
+                "def": "Pwosesis ki kenbe menm done yo ajou ant telefòn ou ak cloud/lòt aparèy la."
+              }
+            ],
+            "example": "Si telefòn yon moun tonbe nan dlo e domaje nèt, men li te gen Google Photos aktive pou sovgad otomatik, li pa pèdi okenn nan foto l yo — yo tout rete sou kont Google li.",
+            "summary": "Yon sovgad regilye (cloud oswa lokal) garanti ou pa pèdi foto ak dokiman enpòtan menm si telefòn ou domaje oswa pèdi.",
+            "question": {
+              "q": "Ki avantaj yon sovgad cloud genyen sou yon sovgad ki sèlman sou telefòn nan?",
+              "options": [
+                "Done yo rete aksesib menm si telefòn nan domaje oswa pèdi",
+                "Li fè telefòn nan chaje pi vit",
+                "Li ogmante vitès entènèt la",
+                "Li ranplase bezwen yon modpas"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -1885,52 +2185,352 @@
         {
           "number": 61,
           "title": "Konprann processeur (CPU).",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "cpu",
+            "intro": "CPU a (processeur) se \"sèvo\" òdinatè a — li egzekite tout kalkil ak enstriksyon pwogram yo mande. Vitès li (gigahertz) ak kantite \"cœur\" li genyen enfliyanse pèfòmans jeneral machin nan.",
+            "terms": [
+              {
+                "term": "Cœur (core)",
+                "def": "Yon CPU modèn gen plizyè \"cœur\", chak ka trete travay separeman an menm tan."
+              },
+              {
+                "term": "Gigahertz (GHz)",
+                "def": "Inite ki mezire vitès yon processeur — plis GHz, plis enstriksyon pa segond."
+              },
+              {
+                "term": "Multitasking",
+                "def": "Kapasite fè plizyè travay an menm tan — amelyore ak plis cœur."
+              }
+            ],
+            "example": "Yon processeur 4 cœur ka travay sou 4 travay diferan an menm tan (egzanp: jwe mizik, chaje yon paj entènèt, ak kopye yon fichye) pi fasil pase yon processeur 1 sèl cœur.",
+            "summary": "CPU a fè tout kalkil yon òdinatè; plis cœur ak plis GHz li genyen, plis li ka trete anpil travay vit an menm tan.",
+            "question": {
+              "q": "Ki wòl prensipal CPU a jwe nan yon òdinatè?",
+              "options": [
+                "Egzekite kalkil ak enstriksyon pwogram yo",
+                "Konsève foto ak videyo sèlman",
+                "Montre imaj sou ekran an sèlman",
+                "Konekte Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 62,
           "title": "Konprann memwa RAM.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ram",
+            "intro": "RAM (memwa vif) se yon kalite memwa rapid men tanporè — li konsève done pwogram yo bezwen pandan y ap mache, men tout bagay efase lè w etenn aparèy la.",
+            "terms": [
+              {
+                "term": "RAM",
+                "def": "Memwa tanporè ki kenbe done pwogram aktif yo bezwen rapid."
+              },
+              {
+                "term": "Gigaoktèt (GB)",
+                "def": "Inite ki mezire kantite RAM yon aparèy genyen."
+              },
+              {
+                "term": "Vole (swap/lag)",
+                "def": "Lè pa gen ase RAM, machin nan ka vin lan oswa aplikasyon fèmen tousèl."
+              }
+            ],
+            "example": "Si yon telefòn gen sèlman 2GB RAM, li ka fèmen WhatsApp otomatikman lè w louvri yon lòt gwo aplikasyon, paske pa gen ase espas memwa pou kenbe toude an menm tan.",
+            "summary": "Plis RAM yon aparèy genyen, plis li ka kenbe plizyè aplikasyon aktif an menm tan san vin lan.",
+            "question": {
+              "q": "Kisa ki rive done ki nan RAM lè w etenn yon aparèy?",
+              "options": [
+                "Yo efase, paske RAM se memwa tanporè",
+                "Yo rete pou tout tan menm san kouran",
+                "Yo vin tounen foto",
+                "Yo deplase sou Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 63,
           "title": "Diferans ant SSD ak HDD.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "storage",
+            "intro": "SSD ak HDD se de kalite depo pèmanan (kenbe done menm lè machin nan etenn), men yo fonksyone diferan: SSD pi rapid e san pati k ap deplase; HDD pi ansyen teknoloji ak pati mekanik anndan l.",
+            "terms": [
+              {
+                "term": "SSD (Solid State Drive)",
+                "def": "Depo ki itilize memwa elektwonik san pati k ap deplase — pi rapid e pi solid."
+              },
+              {
+                "term": "HDD (Hard Disk Drive)",
+                "def": "Depo ansyen teknoloji ak yon disk ki vire ak yon tèt ki li/ekri sou li."
+              },
+              {
+                "term": "Tan demaraj (boot time)",
+                "def": "Konbyen tan yon machin pran pou l demare konplètman."
+              }
+            ],
+            "example": "Yon òdinatè ak SSD ka demare konplètman an 10-15 segonn, pandan yon menm machin ak yon HDD ka pran 1-2 minit, paske SSD li li done yo pi vit.",
+            "summary": "SSD pi rapid, pi solid (san pati mekanik), men souvan pi chè pou menm kapasite pase yon HDD.",
+            "question": {
+              "q": "Ki avantaj prensipal yon SSD genyen sou yon HDD?",
+              "options": [
+                "Li pi rapid e san pati k ap deplase",
+                "Li toujou mwens chè",
+                "Li pa ka kenbe okenn done",
+                "Li mande plis kouran elektrik"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 64,
           "title": "Konprann carte mère.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "motherboard",
+            "intro": "Carte mère a se gwo plak santral ki konekte CPU a, RAM la, depo a, ak tout lòt pyès yo ansanm — san li, okenn pyès pa ka kominike ak lòt yo.",
+            "terms": [
+              {
+                "term": "Soket (socket)",
+                "def": "Kote presi sou carte mère a kote CPU a enstale."
+              },
+              {
+                "term": "Slot RAM",
+                "def": "Ti pòch sou carte mère a kote baton RAM yo enstale."
+              },
+              {
+                "term": "Chipset",
+                "def": "Ti sikwi sou carte mère a ki jere kominikasyon ant diferan pyès yo."
+              }
+            ],
+            "example": "Lè w ap chwazi yon nouvo carte mère, ou dwe verifye li konpatib ak kalite CPU ak RAM ou gen entansyon itilize, paske chak carte mère sipòte sèlman sèten kalite pyès.",
+            "summary": "Carte mère a se pon santral ki konekte tout pyès materyèl yon òdinatè ansanm.",
+            "question": {
+              "q": "Ki wòl carte mère a jwe nan yon òdinatè?",
+              "options": [
+                "Li konekte tout lòt pyès materyèl yo ansanm",
+                "Li konsève foto sèlman",
+                "Li se yon kalite ekran",
+                "Li ranplase Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 65,
           "title": "Konprann kat grafik (GPU).",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "gpu",
+            "intro": "Kat grafik (GPU) se yon pyès espesyalize nan trete imaj, videyo, ak animasyon — enpòtan anpil pou jwèt videyo, konsepsyon grafik, ak montaj videyo.",
+            "terms": [
+              {
+                "term": "GPU (Graphics Processing Unit)",
+                "def": "Pwosesè espesyalize pou kalkil imaj/grafik, separe de CPU a."
+              },
+              {
+                "term": "GPU entegre",
+                "def": "Yon GPU ki fè pati menm chip ak CPU a — bon pou travay debaz, limite pou jwèt lou."
+              },
+              {
+                "term": "GPU dedye",
+                "def": "Yon kat grafik apa, pi pwisan, pou jwèt/design ki mande plis resous."
+              }
+            ],
+            "example": "Yon moun ki fè jwèt videyo modèn oswa montaj videyo pwofesyonèl ap bezwen yon GPU dedye, pandan yon moun ki sèlman navige entènèt ak ekri dokiman ka kontante l ak yon GPU entegre.",
+            "summary": "GPU a trete imaj ak animasyon; GPU dedye pi pwisan pase GPU entegre pou travay grafik lou.",
+            "question": {
+              "q": "Ki travay GPU a espesyalize ladan?",
+              "options": [
+                "Trete imaj, videyo, ak animasyon",
+                "Konsève dokiman tèks sèlman",
+                "Jere konvèsasyon vwa",
+                "Chaje batri a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 66,
           "title": "Konprann alimantasyon òdinatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "power",
+            "intro": "Alimantasyon an (power supply) konvèti kouran elektrik kay la (AC) an kouran ki konvenab pou pyès anndan òdinatè a (DC) — san li byen chwazi, lòt pyès yo ka domaje.",
+            "terms": [
+              {
+                "term": "Wat (W)",
+                "def": "Inite ki mezire pwisans yon alimantasyon ka bay."
+              },
+              {
+                "term": "AC/DC",
+                "def": "AC se kouran kay la (altène); DC se kouran kontinyèl pyès elektwonik yo bezwen."
+              },
+              {
+                "term": "Sètifikasyon (80 Plus)",
+                "def": "Yon sètifika ki montre efikasite yon alimantasyon — mwens gaspiyaj enèji."
+              }
+            ],
+            "example": "Yon òdinatè ak yon gwo kat grafik pwisan bezwen yon alimantasyon ak plis wat pase yon senp òdinatè biwo, sinon li ka pa gen ase kouran pou fè tout pyès yo fonksyone ansanm.",
+            "summary": "Alimantasyon an founi kouran kòrèk bay chak pyès; chwazi youn ak ase wat pou bezwen machin nan.",
+            "question": {
+              "q": "Kisa alimantasyon (power supply) yon òdinatè fè?",
+              "options": [
+                "Konvèti kouran kay la an kouran pyès yo ka itilize",
+                "Li konekte Bluetooth la",
+                "Li konsève foto telefòn ou",
+                "Li ranplase RAM"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 67,
           "title": "Sistèm refwadisman òdinatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "cooling",
+            "intro": "Pyès elektwonik yo chofe lè yo travay; yon sistèm refwadisman (ventilatè, radyatè, elatriye) anpeche yo vin twò cho e domaje tèt yo oswa redui pèfòmans machin nan.",
+            "terms": [
+              {
+                "term": "Ventilatè (fan)",
+                "def": "Pyès ki fè lè sikile pou soti chalè anndan machin nan."
+              },
+              {
+                "term": "Pat tèmik",
+                "def": "Yon matyè espesyal ant CPU a ak refwadisè a pou transfere chalè pi byen."
+              },
+              {
+                "term": "Throttling",
+                "def": "Lè machin nan diminye vitès li tèt li pou evite twò cho."
+              }
+            ],
+            "example": "Si yon laptop jwe yon jwèt lou pandan lontan e li kòmanse vin trè cho anba l, li ka otomatikman diminye pèfòmans li (throttling) pou pwoteje pyès anndan l yo.",
+            "summary": "Yon bon sistèm refwadisman pwoteje pyès elektwonik yo e kenbe pèfòmans machin nan estab.",
+            "question": {
+              "q": "Kisa \"throttling\" vle di pou yon òdinatè?",
+              "options": [
+                "Li diminye vitès li tèt li pou evite twò cho",
+                "Li ogmante vitès li san limit",
+                "Li efase tout done yo",
+                "Li chanje koulè ekran an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 68,
           "title": "Diferan kalite ekran.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "display",
+            "intro": "Gen plizyè kalite teknoloji ekran (LCD, LED, OLED) ki chak gen avantaj diferan nan koulè, konsomasyon enèji, ak kalite imaj.",
+            "terms": [
+              {
+                "term": "LCD/LED",
+                "def": "Teknoloji ekran komen ki itilize yon limyè dèyè pou klere imaj la."
+              },
+              {
+                "term": "OLED/AMOLED",
+                "def": "Teknoloji kote chak piksèl pwodui pwòp limyè l — koulè nwa pi fon, pi bon kontras."
+              },
+              {
+                "term": "Rezolisyon (HD, Full HD, 4K)",
+                "def": "Kantite piksèl ekran an genyen — plis piksèl, imaj pi netè."
+              }
+            ],
+            "example": "Yon ekran OLED ka montre yon nwa trè fon (paske piksèl nwa yo senpleman etenn), pandan yon ekran LCD montre yon nwa ki pi gri paske limyè dèyè a toujou limen.",
+            "summary": "Chwazi yon ekran selon bezwen ou: OLED bay pi bon kontras/koulè, LCD/LED souvan mwens chè.",
+            "question": {
+              "q": "Poukisa yon ekran OLED ka montre yon koulè nwa pi fon pase yon LCD?",
+              "options": [
+                "Paske chak piksèl ka etenn konplètman",
+                "Paske li pa gen koulè menm",
+                "Paske li pi gwo toujou",
+                "Paske li mande plis kouran"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 69,
           "title": "Konprann adaptè ak konektè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "adapter",
+            "intro": "Adaptè ak konektè pèmèt ou konekte aparèy ki pa gen menm kalite pò — egzanp konekte yon laptop modèn (USB-C) ak yon ansyen ekran (HDMI).",
+            "terms": [
+              {
+                "term": "Adaptè",
+                "def": "Ti aparèy ki konvèti yon kalite koneksyon an yon lòt."
+              },
+              {
+                "term": "HDMI",
+                "def": "Konektè komen pou konekte yon aparèy ak yon ekran/televizyon pou imaj ak son."
+              },
+              {
+                "term": "Hub USB",
+                "def": "Yon aparèy ki ogmante kantite pò USB disponib sou yon machin."
+              }
+            ],
+            "example": "Yon laptop modèn ki gen sèlman pò USB-C ka bezwen yon adaptè USB-C vè HDMI pou l konekte ak yon pwojektè ki sèlman gen antre HDMI.",
+            "summary": "Adaptè ak hub pèmèt konekte aparèy ki pa gen menm kalite pò/konektè natirèlman.",
+            "question": {
+              "q": "Poukisa yon moun ta bezwen yon adaptè USB-C vè HDMI?",
+              "options": [
+                "Pou konekte yon laptop ak sèlman USB-C ak yon ekran ki gen antre HDMI",
+                "Pou chaje batri telefòn pi vit",
+                "Pou ogmante kantite RAM",
+                "Pou netwaye disk la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 70,
           "title": "Chwazi yon òdinatè selon bezwen.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "choose",
+            "intro": "Chwazi yon òdinatè pa senpleman chwazi \"pi chè a\" — li pou matche ak bezwen reyèl ou: travay biwo senp, jwèt, konsepsyon grafik, oswa pwogramasyon chak mande diferan nivo pèfòmans.",
+            "terms": [
+              {
+                "term": "Bezwen (use case)",
+                "def": "Sa ou vrèman pral fè ak machin nan chak jou."
+              },
+              {
+                "term": "Rapò pri-pèfòmans",
+                "def": "Konbyen pèfòmans ou jwenn pou pri ou peye a."
+              },
+              {
+                "term": "Evolutivite (upgradability)",
+                "def": "Kapasite pou chanje/ajoute pyès (RAM, depo) pita san chanje tout machin nan."
+              }
+            ],
+            "example": "Yon moun ki fè sèlman trètman tèks ak navigasyon entènèt pa bezwen yon òdinatè ak gwo GPU pou jwèt — li ta pi byen envesti nan plis RAM/SSD pou vitès jeneral olye peye pou pisans li pa pral itilize.",
+            "summary": "Toujou chwazi yon òdinatè selon bezwen reyèl ou, pa sèlman selon pri oswa mak — sa evite gaspiye lajan oswa manke pèfòmans.",
+            "question": {
+              "q": "Ki premye bagay yon moun ta dwe konsidere anvan l achte yon òdinatè?",
+              "options": [
+                "Bezwen reyèl li (ki travay l ap fè ak li)",
+                "Sèlman koulè machin nan",
+                "Si l gen yon enprimant ladan l",
+                "Si l ka vann li apre yon jou"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -1942,52 +2542,352 @@
         {
           "number": 71,
           "title": "Kijan entènèt fonksyone.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "internet",
+            "intro": "Entènèt se yon gwo rezo mondyal ki konekte santèn milyon machin ansanm, pèmèt yo pataje enfòmasyon kèlkeswa kote yo ye sou planèt la.",
+            "terms": [
+              {
+                "term": "Entènèt",
+                "def": "Rezo mondyal ki konekte milyon de rezo ak aparèy ansanm."
+              },
+              {
+                "term": "IP (Internet Protocol)",
+                "def": "Seri règ ki pèmèt done vwayaje kòrèkteman ant aparèy sou entènèt."
+              },
+              {
+                "term": "Founisè entènèt (ISP)",
+                "def": "Konpayi ki ba w aksè antre nan gwo rezo entènèt la."
+              }
+            ],
+            "example": "Lè w voye yon mesaj bay yon zanmi lòt bò peyi a, mesaj la vwayaje atravè plizyè rezo konekte ansanm — se tout sa ki fòme entènèt la.",
+            "summary": "Entènèt se yon rezo mondyal rezo ki konekte ansanm, e ISP a se pòt antre ou pou jwenn aksè ladan l.",
+            "question": {
+              "q": "Kisa yon ISP (founisè entènèt) fè?",
+              "options": [
+                "Li ba w aksè antre nan rezo entènèt la",
+                "Li kreye aplikasyon mobil",
+                "Li enprime dokiman",
+                "Li vann òdinatè sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 72,
           "title": "Diferans ant entènèt ak navigatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "browser",
+            "intro": "Entènèt la se gwo rezo a; navigatè a (browser) se zouti ou itilize pou gade sit ki sou entènèt la — tankou Chrome, Firefox, oswa Safari.",
+            "terms": [
+              {
+                "term": "Navigatè (browser)",
+                "def": "Aplikasyon ki li kòd yon sit entènèt e montre l yon fason itilizatè a ka konprann."
+              },
+              {
+                "term": "URL",
+                "def": "Adrès espesifik yon paj entènèt — egzanp www.egzanp.com."
+              },
+              {
+                "term": "Onglè (tab)",
+                "def": "Yon fenèt vityèl anndan navigatè a pou gade plizyè sit an menm tan."
+              }
+            ],
+            "example": "Ou ka itilize youn nan plizyè navigatè (Chrome, Firefox) pou wè menm sit la — se tankou plizyè machin diferan ki ka mennen w nan menm kote a.",
+            "summary": "Entènèt se rezo a; navigatè a se zouti ki pèmèt ou aksede ak afiche sit ki sou rezo sa a.",
+            "question": {
+              "q": "Kisa yon URL reprezante?",
+              "options": [
+                "Adrès espesifik yon paj entènèt",
+                "Vitès koneksyon entènèt la",
+                "Non kat grafik la",
+                "Kantite RAM yon telefòn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 73,
           "title": "Konprann non domèn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "domain",
+            "intro": "Non domèn se non fasil-pou-sonje ou tape nan navigatè a (egzanp google.com) olye yon long seri chif (adrès IP) — sistèm DNS fè konvèsyon sa a otomatikman.",
+            "terms": [
+              {
+                "term": "Non domèn",
+                "def": "Non tèks fasil pou sonje ki reprezante yon sit entènèt."
+              },
+              {
+                "term": "DNS",
+                "def": "Sistèm ki tradui yon non domèn an adrès IP yon machin."
+              },
+              {
+                "term": "Ekstansyon domèn",
+                "def": "Dènye pati yon non domèn — .com, .org, .ht, elatriye."
+              }
+            ],
+            "example": "Lè w tape \"google.com\", DNS la tradui sa an yon adrès IP (yon seri chif) pou navigatè a ka jwenn vrè machin Google a sou entènèt la.",
+            "summary": "Non domèn fè entènèt la fasil pou itilize pou moun; DNS fè travay tradiksyon teknik dèyè sèn nan.",
+            "question": {
+              "q": "Ki wòl DNS jwe sou entènèt?",
+              "options": [
+                "Li tradui yon non domèn an adrès IP",
+                "Li chaje batri telefòn nan",
+                "Li kreye logo pou biznis",
+                "Li enprime dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 74,
           "title": "Konprann hébergement web.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "hosting",
+            "intro": "Hébergement web (hosting) se sèvis ki konsève fichye yon sit entènèt sou yon sèvè ki rete limen 24/24, pou nenpòt moun ka aksede sit la nenpòt lè.",
+            "terms": [
+              {
+                "term": "Hébergement (hosting)",
+                "def": "Sèvis ki konsève fichye yon sit sou yon sèvè toujou aktif."
+              },
+              {
+                "term": "Sèvè (server)",
+                "def": "Yon machin pwisan ki rete limen pou reponn demann (tankou afiche yon sit) pou lòt moun."
+              },
+              {
+                "term": "Tan disponiblite (uptime)",
+                "def": "Pousantaj tan yon sit rete aksesib san koupi."
+              }
+            ],
+            "example": "Pou yon sit biznis rete vizib 24/24, li dwe ebèje sou yon sèvè ki pa janm etenn — se sa konpayi hosting yo ofri kòm sèvis.",
+            "summary": "Hébergement se sa ki kenbe yon sit entènèt vivan e aksesib pou lemonn antye, tout tan.",
+            "question": {
+              "q": "Kisa yon sèvè fè pou yon sit entènèt?",
+              "options": [
+                "Li konsève fichye sit la e reponn demann moun k ap vizite l",
+                "Li chaje batri a",
+                "Li fè kalkil Excel yo",
+                "Li konekte Bluetooth la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 75,
           "title": "Kijan yon sit entènèt òganize.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "sitemap",
+            "intro": "Yon sit entènèt byen òganize gen plizyè paj ki konekte ansanm atravè yon meni navigasyon, pou vizitè yo ka jwenn enfòmasyon fasil san yo pa pèdi.",
+            "terms": [
+              {
+                "term": "Meni navigasyon",
+                "def": "Lis lyen prensipal yo ki pèmèt deplase ant diferan paj yon sit."
+              },
+              {
+                "term": "Paj ateri (homepage)",
+                "def": "Premye paj yon vizitè wè lè l rive sou yon sit."
+              },
+              {
+                "term": "Lyen (link)",
+                "def": "Yon mo/bouton ki mennen w sou yon lòt paj lè w klike l."
+              }
+            ],
+            "example": "Yon sit biznis byen òganize ta ka gen yon meni ak \"Akèy\", \"Sèvis\", \"Sou nou\", ak \"Kontak\" — chak mo mennen dirèkteman nan paj ki gen enfòmasyon sa a.",
+            "summary": "Yon bon estrikti sit (meni klè, paj byen separe) fè vizitè yo jwenn sa yo bezwen vit, san konfizyon.",
+            "question": {
+              "q": "Ki wòl yon meni navigasyon jwe sou yon sit entènèt?",
+              "options": [
+                "Li pèmèt vizitè yo deplase fasil ant diferan paj",
+                "Li chanje koulè background la otomatikman",
+                "Li konekte sit la ak yon enprimant",
+                "Li anpeche moun antre sou sit la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 76,
           "title": "Itilizasyon imel pwofesyonèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "email",
+            "intro": "Imel pwofesyonèl se yon fason enpòtan pou kominike nan mond travay — li gen règ pwòp pa li (sijè klè, ton pwofesyonèl, siyati) diferan de mesaj kazye.",
+            "terms": [
+              {
+                "term": "Sijè (subject)",
+                "def": "Ti liy ki rezime sou kisa imel la ye, anvan menm ou louvri l."
+              },
+              {
+                "term": "Siyati (signature)",
+                "def": "Yon ti blòk tèks ak non/kontak ou ki parèt otomatikman nan fen chak imel."
+              },
+              {
+                "term": "CC/CCI",
+                "def": "Fason pou mete lòt moun an kopi yon imel, ak oswa san lòt moun wè yo mete."
+              }
+            ],
+            "example": "Yon imel pwofesyonèl pou mande yon randevou ta dwe gen yon sijè klè tankou \"Demann randevou — [non w]\", olye kite sijè a vid oswa vag.",
+            "summary": "Yon bon imel pwofesyonèl gen yon sijè klè, yon ton respektye, ak yon siyati ki idantifye w byen.",
+            "question": {
+              "q": "Poukisa yon sijè klè enpòtan nan yon imel pwofesyonèl?",
+              "options": [
+                "Li ede moun k ap resevwa a konprann rapid sou kisa imel la ye",
+                "Li ogmante vitès entènèt la",
+                "Li chanje adrès imel ou",
+                "Li pa gen okenn enpòtans"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 77,
           "title": "Kreye ak òganize dokiman sou entènèt.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "cloud-docs",
+            "intro": "Kreye ak òganize dokiman dirèkteman sou entènèt (Google Docs, elatriye) pèmèt plizyè moun travay sou menm dokiman an an menm tan, soti nenpòt kote.",
+            "terms": [
+              {
+                "term": "Dokiman sou cloud",
+                "def": "Yon dokiman ki konsève sou entènèt olye sèlman sou yon sèl machin."
+              },
+              {
+                "term": "Kolaborasyon an tan reyèl",
+                "def": "Plizyè moun ki modifye menm dokiman an an menm moman."
+              },
+              {
+                "term": "Pataj aksè",
+                "def": "Kontwole ki moun ka wè oswa modifye yon dokiman pataje."
+              }
+            ],
+            "example": "Yon ekip ki ap travay sou yon rapò ka tout modifye menm dokiman Google Docs la an menm tan, chak nan yon lòt kote nan peyi a, san yo pa voye fichye ale-vini pa imel.",
+            "summary": "Dokiman sou cloud fasilite travay ann ekip, kèlkeswa kote chak moun ye.",
+            "question": {
+              "q": "Ki avantaj yon dokiman sou cloud genyen pou travay ann ekip?",
+              "options": [
+                "Plizyè moun ka modifye l an menm tan, soti nenpòt kote",
+                "Li toujou mwens lou pou telechaje",
+                "Li ranplase bezwen yon konesyon entènèt",
+                "Li efase otomatikman apre yon jou"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 78,
           "title": "Konprann cloud computing.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "cloud",
+            "intro": "Cloud computing vle di itilize pwisans kalkil ak depo ki sou sèvè lwen (pa anndan pwòp machin ou), aksesib atravè entènèt — se sa ki fè Google Drive, Netflix, elatriye posib.",
+            "terms": [
+              {
+                "term": "Cloud computing",
+                "def": "Itilizasyon resous enfòmatik (depo, kalkil) sou sèvè lwen atravè entènèt."
+              },
+              {
+                "term": "SaaS (Software as a Service)",
+                "def": "Lojisyèl ou itilize dirèkteman sou entènèt san enstale l sou machin ou."
+              },
+              {
+                "term": "Dapo done (data center)",
+                "def": "Gwo bilding plen sèvè ki fè cloud computing posib."
+              }
+            ],
+            "example": "Lè w konsève foto sou Google Photos, foto yo pa rete sèlman sou telefòn ou — yo konsève tou sou sèvè Google, kote w ka aksede yo menm si w pèdi telefòn nan.",
+            "summary": "Cloud computing pèmèt itilize depo ak pwisans kalkil ki pa sou pwòp machin ou, atravè entènèt.",
+            "question": {
+              "q": "Kisa \"cloud computing\" pèmèt ou fè?",
+              "options": [
+                "Itilize depo/kalkil ki sou sèvè lwen atravè entènèt",
+                "Konekte Bluetooth san telefòn",
+                "Chanje koulè ekran an",
+                "Ranplase CPU a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 79,
           "title": "Kijan videokonferans fonksyone.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "videocall",
+            "intro": "Videokonferans pèmèt plizyè moun wè e tande youn lòt an tan reyèl, menm si yo nan diferan kote nan mond lan — li itilize kamera, mikwofòn, ak yon koneksyon entènèt estab.",
+            "terms": [
+              {
+                "term": "Videokonferans",
+                "def": "Yon rankont vityèl ak videyo/son an tan reyèl ant plizyè moun."
+              },
+              {
+                "term": "Bandwidth",
+                "def": "Kantite done ki ka transmèt chak segonn — enpòtan pou yon videyo klè san saka."
+              },
+              {
+                "term": "Pataj ekran",
+                "def": "Fonksyon ki pèmèt yon patisipan montre lòt yo sa k sou ekran li."
+              }
+            ],
+            "example": "Yon fanmi ki separe ant Ayiti ak lòt peyi ka itilize videokonferans pou wè youn lòt pandan yon fèt, menm si yo pa nan menm kote fizikman.",
+            "summary": "Videokonferans konekte moun vizyèlman atravè distans, men li mande yon koneksyon entènèt ase estab.",
+            "question": {
+              "q": "Kisa yon videokonferans bezwen pou byen fonksyone?",
+              "options": [
+                "Yon koneksyon entènèt estab ak ase bandwidth",
+                "Yon enprimant",
+                "Yon kle USB",
+                "Yon kat grafik trè pwisan sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 80,
           "title": "Konprann komès elektwonik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ecommerce",
+            "intro": "Komès elektwonik (e-commerce) se achte ak vann machandiz oswa sèvis atravè entènèt, san bezwen yon magazen fizik — Amazon se yon gwo egzanp mondyal.",
+            "terms": [
+              {
+                "term": "Komès elektwonik (e-commerce)",
+                "def": "Achte/vann pwodwi oswa sèvis atravè entènèt."
+              },
+              {
+                "term": "Panyen (cart)",
+                "def": "Lis pwodwi yon kliyan chwazi anvan l peye yo sou yon sit lavant."
+              },
+              {
+                "term": "Peman an liy",
+                "def": "Fason pou peye yon achte dirèkteman sou entènèt, san lajan kach."
+              }
+            ],
+            "example": "Yon ti biznis ki vann pwodwi bote ka kreye yon paj entènèt ak katalòg pwodwi li yo, e aksepte kòmand atravè WhatsApp oswa yon sit ak peman an liy — se yon fòm komès elektwonik.",
+            "summary": "Komès elektwonik louvri yon biznis bay kliyan toupatou, san limit yon sèl magazen fizik.",
+            "question": {
+              "q": "Kisa komès elektwonik (e-commerce) pèmèt yon biznis fè?",
+              "options": [
+                "Vann pwodwi/sèvis atravè entènèt, san magazen fizik obligatwa",
+                "Enprime dokiman pi vit",
+                "Chanje kat grafik yon òdinatè",
+                "Konekte Bluetooth ak kazak"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -1999,52 +2899,352 @@
         {
           "number": 81,
           "title": "Prensip konsepsyon grafik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "design",
+            "intro": "Konsepsyon grafik se atizay ak syans pou konbine koulè, fòm, ak tèks pou kominike yon mesaj klè e atiran — li itilize nan tout bagay soti nan logo rive nan paj entènèt.",
+            "terms": [
+              {
+                "term": "Konsepsyon grafik",
+                "def": "Konbine eleman vizyèl (koulè, fòm, tèks) pou kominike yon mesaj."
+              },
+              {
+                "term": "Ekilib vizyèl",
+                "def": "Fason eleman yo pozisyone pou okenn pati pa twò lou konpare ak lòt."
+              },
+              {
+                "term": "Yerachi vizyèl",
+                "def": "Ki eleman ki dwe atire je a an premye (pi gwo/pi gra pou pi enpòtan)."
+              }
+            ],
+            "example": "Sou yon afich, tit prensipal la dwe pi gwo e pi vizib pase ti detay yo, pou je moun k ap gade a konprann imedyatman ki enfòmasyon ki pi enpòtan.",
+            "summary": "Bon konsepsyon grafik gide je moun k ap gade a nan yon lòd klè, atravè ekilib ak yerachi vizyèl.",
+            "question": {
+              "q": "Kisa \"yerachi vizyèl\" ede fè sou yon design?",
+              "options": [
+                "Montre ki enfòmasyon ki pi enpòtan an premye",
+                "Fè tout tèks menm gwosè",
+                "Kache enfòmasyon enpòtan yo",
+                "Diminye kantite koulè yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 82,
           "title": "Kijan pou chwazi koulè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "color",
+            "intro": "Koulè pote emosyon ak siyifikasyon — chwazi bon koulè ede yon design kominike mesaj li byen e rete kowerran ak idantite yon mak.",
+            "terms": [
+              {
+                "term": "Wou koulè",
+                "def": "Yon zouti ki montre relasyon ant diferan koulè, pou ede chwazi konbinezon ki ale byen ansanm."
+              },
+              {
+                "term": "Koulè konplemantè",
+                "def": "De koulè ki opoze sou wou koulè a, ki kreye yon gwo kontras lè yo ansanm."
+              },
+              {
+                "term": "Palèt koulè",
+                "def": "Yon seri koulè limite yon design itilize tout tan pou rete konsistan."
+              }
+            ],
+            "example": "Yon biznis ki vle parèt kalm e fyab ka chwazi ble ak vèt nan palèt li, pandan yon lòt ki vle parèt enèjik ka chwazi wouj ak oranj.",
+            "summary": "Chwazi koulè pa senpleman sou gou pèsonèl — li gen rapò ak emosyon ak mesaj yon mak vle voye.",
+            "question": {
+              "q": "Kisa yon \"palèt koulè\" ye?",
+              "options": [
+                "Yon seri koulè limite yon design itilize tout tan",
+                "Yon kalite ekran òdinatè",
+                "Yon kalite polis ekriti",
+                "Yon lojisyèl pou fè kalkil"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 83,
           "title": "Tipografi ak polis ekriti.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "typography",
+            "intro": "Tipografi se chwa ak itilizasyon polis ekriti (font) — yon bon chwa tipografi fè tèks fasil pou li e ranfòse karaktè yon design.",
+            "terms": [
+              {
+                "term": "Polis ak serif",
+                "def": "Polis ak ti \"pye\" sou lèt yo — souvan parèt pi klasik/fòmèl."
+              },
+              {
+                "term": "Polis san-serif",
+                "def": "Polis san ti pye — souvan parèt pi modèn, pi klè sou ekran."
+              },
+              {
+                "term": "Entèliyay (line-height)",
+                "def": "Espas ant liy tèks yo — twò sere fè lekti difisil."
+              }
+            ],
+            "example": "Pifò sit entènèt itilize polis san-serif (tankou Arial) pou kò tèks la, paske yo pi fasil pou li sou ekran, pandan yon envitasyon maryaj ka itilize yon polis ak serif pou yon ton pi elegant.",
+            "summary": "Chwazi bon polis ak bon espasman fè yon tèks fasil pou li e ranfòse ton jeneral yon design.",
+            "question": {
+              "q": "Ki diferans ant yon polis ak-serif ak yon polis san-serif?",
+              "options": [
+                "Polis ak-serif gen ti \"pye\" sou lèt yo, san-serif non",
+                "Polis san-serif pa gen okenn lèt",
+                "Polis ak-serif se sèlman pou chif",
+                "Pa gen okenn diferans"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 84,
           "title": "Konsepsyon logo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "logo",
+            "intro": "Yon logo se senbòl vizyèl ki reprezante yon mak oswa biznis — li dwe senp, fasil pou rekonèt, e travay byen nan diferan gwosè (sou yon kat vizit kou sou yon banyè).",
+            "terms": [
+              {
+                "term": "Logo tèks (wordmark)",
+                "def": "Yon logo ki itilize sèlman non biznis la, byen fòmate."
+              },
+              {
+                "term": "Logo senbòl (icon)",
+                "def": "Yon logo ki itilize yon imaj/senbòl olye tèks."
+              },
+              {
+                "term": "Vèsyon monochrome",
+                "def": "Yon vèsyon logo an yon sèl koulè, pou lè l itilize sou background difisil."
+              }
+            ],
+            "example": "Logo yon konpayi tankou Nike se yon senbòl senp (yon \"swoosh\") ki rekonèt menm san non konpayi a ekri — sa montre pisans yon design senp e efikas.",
+            "summary": "Yon bon logo rete senp, rekonèt fasil, e fonksyone byen nan tout gwosè ak kontèks.",
+            "question": {
+              "q": "Ki youn nan karakteristik yon bon logo?",
+              "options": [
+                "Li senp e fasil pou rekonèt nan diferan gwosè",
+                "Li dwe gen anpil ti detay konplike",
+                "Li dwe itilize omwen 10 koulè diferan",
+                "Li dwe chanje chak semèn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 85,
           "title": "Konsepsyon flyer.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "flyer",
+            "intro": "Yon flyer se yon dokiman senp, souvan sou yon paj, ki anonse yon evènman oswa yon sèvis — li dwe transmèt enfòmasyon kle a yon kout je.",
+            "terms": [
+              {
+                "term": "Flyer",
+                "def": "Yon dokiman pwomosyonèl sou yon paj, souvan enprime oswa pataje dijitalman."
+              },
+              {
+                "term": "Enfòmasyon kle",
+                "def": "Dat, kote, ak aksyon pou fè — eleman ki pa dwe janm manke sou yon flyer evènman."
+              },
+              {
+                "term": "Espas blan",
+                "def": "Zòn vid entansyonèl ki anpeche design lan vin twò chaje e difisil pou li."
+              }
+            ],
+            "example": "Yon flyer pou yon konsè dwe gen non atis la, dat, lè, kote, ak pri antre byen vizib — si moun dwe chèche enfòmasyon sa yo, flyer la echwe nan objektif li.",
+            "summary": "Yon bon flyer transmèt enfòmasyon esansyèl yo (ki, ki kote, ki lè) rapid e klèman.",
+            "question": {
+              "q": "Ki eleman ki pa dwe janm manke sou yon flyer pou yon evènman?",
+              "options": [
+                "Dat, kote, ak lè evènman an",
+                "Yon kantite logo diferan",
+                "Non tout moun ki envite yo",
+                "Istorik konplè biznis la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 86,
           "title": "Konsepsyon afich pou rezo sosyal.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "social",
+            "intro": "Afich pou rezo sosyal gen pwòp dimansyon ak estil pa yo — yo dwe atire je moun k ap defile vit sou telefòn yo, e rete klè menm sou yon ti ekran.",
+            "terms": [
+              {
+                "term": "Fòma kare/vètikal",
+                "def": "Dimansyon ki pi adapte pou rezo sosyal tankou Instagram/Facebook."
+              },
+              {
+                "term": "Tèks kout",
+                "def": "Mesaj dwe kout e dirèk, paske moun defile vit sou rezo sosyal."
+              },
+              {
+                "term": "Kontras",
+                "def": "Diferans ant koulè tèks ak background, pou tèks la rete lizib sou telefòn."
+              }
+            ],
+            "example": "Yon afich Instagram ak twòp tèks, an ti karaktè, pa gen chans fè moun rete gade l plis pase yon segonn — pi bon gen yon sèl mesaj kout ak yon imaj fò.",
+            "summary": "Afich rezo sosyal dwe senp, ak gwo kontras e tèks kout, paske yo gen sèlman yon segonn pou atire atansyon moun k ap defile.",
+            "question": {
+              "q": "Poukisa tèks sou yon afich rezo sosyal dwe rete kout?",
+              "options": [
+                "Paske moun defile vit e pa gen tan li anpil tèks",
+                "Paske rezo sosyal pa aksepte tèks ditou",
+                "Paske tèks long koute plis lajan",
+                "Paske sa ogmante vitès entènèt la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 87,
           "title": "Kijan pou prepare yon prezantasyon vizyèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "presentation",
+            "intro": "Yon prezantasyon vizyèl byen prepare ede yon odyans konprann ak sonje mesaj ou pi byen — kle a se pa chaje chak dyapo ak twòp enfòmasyon.",
+            "terms": [
+              {
+                "term": "Yon ide pa dyapo",
+                "def": "Prensip pou mete yon sèl gwo ide sou chak dyapo, pou klète."
+              },
+              {
+                "term": "Sipò vizyèl",
+                "def": "Imaj/grafik ki ranfòse mesaj ou, pa senpleman dekore dyapo a."
+              },
+              {
+                "term": "Repetisyon vizyèl",
+                "def": "Itilize menm estil (koulè, polis) sou tout dyapo pou rete konsistan."
+              }
+            ],
+            "example": "Olye ekri yon paragraf konplè sou yon dyapo, pi efikas mete yon tit kout ak yon grafik ki montre done a, pandan moun k ap prezante a eksplike detay yo vèbalman.",
+            "summary": "Yon bon prezantasyon vizyèl sèvi kòm sipò pou moun k ap pale a, pa yon ranplasman pou diskou li.",
+            "question": {
+              "q": "Konbyen gwo ide ki ta dwe genyen sou chak dyapo yon prezantasyon?",
+              "options": [
+                "Youn sèl, pou rete klè",
+                "Omwen 10",
+                "Pa gen limit",
+                "Zewo, sèlman imaj san tèks"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 88,
           "title": "Konprann fòma PNG, JPG ak SVG.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "fileformat",
+            "intro": "PNG, JPG, ak SVG se twa fòma imaj komen, chak ak itilizasyon ideyal diferan — konnen yo ede w chwazi bon fòma selon sitiyasyon an.",
+            "terms": [
+              {
+                "term": "JPG",
+                "def": "Bon pou foto; fichye pi piti men ka pèdi yon ti kalite (konpresyon)."
+              },
+              {
+                "term": "PNG",
+                "def": "Bon pou logo/grafik ak background transparan; kenbe plis kalite."
+              },
+              {
+                "term": "SVG",
+                "def": "Fòma vektè ki ka gwosi/redui san pèdi kalite ditou — bon pou logo ak icon."
+              }
+            ],
+            "example": "Yon logo ki dwe parèt sou yon ti icon telefòn e sou yon gwo banyè, san l pèdi kalite, ta dwe konsève an SVG, paske li ka chanje gwosè san deformasyon.",
+            "summary": "Itilize JPG pou foto, PNG pou grafik ak transparans, e SVG pou logo/icon ki bezwen chanje gwosè san pèdi kalite.",
+            "question": {
+              "q": "Ki fòma imaj ki pi bon pou yon logo ki dwe chanje gwosè san pèdi kalite?",
+              "options": [
+                "SVG",
+                "JPG",
+                "MP3",
+                "DOCX"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 89,
           "title": "Konsepsyon banyè pwofesyonèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "banner",
+            "intro": "Yon banyè pwofesyonèl (pou yon sit entènèt oswa yon evènman fizik) dwe transmèt idantite yon mak klèman, ak bon dimansyon pou kote li pral parèt la.",
+            "terms": [
+              {
+                "term": "Banyè web",
+                "def": "Yon imaj pwomosyonèl ki parèt sou yon sit entènèt, souvan anlè yon paj."
+              },
+              {
+                "term": "Dimansyon estanda",
+                "def": "Gwosè rekòmande pou yon banyè selon kote l ap parèt (sit, rezo sosyal, enprime)."
+              },
+              {
+                "term": "Mak vizyèl",
+                "def": "Itilizasyon konsistan logo, koulè, ak polis yon biznis sou tout materyèl li."
+              }
+            ],
+            "example": "Yon banyè web pou yon vant espesyal dwe gen dimansyon ki matche ak espas sit la prevwa pou li, sinon imaj la ka vin koupe oswa deforme.",
+            "summary": "Yon banyè pwofesyonèl respekte dimansyon kote li pral itilize a e rete fidèl ak idantite vizyèl mak la.",
+            "question": {
+              "q": "Poukisa respekte dimansyon estanda yon banyè enpòtan?",
+              "options": [
+                "Pou evite l parèt koupe oswa deforme",
+                "Pou ogmante vitès sit la",
+                "Pou chanje non domèn sit la",
+                "Pou efase lòt imaj sou sit la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 90,
           "title": "Entwodiksyon nan UI ak UX.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "uiux",
+            "intro": "UI (entèfas itilizatè) se jan yon aplikasyon PARÈT; UX (eksperyans itilizatè) se jan li SANTI pou itilize l — toude travay ansanm pou fè yon app fasil e plezan pou itilize.",
+            "terms": [
+              {
+                "term": "UI (User Interface)",
+                "def": "Aparans vizyèl yon aplikasyon — bouton, koulè, icon."
+              },
+              {
+                "term": "UX (User Experience)",
+                "def": "Fason jeneral yon itilizatè santi l lè l ap itilize yon aplikasyon — fasil, konfizyon, agreyab."
+              },
+              {
+                "term": "Flux itilizatè (user flow)",
+                "def": "Chemen yon itilizatè swiv pou akonpli yon travay nan yon app."
+              }
+            ],
+            "example": "Yon app ka gen bouton ki trè bèl (bon UI), men si itilizatè a pèdi e pa konn kijan pou l fè yon aksyon senp, UX la pa bon — toude eleman yo enpòtan ansanm.",
+            "summary": "UI se aparans lan, UX se eksperyans jeneral la — yon bon aplikasyon bezwen toude byen fèt.",
+            "question": {
+              "q": "Ki diferans ant UI ak UX?",
+              "options": [
+                "UI se aparans lan, UX se eksperyans jeneral itilizatè a",
+                "Yo se egzakteman menm bagay la",
+                "UI se sèlman pou telefòn, UX sèlman pou òdinatè",
+                "UX se yon kalite kab rezo"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },

@@ -3,8 +3,8 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Modil 1 rive Modil 10** gen 50 vrè leson ak
-> kontni konplè. Tout lòt 250 leson yo (Modil 11 rive Modil 30) parèt nan app la
+> **Eta aktyèl la (v1):** **Modil 1 rive Modil 14** gen 90 vrè leson ak
+> kontni konplè. Tout lòt 210 leson yo (Modil 15 rive Modil 30) parèt nan app la
 > kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
 > bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
 > Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
@@ -123,7 +123,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 49. Òganize yon sèvis asistans teknik.
 50. Kreye yon pwojè enfòmatik pèsonèl.
 
-## MODIL 11 — Telefòn ak aparèy mobil
+## MODIL 11 ✅ — Telefòn ak aparèy mobil
 
 51. Kijan yon smartphone fonksyone.
 52. Diferans ant Android ak iOS.
@@ -136,7 +136,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 59. Konprann kamera telefòn.
 60. Fè sovgad foto ak dokiman.
 
-## MODIL 12 — Materyèl enfòmatik
+## MODIL 12 ✅ — Materyèl enfòmatik
 
 61. Konprann processeur (CPU).
 62. Konprann memwa RAM.
@@ -149,7 +149,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 69. Konprann adaptè ak konektè.
 70. Chwazi yon òdinatè selon bezwen.
 
-## MODIL 13 — Entènèt ak sèvis dijital
+## MODIL 13 ✅ — Entènèt ak sèvis dijital
 
 71. Kijan entènèt fonksyone.
 72. Diferans ant entènèt ak navigatè.
@@ -162,7 +162,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 79. Kijan videokonferans fonksyone.
 80. Konprann komès elektwonik.
 
-## MODIL 14 — Grafik ak konsepsyon dijital
+## MODIL 14 ✅ — Grafik ak konsepsyon dijital
 
 81. Prensip konsepsyon grafik.
 82. Kijan pou chwazi koulè.
