@@ -3,8 +3,8 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Modil 1 ak Modil 2** gen 10 vrè leson ak
-> kontni konplè. Tout lòt 290 leson yo (Modil 3 rive Modil 30) parèt nan app la
+> **Eta aktyèl la (v1):** **Modil 1 rive Modil 6** gen 30 vrè leson ak
+> kontni konplè. Tout lòt 270 leson yo (Modil 7 rive Modil 30) parèt nan app la
 > kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
 > bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
 > Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
@@ -59,7 +59,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 9. Android ak sistèm mobil.
 10. Jesyon fichye, dosye ak dokiman.
 
-## MODIL 3 — Lojisyèl ak zouti biwo
+## MODIL 3 ✅ — Lojisyèl ak zouti biwo
 
 11. Entwodiksyon nan Microsoft Word.
 12. Kreye ak fòmate dokiman.
@@ -67,7 +67,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 14. Grafik ak dyagram estatistik.
 15. PowerPoint ak prezantasyon.
 
-## MODIL 4 — Antretyen aparèy
+## MODIL 4 ✅ — Antretyen aparèy
 
 16. Antretyen òdinatè.
 17. Idantifye pyès yon òdinatè.
@@ -75,7 +75,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 19. Antretyen enprimant ak periferik.
 20. Prekosyon ak bon pratik pou aparèy.
 
-## MODIL 5 — Rezo ak entènèt
+## MODIL 5 ✅ — Rezo ak entènèt
 
 21. Kisa yon rezo enfòmatik ye?
 22. LAN, WAN ak Wi-Fi.
@@ -83,7 +83,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 24. Fib optik ak kominikasyon.
 25. Entènèt satelit ak prensip koneksyon.
 
-## MODIL 6 — Pwogramasyon
+## MODIL 6 ✅ — Pwogramasyon
 
 26. Entwodiksyon nan pwogramasyon.
 27. HTML ak estrikti paj entènèt.

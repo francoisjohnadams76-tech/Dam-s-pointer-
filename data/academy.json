@@ -372,27 +372,177 @@
         {
           "number": 11,
           "title": "Entwodiksyon nan Microsoft Word.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Microsoft Word se yon lojisyèl pou ekri ak prepare dokiman — lèt, rapò, CV, elatriye. Li fè pati gwo pakèt lojisyèl Microsoft Office la, e se youn nan zouti biwo ki pi itilize nan mond lan.",
+            "terms": [
+              {
+                "term": "Trètman tèks",
+                "def": "Kategori lojisyèl ki pèmèt ekri, modifye ak fòmate tèks — Word se egzanp prensipal li."
+              },
+              {
+                "term": "Dokiman (.docx)",
+                "def": "Fichye Word kreye a, ki konsève tèks, imaj, ak fòmataj yo ansanm."
+              },
+              {
+                "term": "Riban (ribbon)",
+                "def": "Ba zouti anwo ekran Word la, ak tout bouton pou fòmate, ensere imaj, elatriye."
+              }
+            ],
+            "example": "Yon moun k ap chèche travay ka itilize Word pou ekri CV li ak lèt motivasyon li, avèk yon prezantasyon pwòp e pwofesyonèl.",
+            "summary": "Microsoft Word se zouti debaz pou ekri ak prepare nenpòt kalite dokiman tèks.",
+            "question": {
+              "q": "Microsoft Word sèvi pou fè kisa prensipalman?",
+              "options": [
+                "Ekri ak fòmate dokiman tèks",
+                "Fè kalkil nimerik konplèks",
+                "Kreye prezantasyon ak dyapo",
+                "Jere baz done"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 12,
           "title": "Kreye ak fòmate dokiman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Kreye yon dokiman nan Word se fasil, men byen fòmate l fè l pi klè e pi pwofesyonèl: chwazi bon polis, gwosè tèks, aliyman, ak fè mo enpòtan yo sòti ak gra (bold) oswa italik.",
+            "terms": [
+              {
+                "term": "Polis (font)",
+                "def": "Style lèt yo itilize pou ekri tèks la — egzanp: Arial, Times New Roman."
+              },
+              {
+                "term": "Aliyman",
+                "def": "Fason tèks la pozisyone sou paj la — agoch, sant, adwat, oswa jistifye."
+              },
+              {
+                "term": "Paragraf",
+                "def": "Yon gwoup fraz ki fòme yon sèl ide, separe pa yon espas oswa tabilasyon."
+              }
+            ],
+            "example": "Pou yon tit dokiman sòti pi byen, ou ka mete l an gwosè 18, an gra, e santre l anlè paj la — sa fè l pi fasil pou lektè a rekonèt kote dokiman an kòmanse.",
+            "summary": "Bon fòmataj (polis, aliyman, gra/italik) fè yon dokiman pi fasil pou li e pi pwofesyonèl.",
+            "question": {
+              "q": "Kisa \"aliyman\" vle di nan yon dokiman?",
+              "options": [
+                "Fason tèks la pozisyone sou paj la (agoch, sant, adwat)",
+                "Kantite paj dokiman an genyen",
+                "Koulè background paj la",
+                "Non fichye a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 13,
           "title": "Microsoft Excel ak tablo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Microsoft Excel se yon lojisyèl tablo (spreadsheet) ki òganize done an selil, liy ak kolòn. Li pèmèt ou fè kalkil otomatik, swiv bidjè, ak analize gwo kantite enfòmasyon.",
+            "terms": [
+              {
+                "term": "Selil",
+                "def": "Yon ti bwat kote ou antre yon valè — nimewo, tèks, oswa fòmil."
+              },
+              {
+                "term": "Liy ak kolòn",
+                "def": "Liy yo orizontal (nimewote 1,2,3...), kolòn yo vètikal (lèt A,B,C...) — ansanm yo idantifye chak selil (egzanp B5)."
+              },
+              {
+                "term": "Fèy kalkil (worksheet)",
+                "def": "Yon sèl gwo tablo anndan yon fichye Excel; yon fichye ka genyen plizyè fèy."
+              }
+            ],
+            "example": "Yon ti biznis ka itilize yon tablo Excel pou swiv lavant chak jou: yon kolòn pou dat, yon lòt pou pwodwi a vann, yon lòt pou pri a — epi Excel kalkile total la otomatikman.",
+            "summary": "Excel òganize done an tablo e pèmèt kalkil otomatik — zouti enpòtan pou jesyon ak analiz.",
+            "question": {
+              "q": "Kisa yo rele yon ti bwat kote ou antre yon valè nan Excel?",
+              "options": [
+                "Yon selil",
+                "Yon dosye",
+                "Yon dyagram",
+                "Yon polis"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 14,
           "title": "Grafik ak dyagram estatistik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chart",
+            "intro": "Yon grafik (dyagram) tranfòme yon seri nimewo an yon imaj ki fasil pou konprann yon kout je — sa itil anpil lè w ap prezante done bay lòt moun, tankou yon pwopriyetè biznis oswa yon pwofesè.",
+            "terms": [
+              {
+                "term": "Grafik ba (bar chart)",
+                "def": "Montre valè yo kòm ba vètikal/orizontal — bon pou konpare kategori yo."
+              },
+              {
+                "term": "Grafik sikilè (pie chart)",
+                "def": "Montre kijan yon antye divize an pòsyon — bon pou montre pousantaj."
+              },
+              {
+                "term": "Grafik evolisyon (line chart)",
+                "def": "Montre kijan yon valè chanje sou tan — bon pou swiv tandans."
+              }
+            ],
+            "example": "Si yon komèsan vle montre ki mwa li vann plis, yon grafik ba ak 12 kolòn (yon pou chak mwa) pi fasil pou konprann pase yon lis 12 nimewo apa.",
+            "summary": "Chwazi bon kalite grafik (ba, sikilè, oswa evolisyon) selon sa w vle montre fè done yo pale pou kont yo.",
+            "question": {
+              "q": "Ki kalite grafik pi bon pou montre kijan yon valè chanje sou tan?",
+              "options": [
+                "Grafik evolisyon (line chart)",
+                "Grafik sikilè sèlman",
+                "Yon tablo san koulè",
+                "Yon dokiman Word"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 15,
           "title": "PowerPoint ak prezantasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "powerpoint",
+            "intro": "Microsoft PowerPoint se lojisyèl pou kreye prezantasyon ak dyapo (slides) — itil pou prezante yon pwojè, yon rapò, oswa yon kou devan yon odyans.",
+            "terms": [
+              {
+                "term": "Dyapo (slide)",
+                "def": "Yon sèl paj nan yon prezantasyon, ki ka gen tèks, imaj, oswa videyo."
+              },
+              {
+                "term": "Tranzisyon",
+                "def": "Efè animasyon ant de dyapo lè w ap prezante."
+              },
+              {
+                "term": "Mòd prezantatè",
+                "def": "Yon mòd ki montre w nòt ou yo pandan odyans lan wè sèlman dyapo a."
+              }
+            ],
+            "example": "Yon elèv ki dwe prezante yon pwojè lekòl ka kreye 8-10 dyapo nan PowerPoint, chak ak yon sèl ide prensipal ak yon imaj, pou l pa senpleman li yon gwo blòk tèks devan klas la.",
+            "summary": "PowerPoint ede w prezante lide yo yon fason vizyèl e òganize, dyapo pa dyapo.",
+            "question": {
+              "q": "Kisa yo rele yon sèl paj nan yon prezantasyon PowerPoint?",
+              "options": [
+                "Yon dyapo (slide)",
+                "Yon selil",
+                "Yon dosye",
+                "Yon fèy kalkil"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -404,27 +554,177 @@
         {
           "number": 16,
           "title": "Antretyen òdinatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "maintenance",
+            "intro": "Antretyen òdinatè se tout ti aksyon regilye ki fè yon machin kontinye mache byen pandan lontan — netwayaj, mizajou, ak evite twòp aplikasyon ouvri an menm tan.",
+            "terms": [
+              {
+                "term": "Antretyen prevantif",
+                "def": "Aksyon ou fè AVAN gen pwoblèm, pou evite yo rive — egzanp: netwaye disk la regilyèman."
+              },
+              {
+                "term": "Mizajou (update)",
+                "def": "Nouvo vèsyon yon lojisyèl/sistèm ki ka korije pwoblèm ak amelyore sekirite."
+              },
+              {
+                "term": "Redemare (restart)",
+                "def": "Etenn epi relimen yon machin — sa souvan rezoud ti blokaj tanporè."
+              }
+            ],
+            "example": "Si yon òdinatè kòmanse vin lan apre plizyè mwa, souvan senpleman efase fichye ki pa itil yo ak fè yon redemare ka amelyore vitès li anpil.",
+            "summary": "Yon ti antretyen regilye (mizajou, netwayaj, redemare) ede yon machin dire pi lontan e mache pi byen.",
+            "question": {
+              "q": "Kisa \"antretyen prevantif\" vle di?",
+              "options": [
+                "Fè aksyon AVAN yon pwoblèm rive, pou evite l",
+                "Ranplase òdinatè a chak mwa",
+                "Pa janm limen òdinatè a",
+                "Efase tout done yo chak semèn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 17,
           "title": "Idantifye pyès yon òdinatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "parts",
+            "intro": "Konnen non ak wòl chak pyès yon òdinatè ede w pale ak yon teknisyen, oswa chwazi bon pyès lè w ap achte oswa repare yon machin.",
+            "terms": [
+              {
+                "term": "Carte mère (motherboard)",
+                "def": "Gwo plak elektwonik ki konekte tout lòt pyès yo ansanm."
+              },
+              {
+                "term": "Alimantasyon (power supply)",
+                "def": "Pyès ki konvèti kouran elektrik kay la an kouran machin lan ka itilize."
+              },
+              {
+                "term": "Ventilatè/refwadisman",
+                "def": "Sistèm ki anpeche pyès yo vin twò cho pandan machin lan ap travay."
+              }
+            ],
+            "example": "Lè yon teknisyen di w \"pwoblèm lan se carte mère a\", li vle di se gwo plak santral la ki domaje, pa jis yon ti pyès senp pou chanje.",
+            "summary": "Chak pyès gen yon wòl espesifik; konnen yo ede w konprann dyagnostik ak repè yo bay ou.",
+            "question": {
+              "q": "Kisa yon \"carte mère\" (motherboard) fè?",
+              "options": [
+                "Li konekte tout lòt pyès òdinatè a ansanm",
+                "Li konsève foto ak videyo sèlman",
+                "Li se non lojisyèl sistèm operasyon an",
+                "Li ranplase sourit la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 18,
           "title": "Pwoblèm òdinè aparèy enfòmatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "troubleshoot",
+            "intro": "Pifò pwoblèm aparèy enfòmatik yo gen solisyon senp. Konnen premye bagay pou tcheke ede w rezoud anpil ti pwoblèm san w pa oblije mennen machin lan kay yon teknisyen chak fwa.",
+            "terms": [
+              {
+                "term": "Dyagnostik",
+                "def": "Pwosesis pou idantifye kisa k ap kòz yon pwoblèm."
+              },
+              {
+                "term": "Siy (symptom)",
+                "def": "Sa ou wè oswa santi ki montre gen yon pwoblèm — egzanp: ekran nwa, machin lan cho."
+              },
+              {
+                "term": "Redemare sanitè",
+                "def": "Etenn konplètman, tann 10 segonn, epi relimen — premye etap debaz pou anpil pwoblèm."
+              }
+            ],
+            "example": "Si ekran yon òdinatè rete nwa menm lè l limen, premye bagay pou tcheke se si kab ekran an byen branche, anvan w sipoze gen yon gwo pwoblèm materyèl.",
+            "summary": "Dyagnostik debaz (tcheke kab, redemare, gade siy yo) rezoud anpil pwoblèm san w pa bezwen yon ekspè.",
+            "question": {
+              "q": "Ki premye bagay ki bon pou eseye lè yon aparèy ap aji dwòl?",
+              "options": [
+                "Yon redemare sanitè (etenn, tann, relimen)",
+                "Chanje carte mère a dirèkteman",
+                "Jete aparèy la",
+                "Achte yon nouvo aparèy san tcheke"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 19,
           "title": "Antretyen enprimant ak periferik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "printer",
+            "intro": "Enprimant ak lòt periferik (kle USB, kamera, eskanè) bezwen yon ti antretyen pa yo tou — netwayaj, bon pozisyon, e konpatibilite ak òdinatè a — pou yo kontinye bay bon sèvis.",
+            "terms": [
+              {
+                "term": "Katouch/toner",
+                "def": "Pati ki kenbe lank oswa poud ki enprime tèks/imaj la sou papye."
+              },
+              {
+                "term": "Blokaj papye (jam)",
+                "def": "Lè papye kwense anndan enprimant lan epi l pa ka kontinye enprime."
+              },
+              {
+                "term": "Dirivè enprimant",
+                "def": "Lojisyèl ki pèmèt òdinatè a kominike kòrèkteman ak yon modèl enprimant espesifik."
+              }
+            ],
+            "example": "Lè yon enprimant enprime ak liy blan sou tèks la, souvan se katouch lank lan ki prèske vid, oswa tèt enprimant lan ki bezwen netwaye.",
+            "summary": "Chak periferik gen pwòp antretyen pa l; byen konnen li anpeche ti pwoblèm vin pwoblèm pi gwo.",
+            "question": {
+              "q": "Kisa ki souvan kòz lank/enkite ki parèt blan oswa pal sou yon enpresyon?",
+              "options": [
+                "Katouch lank/toner ki prèske vid",
+                "Yon pwoblèm sou carte mère a",
+                "Yon viris nan sistèm operasyon an",
+                "Yon pwoblèm nan Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 20,
           "title": "Prekosyon ak bon pratik pou aparèy.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "safety",
+            "intro": "Kèk bon pratik senp pwoteje aparèy enfòmatik ou yo kont domaj ki ka evite — chalè twò fò, likid, chòk, ak move mizajou.",
+            "terms": [
+              {
+                "term": "Sivòltaj",
+                "def": "Yon ogmantasyon sibit kouran elektrik ki ka domaje yon aparèy — yon UPS/pwotèktè ede evite sa."
+              },
+              {
+                "term": "Tanperati",
+                "def": "Chalè twò fò ka domaje pyès elektwonik yo sou tan — evite kite aparèy nan solèy dirèk."
+              },
+              {
+                "term": "Sovgad (backup)",
+                "def": "Yon dezyèm kopi done enpòtan yo, pou ou pa pèdi yo si aparèy la domaje."
+              }
+            ],
+            "example": "Lage yon laptop ouvri sou yon kabann oswa yon kousen ka bloke twou ventilasyon l, fè l chofe twòp e redui lavi pyès anndan l yo.",
+            "summary": "Pwoteksyon kont chalè, likid, chòk, ak sivòltaj — plis fè sovgad regilye — alonje lavi aparèy ou yo.",
+            "question": {
+              "q": "Poukisa fè sovgad (backup) enpòtan?",
+              "options": [
+                "Pou pa pèdi done enpòtan si aparèy la domaje",
+                "Pou fè òdinatè a limen pi vit",
+                "Pou chanje koulè ekran an",
+                "Pou ogmante vitès Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -436,27 +736,177 @@
         {
           "number": 21,
           "title": "Kisa yon rezo enfòmatik ye?",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "network",
+            "intro": "Yon rezo enfòmatik se yon gwoup aparèy ki konekte ansanm pou pataje enfòmasyon — de telefòn ki konekte nan menm Wi-Fi a deja fòme yon ti rezo.",
+            "terms": [
+              {
+                "term": "Rezo (network)",
+                "def": "Plizyè aparèy konekte ansanm pou pale youn ak lòt e pataje done."
+              },
+              {
+                "term": "Nœud (node)",
+                "def": "Chak aparèy ki konekte nan yon rezo — yon òdinatè, yon telefòn, yon enprimant."
+              },
+              {
+                "term": "Pwotokòl",
+                "def": "Yon seri règ ki fè de aparèy konprann youn lòt sou yon rezo."
+              }
+            ],
+            "example": "Lè plizyè moun nan yon biwo konekte sou menm enprimant lan atravè Wi-Fi, yo tout fè pati menm rezo lokal la, e yo ka tout voye dokiman pou enprime san kab.",
+            "summary": "Yon rezo konekte aparèy ansanm pou yo pataje enfòmasyon ak resous tankou yon enprimant oswa yon koneksyon entènèt.",
+            "question": {
+              "q": "Kisa yon \"nœud\" nan yon rezo?",
+              "options": [
+                "Chak aparèy ki konekte nan rezo a",
+                "Yon kalite kab elektrik",
+                "Yon viris enfòmatik",
+                "Yon lojisyèl tablo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 22,
           "title": "LAN, WAN ak Wi-Fi.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "lanwifi",
+            "intro": "LAN ak WAN se de gwosè diferan rezo, e Wi-Fi se yon fason pou konekte san fil. Konnen diferans yo ede w konprann kijan enfòmasyon vwayaje soti lakay ou rive sou lòt bò mond lan.",
+            "terms": [
+              {
+                "term": "LAN (Local Area Network)",
+                "def": "Yon rezo ki kouvri yon ti zòn — yon kay, yon biwo, yon lekòl."
+              },
+              {
+                "term": "WAN (Wide Area Network)",
+                "def": "Yon rezo ki kouvri yon gwo distans — egzanp, tout entènèt mondyal la."
+              },
+              {
+                "term": "Wi-Fi",
+                "def": "Teknoloji ki pèmèt konekte ak yon rezo san fil, lè yo itilize onn radyo."
+              }
+            ],
+            "example": "Rezo Wi-Fi lakay ou se yon LAN; men lè w konekte sou yon sit entènèt ki host sou lòt bò mond lan, w ap pase atravè yon WAN pou rive la.",
+            "summary": "LAN se ti rezo lokal, WAN se gwo rezo long distans, e Wi-Fi se mwayen san fil pou konekte sou youn nan yo.",
+            "question": {
+              "q": "Kisa yon LAN (Local Area Network)?",
+              "options": [
+                "Yon rezo ki kouvri yon ti zòn tankou yon kay oswa biwo",
+                "Yon kalite viris enfòmatik",
+                "Yon rezo ki kouvri tout mond lan sèlman",
+                "Yon kalite enprimant"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 23,
           "title": "Routeur, modem ak switch.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "router",
+            "intro": "Routeur, modem, ak switch se twa aparèy kle ki fè yon rezo lakay oswa biwo fonksyone, men yo chak gen yon wòl diferan.",
+            "terms": [
+              {
+                "term": "Modem",
+                "def": "Aparèy ki konekte kay ou ak founisè entènèt la (egzanp pa fib oswa satelit)."
+              },
+              {
+                "term": "Routeur (router)",
+                "def": "Aparèy ki pataje koneksyon entènèt la ant plizyè aparèy, souvan atravè Wi-Fi."
+              },
+              {
+                "term": "Switch",
+                "def": "Aparèy ki konekte plizyè aparèy ansanm pa kab, san li menm bay aksè entènèt dirèkteman."
+              }
+            ],
+            "example": "Modem lan resevwa entènèt la soti nan founisè a; routeur a konekte ak modem lan epi li pataje Wi-Fi a bay telefòn ak laptop ki nan kay la.",
+            "summary": "Modem konekte w ak founisè a, routeur pataje koneksyon an bay tout aparèy yo, switch ogmante kantite pò kab disponib.",
+            "question": {
+              "q": "Ki wòl yon routeur jwe nan yon rezo lakay?",
+              "options": [
+                "Li pataje koneksyon entènèt la bay plizyè aparèy",
+                "Li enprime dokiman",
+                "Li konsève foto telefòn ou",
+                "Li chanje vwa yon videyo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 24,
           "title": "Fib optik ak kominikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "fiber",
+            "intro": "Fib optik se youn nan teknoloji ki pi rapid pou transmèt enfòmasyon — li itilize limyè ki vwayaje nan ti fil vit kon yon lè, olye siyal elektrik nan kwiv klasik la.",
+            "terms": [
+              {
+                "term": "Fib optik",
+                "def": "Kab fèt ak ti fil vit ki transmèt done kòm siyal limyè, pi rapid e pi solid pase kwiv."
+              },
+              {
+                "term": "Bandwidth",
+                "def": "Kantite enfòmasyon yon koneksyon ka pote nan yon moman — plis bandwidth, plis vitès."
+              },
+              {
+                "term": "Latans (latency)",
+                "def": "Tan li pran pou yon siyal fè ale-tounen ant de pwen — mwens latans, pi rapid reyaksyon an."
+              }
+            ],
+            "example": "Lè yon biznis ap fè gwo videokonferans san koupi, souvan se paske yo gen yon koneksyon fib optik ki ba yo plis bandwidth pase yon senp koneksyon kwiv klasik.",
+            "summary": "Fib optik transmèt done pi vit ak limyè, e li souvan ba moun pi bon vitès ak mwens latans pase ansyen teknoloji yo.",
+            "question": {
+              "q": "Kisa fib optik itilize pou transmèt done?",
+              "options": [
+                "Limyè",
+                "Dlo",
+                "Lè",
+                "Son"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 25,
           "title": "Entènèt satelit ak prensip koneksyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "satnet",
+            "intro": "Entènèt satelit (tankou Starlink) voye siyal la soti nan yon satelit nan syèl la rive nan yon antèn lakay ou, olye pase pa gwo kab anba tè. Sa itil anpil kote kab fib pa ko rive.",
+            "terms": [
+              {
+                "term": "Satelit jewostasyonè",
+                "def": "Yon satelit ki rete fiks sou menm pozisyon anwo tè a, trè lwen (~35 786 km)."
+              },
+              {
+                "term": "Satelit ki pre tè a (LEO)",
+                "def": "Satelit ki pi pre tè a e ki vwayaje vit — teknoloji Starlink itilize kalite sa a, ki bay mwens delè."
+              },
+              {
+                "term": "Antèn/teminal",
+                "def": "Aparèy lakay ou ki voye/resevwa siyal ak satelit la."
+              }
+            ],
+            "example": "Nan yon zòn mòn kote pa gen kab fib ki rive, yon antèn Starlink ka bay yon fanmi koneksyon entènèt san yo pa bezwen tann konpayi telefòn lokal la tire kab.",
+            "summary": "Entènèt satelit pèmèt zòn ki lwen gwo vil yo gen aksè entènèt, san bezwen gwo enfrastrikti kab anba tè.",
+            "question": {
+              "q": "Poukisa entènèt satelit itil nan zòn ki lwen oswa difisil pou rive ladan yo?",
+              "options": [
+                "Paske li pa bezwen gwo kab fib anba tè",
+                "Paske li pi bon mache pase tout lòt koneksyon",
+                "Paske li sèlman mache lannwit",
+                "Paske li mande yon kab Ethernet trè long"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -468,27 +918,177 @@
         {
           "number": 26,
           "title": "Entwodiksyon nan pwogramasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "code",
+            "intro": "Pwogramasyon se fason moun yo bay yon òdinatè enstriksyon presi, etap pa etap, pou l fè yon travay — kreye yon sit entènèt, yon aplikasyon, oswa menm yon jwèt.",
+            "terms": [
+              {
+                "term": "Kòd (code)",
+                "def": "Tèks ekri nan yon lang pwogramasyon ki bay òdinatè a enstriksyon."
+              },
+              {
+                "term": "Lang pwogramasyon",
+                "def": "Yon seri règ ak mo (tankou HTML, JavaScript, Python) pou kominike ak yon òdinatè."
+              },
+              {
+                "term": "Ba (bug)",
+                "def": "Yon erè nan kòd la ki fè pwogram nan pa fonksyone jan li dwe."
+              }
+            ],
+            "example": "Yon pwogramè ka ekri yon seri enstriksyon ki di: \"si itilizatè a klike bouton sa a, montre mesaj sa a\" — se sa ki fè yon bouton sou yon sit oswa yon app reyaji.",
+            "summary": "Pwogramasyon se bay òdinatè enstriksyon klè, etap pa etap, nan yon lang li ka konprann.",
+            "question": {
+              "q": "Kisa yo rele yon erè nan kòd yon pwogram?",
+              "options": [
+                "Yon bug",
+                "Yon dosye",
+                "Yon routeur",
+                "Yon selil"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 27,
           "title": "HTML ak estrikti paj entènèt.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "html",
+            "intro": "HTML se lang debaz ki bati estrikti yon paj entènèt — tankou chapant yon kay. Chak tit, paragraf, imaj, ak bouton sou yon sit kòmanse ak yon ti bout HTML.",
+            "terms": [
+              {
+                "term": "HTML",
+                "def": "HyperText Markup Language — lang ki defini estrikti ak kontni yon paj entènèt."
+              },
+              {
+                "term": "Balèz (tag)",
+                "def": "Mo ant chevwon (< >) ki di nan ki kategori yon moso kontni ye — egzanp <h1> pou yon gwo tit."
+              },
+              {
+                "term": "Navigatè (browser)",
+                "def": "Pwogram ki li kòd HTML yon paj epi montre l jan li dwe parèt."
+              }
+            ],
+            "example": "Yon balèz <h1>Byenveni</h1> di navigatè a: \"montre mo 'Byenveni' kòm yon gwo tit prensipal\" — se konsa chak paj entènèt òganize.",
+            "summary": "HTML bay estrikti ak kontni debaz yon paj entènèt; se premye etap pou aprann devlopman web.",
+            "question": {
+              "q": "Kisa HTML sèvi pou fè sou yon sit entènèt?",
+              "options": [
+                "Bay estrikti ak kontni paj la",
+                "Konekte Wi-Fi a",
+                "Kalkile bidjè yon biznis",
+                "Enprime dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 28,
           "title": "CSS ak konsepsyon vizyèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "css",
+            "intro": "CSS se lang ki bay yon paj entènèt aparans vizyèl li — koulè, gwosè tèks, espasman, ak pozisyon eleman yo. Si HTML se chapant kay la, CSS se penti ak dekorasyon an.",
+            "terms": [
+              {
+                "term": "CSS",
+                "def": "Cascading Style Sheets — lang ki kontwole aparans (koulè, fòm, pozisyon) yon paj HTML."
+              },
+              {
+                "term": "Sélekteur",
+                "def": "Fason CSS idantifye ki eleman HTML pou l aplike yon style."
+              },
+              {
+                "term": "Responsive design",
+                "def": "Yon sit ki ajiste byen aparans li selon gwosè ekran an (telefòn, tablèt, òdinatè)."
+              }
+            ],
+            "example": "Yon règ CSS senp tankou `h1 { color: blue; }` di: \"tout gwo tit yo (h1) dwe parèt an ble\" — san sa, tèks la ta rete nwa pa defo.",
+            "summary": "CSS tranfòme yon estrikti HTML senp an yon paj ki bèl, byen òganize e byen koulè.",
+            "question": {
+              "q": "Kisa CSS kontwole sou yon paj entènèt?",
+              "options": [
+                "Aparans vizyèl la (koulè, fòm, pozisyon)",
+                "Vitès Wi-Fi a",
+                "Kantite batri telefòn nan",
+                "Non fichye yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 29,
           "title": "JavaScript ak entèaktivite.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "javascript",
+            "intro": "JavaScript se lang ki bay yon sit entènèt kapasite reyaji ak aksyon itilizatè a — klike yon bouton, ranpli yon fòm, oswa chanje kontni san rechaje tout paj la.",
+            "terms": [
+              {
+                "term": "JavaScript",
+                "def": "Lang pwogramasyon ki ajoute entèaktivite ak lojik nan yon paj entènèt."
+              },
+              {
+                "term": "Evènman (event)",
+                "def": "Yon aksyon itilizatè a fè — klike, tape, deplase sourit la — ki ka deklanche yon reyaksyon nan kòd la."
+              },
+              {
+                "term": "Fonksyon",
+                "def": "Yon gwoup enstriksyon ki gen yon non, ki ka itilize plizyè fwa san reekri l."
+              }
+            ],
+            "example": "Lè w ranpli yon fòm sou entènèt e li di w imedyatman \"modpas la twò kout\" san paj la pa rechaje, se JavaScript ki fè verifikasyon sa a an tan reyèl.",
+            "summary": "JavaScript bay yon sit \"lavi\" — kapasite reyaji, verifye, ak chanje bagay san rechaje tout paj la.",
+            "question": {
+              "q": "Kisa JavaScript ajoute nan yon paj entènèt ke HTML ak CSS pa fè?",
+              "options": [
+                "Entèaktivite ak reyaksyon ak aksyon itilizatè a",
+                "Koulè background la",
+                "Gwosè tèks la",
+                "Non domèn sit la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 30,
           "title": "Kreye yon ti aplikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "appmake",
+            "intro": "Kreye yon ti aplikasyon konbine tout sa ou aprann nan modil sa a: estrikti (HTML), aparans (CSS), ak lojik/entèaktivite (JavaScript) — twa pati sa yo travay ansanm pou fè yon zouti ki itil.",
+            "terms": [
+              {
+                "term": "Pwojè pratik",
+                "def": "Yon ti aplikasyon konplè w kreye pou w pratike sa w aprann yo ansanm."
+              },
+              {
+                "term": "Debogaj (debugging)",
+                "def": "Pwosesis pou jwenn ak korije erè (bug) nan yon pwogram."
+              },
+              {
+                "term": "Tès (test)",
+                "def": "Verifye si chak fonksyon yon aplikasyon mache jan li dwe anvan ou konsidere l fini."
+              }
+            ],
+            "example": "Yon ti kalkilatris senp sou entènèt se yon bon premye pwojè: HTML bay bouton yo, CSS fè yo bèl, e JavaScript fè kalkil la lè itilizatè a klike.",
+            "summary": "Yon ti pwojè pratik se pi bon fason pou konsolide HTML, CSS ak JavaScript ansanm e vrèman konprann kijan yo travay ansanm.",
+            "question": {
+              "q": "Ki twa teknoloji ki travay ansanm pou fè yon ti aplikasyon entènèt entèraktif?",
+              "options": [
+                "HTML, CSS ak JavaScript",
+                "Word, Excel ak PowerPoint",
+                "Wi-Fi, Bluetooth ak USB",
+                "RAM, CPU ak GPU"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
