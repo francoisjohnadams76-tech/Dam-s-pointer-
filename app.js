@@ -243,6 +243,13 @@ const ACADEMY_ICONS = {
   css: "🎨",
   javascript: "⚡",
   appmake: "🧪",
+  firmware: "🔩",
+  update: "⬇️",
+  compat: "🧮",
+  docs: "📋",
+  ai: "🧠",
+  chatbot: "💬",
+  career: "🚀",
 };
 
 let academyCurrentModuleId = null;

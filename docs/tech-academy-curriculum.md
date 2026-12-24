@@ -3,8 +3,8 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Modil 1 rive Modil 6** gen 30 vrè leson ak
-> kontni konplè. Tout lòt 270 leson yo (Modil 7 rive Modil 30) parèt nan app la
+> **Eta aktyèl la (v1):** **Modil 1 rive Modil 10** gen 50 vrè leson ak
+> kontni konplè. Tout lòt 250 leson yo (Modil 11 rive Modil 30) parèt nan app la
 > kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
 > bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
 > Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
@@ -91,7 +91,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 29. JavaScript ak entèaktivite.
 30. Kreye yon ti aplikasyon.
 
-## MODIL 7 — Repwogramasyon ak sistèm
+## MODIL 7 ✅ — Repwogramasyon ak sistèm
 
 31. Kisa firmwèr ye?
 32. Diferans ant lojisyèl ak firmwèr.
@@ -99,7 +99,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 34. Konpatibilite sistèm ak aparèy.
 35. Jesyon konfigirasyon ak dokiman teknik.
 
-## MODIL 8 — Entèlijans atifisyèl
+## MODIL 8 ✅ — Entèlijans atifisyèl
 
 36. Kisa entèlijans atifisyèl ye?
 37. Kijan AI ede nan travay chak jou.
@@ -107,7 +107,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 39. Kijan pou poze bon kesyon bay AI.
 40. Limit ak itilizasyon responsab AI.
 
-## MODIL 9 — Chatbot
+## MODIL 9 ✅ — Chatbot
 
 41. Kisa yon chatbot ye?
 42. Diferan kalite chatbot.
@@ -115,7 +115,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 44. Konsepsyon yon asistan pou yon aplikasyon.
 45. Kreye yon chatbot demonstrasyon.
 
-## MODIL 10 — Opòtinite ekonomik nan enfòmatik
+## MODIL 10 ✅ — Opòtinite ekonomik nan enfòmatik
 
 46. Metye nan domèn enfòmatik.
 47. Sèvis dijital pou antrepriz.
