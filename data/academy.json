@@ -3256,52 +3256,352 @@
         {
           "number": 91,
           "title": "Prensip fotografi dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "photo",
+            "intro": "Fotografi dijital se pwosesis pou kapte limyè atravè yon kapteur elektwonik e tranfòme l an yon imaj ou ka gade, modifye, oswa pataje dijitalman.",
+            "terms": [
+              {
+                "term": "Ekspozisyon",
+                "def": "Kantite limyè ki rive sou kapteur la pou fòme yon imaj."
+              },
+              {
+                "term": "Kad (framing)",
+                "def": "Fason ou pozisyone sijè a andedan foto a."
+              },
+              {
+                "term": "Fòma RAW",
+                "def": "Fòma foto ki konsève tout done orijinal yo, bon pou edisyon avanse."
+              }
+            ],
+            "example": "Yon moun ki pran yon foto solèy kouche dwe fè atansyon ak ekspozisyon an, paske twòp limyè (solèy dirèk) ka \"brile\" foto a e fè l tout blan nan sant lan.",
+            "summary": "Bon fotografi konbine bon ekspozisyon, bon kad, ak chwa fòma ki adapte ak sa w ap fè ak foto a apre.",
+            "question": {
+              "q": "Kisa \"ekspozisyon\" vle di nan fotografi?",
+              "options": [
+                "Kantite limyè ki rive sou kapteur la",
+                "Non aparèy kamera a",
+                "Kantite mejapiksèl yon kamera",
+                "Gwosè kat memwa a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 92,
           "title": "Konprann rezolisyon imaj.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "resolution",
+            "intro": "Rezolisyon yon imaj mezire kantite ti pwen (piksèl) ki konpoze l — plis piksèl, plis detay, men tou plis espas depo fichye a pran.",
+            "terms": [
+              {
+                "term": "Piksèl",
+                "def": "Pi piti eleman ki konpoze yon imaj dijital."
+              },
+              {
+                "term": "Rezolisyon (egzanp 1920x1080)",
+                "def": "Kantite piksèl an lajè x an wotè yon imaj genyen."
+              },
+              {
+                "term": "Konpresyon",
+                "def": "Teknik pou redui gwosè fichye yon imaj, souvan ak yon ti pèt kalite."
+              }
+            ],
+            "example": "Yon imaj 4K (3840x2160 piksèl) gen plis detay pase yon imaj HD (1280x720), men li pran plis espas depo e mande plis pwisans pou trete l.",
+            "summary": "Pi gwo rezolisyon bay plis detay, men tou pi gwo fichye — chwazi selon bezwen final la (enprime, telefòn, gwo ekran).",
+            "question": {
+              "q": "Kisa yon \"piksèl\" ye?",
+              "options": [
+                "Pi piti eleman ki konpoze yon imaj dijital",
+                "Yon kalite kamera",
+                "Yon kalite kab USB",
+                "Non yon lojisyèl edisyon foto"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 93,
           "title": "Prensip ekleraj pou foto.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "lighting",
+            "intro": "Ekleraj se youn nan faktè ki pi enpòtan nan yon bon foto — li ka chanje konplètman jan yon sijè parèt, menm san chanje kamera a.",
+            "terms": [
+              {
+                "term": "Limyè natirèl",
+                "def": "Limyè solèy la, souvan pi bèl nan premye ak dènye èdtan jounen an."
+              },
+              {
+                "term": "Kontrejou",
+                "def": "Lè sous limyè a dèyè sijè a, ki ka fè sijè a parèt nwa san ajisteman."
+              },
+              {
+                "term": "Limyè dous vs limyè di",
+                "def": "Limyè dous (jou nyajè) kreye ombraj dous; limyè di (solèy midi) kreye ombraj fò."
+              }
+            ],
+            "example": "Pran yon foto pòtrè nan mitan jounen an, ak solèy dirèk anlè tèt moun nan, souvan kreye move ombraj sou figi a — pi bon pran l nan maten bonè oswa apre midi.",
+            "summary": "Konnen kijan limyè konpòte l (direksyon, entansite, kalite) ede w pran foto ki pi bèl san bezwen ekipman espesyal.",
+            "question": {
+              "q": "Kisa \"kontrejou\" vle di nan fotografi?",
+              "options": [
+                "Lè sous limyè a dèyè sijè a, ki ka fè l parèt nwa",
+                "Yon kalite flash espesyal",
+                "Yon lojisyèl edisyon",
+                "Yon kalite lantiy kamera"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 94,
           "title": "Konprann mikwofòn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "mic",
+            "intro": "Mikwofòn tranfòme vag son an siyal elektrik ki ka anrejistre oswa transmèt dijitalman — kalite mikwofòn afekte anpil klète yon anrejistreman vwa.",
+            "terms": [
+              {
+                "term": "Mikwofòn entegre",
+                "def": "Mikwofòn ki deja nan telefòn/laptop, pratik men pa toujou pi bon kalite."
+              },
+              {
+                "term": "Bri anbyan",
+                "def": "Bri background ki pa vle (van, trafik) ki ka domaje yon anrejistreman."
+              },
+              {
+                "term": "Direksyonalite",
+                "def": "Fason yon mikwofòn kapte son sòti sèlman nan yon direksyon oswa tout kote."
+              }
+            ],
+            "example": "Pou anrejistre yon entèvyou deyò, yon mikwofòn ekstèn ak yon pwotèj-van anpeche bri van an domaje son final la, kontrèman ak mikwofòn entegre telefòn nan.",
+            "summary": "Yon bon mikwofòn ak jesyon bri anbyan fè yon gwo diferans nan kalite final yon anrejistreman son.",
+            "question": {
+              "q": "Kisa \"bri anbyan\" ka fè nan yon anrejistreman?",
+              "options": [
+                "Li ka domaje/deranje klète son prensipal la",
+                "Li ogmante kalite videyo a",
+                "Li chaje batri a pi vit",
+                "Li anpeche kamera a limen"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 95,
           "title": "Anrejistreman son.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "mic",
+            "intro": "Anrejistreman son bon kalite mande atansyon ak anviwònman an, pozisyon mikwofòn nan, ak nivo volim — twò fò ka \"sakaje\" son an, twò fèb ka difisil pou tande.",
+            "terms": [
+              {
+                "term": "Nivo (gain)",
+                "def": "Fòs siyal odyo a anvan l anrejistre — twò wo ka kreye distòsyon."
+              },
+              {
+                "term": "Distòsyon",
+                "def": "Yon son ki kraze/sakaje paske li te twò fò pou aparèy la jere."
+              },
+              {
+                "term": "Izolasyon akoustik",
+                "def": "Diminye eko ak bri nan yon espas pou amelyore kalite anrejistreman an."
+              }
+            ],
+            "example": "Anrejistre vwa nan yon chanm plen ak rido ak tapi souvan bay pi bon son pase nan yon chanm vid ak mi di, paske materyèl mou yo absòbe eko.",
+            "summary": "Bon anrejistreman son mande bon nivo, bon anviwònman, ak evite distòsyon.",
+            "question": {
+              "q": "Kisa \"distòsyon\" son vle di?",
+              "options": [
+                "Yon son ki kraze/sakaje paske li te twò fò",
+                "Yon kalite mizik popilè",
+                "Yon fòma videyo",
+                "Yon kalite kamera"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 96,
           "title": "Entwodiksyon nan montaj videyo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "video-edit",
+            "intro": "Montaj videyo se asanble ak ajiste plizyè moso videyo ansanm, ajoute son/efè, pou kreye yon pwodwi final koyeran — li ka fèt ak lojisyèl senp sou telefòn oswa avanse sou òdinatè.",
+            "terms": [
+              {
+                "term": "Taye (cut)",
+                "def": "Retire yon pati videyo ou pa bezwen."
+              },
+              {
+                "term": "Tranzisyon",
+                "def": "Efè ki fè pasaj ant de klip videyo pi dous."
+              },
+              {
+                "term": "Tan lign (timeline)",
+                "def": "Reprezantasyon vizyèl videyo a nan lòd, pandan w ap monte l."
+              }
+            ],
+            "example": "Yon moun k ap fè yon videyo pou rezo sosyal ka pran 5 minit metraj, taye pati ki pa itil, e gade videyo final la rive sèlman 30 segonn — sa se montaj.",
+            "summary": "Montaj transfòme metraj brit an yon istwa klè e enteresan pou gade.",
+            "question": {
+              "q": "Kisa yon \"tan lign\" (timeline) reprezante nan yon lojisyèl montaj?",
+              "options": [
+                "Òganizasyon videyo a nan lòd kwonolojik pandan w ap monte l",
+                "Lis kontak telefòn ou",
+                "Vitès entènèt ou",
+                "Kantite batri ki rete"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 97,
           "title": "Konprann fòma videyo ak odyo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "fileformat",
+            "intro": "Gen plizyè fòma videyo (MP4, MOV) ak odyo (MP3, WAV), chak ak itilizasyon ideyal diferan selon konpatibilite ak kalite ou bezwen.",
+            "terms": [
+              {
+                "term": "MP4",
+                "def": "Fòma videyo trè komen, konpatib ak prèske tout aparèy."
+              },
+              {
+                "term": "MP3",
+                "def": "Fòma odyo konpresyon ki popilè, fichye pi piti."
+              },
+              {
+                "term": "WAV",
+                "def": "Fòma odyo san konpresyon, pi gwo fichye men kalite maksimòm."
+              }
+            ],
+            "example": "Pou pataje yon videyo sou rezo sosyal, MP4 se chwa ki pi sèten paske prèske tout telefòn ak platfòm aksepte l san pwoblèm konpatibilite.",
+            "summary": "MP4/MP3 se bon chwa pou pataj jeneral; WAV bon pou travay pwofesyonèl ki mande kalite maksimòm.",
+            "question": {
+              "q": "Ki fòma videyo ki pi konpatib pou pataje sou pifò platfòm?",
+              "options": [
+                "MP4",
+                "WAV",
+                "RAW",
+                "PNG"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 98,
           "title": "Ajoute soutit nan videyo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "subtitle",
+            "intro": "Soutit ede moun konprann yon videyo menm san son, oswa nan yon lòt lang pase lang orijinal la — yo ka ajoute manyèlman oswa otomatikman ak lojisyèl.",
+            "terms": [
+              {
+                "term": "Soutit",
+                "def": "Tèks ki parèt anba ekran an ki tradui oswa transkri sa k ap di nan videyo a."
+              },
+              {
+                "term": "Senkronizasyon",
+                "def": "Fè soutit yo parèt egzakteman nan menm moman ak son an."
+              },
+              {
+                "term": "Soutit otomatik",
+                "def": "Soutit ki jenere pa yon lojisyèl san moun pa ekri yo manyèlman."
+              }
+            ],
+            "example": "Yon videyo edikatif ak soutit pèmèt yon moun ki pa byen tande, oswa ki gade l nan yon kote brwiyan san son, konprann kontni an menm jan an.",
+            "summary": "Soutit ogmante aksè yon videyo bay plis moun, kèlkeswa sitiyasyon oswa lang yo.",
+            "question": {
+              "q": "Poukisa soutit itil nan yon videyo?",
+              "options": [
+                "Yo pèmèt konprann videyo a san son oswa nan yon lòt lang",
+                "Yo ogmante rezolisyon videyo a",
+                "Yo ranplase bezwen mikwofòn nan",
+                "Yo diminye gwosè fichye a tout tan"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 99,
           "title": "Konsepsyon yon reklam videyo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ad-video",
+            "intro": "Yon reklam videyo efikas dwe kapte atansyon rapid, transmèt yon sèl mesaj kle, e gen yon apèl a aksyon klè nan premye kèk segonn yo.",
+            "terms": [
+              {
+                "term": "Kwochè (hook)",
+                "def": "Premye segonn yo nan yon videyo ki dwe kenbe atansyon moun k ap gade a."
+              },
+              {
+                "term": "Mesaj kle",
+                "def": "Yon sèl ide prensipal reklam nan vle transmèt."
+              },
+              {
+                "term": "Apèl a aksyon",
+                "def": "Sa ou vle moun fè apre yo gade videyo a — achte, rele, vizite yon sit."
+              }
+            ],
+            "example": "Yon reklam pou yon sèvis enstalasyon antèn ka kòmanse ak yon imaj frapan (yon antèn byen enstale sou yon kay) anvan menm eksplike sèvis la an detay — sa se yon bon kwochè.",
+            "summary": "Yon bon reklam videyo gen yon kwochè fò, yon sèl mesaj kle, e yon apèl a aksyon klè.",
+            "question": {
+              "q": "Kisa yo rele premye segonn ki dwe kenbe atansyon moun k ap gade yon videyo?",
+              "options": [
+                "Kwochè (hook)",
+                "Soutit",
+                "Rezolisyon",
+                "Konpresyon"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 100,
           "title": "Òganizasyon yon pwojè miltimedya.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "project",
+            "intro": "Yon pwojè miltimedya konbine plizyè kalite kontni (foto, son, videyo) — byen òganize fichye yo soti nan kòmansman fè travay la pi fasil e evite pèdi eleman enpòtan.",
+            "terms": [
+              {
+                "term": "Dosye pwojè",
+                "def": "Yon estrikti dosye klè (egzanp: /Videyo, /Son, /Foto) pou òganize tout eleman yon pwojè."
+              },
+              {
+                "term": "Vèsyon (versioning)",
+                "def": "Kenbe diferan vèsyon yon travay pandan l ap evolye, pou ka tounen an aryè si nesesè."
+              },
+              {
+                "term": "Egzòtasyon final (export)",
+                "def": "Vèsyon final yon pwojè, pare pou pataje oswa pibliye."
+              }
+            ],
+            "example": "Yon moun k ap kreye yon videyo pwomosyonèl pou yon biznis ta dwe gen yon sèl dosye ak tout foto, mizik, ak klip videyo yo byen klase, olye gaye yo nan plizyè kote diferan sou telefòn/òdinatè a.",
+            "summary": "Bon òganizasyon fichye nan yon pwojè miltimedya sove tan e evite konfizyon pandan travay la ap avanse.",
+            "question": {
+              "q": "Poukisa byen òganize fichye yon pwojè miltimedya enpòtan?",
+              "options": [
+                "Sa sove tan e evite pèdi/konfonn eleman pwojè a",
+                "Sa ogmante rezolisyon videyo a otomatikman",
+                "Sa ranplase bezwen yon kamera",
+                "Sa diminye batri telefòn nan"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -3313,52 +3613,352 @@
         {
           "number": 101,
           "title": "Kisa done enfòmatik ye.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "data",
+            "intro": "Done enfòmatik se nenpòt bagay brit yon machin ka konsève — chif, tèks, oswa siyal — anvan yo òganize yon fason ki bay yo sans pou yon moun.",
+            "terms": [
+              {
+                "term": "Done (data)",
+                "def": "Fòm brit enfòmasyon, anvan trètman oswa òganizasyon."
+              },
+              {
+                "term": "Done estriktire",
+                "def": "Done ki byen òganize nan yon fòma fiks (tankou yon tablo)."
+              },
+              {
+                "term": "Done non-estriktire",
+                "def": "Done ki pa swiv yon fòma fiks — tèks lib, foto, videyo."
+              }
+            ],
+            "example": "Yon lis chif tankou \"32, 45, 28\" san kontèks se jis done; lè w di \"32, 45, ak 28 moun te vizite magazen an pandan twa dènye jou yo\", sa vin yon enfòmasyon ki gen sans.",
+            "summary": "Done se materyèl brit; trètman ak òganizasyon bay yo sans ak itilite.",
+            "question": {
+              "q": "Ki diferans ant \"done\" ak \"enfòmasyon\"?",
+              "options": [
+                "Done se fòm brit; enfòmasyon se done ki gen sans/kontèks",
+                "Yo se egzakteman menm bagay la",
+                "Done se sèlman chif, enfòmasyon se sèlman tèks",
+                "Enfòmasyon pa janm soti nan done"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 102,
           "title": "Kisa yon bazdone ye.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "database",
+            "intro": "Yon bazdone se yon sistèm òganize pou konsève, chèche, ak jere gwo kantite enfòmasyon yon fason estriktire ak efikas.",
+            "terms": [
+              {
+                "term": "Bazdone (database)",
+                "def": "Yon sistèm ki konsève done an fòma estriktire pou aksè/jesyon fasil."
+              },
+              {
+                "term": "SGBD",
+                "def": "Sistèm Jesyon Baz Done — lojisyèl ki jere yon bazdone (egzanp MySQL)."
+              },
+              {
+                "term": "Rechèch (query)",
+                "def": "Yon demann espesifik pou jwenn sèten done nan yon bazdone."
+              }
+            ],
+            "example": "Yon lekòl ka itilize yon bazdone pou konsève enfòmasyon tout elèv yo — non, klas, nòt — e fè yon rechèch rapid pou jwenn tout elèv nan yon klas espesifik an segonn.",
+            "summary": "Yon bazdone pèmèt konsève ak jwenn gwo kantite enfòmasyon rapid e byen òganize.",
+            "question": {
+              "q": "Kisa yon \"rechèch\" (query) fè nan yon bazdone?",
+              "options": [
+                "Li jwenn sèten done espesifik yo mande yo",
+                "Li efase tout bazdone a",
+                "Li chanje koulè ekran an",
+                "Li konekte Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 103,
           "title": "Konprann tab, kolòn ak liy.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "table",
+            "intro": "Yon bazdone souvan òganize done yo an tab, menm jan ak yon tablo Excel — chak liy se yon antre, chak kolòn se yon kalite enfòmasyon.",
+            "terms": [
+              {
+                "term": "Tab (table)",
+                "def": "Yon gwoup done òganize an liy ak kolòn andedan yon bazdone."
+              },
+              {
+                "term": "Kolòn (column)",
+                "def": "Reprezante yon kalite done espesifik — egzanp \"non\", \"laj\"."
+              },
+              {
+                "term": "Liy (row/record)",
+                "def": "Yon antre konplè — egzanp tout enfòmasyon sou YON sèl elèv."
+              }
+            ],
+            "example": "Nan yon tab \"Elèv\", chak liy ta reprezante yon elèv diferan, ak kolòn tankou \"Non\", \"Klas\", ak \"Nòt\" pou chak elèv la.",
+            "summary": "Tab, kolòn, ak liy se fason debaz bazdone yo òganize enfòmasyon, menm jan ak yon tablo.",
+            "question": {
+              "q": "Kisa yon \"liy\" (row) reprezante nan yon tab bazdone?",
+              "options": [
+                "Yon antre konplè, egzanp tout enfòmasyon sou yon sèl elèv",
+                "Yon sèl kalite enfòmasyon pou tout moun",
+                "Non bazdone a",
+                "Yon kalite lojisyèl"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 104,
           "title": "Diferans ant done ak enfòmasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "data",
+            "intro": "Done brit yo pa toujou gen sans pou kont yo; se analiz ak kontèks ki transfòme yo an enfòmasyon itil pou pran desizyon.",
+            "terms": [
+              {
+                "term": "Analiz done",
+                "def": "Pwosesis pou egzaminen done yo e jwenn modèl oswa konklizyon itil."
+              },
+              {
+                "term": "Entèpretasyon",
+                "def": "Fason ou konprann/esplike sa yon done vle di nan yon kontèks espesifik."
+              },
+              {
+                "term": "Desizyon ki baze sou done",
+                "def": "Pran yon desizyon apati sa analiz done yo montre, pa sèlman sou santiman."
+              }
+            ],
+            "example": "Sèlman konnen \"20 moun te vizite\" se done; konnen \"20 moun te vizite SAMDI men sèlman 5 LENDI\" se enfòmasyon ki ka ede yon komèsan deside ki jou pou ofri pwomosyon.",
+            "summary": "Done vin tounen enfòmasyon itil lè yo analize e mete nan yon kontèks ki ka gide yon desizyon.",
+            "question": {
+              "q": "Kisa ki transfòme done brit an enfòmasyon itil?",
+              "options": [
+                "Analiz ak kontèks",
+                "Senpleman kolekte plis done",
+                "Chanje koulè tablo a",
+                "Efase ansyen done yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 105,
           "title": "Entwodiksyon nan SQL.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "sql",
+            "intro": "SQL se yon lang espesyal ki pèmèt ou pale ak yon bazdone — mande l jwenn, ajoute, oswa chanje enfòmasyon, atravè kòmand presi.",
+            "terms": [
+              {
+                "term": "SQL",
+                "def": "Structured Query Language — lang pou kominike ak bazdone relasyonèl yo."
+              },
+              {
+                "term": "SELECT",
+                "def": "Kòmand SQL pou jwenn/li done nan yon bazdone."
+              },
+              {
+                "term": "INSERT/UPDATE",
+                "def": "Kòmand SQL pou ajoute oswa chanje done nan yon bazdone."
+              }
+            ],
+            "example": "Yon kòmand SQL senp tankou `SELECT non FROM elèv WHERE klas = 'Filo'` ta jwenn tout non elèv ki nan klas Filo a, dirèkteman nan bazdone a.",
+            "summary": "SQL se lang debaz pou kominike ak bazdone relasyonèl — SELECT pou li, INSERT/UPDATE pou modifye.",
+            "question": {
+              "q": "Ki kòmand SQL yo itilize pou jwenn/li done?",
+              "options": [
+                "SELECT",
+                "DELETE sèlman",
+                "PRINT",
+                "OPEN"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 106,
           "title": "Kijan yon aplikasyon anrejistre enfòmasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "app-data",
+            "intro": "Chak fwa ou ranpli yon fòm sou yon aplikasyon (kreye yon kont, ekri yon kòmantè), aplikasyon an anrejistre enfòmasyon sa a nan yon bazdone pou l ka itilize l pita.",
+            "terms": [
+              {
+                "term": "Backend",
+                "def": "Pati aplikasyon an ki trete ak konsève done yo, ou pa wè l dirèkteman."
+              },
+              {
+                "term": "API",
+                "def": "Pon ki pèmèt aplikasyon an (sa w wè) pale ak bazdone/sèvè a dèyè sèn nan."
+              },
+              {
+                "term": "Fòm (form)",
+                "def": "Entèfas kote itilizatè a antre enfòmasyon pou anrejistre."
+              }
+            ],
+            "example": "Lè w kreye yon kont sou yon app, non ak modpas ou tape yo voye bay backend lan, ki konsève yo nan bazdone a pou w ka konekte ankò pita.",
+            "summary": "Aplikasyon yo itilize backend ak bazdone pou konsève tout enfòmasyon itilizatè yo antre yo.",
+            "question": {
+              "q": "Ki wòl \"backend\" yon aplikasyon jwe?",
+              "options": [
+                "Li trete ak konsève done yo dèyè sèn",
+                "Li se sèlman koulè ekran an",
+                "Li se non aplikasyon an",
+                "Li ranplase Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 107,
           "title": "Òganizasyon fichye ak achiv dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "files",
+            "intro": "Byen òganize fichye ak achiv dijital (dokiman, foto, videyo) fè w jwenn enfòmasyon rapid e evite pèdi bagay enpòtan nan yon gwo pil fichye san lòd.",
+            "terms": [
+              {
+                "term": "Achivaj",
+                "def": "Konsève ansyen fichye yon fason òganize pou referans fiti, san yo bloke espas travay aktif la."
+              },
+              {
+                "term": "Non fichye koyeran",
+                "def": "Yon sistèm non ki fè idantifye yon fichye fasil san louvri l — egzanp Rapò_Janvye_2026.docx."
+              },
+              {
+                "term": "Dosye pa dat/kategori",
+                "def": "Òganize dosye pa ane/mwa oswa pa sijè, selon sa k pi lojik pou travay la."
+              }
+            ],
+            "example": "Yon biznis ki konsève tout fakti li yo nan dosye pa ane (2024, 2025, 2026) jwenn yon fakti ansyen pi vit pase si tout fakti yo te mele ansanm san lòd.",
+            "summary": "Yon sistèm klè pou non ak klasman fichye sove anpil tan rechèch alavni.",
+            "question": {
+              "q": "Ki avantaj yon sistèm non fichye koyeran genyen?",
+              "options": [
+                "Li fè idantifye yon fichye fasil san bezwen louvri l",
+                "Li ogmante vitès entènèt la",
+                "Li chanje kalite imaj yo",
+                "Li efase ansyen fichye otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 108,
           "title": "Kreye yon katalòg pwodwi.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "catalog",
+            "intro": "Yon katalòg pwodwi se yon lis òganize tout sa yon biznis ofri, ak detay tankou pri, deskripsyon, ak foto — li ka sou papye oswa dijital.",
+            "terms": [
+              {
+                "term": "Katalòg",
+                "def": "Lis estriktire pwodwi/sèvis yon biznis ofri, ak detay sou chak."
+              },
+              {
+                "term": "Kategori pwodwi",
+                "def": "Gwoup pwodwi ki sanble ansanm, pou fasilite navigasyon nan katalòg la."
+              },
+              {
+                "term": "Fich pwodwi",
+                "def": "Enfòmasyon konplè sou YON sèl pwodwi — non, pri, foto, deskripsyon."
+              }
+            ],
+            "example": "Yon moun ki vann pyès telefòn ka kreye yon katalòg senp nan yon fèy Excel oswa yon ti sit, ak chak pyès klase pa mak telefòn (Samsung, Tecno, elatriye) pou kliyan jwenn sa yo bezwen vit.",
+            "summary": "Yon katalòg byen òganize ede kliyan jwenn sa yo bezwen fasil, e fè biznis la parèt pi pwofesyonèl.",
+            "question": {
+              "q": "Kisa yon \"fich pwodwi\" genyen ladan l?",
+              "options": [
+                "Enfòmasyon konplè sou yon sèl pwodwi (non, pri, foto)",
+                "Lis tout kliyan yon biznis",
+                "Kòd sous yon sit entènèt",
+                "Modpas kont biznis la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 109,
           "title": "Analiz estatistik ak done.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "stats",
+            "intro": "Analiz estatistik ede w wè modèl ak tandans nan gwo kantite done — tankou mwayèn, pousantaj, oswa konparezon — pou pran pi bon desizyon.",
+            "terms": [
+              {
+                "term": "Mwayèn",
+                "def": "Valè total tout chif yo, divize pa kantite chif yo."
+              },
+              {
+                "term": "Mediàn",
+                "def": "Valè nan mitan yon lis chif klase — mwens afekte pa valè ekstrèm pase mwayèn."
+              },
+              {
+                "term": "Tandans",
+                "def": "Direksyon jeneral done yo ap pran sou tan — monte, desann, oswa estab."
+              }
+            ],
+            "example": "Si lavant yon biznis se 100, 120, 90, 500 (yon mwa eksepsyonèl), mwayèn nan ka twonpe w; medyàn nan ta bay yon pi bon lide sou yon mwa \"tipik\".",
+            "summary": "Estatistik tankou mwayèn ak medyàn ede rezime gwo kantite done an chif senp ki fasil pou konprann ak konpare.",
+            "question": {
+              "q": "Poukisa medyàn nan ka pi itil pase mwayèn nan kèk ka?",
+              "options": [
+                "Li mwens afekte pa valè ekstrèm (twò wo oswa twò ba)",
+                "Li toujou pi gwo pase mwayèn nan",
+                "Li pa gen rapò ak chif ditou",
+                "Li se menm bagay ak mwayèn nan"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 110,
           "title": "Kreye yon dashboard estatistik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "dashboard",
+            "intro": "Yon dashboard estatistik rasanble plizyè chif ak grafik enpòtan sou yon sèl ekran, pou yon moun ka wè sitiyasyon jeneral yon biznis oswa pwojè yon sèl kout je.",
+            "terms": [
+              {
+                "term": "Dashboard",
+                "def": "Yon ekran ki rasanble plizyè endikatè kle sou yon sèl vi."
+              },
+              {
+                "term": "Endikatè kle (KPI)",
+                "def": "Yon chif espesifik ki enpòtan pou swiv pèfòmans yon aktivite."
+              },
+              {
+                "term": "Mizajou an tan reyèl",
+                "def": "Lè chif sou dashboard la chanje otomatikman kòm nouvo done antre."
+              }
+            ],
+            "example": "Yon pwopriyetè biznis ka gen yon dashboard ki montre total lavant jodi a, pwodwi ki pi vann, ak nivo stock — tout sou yon sèl paj, san l pa bezwen fouye nan plizyè fèy Excel.",
+            "summary": "Yon dashboard transfòme gwo kantite done an yon rezime vizyèl rapid pou konprann ak aji sou li.",
+            "question": {
+              "q": "Ki avantaj yon dashboard ofri konpare ak gade chak chif separeman?",
+              "options": [
+                "Li rasanble enfòmasyon kle sou yon sèl vi rapid",
+                "Li efase tout done ansyen yo",
+                "Li ranplase bezwen kolekte done",
+                "Li se sèlman yon kalite foto"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -3370,52 +3970,352 @@
         {
           "number": 111,
           "title": "Kijan yon aplikasyon mobil fèt.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "mobileapp",
+            "intro": "Yon aplikasyon mobil fèt atravè plizyè etap: konsepsyon (jan li pral parèt), devlopman (ekri kòd la), tès, epi pibliyezyon nan yon magazen tankou Play Store.",
+            "terms": [
+              {
+                "term": "Maket (wireframe)",
+                "def": "Yon desen senp ki montre estrikti/aranjman yon aplikasyon anvan devlopman."
+              },
+              {
+                "term": "Vèsyon beta",
+                "def": "Yon vèsyon tès yon aplikasyon, avan l disponib bay tout moun."
+              },
+              {
+                "term": "Pibliyezyon (deployment)",
+                "def": "Mete yon aplikasyon disponib piblikman nan yon magazen app."
+              }
+            ],
+            "example": "Anvan ekri yon sèl liy kòd, yon ekip ka desine yon maket senp sou papye pou montre kijan chak ekran ap parèt ak kijan itilizatè a ap navige ant yo.",
+            "summary": "Kreye yon app mande yon pwosesis òganize: planifye, bati, teste, epi pibliye.",
+            "question": {
+              "q": "Kisa yon \"maket\" (wireframe) itilize pou fè?",
+              "options": [
+                "Montre estrikti/aranjman yon app anvan devlopman reyèl",
+                "Chanje batri telefòn nan",
+                "Konekte Bluetooth la",
+                "Enprime dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 112,
           "title": "Konprann frontend ak backend.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "frontend",
+            "intro": "Frontend se tout sa itilizatè a WÈ e touche dirèkteman (bouton, koulè, meni); backend se travay ki fèt dèyè sèn nan (konsève done, kalkil) ke itilizatè a pa wè.",
+            "terms": [
+              {
+                "term": "Frontend",
+                "def": "Pati yon aplikasyon itilizatè a wè e entèraji avè l dirèkteman."
+              },
+              {
+                "term": "Backend",
+                "def": "Pati yon aplikasyon ki trete lojik ak done, envizib bay itilizatè a."
+              },
+              {
+                "term": "Fullstack",
+                "def": "Yon devlopè ki travay sou toude frontend ak backend."
+              }
+            ],
+            "example": "Lè w ouvri yon app bankè, bouton ak kont ou wè se frontend; men lè sistèm nan verifye si w gen ase lajan pou yon tranzaksyon, se backend ki fè travay sa a.",
+            "summary": "Frontend se fasad vizib la; backend se mekanis envizib ki fè tout bagay fonksyone.",
+            "question": {
+              "q": "Kisa yo rele pati yon aplikasyon ki envizib bay itilizatè a e ki trete done yo?",
+              "options": [
+                "Backend",
+                "Frontend",
+                "Bluetooth",
+                "USB"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 113,
           "title": "Konprann API.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "api",
+            "intro": "Yon API se yon pon ki pèmèt de lojisyèl diferan kominike youn ak lòt — egzanp, yon app meteyo itilize yon API pou jwenn done tan reyèl nan men yon lòt sèvis.",
+            "terms": [
+              {
+                "term": "API (Application Programming Interface)",
+                "def": "Yon seri règ/pon ki pèmèt yon lojisyèl mande/resevwa enfòmasyon nan men yon lòt."
+              },
+              {
+                "term": "Demann (request)",
+                "def": "Yon mesaj yon aplikasyon voye bay yon API pou mande enfòmasyon."
+              },
+              {
+                "term": "Repons (response)",
+                "def": "Enfòmasyon API a voye tounen apre yon demann."
+              }
+            ],
+            "example": "Yon app livrezon manje itilize yon API kat (tankou Google Maps) pou montre kote machann lan ye ak kalkile wout la, san li pa bezwen kreye pwòp sistèm kat li.",
+            "summary": "API yo pèmèt aplikasyon yo \"pale\" youn ak lòt e pataje fonksyonalite san rekreye tout bagay de zewo.",
+            "question": {
+              "q": "Kisa yon API pèmèt de lojisyèl fè?",
+              "options": [
+                "Kominike/pataje enfòmasyon youn ak lòt",
+                "Chanje koulè ekran an",
+                "Chaje batri pi vit",
+                "Enprime dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 114,
           "title": "Kijan bouton ak meni fonksyone.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ui-logic",
+            "intro": "Chak fwa w klike yon bouton oswa ouvri yon meni, kòd la ap \"koute\" aksyon ou (yon evènman) epi egzekite yon enstriksyon espesifik an repons.",
+            "terms": [
+              {
+                "term": "Koutè evènman (event listener)",
+                "def": "Yon moso kòd ki \"veye\" pou yon aksyon espesifik (tankou yon klik) epi reyaji."
+              },
+              {
+                "term": "Eta (state)",
+                "def": "Enfòmasyon aplikasyon an kenbe sou sitiyasyon aktyèl li — egzanp si yon meni louvri oswa fèmen."
+              },
+              {
+                "term": "Navigasyon",
+                "def": "Chemen itilizatè a pran pou pase soti nan yon ekran rive nan yon lòt."
+              }
+            ],
+            "example": "Lè w klike yon bouton meni \"☰\" e li louvri yon lis opsyon, kòd la te \"koute\" klik ou a, chanje \"eta\" meni an soti fèmen a louvri, epi montre l sou ekran an.",
+            "summary": "Bouton ak meni mache gras a kòd ki koute aksyon itilizatè a epi chanje sa k parèt sou ekran an an repons.",
+            "question": {
+              "q": "Kisa yon \"koutè evènman\" fè nan yon aplikasyon?",
+              "options": [
+                "Li veye yon aksyon espesifik (tankou yon klik) epi reyaji",
+                "Li konsève foto yo",
+                "Li chanje batri a",
+                "Li efase Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 115,
           "title": "Konsepsyon paj koneksyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "login",
+            "intro": "Yon paj koneksyon (login) bezwen konsepsyon prizantif: klè, sekirize, e senp — li souvan premye enteraksyon itilizatè a gen ak yon app.",
+            "terms": [
+              {
+                "term": "Otantifikasyon",
+                "def": "Pwosesis pou verifye idantite yon itilizatè (modpas, kòd, elatriye)."
+              },
+              {
+                "term": "Modpas kache (masked)",
+                "def": "Lè modpas la parèt kòm pwen (••••) olye karaktè klè, pou pwoteksyon."
+              },
+              {
+                "term": "\"Bliye modpas\"",
+                "def": "Yon fonksyon ki pèmèt itilizatè a reyajiste modpas li si l bliye l."
+              }
+            ],
+            "example": "Yon bon paj koneksyon toujou gen opsyon \"Bliye modpas?\" byen vizib, paske anpil moun bliye modpas yo e app la dwe bay yon fason senp pou rezoud sa san frustrasyon.",
+            "summary": "Yon paj koneksyon byen fèt dwe senp, klè, e ofri yon fason pou rekipere aksè si itilizatè a bliye enfòmasyon l.",
+            "question": {
+              "q": "Poukisa fonksyon \"Bliye modpas\" enpòtan sou yon paj koneksyon?",
+              "options": [
+                "Li ede itilizatè yo rekipere aksè si yo bliye modpas yo",
+                "Li ogmante vitès app la",
+                "Li chanje koulè app la",
+                "Li efase kont itilizatè a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 116,
           "title": "Konprann aplikasyon PWA.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "pwa",
+            "intro": "Yon PWA (Progressive Web App) se yon sit entènèt ki konpòte tankou yon aplikasyon — li ka enstale sou ekran akèy, fonksyone san entènèt, e voye notifikasyon.",
+            "terms": [
+              {
+                "term": "PWA",
+                "def": "Yon sit entènèt ki ofri eksperyans tankou yon aplikasyon natif."
+              },
+              {
+                "term": "Manifest",
+                "def": "Yon ti fichye ki bay enfòmasyon sou PWA a (non, icon) pou l ka enstale."
+              },
+              {
+                "term": "Service worker",
+                "def": "Yon script ki pèmèt yon PWA travay san entènèt e jere notifikasyon."
+              }
+            ],
+            "example": "Dam's Pointer li menm se yon egzanp PWA: li ka enstale sou telefòn ou tankou yon app, e li fonksyone menm san koneksyon entènèt, gras a yon manifest ak yon service worker.",
+            "summary": "PWA konbine fasilite yon sit entènèt (pa bezwen Play Store) ak kapasite yon aplikasyon natif (enstalasyon, offline).",
+            "question": {
+              "q": "Ki youn nan avantaj yon PWA genyen?",
+              "options": [
+                "Li ka fonksyone san koneksyon entènèt",
+                "Li toujou mande yon kat kredi pou enstale",
+                "Li sèlman mache sou iPhone",
+                "Li pa ka janm chanje"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 117,
           "title": "Kreye yon aplikasyon ki mache san entènèt.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "offline",
+            "intro": "Pou yon aplikasyon fonksyone san entènèt, li dwe konsève sou aparèy la tou sa li bezwen (kòd, done debaz) olye chèche chak bagay sou entènèt chak fwa.",
+            "terms": [
+              {
+                "term": "Cache (depo lokal)",
+                "def": "Kopi fichye konsève dirèkteman sou aparèy la pou aksè rapid san entènèt."
+              },
+              {
+                "term": "Senkronizasyon diferye",
+                "def": "Konsève chanjman lokalman, voye yo bay sèvè a sèlman lè entènèt tounen."
+              },
+              {
+                "term": "Premye chaj (first load)",
+                "def": "Premye fwa yon app chaje, ki souvan mande entènèt pou telechaje tout fichye nesesè yo."
+              }
+            ],
+            "example": "Dam's Pointer konsève tout fichye ak done satelit li yo lokalman apre premye chaj la, sa ki fè yon teknisyen ka kontinye itilize l menm nan yon zòn san siyal.",
+            "summary": "Yon app \"san entènèt\" travay paske li konsève sa l bezwen lokalman, olye depann de yon koneksyon aktif tout tan.",
+            "question": {
+              "q": "Kisa ki pèmèt yon app kontinye fonksyone san entènèt?",
+              "options": [
+                "Konsève fichye ak done nesesè yo lokalman (cache)",
+                "Yon kat grafik pi pwisan",
+                "Plis mejapiksèl nan kamera a",
+                "Yon kab Ethernet"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 118,
           "title": "Konprann notifikasyon aplikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "notification",
+            "intro": "Notifikasyon se mesaj kout yon aplikasyon voye bay itilizatè a menm lè app la pa ouvri — itil pou enfòme san fòse itilizatè a ouvri l pou kont li.",
+            "terms": [
+              {
+                "term": "Notifikasyon push",
+                "def": "Mesaj yon aplikasyon voye bay telefòn ou menm lè l fèmen."
+              },
+              {
+                "term": "Pèmisyon notifikasyon",
+                "def": "Otorizasyon itilizatè a dwe bay anvan yon app ka voye notifikasyon."
+              },
+              {
+                "term": "Spam notifikasyon",
+                "def": "Twòp notifikasyon ki fè itilizatè a dezaktive yo nèt oswa efase app la."
+              }
+            ],
+            "example": "Yon app livrezon ka voye yon notifikasyon \"Kòmand ou nan wout\" san itilizatè a bezwen louvri app la pou konn sa — men si l voye 20 notifikasyon pa jou, itilizatè a ka dezaktive yo.",
+            "summary": "Notifikasyon itil lè yo itilize ak mezi; twòp notifikasyon fè itilizatè yo vin dezaktive yo nèt.",
+            "question": {
+              "q": "Kisa ki ka rive si yon app voye twòp notifikasyon?",
+              "options": [
+                "Itilizatè a ka dezaktive yo nèt",
+                "App la ap mache pi vit",
+                "Batri telefòn nan ap chaje pi rapid",
+                "Wi-Fi a ap vin pi fò"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 119,
           "title": "Tès fonksyonalite yon aplikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "test",
+            "intro": "Anvan lage yon aplikasyon bay piblik la, li enpòtan teste chak fonksyon pou asire yo mache jan yo dwe, e jwenn/korije erè anvan itilizatè yo rankontre yo.",
+            "terms": [
+              {
+                "term": "Tès manyèl",
+                "def": "Yon moun ki eseye chak fonksyon aplikasyon an alamen, etap pa etap."
+              },
+              {
+                "term": "Tès otomatize",
+                "def": "Script ki eseye otomatikman si yon fonksyon mache, san yon moun bezwen fè l alamen chak fwa."
+              },
+              {
+                "term": "Ka tès (test case)",
+                "def": "Yon sitiyasyon espesifik yo verifye — egzanp \"sa k rive si itilizatè a tape yon modpas fo\"."
+              }
+            ],
+            "example": "Anvan pibliye yon app, yon ekip ta dwe teste sa k rive si yon itilizatè antre yon imel envalid nan yon fòm — app la dwe montre yon mesaj erè klè, pa kraze.",
+            "summary": "Tès detaye (manyèl ak/oswa otomatize) anvan pibliyezyon evite itilizatè yo dekouvri bug yo an premye.",
+            "question": {
+              "q": "Poukisa teste yon aplikasyon anvan pibliye l enpòtan?",
+              "options": [
+                "Pou jwenn ak korije erè anvan itilizatè yo rankontre yo",
+                "Pou ogmante pri aplikasyon an",
+                "Paske lalwa egzije sa pou tout app",
+                "Pou diminye kantite itilizatè yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 120,
           "title": "Kreye yon pwojè aplikasyon konplè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "project",
+            "intro": "Kreye yon pwojè aplikasyon konplè konbine tout sa w aprann nan modil sa a: konsepsyon, frontend/backend, API si nesesè, ak tès — yon bon fason pou konsolide konesans ou yo.",
+            "terms": [
+              {
+                "term": "Kaye chaj (specifications)",
+                "def": "Lis klè sa yon aplikasyon dwe fè, anvan w kòmanse bati l."
+              },
+              {
+                "term": "Etap pa etap (iterative)",
+                "def": "Bati yon app pitit pa pitit, ajoute fonksyon youn apre lòt, olye eseye fè tout bagay yon sèl kou."
+              },
+              {
+                "term": "Lage final (release)",
+                "def": "Vèsyon konplè yon app, pare pou itilizatè reyèl yo."
+              }
+            ],
+            "example": "Yon pwojè final senp ta ka yon ti app \"lis travay\" (to-do list): itilizatè ajoute yon travay, make l fini, e efase l — senp men konplè, ak frontend, lojik, ak depo lokal.",
+            "summary": "Yon pwojè pèsonèl konplè, menm senp, se pi bon fason pou mete ansanm tout konesans aprann yo nan yon rezilta konkrè.",
+            "question": {
+              "q": "Poukisa bati yon app \"etap pa etap\" (iterative) souvan pi bon pase eseye fè tout bagay yon sèl kou?",
+              "options": [
+                "Li fè pwosesis la pi fasil pou jere e teste",
+                "Li toujou pi rapid san eksepsyon",
+                "Li elimine bezwen tès nèt",
+                "Li ranplase bezwen yon plan"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -3427,52 +4327,352 @@
         {
           "number": 121,
           "title": "Entwodiksyon nan elektwonik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "electronics",
+            "intro": "Elektwonik se syans ki etidye kijan kontwole kouran elektrik atravè ti pyès (konpozan) pou fè yon aparèy fè yon travay espesifik — tout aparèy enfòmatik baze sou elektwonik.",
+            "terms": [
+              {
+                "term": "Elektwonik",
+                "def": "Domèn ki etidye kontwòl kouran elektrik atravè konpozan pou fè yon fonksyon."
+              },
+              {
+                "term": "Konpozan",
+                "def": "Ti pyès endividyèl (rezistans, kondansatè, elatriye) ki konpoze yon sikwi."
+              },
+              {
+                "term": "Sikwi",
+                "def": "Chemen konplè kote kouran elektrik ka sikile pou fè yon travay."
+              }
+            ],
+            "example": "Yon ti kalkilatris senp se yon aparèy elektwonik ki itilize konpozan senp pou tranfòme yon antre (bouton w peze) an yon rezilta (yon chif sou ekran).",
+            "summary": "Elektwonik se baz tout aparèy modèn — li itilize konpozan ak sikwi pou kontwole kouran ak fè yon travay presi.",
+            "question": {
+              "q": "Kisa yon \"sikwi\" elektwonik ye?",
+              "options": [
+                "Yon chemen konplè kote kouran ka sikile",
+                "Yon kalite lojisyèl",
+                "Yon kalite kab Ethernet",
+                "Yon kalite antèn satelit"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 122,
           "title": "Konprann kouran ak vòltaj.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "voltage",
+            "intro": "Kouran ak vòltaj se de konsèp debaz elektwonik: vòltaj se \"presyon\" ki pouse kouran an, pandan kouran se kantite elektrisite k ap sikile reyèlman.",
+            "terms": [
+              {
+                "term": "Vòltaj (Volt)",
+                "def": "Fòs ki pouse elektrisite a sikile nan yon sikwi."
+              },
+              {
+                "term": "Kouran (Ampè)",
+                "def": "Kantite elektrisite k ap sikile reyèlman nan yon moman."
+              },
+              {
+                "term": "Pisans (Wat)",
+                "def": "Kantite enèji total yon aparèy konsome, kalkile ak vòltaj × kouran."
+              }
+            ],
+            "example": "Yon pil 12V gen plis \"presyon\" pase yon pil 1.5V — se poutèt sa ou pa ka senpleman ranplase yon pil 1.5V ak yon pil 12V nan yon ti aparèy san domaje l.",
+            "summary": "Vòltaj se presyon elektrik la, kouran se kantite ki sikile; ansanm yo detèmine pisans yon aparèy konsome.",
+            "question": {
+              "q": "Kisa vòltaj reprezante nan yon sikwi elektrik?",
+              "options": [
+                "Fòs ki pouse elektrisite a sikile",
+                "Kantite done yon òdinatè konsève",
+                "Vitès Wi-Fi a",
+                "Rezolisyon yon ekran"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 123,
           "title": "Kisa yon sikwi elektwonik ye.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "circuit",
+            "intro": "Yon sikwi elektwonik se yon chemen konplè kote konpozan konekte ansanm pou pèmèt kouran sikile e fè yon travay espesifik — si chemen an kase, kouran pa ka pase.",
+            "terms": [
+              {
+                "term": "Sikwi fèmen",
+                "def": "Yon sikwi konplè kote kouran ka sikile san enteripsyon."
+              },
+              {
+                "term": "Sikwi louvri",
+                "def": "Yon sikwi ki kase yon kote, ki anpeche kouran sikile."
+              },
+              {
+                "term": "Kout sikwi (short circuit)",
+                "def": "Yon koneksyon dirèk ak twò piti rezistans ki ka kreye danje/domaj."
+              }
+            ],
+            "example": "Yon entèriptè limyè (switch) senpleman louvri oswa fèmen yon sikwi — lè l fèmen, kouran pase e limyè a limen; lè l louvri, chemen an kase e limyè a etenn.",
+            "summary": "Yon sikwi dwe fèmen (konplè) pou kouran sikile e yon aparèy fonksyone.",
+            "question": {
+              "q": "Kisa yon \"sikwi louvri\" vle di?",
+              "options": [
+                "Chemen an kase, kouran pa ka sikile",
+                "Chemen an konplè, kouran ap sikile nòmalman",
+                "Yon kalite batri solè",
+                "Yon kalite kab USB"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 124,
           "title": "Konprann rezistans ak kondansatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "resistor",
+            "intro": "Rezistans ak kondansatè se de konpozan debaz ki kontwole kijan kouran sikile nan yon sikwi — rezistans limite kouran, kondansatè konsève yon ti kantite enèji tanporèman.",
+            "terms": [
+              {
+                "term": "Rezistans (resistor)",
+                "def": "Konpozan ki limite kantite kouran k ap sikile nan yon pati sikwi a."
+              },
+              {
+                "term": "Kondansatè (capacitor)",
+                "def": "Konpozan ki konsève yon ti kantite enèji elektrik tanporèman e lage l lè bezwen."
+              },
+              {
+                "term": "Ohm (Ω)",
+                "def": "Inite ki mezire valè yon rezistans."
+              }
+            ],
+            "example": "Yon rezistans itilize nan yon LED anpeche twòp kouran pase ladan l epi brile l — li aji tankou yon \"frenn\" pou kouran an.",
+            "summary": "Rezistans kontwole kantite kouran; kondansatè konsève e lage enèji tanporèman — toude enpòtan nan prèske tout sikwi.",
+            "question": {
+              "q": "Ki wòl yon rezistans jwe nan yon sikwi?",
+              "options": [
+                "Li limite kantite kouran k ap sikile",
+                "Li konsève foto",
+                "Li ogmante vòltaj la san limit",
+                "Li konekte Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 125,
           "title": "Konprann LED ak ekran dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "led",
+            "intro": "LED (Light Emitting Diode) se yon ti konpozan ki pwodui limyè lè kouran pase ladan l — li itilize anpil nan ekran dijital ak limyè modèn poutèt li konsome pwòp enèji e li dire lontan.",
+            "terms": [
+              {
+                "term": "LED",
+                "def": "Konpozan elektwonik ki pwodui limyè lè kouran pase ladan l."
+              },
+              {
+                "term": "Ekran LED/OLED",
+                "def": "Ekran ki itilize anpil ti LED (oswa vèsyon OLED) pou fòme imaj yo."
+              },
+              {
+                "term": "Efikasite enèjetik",
+                "def": "Konbyen limyè yon aparèy pwodui konpare ak enèji li konsome — LED yo trè efikas."
+              }
+            ],
+            "example": "Anpoul LED modèn konsome lajman mwens elektrisite pase ansyen anpoul enkandesan, pandan y ap bay menm kantite limyè, sa ki fè yo ekonomize sou bòdwo kouran.",
+            "summary": "LED yo efikas e dirab, se poutèt sa yo ranplase ansyen teknoloji limyè ak ekran yo nan anpil aparèy modèn.",
+            "question": {
+              "q": "Ki youn nan rezon LED yo popilè nan anpoul ak ekran modèn yo?",
+              "options": [
+                "Yo efikas e konsome mwens enèji",
+                "Yo toujou mwens chè pase tout lòt teknoloji",
+                "Yo pa janm domaje",
+                "Yo pa bezwen kouran ditou"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 126,
           "title": "Entwodiksyon nan kaptè (capteurs).",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "sensor",
+            "intro": "Yon kaptè (capteur) se yon ti aparèy ki detekte yon chanjman nan anviwònman an (limyè, mouvman, tanperati) e tranfòme l an yon siyal yon machin ka konprann.",
+            "terms": [
+              {
+                "term": "Kaptè (capteur/sensor)",
+                "def": "Aparèy ki detekte yon fenomèn fizik e tranfòme l an siyal elektrik."
+              },
+              {
+                "term": "Kaptè mouvman",
+                "def": "Detekte si yon bagay deplase — itilize nan limyè otomatik, alam."
+              },
+              {
+                "term": "Kaptè tanperati",
+                "def": "Mezire chalè anviwònman an, itilize nan termostat ak frijidè."
+              }
+            ],
+            "example": "Limyè otomatik yon antre ki limen lè yon moun pase se gras a yon kaptè mouvman ki detekte chanjman an epi voye siyal la bay sikwi ki kontwole anpoul la.",
+            "summary": "Kaptè yo se \"sans\" aparèy enfòmatik yo — yo pèmèt machin yo \"santi\" sa k ap pase nan anviwònman fizik la.",
+            "question": {
+              "q": "Kisa yon kaptè mouvman fè?",
+              "options": [
+                "Li detekte si yon bagay deplase nan yon zòn",
+                "Li enprime dokiman",
+                "Li konsève modpas yo",
+                "Li chanje koulè yon ekran"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 127,
           "title": "Konprann aparèy entelijan.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "smart-device",
+            "intro": "Aparèy entelijan (smart devices) se aparèy ki konekte ak entènèt oswa lòt aparèy, e ki ka pran ti desizyon otomatik, pa senpleman swiv yon sèl fonksyon fiks.",
+            "terms": [
+              {
+                "term": "Aparèy entelijan",
+                "def": "Yon aparèy konekte ki ka kominike, kolekte done, e aji otomatikman."
+              },
+              {
+                "term": "Kontwòl a distans",
+                "def": "Kapasite kontwole yon aparèy soti nan yon telefòn, menm si w pa fizikman la."
+              },
+              {
+                "term": "Otomatizasyon",
+                "def": "Yon aparèy ki aji tèt li selon yon règ (egzanp: \"limen limyè a lè l fènwa\")."
+              }
+            ],
+            "example": "Yon anpoul entelijan ka pwograme pou limen otomatikman a 6è diswa chak jou, oswa itilizatè a ka limen l soti nan yon app telefòn menm si l pa lakay.",
+            "summary": "Aparèy entelijan yo ajoute konekte ak otomatizasyon ak objè toulejou, pou plis konfò ak kontwòl.",
+            "question": {
+              "q": "Kisa ki fè yon aparèy \"entelijan\" konpare ak yon aparèy klasik?",
+              "options": [
+                "Li ka konekte, kolekte done, e aji otomatikman",
+                "Li toujou pi gwo pase vèsyon klasik la",
+                "Li pa janm bezwen kouran elektrik",
+                "Li toujou mwens chè"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 128,
           "title": "Entwodiksyon nan Internet of Things (IoT).",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "iot",
+            "intro": "Internet of Things (IoT) se gwo rezo objè toulejou (frijidè, kamera, montr) ki konekte ak entènèt e ki ka pataje done ant yo — yon ekstansyon entènèt la depase òdinatè ak telefòn sèlman.",
+            "terms": [
+              {
+                "term": "IoT",
+                "def": "Rezo objè fizik konekte ak entènèt ki ka kolekte/pataje done."
+              },
+              {
+                "term": "Objè konekte",
+                "def": "Yon aparèy toulejou (frijidè, kamera) ki gen kapasite rezo/entènèt."
+              },
+              {
+                "term": "Done an tan reyèl",
+                "def": "Enfòmasyon ki voye/resevwa imedyatman pandan yon evènman ap pase."
+              }
+            ],
+            "example": "Yon kamera sekirite ki konekte ak entènèt epi voye yon notifikasyon bay telefòn ou lè l detekte mouvman se yon egzanp konkrè IoT nan aksyon.",
+            "summary": "IoT elaji entènèt la bay objè fizik toulejou, pèmèt yo kominike ak kolekte done pou plis itilite.",
+            "question": {
+              "q": "Kisa IoT (Internet of Things) reprezante?",
+              "options": [
+                "Rezo objè fizik konekte ak entènèt",
+                "Yon kalite lojisyèl trètman tèks",
+                "Yon kalite kab Ethernet",
+                "Yon kalite batri telefòn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 129,
           "title": "Konprann otomatik nan kay entelijan.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "smart-home",
+            "intro": "Yon kay entelijan itilize aparèy IoT konekte ansanm (limyè, sekirite, tanperati) pou otomatize ak fasilite jesyon kay la, souvan atravè yon sèl app santral.",
+            "terms": [
+              {
+                "term": "Kay entelijan (smart home)",
+                "def": "Yon kay ki itilize aparèy konekte pou otomatize fonksyon toulejou."
+              },
+              {
+                "term": "Ib santral (hub)",
+                "def": "Yon aparèy/app ki konekte e kontwole tout lòt aparèy entelijan kay la."
+              },
+              {
+                "term": "Senaryo (routine)",
+                "def": "Yon seri aksyon otomatik ki deklanche ansanm — egzanp \"mòd lannwit\" ki etenn tout limyè yon sèl kou."
+              }
+            ],
+            "example": "Yon \"senaryo\" senp ta ka: lè yon moun di \"bonswa\" bay asistan vokal la, li otomatikman etenn tout limyè kay la e bare pòt prensipal la.",
+            "summary": "Otomatizasyon kay entelijan konekte plizyè aparèy ansanm pou kreye konfò, sekirite, ak ekonomi enèji.",
+            "question": {
+              "q": "Kisa yon \"senaryo\" (routine) nan yon kay entelijan fè?",
+              "options": [
+                "Li deklanche plizyè aksyon otomatik ansanm ak yon sèl kòmand",
+                "Li chanje batri aparèy yo",
+                "Li konekte Wi-Fi a sèl fwa",
+                "Li efase tout limyè kay la pou tout tan"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 130,
           "title": "Entwodiksyon nan robotik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "robotics",
+            "intro": "Robotik se domèn ki konbine elektwonik, pwogramasyon, ak mekanik pou bati machin ki ka fè travay otomatikman, souvan ak kapasite pou detekte ak reyaji ak anviwònman yo.",
+            "terms": [
+              {
+                "term": "Robo",
+                "def": "Yon machin ki ka egzekite yon seri aksyon otomatikman, souvan gide pa yon pwogram."
+              },
+              {
+                "term": "Aktyatè (actuator)",
+                "def": "Pati yon robo ki fè mouvman fizik (yon mota, yon bra mekanik)."
+              },
+              {
+                "term": "Otonomi",
+                "def": "Kapasite yon robo pran desizyon san yon moun gide l chak etap."
+              }
+            ],
+            "example": "Yon robo senp ki netwaye tapi otomatikman itilize kaptè pou evite mèb yo, ak aktyatè (wou ak bwòs) pou deplase e netwaye san yon moun kontwole l dirèkteman.",
+            "summary": "Robotik konbine plizyè domèn (elektwonik, pwogramasyon, mekanik) pou kreye machin ki aji otomatikman nan mond fizik la.",
+            "question": {
+              "q": "Kisa yon \"aktyatè\" fè nan yon robo?",
+              "options": [
+                "Li fè mouvman fizik (egzanp yon mota oswa yon bra)",
+                "Li konsève done sèlman",
+                "Li konekte Bluetooth la",
+                "Li chanje koulè ekran an"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },

@@ -3,8 +3,8 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Modil 1 rive Modil 14** gen 90 vrè leson ak
-> kontni konplè. Tout lòt 210 leson yo (Modil 15 rive Modil 30) parèt nan app la
+> **Eta aktyèl la (v1):** **Modil 1 rive Modil 18** gen 130 vrè leson ak
+> kontni konplè. Tout lòt 170 leson yo (Modil 19 rive Modil 30) parèt nan app la
 > kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
 > bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
 > Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
@@ -175,7 +175,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 89. Konsepsyon banyè pwofesyonèl.
 90. Entwodiksyon nan UI ak UX.
 
-## MODIL 15 — Foto, son ak videyo
+## MODIL 15 ✅ — Foto, son ak videyo
 
 91. Prensip fotografi dijital.
 92. Konprann rezolisyon imaj.
@@ -188,7 +188,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 99. Konsepsyon yon reklam videyo.
 100. Òganizasyon yon pwojè miltimedya.
 
-## MODIL 16 — Done ak bazdone
+## MODIL 16 ✅ — Done ak bazdone
 
 101. Kisa done enfòmatik ye.
 102. Kisa yon bazdone ye.
@@ -201,7 +201,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 109. Analiz estatistik ak done.
 110. Kreye yon dashboard estatistik.
 
-## MODIL 17 — Devlopman aplikasyon
+## MODIL 17 ✅ — Devlopman aplikasyon
 
 111. Kijan yon aplikasyon mobil fèt.
 112. Konprann frontend ak backend.
@@ -214,7 +214,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 119. Tès fonksyonalite yon aplikasyon.
 120. Kreye yon pwojè aplikasyon konplè.
 
-## MODIL 18 — Elektwonik ak teknoloji entèlijan
+## MODIL 18 ✅ — Elektwonik ak teknoloji entèlijan
 
 121. Entwodiksyon nan elektwonik.
 122. Konprann kouran ak vòltaj.
