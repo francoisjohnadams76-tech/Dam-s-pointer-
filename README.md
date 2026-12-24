@@ -126,6 +126,31 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
 - **Sant Administrasyon pa fè pati meni prensipal la** — li rete separe,
   jan sa te mande a.
 
+## Etap 7 — Tech Academy (premye vèsyon)
+
+- Kategori 🎓 Tech Academy nan meni prensipal la kounye a mennen nan yon
+  vrè espas aprantisaj, pa yon paj "Vini talè".
+- **Estrikti konplè**: 30 modil, 300 tit leson (tout pwogram itilizatè a
+  te bay la — gade `docs/tech-academy-curriculum.md` pou vèsyon konplè,
+  tèks, ak pwochen etap yo).
+- **Kontni reyèl ekri pou Modil 1** (5 leson): "Baz enfòmatik" — chak
+  leson gen entwodiksyon, mo kle ak definisyon, egzanp pratik, rezime, ak
+  yon kesyon revizyon (quiz) ak repons.
+- Tout lòt 295 leson yo (Modil 2 rive 30) parèt kòm "**Vini talè**" —
+  tit la deja rezève, men kontni an poko ekri. Sa evite fo fonksyonalite
+  pandan n ap ranpli rès la pita, modil pa modil.
+- **Swiv pwogrè**: chak leson ka make "fini", konte pa modil, sove
+  lokalman (localStorage) nan telefòn ou.
+- **Kontinye kote w te rete**: ekran akèy Tech Academy a montre dènye
+  leson ou te gade a, ak yon bouton pou ale tou dwat ladan.
+- **Favori**: fonksyon pou make yon leson kòm favori (localStorage).
+- **Rechèch**: filtre modil/leson pa tit.
+- *Sant Administrasyon* (kreye/modifye/efase/pibliye leson, estatistik,
+  jesyon videyo) **pa bati** — li mande yon vrè sèvè ak baz done pataje,
+  sa k ap rete pou yon pwochen faz lè gen enfrastrikti pou sa.
+- Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat Kategori" yo rete nan plan,
+  dokimante nan `docs/tech-academy-curriculum.md`, pa bati ankò.
+
 ## Deplwaman
 
 App sa a pa bezwen okenn backend/sèvè — li ka ale dirèkteman sou **GitHub

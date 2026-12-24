@@ -47,6 +47,7 @@ function smoothLinear(prev, next, alpha) {
 const state = {
   services: [],
   satellites: [],
+  academy: { modules: [] },
   service: null,
   satellite: null,
   position: null, // { lat, lon, accuracy }
@@ -62,12 +63,14 @@ const state = {
 const $ = (sel) => document.querySelector(sel);
 
 async function loadData() {
-  const [servicesRes, satellitesRes] = await Promise.all([
+  const [servicesRes, satellitesRes, academyRes] = await Promise.all([
     fetch("data/services.json").then((r) => r.json()),
     fetch("data/satellites.json").then((r) => r.json()),
+    fetch("data/academy.json").then((r) => r.json()),
   ]);
   state.services = servicesRes;
   state.satellites = satellitesRes;
+  state.academy = academyRes;
 }
 
 /* ---------- Ekran yo ---------- */
@@ -146,9 +149,8 @@ const MAIN_CATEGORIES = [
     id: "tech-academy",
     icon: "🎓",
     title: "Tech Academy",
-    desc: "Kou videyo ak leson sou teknoloji.",
-    action: "placeholder",
-    planned: ["Videyo Academy nan plizyè lang", "Kontinye gade kote w te kanpe", "Quiz ak sètifika"],
+    desc: "Aprann enfòmatik ak teknoloji, modil pa modil.",
+    action: "academy",
   },
   {
     id: "technical-support",
@@ -189,6 +191,9 @@ function openCategory(cat) {
     startScanMode();
   } else if (cat.action === "install-menu") {
     showScreen("screen-install-menu");
+  } else if (cat.action === "academy") {
+    showScreen("screen-academy");
+    renderAcademyHome();
   } else {
     openPlaceholder(cat);
   }
@@ -205,6 +210,268 @@ function openPlaceholder(cat) {
     list.appendChild(li);
   });
   showScreen("screen-placeholder");
+}
+
+/* ---------- Tech Academy ---------- */
+
+const ACADEMY_ICONS = {
+  computer: "💻",
+  history: "🕰️",
+  parts: "🧩",
+  "hardware-software": "⚙️",
+  peripherals: "⌨️",
+};
+
+let academyCurrentModuleId = null;
+let academyCurrentLessonNumber = null;
+
+function loadAcademyProgress() {
+  try {
+    const raw = localStorage.getItem("dp_academy_progress");
+    return raw ? JSON.parse(raw) : {};
+  } catch (e) {
+    return {};
+  }
+}
+
+function saveAcademyProgress(progress) {
+  try {
+    localStorage.setItem("dp_academy_progress", JSON.stringify(progress));
+  } catch (e) {}
+}
+
+function lessonKey(moduleId, lessonNumber) {
+  return `${moduleId}:${lessonNumber}`;
+}
+
+function isLessonDone(moduleId, lessonNumber) {
+  const progress = loadAcademyProgress();
+  return !!progress[lessonKey(moduleId, lessonNumber)];
+}
+
+function setLessonDone(moduleId, lessonNumber, done) {
+  const progress = loadAcademyProgress();
+  const key = lessonKey(moduleId, lessonNumber);
+  if (done) progress[key] = true;
+  else delete progress[key];
+  saveAcademyProgress(progress);
+}
+
+function saveAcademyLast(moduleId, lessonNumber) {
+  try {
+    localStorage.setItem("dp_academy_last", JSON.stringify({ moduleId, lessonNumber }));
+  } catch (e) {}
+}
+
+function loadAcademyLast() {
+  try {
+    const raw = localStorage.getItem("dp_academy_last");
+    return raw ? JSON.parse(raw) : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function loadAcademyFavorites() {
+  try {
+    const raw = localStorage.getItem("dp_academy_favorites");
+    return raw ? JSON.parse(raw) : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function isLessonFavorite(moduleId, lessonNumber) {
+  return loadAcademyFavorites().includes(lessonKey(moduleId, lessonNumber));
+}
+
+function toggleLessonFavorite(moduleId, lessonNumber) {
+  const favs = loadAcademyFavorites();
+  const key = lessonKey(moduleId, lessonNumber);
+  const idx = favs.indexOf(key);
+  if (idx === -1) favs.push(key);
+  else favs.splice(idx, 1);
+  try {
+    localStorage.setItem("dp_academy_favorites", JSON.stringify(favs));
+  } catch (e) {}
+  return idx === -1;
+}
+
+function renderAcademyHome() {
+  const last = loadAcademyLast();
+  const continueLine = $("#academy-continue");
+  if (last) {
+    const mod = state.academy.modules.find((m) => m.id === last.moduleId);
+    const lesson = mod && mod.lessons.find((l) => l.number === last.lessonNumber);
+    if (mod && lesson) {
+      continueLine.hidden = false;
+      continueLine.innerHTML = `▶️ Kontinye: <b>${lesson.title}</b> (Modil ${mod.number})`;
+      continueLine.onclick = () => openAcademyLesson(mod.id, lesson.number);
+      continueLine.style.cursor = "pointer";
+    } else {
+      continueLine.hidden = true;
+    }
+  } else {
+    continueLine.hidden = true;
+  }
+  renderAcademyModuleList("");
+  $("#academy-search").value = "";
+  $("#academy-search").oninput = (e) => renderAcademyModuleList(e.target.value.trim().toLowerCase());
+}
+
+function renderAcademyModuleList(searchTerm) {
+  const wrap = $("#academy-module-list");
+  wrap.innerHTML = "";
+  const progress = loadAcademyProgress();
+
+  state.academy.modules.forEach((mod) => {
+    const matchesModule = mod.title.toLowerCase().includes(searchTerm);
+    const matchingLessons = mod.lessons.filter((l) => l.title.toLowerCase().includes(searchTerm));
+    if (searchTerm && !matchesModule && matchingLessons.length === 0) return;
+
+    const doneCount = mod.lessons.filter((l) => progress[lessonKey(mod.id, l.number)]).length;
+    const readyCount = mod.lessons.filter((l) => l.ready).length;
+
+    const btn = document.createElement("button");
+    btn.className = "academy-module-card";
+    btn.innerHTML = `
+      <div class="academy-module-number">${mod.number}</div>
+      <div class="academy-module-body">
+        <div class="academy-module-title">${mod.title}</div>
+        <div class="academy-module-sub">${mod.lessons.length} leson${readyCount ? ` · ${readyCount} pare` : ""}${doneCount ? ` · ${doneCount} fini` : ""}</div>
+      </div>
+      <div class="service-card-arrow">›</div>
+    `;
+    btn.addEventListener("click", () => openAcademyModule(mod.id));
+    wrap.appendChild(btn);
+  });
+
+  if (!wrap.children.length) {
+    const empty = document.createElement("p");
+    empty.className = "lead";
+    empty.textContent = "Pa gen modil ki matche rechèch la.";
+    wrap.appendChild(empty);
+  }
+}
+
+function openAcademyModule(moduleId) {
+  academyCurrentModuleId = moduleId;
+  const mod = state.academy.modules.find((m) => m.id === moduleId);
+  if (!mod) return;
+  $("#academy-module-title").textContent = `Modil ${mod.number} — ${mod.title}`;
+  const progress = loadAcademyProgress();
+  const doneCount = mod.lessons.filter((l) => progress[lessonKey(mod.id, l.number)]).length;
+  $("#academy-module-progress").textContent = `${doneCount}/${mod.lessons.length} leson fini`;
+
+  const list = $("#academy-lesson-list");
+  list.innerHTML = "";
+  mod.lessons.forEach((lesson) => {
+    const done = !!progress[lessonKey(mod.id, lesson.number)];
+    const row = document.createElement("button");
+    row.className = "academy-lesson-row" + (done ? " done" : "") + (lesson.ready ? "" : " notready");
+    row.innerHTML = `
+      <span class="academy-lesson-check">${done ? "✅" : "⬜"}</span>
+      <div class="academy-lesson-body">
+        <div class="academy-lesson-title-row">${lesson.number}. ${lesson.title}</div>
+      </div>
+      ${lesson.ready ? "" : '<span class="academy-badge-soon">Vini talè</span>'}
+    `;
+    row.addEventListener("click", () => openAcademyLesson(mod.id, lesson.number));
+    list.appendChild(row);
+  });
+
+  showScreen("screen-academy-module");
+}
+
+function openAcademyLesson(moduleId, lessonNumber) {
+  const mod = state.academy.modules.find((m) => m.id === moduleId);
+  if (!mod) return;
+  const idx = mod.lessons.findIndex((l) => l.number === lessonNumber);
+  if (idx === -1) return;
+  const lesson = mod.lessons[idx];
+
+  academyCurrentModuleId = moduleId;
+  academyCurrentLessonNumber = lessonNumber;
+  saveAcademyLast(moduleId, lessonNumber);
+
+  $("#academy-lesson-kicker").textContent = `Modil ${mod.number} · Leson ${lesson.number}`;
+  $("#academy-lesson-title").textContent = lesson.title;
+
+  const ready = lesson.ready && lesson.content;
+  $("#academy-lesson-ready").hidden = !ready;
+  $("#academy-lesson-notready").hidden = ready;
+
+  if (ready) {
+    const c = lesson.content;
+    $("#academy-lesson-icon").textContent = ACADEMY_ICONS[c.icon] || "📘";
+    $("#academy-lesson-intro").textContent = c.intro || "";
+    $("#academy-lesson-example").textContent = c.example || "";
+    $("#academy-lesson-summary").textContent = c.summary || "";
+
+    const termsList = $("#academy-lesson-terms");
+    termsList.innerHTML = "";
+    (c.terms || []).forEach((t) => {
+      const li = document.createElement("li");
+      li.innerHTML = `<b>${t.term}</b> — ${t.def}`;
+      termsList.appendChild(li);
+    });
+
+    renderAcademyQuiz(c.question);
+  } else {
+    $("#academy-lesson-icon").textContent = "🔒";
+  }
+
+  const done = isLessonDone(moduleId, lessonNumber);
+  const doneBtn = $("#academy-done-btn");
+  doneBtn.textContent = done ? "✅ Fini" : "Make kòm fini";
+  doneBtn.onclick = () => {
+    setLessonDone(moduleId, lessonNumber, !done);
+    openAcademyLesson(moduleId, lessonNumber);
+  };
+
+  const prevLesson = mod.lessons[idx - 1];
+  const nextLesson = mod.lessons[idx + 1];
+  const prevBtn = $("#academy-prev-btn");
+  const nextBtn = $("#academy-next-btn");
+  prevBtn.disabled = !prevLesson;
+  nextBtn.disabled = !nextLesson;
+  prevBtn.onclick = () => prevLesson && openAcademyLesson(moduleId, prevLesson.number);
+  nextBtn.onclick = () => nextLesson && openAcademyLesson(moduleId, nextLesson.number);
+
+  showScreen("screen-academy-lesson");
+}
+
+function renderAcademyQuiz(question) {
+  const quizWrap = $("#academy-lesson-quiz");
+  if (!question) {
+    quizWrap.hidden = true;
+    return;
+  }
+  quizWrap.hidden = false;
+  $("#academy-quiz-question").textContent = question.q;
+  const feedback = $("#academy-quiz-feedback");
+  feedback.hidden = true;
+  feedback.textContent = "";
+
+  const optionsWrap = $("#academy-quiz-options");
+  optionsWrap.innerHTML = "";
+  question.options.forEach((opt, i) => {
+    const btn = document.createElement("button");
+    btn.textContent = opt;
+    btn.addEventListener("click", () => {
+      Array.from(optionsWrap.children).forEach((b) => (b.disabled = true));
+      if (i === question.answerIndex) {
+        btn.classList.add("correct");
+        feedback.textContent = "✅ Bon repons!";
+      } else {
+        btn.classList.add("wrong");
+        optionsWrap.children[question.answerIndex].classList.add("correct");
+        feedback.textContent = "❌ Pa bon — gade bon repons lan an vèt.";
+      }
+      feedback.hidden = false;
+    });
+    optionsWrap.appendChild(btn);
+  });
 }
 
 const SERVICE_ICONS = {
@@ -799,7 +1066,15 @@ document.addEventListener("click", (e) => {
   const btn = e.target.closest(".back-btn");
   if (btn) {
     stopSensors();
-    showScreen(btn.dataset.back || "screen-home");
+    const target = btn.dataset.back || "screen-home";
+    showScreen(target);
+    // Reta sou yon ekran Academy ap afekte pa done ki chanje pandan n
+    // te sou yon lòt ekran (pwogrè, "kontinye kote w te rete") — rafrechi
+    // kontni an pou l pa rete ak vye valè.
+    if (target === "screen-academy") renderAcademyHome();
+    else if (target === "screen-academy-module" && academyCurrentModuleId) {
+      openAcademyModule(academyCurrentModuleId);
+    }
   }
 });
 

@@ -1,4 +1,4 @@
-const CACHE = "dams-pointer-v1";
+const CACHE = "dams-pointer-v2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const ASSETS = [
   "./manifest.json",
   "./data/services.json",
   "./data/satellites.json",
+  "./data/academy.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/icon-512-maskable.png",

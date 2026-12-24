@@ -94,6 +94,66 @@
         </div>
       </section>
 
+      <!-- EKRAN: Tech Academy — lis modil yo -->
+      <section id="screen-academy" class="screen">
+        <button class="back-btn" data-back="screen-home">← Retounen</button>
+        <h2>🎓 Tech Academy</h2>
+        <p class="lead" id="academy-continue" hidden></p>
+        <input id="academy-search" class="search-input" type="search" placeholder="Chèche yon modil oswa yon leson..." />
+        <div id="academy-module-list" class="academy-module-list"></div>
+      </section>
+
+      <!-- EKRAN: Tech Academy — lis leson nan yon modil -->
+      <section id="screen-academy-module" class="screen">
+        <button class="back-btn" data-back="screen-academy">← Retounen</button>
+        <h2 id="academy-module-title">—</h2>
+        <p class="lead" id="academy-module-progress"></p>
+        <div id="academy-lesson-list" class="academy-lesson-list"></div>
+      </section>
+
+      <!-- EKRAN: Tech Academy — yon sèl leson -->
+      <section id="screen-academy-lesson" class="screen">
+        <button class="back-btn" data-back="screen-academy-module">← Retounen</button>
+        <div class="academy-lesson-head">
+          <span class="academy-lesson-icon" id="academy-lesson-icon"></span>
+          <div>
+            <div class="academy-lesson-kicker" id="academy-lesson-kicker">—</div>
+            <h2 id="academy-lesson-title">—</h2>
+          </div>
+        </div>
+
+        <div id="academy-lesson-ready">
+          <p id="academy-lesson-intro"></p>
+
+          <h3 class="academy-section-title">Mo kle</h3>
+          <ul id="academy-lesson-terms" class="academy-terms"></ul>
+
+          <h3 class="academy-section-title">Egzanp pratik</h3>
+          <p id="academy-lesson-example"></p>
+
+          <h3 class="academy-section-title">Rezime</h3>
+          <p id="academy-lesson-summary"></p>
+
+          <div class="academy-quiz" id="academy-lesson-quiz">
+            <div class="academy-section-title">Kesyon revizyon</div>
+            <div id="academy-quiz-question"></div>
+            <div id="academy-quiz-options" class="academy-quiz-options"></div>
+            <div id="academy-quiz-feedback" class="academy-quiz-feedback" hidden></div>
+          </div>
+        </div>
+
+        <div id="academy-lesson-notready" class="placeholder-card" hidden>
+          <div class="placeholder-badge">Vini talè</div>
+          <p class="lead" style="margin-top:8px">Kontni konplè pou leson sa a poko ekri. Tit la deja rezève nan pwogram nan.</p>
+        </div>
+
+        <div class="academy-lesson-nav">
+          <button id="academy-prev-btn" class="btn-secondary">← Leson anvan</button>
+          <button id="academy-done-btn" class="btn-primary">Make kòm fini</button>
+          <button id="academy-next-btn" class="btn-secondary">Leson apre →</button>
+        </div>
+      </section>
+
       <!-- EKRAN: chwazi satelit (pou antèn fiks) -->
       <section id="screen-satellite" class="screen">
         <button class="back-btn" data-back="screen-install-menu">← Retounen</button>

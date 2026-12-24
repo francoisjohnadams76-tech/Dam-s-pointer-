@@ -1,0 +1,1864 @@
+{
+  "modules": [
+    {
+      "id": "m1",
+      "number": 1,
+      "title": "Baz enfòmatik",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Kisa enfòmatik ye?",
+          "ready": true,
+          "content": {
+            "icon": "computer",
+            "intro": "Enfòmatik se syans ki etidye kijan yo trete, konsève ak voye enfòmasyon avèk machin tankou òdinatè ak telefòn. Mo a soti nan \"enfòmasyon\" + \"otomatik\" — otreman di, se fè machin trete enfòmasyon pou nou, pi vit e pi presi pase yon moun ta fè l ak men.",
+            "terms": [
+              {
+                "term": "Enfòmasyon",
+                "def": "Nenpòt bagay ou ka konnen oswa aprann — yon nimewo, yon tèks, yon foto, yon son."
+              },
+              {
+                "term": "Done (data)",
+                "def": "Fòm brit enfòmasyon an pran anndan yon machin, anvan li vin gen sans pou yon moun."
+              },
+              {
+                "term": "Trètman",
+                "def": "Travay yon òdinatè fè sou done pou chanje yo, konbine yo, oswa fè kalkil ak yo."
+              }
+            ],
+            "example": "Lè w voye yon mesaj WhatsApp, telefòn ou tranfòme tèks la an done, voye done sa yo sou rezo a, epi telefòn moun k ap resevwa a retranfòme yo an tèks ou ka li. Tout etap sa yo se enfòmatik.",
+            "summary": "Enfòmatik se fason machin trete ak jere enfòmasyon — soti nan yon senp kalkilatris rive nan pi gwo sèvè nan mond lan.",
+            "question": {
+              "q": "Kisa mo \"enfòmatik\" vle di?",
+              "options": [
+                "Fè machin trete enfòmasyon otomatikman",
+                "Yon kalite kouran elektrik",
+                "Yon lang pwogramasyon",
+                "Yon kalite kab rezo"
+              ],
+              "answerIndex": 0
+            }
+          }
+        },
+        {
+          "number": 2,
+          "title": "Istorik ak evolisyon òdinatè.",
+          "ready": true,
+          "content": {
+            "icon": "history",
+            "intro": "Òdinatè pa t toujou gwo machin anwo biwo oswa ti telefòn nan men nou. Li pran plis pase 70 lane pou l rive kote l ye jodi a — soti nan machin ki te plen yon chanm antye, rive nan yon telefòn ki gen plis pouvwa pase machin sa yo.",
+            "terms": [
+              {
+                "term": "Jenerasyon òdinatè",
+                "def": "Chak gran etap nan evolisyon teknoloji òdinatè — tib, transistò, sikwi entegre, mikwoprosesè."
+              },
+              {
+                "term": "Mikwoprosesè",
+                "def": "Ti pyès elektwonik ki fè tout kalkil yon òdinatè modèn — sa ki fè òdinatè vin piti e rapid."
+              }
+            ],
+            "example": "Premye gwo òdinatè yo (ane 1940) te plen yon chanm antye e yo te pran plizyè moun pou fè yo fonksyone. Jodi a, yon sèl telefòn nan pòch ou gen plis kapasite pase machin sa yo te genyen.",
+            "summary": "Òdinatè vin pi piti, pi rapid, e pi abòdab chak dekad — teknoloji a ap kontinye evolye menm jan an jodi a.",
+            "question": {
+              "q": "Kisa ki te fè òdinatè vin pi piti e pi rapid avèk tan?",
+              "options": [
+                "Envansyon mikwoprosesè yo",
+                "Ogmantasyon pri elektrisite",
+                "Diminisyon kantite itilizatè",
+                "Chanjman koulè ekran yo"
+              ],
+              "answerIndex": 0
+            }
+          }
+        },
+        {
+          "number": 3,
+          "title": "Pati prensipal yon òdinatè.",
+          "ready": true,
+          "content": {
+            "icon": "parts",
+            "intro": "Yon òdinatè gen plizyè gwo pati ki travay ansanm: li antre enfòmasyon, li trete yo, li konsève yo, epi li montre rezilta a. Konnen pati sa yo ede w konprann kijan tout machin enfòmatik fonksyone, menm yon telefòn.",
+            "terms": [
+              {
+                "term": "Antre (Input)",
+                "def": "Sa ki pèmèt antre enfòmasyon — klavye, sourit, ekran tactile, mikwofòn."
+              },
+              {
+                "term": "Trètman (CPU)",
+                "def": "Sèvo òdinatè a — li fè tout kalkil ak desizyon yo."
+              },
+              {
+                "term": "Depo (memwa)",
+                "def": "Kote done yo konsève — tanporèman (RAM) oswa dirabman (disk/SSD)."
+              },
+              {
+                "term": "Sòti (Output)",
+                "def": "Sa ki montre rezilta a — ekran, opalè, enprimant."
+              }
+            ],
+            "example": "Lè w tape yon mo sou klavye ou (antre), òdinatè a trete l nan CPU a, konsève l nan memwa, epi li parèt sou ekran an (sòti) — kat etap sa yo fèt an yon fraksyon segond.",
+            "summary": "Chak òdinatè — gwo oswa piti — gen 4 fonksyon debaz: antre, trètman, depo, ak sòti.",
+            "question": {
+              "q": "Ki pati ki fè kalkil ak desizyon yo nan yon òdinatè?",
+              "options": [
+                "CPU a (trètman)",
+                "Ekran an",
+                "Kab elektrik la",
+                "Antèn Wi-Fi a"
+              ],
+              "answerIndex": 0
+            }
+          }
+        },
+        {
+          "number": 4,
+          "title": "Materyèl ak lojisyèl (Hardware & Software).",
+          "ready": true,
+          "content": {
+            "icon": "hardware-software",
+            "intro": "Gen de gwo kategori nan tout machin enfòmatik: Hardware (materyèl) se tout pyès fizik ou ka touche, e Software (lojisyèl) se pwogram ki bay materyèl la enstriksyon sou sa pou l fè.",
+            "terms": [
+              {
+                "term": "Hardware (Materyèl)",
+                "def": "Tout pyès fizik: ekran, klavye, CPU, kat memwa, elatriye."
+              },
+              {
+                "term": "Software (Lojisyèl)",
+                "def": "Pwogram ak enstriksyon ki fè materyèl la fonksyone — sistèm operasyon, aplikasyon."
+              },
+              {
+                "term": "Aplikasyon (App)",
+                "def": "Yon lojisyèl espesifik ki fèt pou yon travay — tankou WhatsApp oswa yon kalkilatris."
+              }
+            ],
+            "example": "Yon telefòn san okenn lojisyèl se jis yon bwat plastik ak elektwonik anndan l — se Android oswa iOS (lojisyèl) ki ba li lavi e ki pèmèt ou itilize aplikasyon yo.",
+            "summary": "Materyèl se kò a, lojisyèl se sa ki bay kò a lavi — ou bezwen toude pou yon machin fonksyone.",
+            "question": {
+              "q": "Kisa ki egzanp yon lojisyèl (software)?",
+              "options": [
+                "Yon aplikasyon tankou WhatsApp",
+                "Yon kab USB",
+                "Yon kat memwa (RAM)",
+                "Yon ekran òdinatè"
+              ],
+              "answerIndex": 0
+            }
+          }
+        },
+        {
+          "number": 5,
+          "title": "Itilizasyon klavye, sourit ak periferik.",
+          "ready": true,
+          "content": {
+            "icon": "peripherals",
+            "intro": "Klavye ak sourit se de zouti ki pèmèt ou kominike ak yon òdinatè. Gen tou anpil lòt periferik (aparèy ki konekte ak òdinatè a) ki ede w fè plis bagay — enprimant, kle USB, kamera.",
+            "terms": [
+              {
+                "term": "Klavye",
+                "def": "Zouti ak bouton pou antre lèt, chif ak senbòl."
+              },
+              {
+                "term": "Sourit (Mouse)",
+                "def": "Zouti pou deplase yon kursè sou ekran an e klike sou bagay."
+              },
+              {
+                "term": "Periferik",
+                "def": "Nenpòt aparèy ou konekte ak yon òdinatè pou ajoute yon fonksyon — enprimant, kle USB, elatriye."
+              }
+            ],
+            "example": "Lè w ap ranpli yon dokiman Word, ou itilize klavye a pou ekri tèks la, e sourit la pou chwazi ki pati nan tèks la ou vle fòmate.",
+            "summary": "Klavye ak sourit se zouti debaz pou pale ak yon òdinatè; byen konnen rakousi debaz yo fè w travay pi vit.",
+            "question": {
+              "q": "Kisa yon \"periferik\" ye?",
+              "options": [
+                "Yon aparèy ou konekte ak òdinatè a pou ajoute yon fonksyon",
+                "Yon kalite viris enfòmatik",
+                "Non yon sistèm operasyon",
+                "Yon kalite kouran elektrik"
+              ],
+              "answerIndex": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "number": 2,
+      "title": "Sistèm operasyon",
+      "lessons": [
+        {
+          "number": 6,
+          "title": "Kisa yon sistèm operasyon ye?",
+          "ready": false
+        },
+        {
+          "number": 7,
+          "title": "Dekouvri Windows.",
+          "ready": false
+        },
+        {
+          "number": 8,
+          "title": "Dekouvri Linux.",
+          "ready": false
+        },
+        {
+          "number": 9,
+          "title": "Android ak sistèm mobil.",
+          "ready": false
+        },
+        {
+          "number": 10,
+          "title": "Jesyon fichye, dosye ak dokiman.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "number": 3,
+      "title": "Lojisyèl ak zouti biwo",
+      "lessons": [
+        {
+          "number": 11,
+          "title": "Entwodiksyon nan Microsoft Word.",
+          "ready": false
+        },
+        {
+          "number": 12,
+          "title": "Kreye ak fòmate dokiman.",
+          "ready": false
+        },
+        {
+          "number": 13,
+          "title": "Microsoft Excel ak tablo.",
+          "ready": false
+        },
+        {
+          "number": 14,
+          "title": "Grafik ak dyagram estatistik.",
+          "ready": false
+        },
+        {
+          "number": 15,
+          "title": "PowerPoint ak prezantasyon.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "number": 4,
+      "title": "Antretyen aparèy",
+      "lessons": [
+        {
+          "number": 16,
+          "title": "Antretyen òdinatè.",
+          "ready": false
+        },
+        {
+          "number": 17,
+          "title": "Idantifye pyès yon òdinatè.",
+          "ready": false
+        },
+        {
+          "number": 18,
+          "title": "Pwoblèm òdinè aparèy enfòmatik.",
+          "ready": false
+        },
+        {
+          "number": 19,
+          "title": "Antretyen enprimant ak periferik.",
+          "ready": false
+        },
+        {
+          "number": 20,
+          "title": "Prekosyon ak bon pratik pou aparèy.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "number": 5,
+      "title": "Rezo ak entènèt",
+      "lessons": [
+        {
+          "number": 21,
+          "title": "Kisa yon rezo enfòmatik ye?",
+          "ready": false
+        },
+        {
+          "number": 22,
+          "title": "LAN, WAN ak Wi-Fi.",
+          "ready": false
+        },
+        {
+          "number": 23,
+          "title": "Routeur, modem ak switch.",
+          "ready": false
+        },
+        {
+          "number": 24,
+          "title": "Fib optik ak kominikasyon.",
+          "ready": false
+        },
+        {
+          "number": 25,
+          "title": "Entènèt satelit ak prensip koneksyon.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "number": 6,
+      "title": "Pwogramasyon",
+      "lessons": [
+        {
+          "number": 26,
+          "title": "Entwodiksyon nan pwogramasyon.",
+          "ready": false
+        },
+        {
+          "number": 27,
+          "title": "HTML ak estrikti paj entènèt.",
+          "ready": false
+        },
+        {
+          "number": 28,
+          "title": "CSS ak konsepsyon vizyèl.",
+          "ready": false
+        },
+        {
+          "number": 29,
+          "title": "JavaScript ak entèaktivite.",
+          "ready": false
+        },
+        {
+          "number": 30,
+          "title": "Kreye yon ti aplikasyon.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "number": 7,
+      "title": "Repwogramasyon ak sistèm",
+      "lessons": [
+        {
+          "number": 31,
+          "title": "Kisa firmwèr ye?",
+          "ready": false
+        },
+        {
+          "number": 32,
+          "title": "Diferans ant lojisyèl ak firmwèr.",
+          "ready": false
+        },
+        {
+          "number": 33,
+          "title": "Prensip mizajou aparèy.",
+          "ready": false
+        },
+        {
+          "number": 34,
+          "title": "Konpatibilite sistèm ak aparèy.",
+          "ready": false
+        },
+        {
+          "number": 35,
+          "title": "Jesyon konfigirasyon ak dokiman teknik.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "number": 8,
+      "title": "Entèlijans atifisyèl",
+      "lessons": [
+        {
+          "number": 36,
+          "title": "Kisa entèlijans atifisyèl ye?",
+          "ready": false
+        },
+        {
+          "number": 37,
+          "title": "Kijan AI ede nan travay chak jou.",
+          "ready": false
+        },
+        {
+          "number": 38,
+          "title": "Kreye tèks ak imaj avèk AI.",
+          "ready": false
+        },
+        {
+          "number": 39,
+          "title": "Kijan pou poze bon kesyon bay AI.",
+          "ready": false
+        },
+        {
+          "number": 40,
+          "title": "Limit ak itilizasyon responsab AI.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "number": 9,
+      "title": "Chatbot",
+      "lessons": [
+        {
+          "number": 41,
+          "title": "Kisa yon chatbot ye?",
+          "ready": false
+        },
+        {
+          "number": 42,
+          "title": "Diferan kalite chatbot.",
+          "ready": false
+        },
+        {
+          "number": 43,
+          "title": "Òganize kesyon ak repons.",
+          "ready": false
+        },
+        {
+          "number": 44,
+          "title": "Konsepsyon yon asistan pou yon aplikasyon.",
+          "ready": false
+        },
+        {
+          "number": 45,
+          "title": "Kreye yon chatbot demonstrasyon.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "number": 10,
+      "title": "Opòtinite ekonomik nan enfòmatik",
+      "lessons": [
+        {
+          "number": 46,
+          "title": "Metye nan domèn enfòmatik.",
+          "ready": false
+        },
+        {
+          "number": 47,
+          "title": "Sèvis dijital pou antrepriz.",
+          "ready": false
+        },
+        {
+          "number": 48,
+          "title": "Kreye yon sit entènèt pou yon biznis.",
+          "ready": false
+        },
+        {
+          "number": 49,
+          "title": "Òganize yon sèvis asistans teknik.",
+          "ready": false
+        },
+        {
+          "number": 50,
+          "title": "Kreye yon pwojè enfòmatik pèsonèl.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "number": 11,
+      "title": "Telefòn ak aparèy mobil",
+      "lessons": [
+        {
+          "number": 51,
+          "title": "Kijan yon smartphone fonksyone.",
+          "ready": false
+        },
+        {
+          "number": 52,
+          "title": "Diferans ant Android ak iOS.",
+          "ready": false
+        },
+        {
+          "number": 53,
+          "title": "Konprann ekran ak teknoloji tactile.",
+          "ready": false
+        },
+        {
+          "number": 54,
+          "title": "Konprann batri ak sistèm chaj.",
+          "ready": false
+        },
+        {
+          "number": 55,
+          "title": "Diferan kalite pò USB.",
+          "ready": false
+        },
+        {
+          "number": 56,
+          "title": "Jesyon espas depo telefòn.",
+          "ready": false
+        },
+        {
+          "number": 57,
+          "title": "Kijan GPS ak lokalizasyon fonksyone.",
+          "ready": false
+        },
+        {
+          "number": 58,
+          "title": "Bluetooth ak koneksyon san fil.",
+          "ready": false
+        },
+        {
+          "number": 59,
+          "title": "Konprann kamera telefòn.",
+          "ready": false
+        },
+        {
+          "number": 60,
+          "title": "Fè sovgad foto ak dokiman.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "number": 12,
+      "title": "Materyèl enfòmatik",
+      "lessons": [
+        {
+          "number": 61,
+          "title": "Konprann processeur (CPU).",
+          "ready": false
+        },
+        {
+          "number": 62,
+          "title": "Konprann memwa RAM.",
+          "ready": false
+        },
+        {
+          "number": 63,
+          "title": "Diferans ant SSD ak HDD.",
+          "ready": false
+        },
+        {
+          "number": 64,
+          "title": "Konprann carte mère.",
+          "ready": false
+        },
+        {
+          "number": 65,
+          "title": "Konprann kat grafik (GPU).",
+          "ready": false
+        },
+        {
+          "number": 66,
+          "title": "Konprann alimantasyon òdinatè.",
+          "ready": false
+        },
+        {
+          "number": 67,
+          "title": "Sistèm refwadisman òdinatè.",
+          "ready": false
+        },
+        {
+          "number": 68,
+          "title": "Diferan kalite ekran.",
+          "ready": false
+        },
+        {
+          "number": 69,
+          "title": "Konprann adaptè ak konektè.",
+          "ready": false
+        },
+        {
+          "number": 70,
+          "title": "Chwazi yon òdinatè selon bezwen.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "number": 13,
+      "title": "Entènèt ak sèvis dijital",
+      "lessons": [
+        {
+          "number": 71,
+          "title": "Kijan entènèt fonksyone.",
+          "ready": false
+        },
+        {
+          "number": 72,
+          "title": "Diferans ant entènèt ak navigatè.",
+          "ready": false
+        },
+        {
+          "number": 73,
+          "title": "Konprann non domèn.",
+          "ready": false
+        },
+        {
+          "number": 74,
+          "title": "Konprann hébergement web.",
+          "ready": false
+        },
+        {
+          "number": 75,
+          "title": "Kijan yon sit entènèt òganize.",
+          "ready": false
+        },
+        {
+          "number": 76,
+          "title": "Itilizasyon imel pwofesyonèl.",
+          "ready": false
+        },
+        {
+          "number": 77,
+          "title": "Kreye ak òganize dokiman sou entènèt.",
+          "ready": false
+        },
+        {
+          "number": 78,
+          "title": "Konprann cloud computing.",
+          "ready": false
+        },
+        {
+          "number": 79,
+          "title": "Kijan videokonferans fonksyone.",
+          "ready": false
+        },
+        {
+          "number": 80,
+          "title": "Konprann komès elektwonik.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "number": 14,
+      "title": "Grafik ak konsepsyon dijital",
+      "lessons": [
+        {
+          "number": 81,
+          "title": "Prensip konsepsyon grafik.",
+          "ready": false
+        },
+        {
+          "number": 82,
+          "title": "Kijan pou chwazi koulè.",
+          "ready": false
+        },
+        {
+          "number": 83,
+          "title": "Tipografi ak polis ekriti.",
+          "ready": false
+        },
+        {
+          "number": 84,
+          "title": "Konsepsyon logo.",
+          "ready": false
+        },
+        {
+          "number": 85,
+          "title": "Konsepsyon flyer.",
+          "ready": false
+        },
+        {
+          "number": 86,
+          "title": "Konsepsyon afich pou rezo sosyal.",
+          "ready": false
+        },
+        {
+          "number": 87,
+          "title": "Kijan pou prepare yon prezantasyon vizyèl.",
+          "ready": false
+        },
+        {
+          "number": 88,
+          "title": "Konprann fòma PNG, JPG ak SVG.",
+          "ready": false
+        },
+        {
+          "number": 89,
+          "title": "Konsepsyon banyè pwofesyonèl.",
+          "ready": false
+        },
+        {
+          "number": 90,
+          "title": "Entwodiksyon nan UI ak UX.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "number": 15,
+      "title": "Foto, son ak videyo",
+      "lessons": [
+        {
+          "number": 91,
+          "title": "Prensip fotografi dijital.",
+          "ready": false
+        },
+        {
+          "number": 92,
+          "title": "Konprann rezolisyon imaj.",
+          "ready": false
+        },
+        {
+          "number": 93,
+          "title": "Prensip ekleraj pou foto.",
+          "ready": false
+        },
+        {
+          "number": 94,
+          "title": "Konprann mikwofòn.",
+          "ready": false
+        },
+        {
+          "number": 95,
+          "title": "Anrejistreman son.",
+          "ready": false
+        },
+        {
+          "number": 96,
+          "title": "Entwodiksyon nan montaj videyo.",
+          "ready": false
+        },
+        {
+          "number": 97,
+          "title": "Konprann fòma videyo ak odyo.",
+          "ready": false
+        },
+        {
+          "number": 98,
+          "title": "Ajoute soutit nan videyo.",
+          "ready": false
+        },
+        {
+          "number": 99,
+          "title": "Konsepsyon yon reklam videyo.",
+          "ready": false
+        },
+        {
+          "number": 100,
+          "title": "Òganizasyon yon pwojè miltimedya.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "number": 16,
+      "title": "Done ak bazdone",
+      "lessons": [
+        {
+          "number": 101,
+          "title": "Kisa done enfòmatik ye.",
+          "ready": false
+        },
+        {
+          "number": 102,
+          "title": "Kisa yon bazdone ye.",
+          "ready": false
+        },
+        {
+          "number": 103,
+          "title": "Konprann tab, kolòn ak liy.",
+          "ready": false
+        },
+        {
+          "number": 104,
+          "title": "Diferans ant done ak enfòmasyon.",
+          "ready": false
+        },
+        {
+          "number": 105,
+          "title": "Entwodiksyon nan SQL.",
+          "ready": false
+        },
+        {
+          "number": 106,
+          "title": "Kijan yon aplikasyon anrejistre enfòmasyon.",
+          "ready": false
+        },
+        {
+          "number": 107,
+          "title": "Òganizasyon fichye ak achiv dijital.",
+          "ready": false
+        },
+        {
+          "number": 108,
+          "title": "Kreye yon katalòg pwodwi.",
+          "ready": false
+        },
+        {
+          "number": 109,
+          "title": "Analiz estatistik ak done.",
+          "ready": false
+        },
+        {
+          "number": 110,
+          "title": "Kreye yon dashboard estatistik.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "number": 17,
+      "title": "Devlopman aplikasyon",
+      "lessons": [
+        {
+          "number": 111,
+          "title": "Kijan yon aplikasyon mobil fèt.",
+          "ready": false
+        },
+        {
+          "number": 112,
+          "title": "Konprann frontend ak backend.",
+          "ready": false
+        },
+        {
+          "number": 113,
+          "title": "Konprann API.",
+          "ready": false
+        },
+        {
+          "number": 114,
+          "title": "Kijan bouton ak meni fonksyone.",
+          "ready": false
+        },
+        {
+          "number": 115,
+          "title": "Konsepsyon paj koneksyon.",
+          "ready": false
+        },
+        {
+          "number": 116,
+          "title": "Konprann aplikasyon PWA.",
+          "ready": false
+        },
+        {
+          "number": 117,
+          "title": "Kreye yon aplikasyon ki mache san entènèt.",
+          "ready": false
+        },
+        {
+          "number": 118,
+          "title": "Konprann notifikasyon aplikasyon.",
+          "ready": false
+        },
+        {
+          "number": 119,
+          "title": "Tès fonksyonalite yon aplikasyon.",
+          "ready": false
+        },
+        {
+          "number": 120,
+          "title": "Kreye yon pwojè aplikasyon konplè.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "number": 18,
+      "title": "Elektwonik ak teknoloji entèlijan",
+      "lessons": [
+        {
+          "number": 121,
+          "title": "Entwodiksyon nan elektwonik.",
+          "ready": false
+        },
+        {
+          "number": 122,
+          "title": "Konprann kouran ak vòltaj.",
+          "ready": false
+        },
+        {
+          "number": 123,
+          "title": "Kisa yon sikwi elektwonik ye.",
+          "ready": false
+        },
+        {
+          "number": 124,
+          "title": "Konprann rezistans ak kondansatè.",
+          "ready": false
+        },
+        {
+          "number": 125,
+          "title": "Konprann LED ak ekran dijital.",
+          "ready": false
+        },
+        {
+          "number": 126,
+          "title": "Entwodiksyon nan kaptè (capteurs).",
+          "ready": false
+        },
+        {
+          "number": 127,
+          "title": "Konprann aparèy entelijan.",
+          "ready": false
+        },
+        {
+          "number": 128,
+          "title": "Entwodiksyon nan Internet of Things (IoT).",
+          "ready": false
+        },
+        {
+          "number": 129,
+          "title": "Konprann otomatik nan kay entelijan.",
+          "ready": false
+        },
+        {
+          "number": 130,
+          "title": "Entwodiksyon nan robotik.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "number": 19,
+      "title": "Jesyon ak enstitisyon",
+      "lessons": [
+        {
+          "number": 131,
+          "title": "Enfòmatik nan yon lekòl.",
+          "ready": false
+        },
+        {
+          "number": 132,
+          "title": "Enfòmatik nan yon antrepriz.",
+          "ready": false
+        },
+        {
+          "number": 133,
+          "title": "Enfòmatik nan yon biwo administratif.",
+          "ready": false
+        },
+        {
+          "number": 134,
+          "title": "Jesyon envantè dijital.",
+          "ready": false
+        },
+        {
+          "number": 135,
+          "title": "Jesyon anplwaye ak lojisyèl.",
+          "ready": false
+        },
+        {
+          "number": 136,
+          "title": "Jesyon prezans ak orè.",
+          "ready": false
+        },
+        {
+          "number": 137,
+          "title": "Kreye yon sistèm jesyon kliyan.",
+          "ready": false
+        },
+        {
+          "number": 138,
+          "title": "Konprann rapò ak endikatè pèfòmans.",
+          "ready": false
+        },
+        {
+          "number": 139,
+          "title": "Jesyon pwojè teknolojik.",
+          "ready": false
+        },
+        {
+          "number": 140,
+          "title": "Kijan teknoloji ede yon enstitisyon pran desizyon.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "number": 20,
+      "title": "Karyè ak inovasyon teknolojik",
+      "lessons": [
+        {
+          "number": 141,
+          "title": "Diferan metye nan enfòmatik.",
+          "ready": false
+        },
+        {
+          "number": 142,
+          "title": "Kijan pou prepare yon CV dijital.",
+          "ready": false
+        },
+        {
+          "number": 143,
+          "title": "Kreye yon pòtfolyo pwofesyonèl.",
+          "ready": false
+        },
+        {
+          "number": 144,
+          "title": "Kijan pou prezante yon pwojè teknolojik.",
+          "ready": false
+        },
+        {
+          "number": 145,
+          "title": "Entwodiksyon nan antreprenarya dijital.",
+          "ready": false
+        },
+        {
+          "number": 146,
+          "title": "Kijan pou kreye yon sèvis enfòmatik.",
+          "ready": false
+        },
+        {
+          "number": 147,
+          "title": "Konprann lisans lojisyèl.",
+          "ready": false
+        },
+        {
+          "number": 148,
+          "title": "Teknoloji aksesib pou moun ki gen andikap.",
+          "ready": false
+        },
+        {
+          "number": 149,
+          "title": "Enpak entèlijans atifisyèl sou sosyete a.",
+          "ready": false
+        },
+        {
+          "number": 150,
+          "title": "Kreye yon pwojè final nan Tech Academy.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m21",
+      "number": 21,
+      "title": "Word ak dokiman pwofesyonèl",
+      "lessons": [
+        {
+          "number": 151,
+          "title": "Kreye yon lèt administratif.",
+          "ready": false
+        },
+        {
+          "number": 152,
+          "title": "Prepare yon rapò pwofesyonèl.",
+          "ready": false
+        },
+        {
+          "number": 153,
+          "title": "Kreye yon paj kouvèti.",
+          "ready": false
+        },
+        {
+          "number": 154,
+          "title": "Mete nimewo paj nan yon dokiman.",
+          "ready": false
+        },
+        {
+          "number": 155,
+          "title": "Kreye yon tab matyè otomatik.",
+          "ready": false
+        },
+        {
+          "number": 156,
+          "title": "Mete imaj ak tèks ansanm.",
+          "ready": false
+        },
+        {
+          "number": 157,
+          "title": "Kreye yon modèl fakti.",
+          "ready": false
+        },
+        {
+          "number": 158,
+          "title": "Prepare yon kontra sou Word.",
+          "ready": false
+        },
+        {
+          "number": 159,
+          "title": "Kreye yon sètifika.",
+          "ready": false
+        },
+        {
+          "number": 160,
+          "title": "Itilize antèt ak pye paj.",
+          "ready": false
+        },
+        {
+          "number": 161,
+          "title": "Kreye yon dokiman ak plizyè kolòn.",
+          "ready": false
+        },
+        {
+          "number": 162,
+          "title": "Itilize koreksyon òtograf.",
+          "ready": false
+        },
+        {
+          "number": 163,
+          "title": "Fè fizyon ak piblikasyon an seri.",
+          "ready": false
+        },
+        {
+          "number": 164,
+          "title": "Konvèti yon dokiman an PDF.",
+          "ready": false
+        },
+        {
+          "number": 165,
+          "title": "Kreye yon liv dijital.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m22",
+      "number": 22,
+      "title": "Excel ak analiz estatistik",
+      "lessons": [
+        {
+          "number": 166,
+          "title": "Konprann selil, liy ak kolòn.",
+          "ready": false
+        },
+        {
+          "number": 167,
+          "title": "Itilize fòmil matematik.",
+          "ready": false
+        },
+        {
+          "number": 168,
+          "title": "Itilize fonksyon SUM ak AVERAGE.",
+          "ready": false
+        },
+        {
+          "number": 169,
+          "title": "Itilize fonksyon MAX ak MIN.",
+          "ready": false
+        },
+        {
+          "number": 170,
+          "title": "Konprann fonksyon IF.",
+          "ready": false
+        },
+        {
+          "number": 171,
+          "title": "Itilize filtè ak klasman.",
+          "ready": false
+        },
+        {
+          "number": 172,
+          "title": "Kreye yon fich prezans.",
+          "ready": false
+        },
+        {
+          "number": 173,
+          "title": "Kreye yon fich salè.",
+          "ready": false
+        },
+        {
+          "number": 174,
+          "title": "Kreye yon tablo depans ak revni.",
+          "ready": false
+        },
+        {
+          "number": 175,
+          "title": "Kreye yon tablo envantè.",
+          "ready": false
+        },
+        {
+          "number": 176,
+          "title": "Konprann pousantaj ak pwopòsyon.",
+          "ready": false
+        },
+        {
+          "number": 177,
+          "title": "Kreye yon grafik ba.",
+          "ready": false
+        },
+        {
+          "number": 178,
+          "title": "Kreye yon grafik sikilè.",
+          "ready": false
+        },
+        {
+          "number": 179,
+          "title": "Kreye yon grafik evolisyon.",
+          "ready": false
+        },
+        {
+          "number": 180,
+          "title": "Kreye yon dashboard estatistik otomatik.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m23",
+      "number": 23,
+      "title": "Rezo ak enfrastrikti enfòmatik",
+      "lessons": [
+        {
+          "number": 181,
+          "title": "Konprann adrès IP.",
+          "ready": false
+        },
+        {
+          "number": 182,
+          "title": "Konprann adrès MAC.",
+          "ready": false
+        },
+        {
+          "number": 183,
+          "title": "Konprann DNS.",
+          "ready": false
+        },
+        {
+          "number": 184,
+          "title": "Konprann DHCP.",
+          "ready": false
+        },
+        {
+          "number": 185,
+          "title": "Konprann rezo filè.",
+          "ready": false
+        },
+        {
+          "number": 186,
+          "title": "Konprann kab Ethernet.",
+          "ready": false
+        },
+        {
+          "number": 187,
+          "title": "Diferans ant konektè RJ45 ak USB.",
+          "ready": false
+        },
+        {
+          "number": 188,
+          "title": "Konprann pwen aksè Wi-Fi.",
+          "ready": false
+        },
+        {
+          "number": 189,
+          "title": "Konprann vitès koneksyon.",
+          "ready": false
+        },
+        {
+          "number": 190,
+          "title": "Konprann bandwidth ak latans.",
+          "ready": false
+        },
+        {
+          "number": 191,
+          "title": "Konprann achitekti kliyan-sèvè.",
+          "ready": false
+        },
+        {
+          "number": 192,
+          "title": "Konprann pataj enprimant.",
+          "ready": false
+        },
+        {
+          "number": 193,
+          "title": "Konprann pataj fichye sou rezo lokal.",
+          "ready": false
+        },
+        {
+          "number": 194,
+          "title": "Konprann konsomasyon done mobil.",
+          "ready": false
+        },
+        {
+          "number": 195,
+          "title": "Konsepsyon yon rezo pou yon lekòl.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "number": 24,
+      "title": "Kreyasyon sit entènèt",
+      "lessons": [
+        {
+          "number": 196,
+          "title": "Estrikti yon paj HTML.",
+          "ready": false
+        },
+        {
+          "number": 197,
+          "title": "Kreye yon meni navigasyon.",
+          "ready": false
+        },
+        {
+          "number": 198,
+          "title": "Mete imaj ak lyen sou yon sit.",
+          "ready": false
+        },
+        {
+          "number": 199,
+          "title": "Kreye yon fòm kontak.",
+          "ready": false
+        },
+        {
+          "number": 200,
+          "title": "Kreye yon paj prezantasyon antrepriz.",
+          "ready": false
+        },
+        {
+          "number": 201,
+          "title": "Itilize CSS pou koulè ak polis.",
+          "ready": false
+        },
+        {
+          "number": 202,
+          "title": "Konprann CSS Flexbox.",
+          "ready": false
+        },
+        {
+          "number": 203,
+          "title": "Konprann CSS Grid.",
+          "ready": false
+        },
+        {
+          "number": 204,
+          "title": "Kreye yon sit ki adapte ak telefòn.",
+          "ready": false
+        },
+        {
+          "number": 205,
+          "title": "Kreye animasyon bouton.",
+          "ready": false
+        },
+        {
+          "number": 206,
+          "title": "Konprann varyab JavaScript.",
+          "ready": false
+        },
+        {
+          "number": 207,
+          "title": "Konprann kondisyon ak fonksyon.",
+          "ready": false
+        },
+        {
+          "number": 208,
+          "title": "Kreye yon kalkilatris sou entènèt.",
+          "ready": false
+        },
+        {
+          "number": 209,
+          "title": "Kreye yon katalòg pwodwi.",
+          "ready": false
+        },
+        {
+          "number": 210,
+          "title": "Pibliye yon sit sou GitHub Pages.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m25",
+      "number": 25,
+      "title": "Devlopman aplikasyon enteraktif",
+      "lessons": [
+        {
+          "number": 211,
+          "title": "Konprann estrikti yon aplikasyon.",
+          "ready": false
+        },
+        {
+          "number": 212,
+          "title": "Kreye yon meni prensipal.",
+          "ready": false
+        },
+        {
+          "number": 213,
+          "title": "Kreye yon dashboard administratè.",
+          "ready": false
+        },
+        {
+          "number": 214,
+          "title": "Kreye yon sistèm rechèch.",
+          "ready": false
+        },
+        {
+          "number": 215,
+          "title": "Kreye yon sistèm kategori.",
+          "ready": false
+        },
+        {
+          "number": 216,
+          "title": "Kreye yon lis favori.",
+          "ready": false
+        },
+        {
+          "number": 217,
+          "title": "Kreye yon sistèm nòt ak evalyasyon.",
+          "ready": false
+        },
+        {
+          "number": 218,
+          "title": "Kreye yon sistèm pwogrè pou leson.",
+          "ready": false
+        },
+        {
+          "number": 219,
+          "title": "Kreye yon sistèm egzamen.",
+          "ready": false
+        },
+        {
+          "number": 220,
+          "title": "Kreye yon sistèm sètifika dijital.",
+          "ready": false
+        },
+        {
+          "number": 221,
+          "title": "Konprann localStorage.",
+          "ready": false
+        },
+        {
+          "number": 222,
+          "title": "Konprann JSON.",
+          "ready": false
+        },
+        {
+          "number": 223,
+          "title": "Kreye yon manifest PWA.",
+          "ready": false
+        },
+        {
+          "number": 224,
+          "title": "Konprann fonksyònman service worker.",
+          "ready": false
+        },
+        {
+          "number": 225,
+          "title": "Kreye yon aplikasyon pou itilize san entènèt.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m26",
+      "number": 26,
+      "title": "Entèlijans atifisyèl ak otomatizasyon",
+      "lessons": [
+        {
+          "number": 226,
+          "title": "Istwa entèlijans atifisyèl.",
+          "ready": false
+        },
+        {
+          "number": 227,
+          "title": "Konprann aprantisaj otomatik.",
+          "ready": false
+        },
+        {
+          "number": 228,
+          "title": "Konprann rezo newòn.",
+          "ready": false
+        },
+        {
+          "number": 229,
+          "title": "Konprann modèl lang.",
+          "ready": false
+        },
+        {
+          "number": 230,
+          "title": "Konprann AI jeneratif.",
+          "ready": false
+        },
+        {
+          "number": 231,
+          "title": "Kreye bon enstriksyon pou AI.",
+          "ready": false
+        },
+        {
+          "number": 232,
+          "title": "Itilize AI pou prepare dokiman.",
+          "ready": false
+        },
+        {
+          "number": 233,
+          "title": "Itilize AI pou tradiksyon.",
+          "ready": false
+        },
+        {
+          "number": 234,
+          "title": "Itilize AI pou aprann lang.",
+          "ready": false
+        },
+        {
+          "number": 235,
+          "title": "Itilize AI pou konsepsyon grafik.",
+          "ready": false
+        },
+        {
+          "number": 236,
+          "title": "Konprann rekonesans imaj.",
+          "ready": false
+        },
+        {
+          "number": 237,
+          "title": "Konprann sentèz vokal.",
+          "ready": false
+        },
+        {
+          "number": 238,
+          "title": "Konprann transkripsyon odyo.",
+          "ready": false
+        },
+        {
+          "number": 239,
+          "title": "Kreye yon asistan pou yon aplikasyon.",
+          "ready": false
+        },
+        {
+          "number": 240,
+          "title": "Verifye presizyon repons AI yo.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m27",
+      "number": 27,
+      "title": "Antretyen ak jesyon aparèy",
+      "lessons": [
+        {
+          "number": 241,
+          "title": "Konprann sik lavi yon òdinatè.",
+          "ready": false
+        },
+        {
+          "number": 242,
+          "title": "Idantifye kalite laptop ak desktop.",
+          "ready": false
+        },
+        {
+          "number": 243,
+          "title": "Konprann modèl ak referans pyès.",
+          "ready": false
+        },
+        {
+          "number": 244,
+          "title": "Konprann konpatibilite RAM.",
+          "ready": false
+        },
+        {
+          "number": 245,
+          "title": "Konprann konpatibilite depo.",
+          "ready": false
+        },
+        {
+          "number": 246,
+          "title": "Konprann tanperati òdinatè.",
+          "ready": false
+        },
+        {
+          "number": 247,
+          "title": "Idantifye siy yon aparèy bezwen antretyen.",
+          "ready": false
+        },
+        {
+          "number": 248,
+          "title": "Netwayaj ekstèn aparèy.",
+          "ready": false
+        },
+        {
+          "number": 249,
+          "title": "Konprann mesaj erè sistèm.",
+          "ready": false
+        },
+        {
+          "number": 250,
+          "title": "Konprann jesyon aplikasyon.",
+          "ready": false
+        },
+        {
+          "number": 251,
+          "title": "Konprann jesyon batri.",
+          "ready": false
+        },
+        {
+          "number": 252,
+          "title": "Konprann mizajou sistèm.",
+          "ready": false
+        },
+        {
+          "number": 253,
+          "title": "Òganize yon atelye enfòmatik.",
+          "ready": false
+        },
+        {
+          "number": 254,
+          "title": "Kreye yon fich swivi reparasyon.",
+          "ready": false
+        },
+        {
+          "number": 255,
+          "title": "Prepare yon rapò dyagnostik pou yon kliyan.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m28",
+      "number": 28,
+      "title": "Komès ak antreprenarya dijital",
+      "lessons": [
+        {
+          "number": 256,
+          "title": "Konprann ekonomi dijital.",
+          "ready": false
+        },
+        {
+          "number": 257,
+          "title": "Kreye yon mak komèsyal.",
+          "ready": false
+        },
+        {
+          "number": 258,
+          "title": "Kreye yon plan biznis.",
+          "ready": false
+        },
+        {
+          "number": 259,
+          "title": "Konprann depans ak benefis.",
+          "ready": false
+        },
+        {
+          "number": 260,
+          "title": "Prepare yon bidjè antrepriz.",
+          "ready": false
+        },
+        {
+          "number": 261,
+          "title": "Kreye yon katalòg sèvis.",
+          "ready": false
+        },
+        {
+          "number": 262,
+          "title": "Konprann maketing dijital.",
+          "ready": false
+        },
+        {
+          "number": 263,
+          "title": "Kreye yon kanpay piblisite.",
+          "ready": false
+        },
+        {
+          "number": 264,
+          "title": "Jesyon kominote sou rezo sosyal.",
+          "ready": false
+        },
+        {
+          "number": 265,
+          "title": "Prepare yon kalandriye piblikasyon.",
+          "ready": false
+        },
+        {
+          "number": 266,
+          "title": "Kreye yon sistèm kòmand.",
+          "ready": false
+        },
+        {
+          "number": 267,
+          "title": "Kreye yon sistèm fakti dijital.",
+          "ready": false
+        },
+        {
+          "number": 268,
+          "title": "Konprann eksperyans kliyan.",
+          "ready": false
+        },
+        {
+          "number": 269,
+          "title": "Kreye yon plan devlopman antrepriz.",
+          "ready": false
+        },
+        {
+          "number": 270,
+          "title": "Prezante yon pwojè devan envestisè.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m29",
+      "number": 29,
+      "title": "Teknoloji pou lekòl ak enstitisyon",
+      "lessons": [
+        {
+          "number": 271,
+          "title": "Kreye yon rejis elèv dijital.",
+          "ready": false
+        },
+        {
+          "number": 272,
+          "title": "Kreye yon sistèm jesyon pwofesè.",
+          "ready": false
+        },
+        {
+          "number": 273,
+          "title": "Kreye yon kanè dijital.",
+          "ready": false
+        },
+        {
+          "number": 274,
+          "title": "Kreye yon bibliyotèk dijital.",
+          "ready": false
+        },
+        {
+          "number": 275,
+          "title": "Kreye yon kalandriye akademik.",
+          "ready": false
+        },
+        {
+          "number": 276,
+          "title": "Kreye yon sistèm prezans.",
+          "ready": false
+        },
+        {
+          "number": 277,
+          "title": "Kreye yon sistèm enskripsyon.",
+          "ready": false
+        },
+        {
+          "number": 278,
+          "title": "Kreye yon rejis dokiman administratif.",
+          "ready": false
+        },
+        {
+          "number": 279,
+          "title": "Kreye yon sistèm jesyon ekipman.",
+          "ready": false
+        },
+        {
+          "number": 280,
+          "title": "Kreye yon sistèm jesyon stock.",
+          "ready": false
+        },
+        {
+          "number": 281,
+          "title": "Kreye yon sistèm rapò aktivite.",
+          "ready": false
+        },
+        {
+          "number": 282,
+          "title": "Kreye yon sistèm jesyon randevou.",
+          "ready": false
+        },
+        {
+          "number": 283,
+          "title": "Konprann achiv ak klasifikasyon dokiman.",
+          "ready": false
+        },
+        {
+          "number": 284,
+          "title": "Kreye yon dashboard pou yon enstitisyon.",
+          "ready": false
+        },
+        {
+          "number": 285,
+          "title": "Konprann transfòmasyon dijital yon òganizasyon.",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "m30",
+      "number": 30,
+      "title": "Inovasyon ak pwojè pratik",
+      "lessons": [
+        {
+          "number": 286,
+          "title": "Konprann enprimant 3D.",
+          "ready": false
+        },
+        {
+          "number": 287,
+          "title": "Entwodiksyon nan modèl 3D.",
+          "ready": false
+        },
+        {
+          "number": 288,
+          "title": "Konprann reyalite ogmante (AR).",
+          "ready": false
+        },
+        {
+          "number": 289,
+          "title": "Konprann reyalite vityèl (VR).",
+          "ready": false
+        },
+        {
+          "number": 290,
+          "title": "Konprann dron sivil ak aplikasyon yo.",
+          "ready": false
+        },
+        {
+          "number": 291,
+          "title": "Konprann enèji solè pou ekipman enfòmatik.",
+          "ready": false
+        },
+        {
+          "number": 292,
+          "title": "Konprann UPS ak kontinite elektrisite.",
+          "ready": false
+        },
+        {
+          "number": 293,
+          "title": "Konprann ekran entèaktif.",
+          "ready": false
+        },
+        {
+          "number": 294,
+          "title": "Konprann teknoloji asistans pou moun ki gen andikap.",
+          "ready": false
+        },
+        {
+          "number": 295,
+          "title": "Konprann vil entelijan.",
+          "ready": false
+        },
+        {
+          "number": 296,
+          "title": "Kreye yon pwojè sit entènèt.",
+          "ready": false
+        },
+        {
+          "number": 297,
+          "title": "Kreye yon pwojè aplikasyon mobil.",
+          "ready": false
+        },
+        {
+          "number": 298,
+          "title": "Kreye yon pwojè bazdone.",
+          "ready": false
+        },
+        {
+          "number": 299,
+          "title": "Kreye yon pwojè otomatizasyon.",
+          "ready": false
+        },
+        {
+          "number": 300,
+          "title": "Prezante pwojè final Tech Academy.",
+          "ready": false
+        }
+      ]
+    }
+  ]
+}
