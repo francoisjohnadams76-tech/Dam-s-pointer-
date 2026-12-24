@@ -3,8 +3,8 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** sèlman **Modil 1** gen 5 vrè leson ak kontni
-> konplè. Tout lòt 295 leson yo (Modil 2 rive Modil 30) parèt nan app la
+> **Eta aktyèl la (v1):** **Modil 1 ak Modil 2** gen 10 vrè leson ak
+> kontni konplè. Tout lòt 290 leson yo (Modil 3 rive Modil 30) parèt nan app la
 > kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
 > bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
 > Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
@@ -51,7 +51,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 4. Materyèl ak lojisyèl (Hardware & Software).
 5. Itilizasyon klavye, sourit ak periferik.
 
-## MODIL 2 — Sistèm operasyon
+## MODIL 2 — Sistèm operasyon ✅ (kontni konplè bati nan app la)
 
 6. Kisa yon sistèm operasyon ye?
 7. Dekouvri Windows.

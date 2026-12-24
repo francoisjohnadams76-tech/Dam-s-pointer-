@@ -190,27 +190,177 @@
         {
           "number": 6,
           "title": "Kisa yon sistèm operasyon ye?",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "os",
+            "intro": "Yon sistèm operasyon (OS) se gwo lojisyèl ki dirije tout machin lan: li fè materyèl la (CPU, memwa, ekran) ak lòt lojisyèl yo (aplikasyon yo) travay ansanm. San li, yon òdinatè oswa telefòn se jis yon bwat elektwonik ki pa konn kisa pou l fè.",
+            "terms": [
+              {
+                "term": "Sistèm operasyon (OS)",
+                "def": "Premye lojisyèl ki demare lè machin lan louvri, e ki jere tout lòt lojisyèl/materyèl yo."
+              },
+              {
+                "term": "Entèfas itilizatè",
+                "def": "Fason OS la montre w enfòmasyon ak pèmèt ou klike, tape, deplase bagay — ekran ak icon yo."
+              },
+              {
+                "term": "Driver (pilòt)",
+                "def": "Ti pwogram ki pèmèt OS la pale ak yon pyès materyèl espesifik, tankou yon enprimant."
+              }
+            ],
+            "example": "Lè w limen yon telefòn Android, Android (ki se yon sistèm operasyon) chaje anvan ou wè okenn aplikasyon — se li ki pèmèt ou touche ekran an, resevwa apèl, e louvri WhatsApp.",
+            "summary": "Sistèm operasyon se baz tout machin enfòmatik — li fè pon ant materyèl la ak aplikasyon yo.",
+            "question": {
+              "q": "Kisa yon sistèm operasyon fè?",
+              "options": [
+                "Li dirije materyèl la e pèmèt lòt lojisyèl yo fonksyone",
+                "Li se yon kalite kab rezo",
+                "Li se yon aplikasyon pou tradui lang",
+                "Li se yon kalite enprimant"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 7,
           "title": "Dekouvri Windows.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "windows",
+            "intro": "Windows se youn nan sistèm operasyon ki pi itilize sou òdinatè biwo ak laptop atravè mond lan, kreye pa konpayi Microsoft. Li popilè nan biwo, lekòl ak kay poutèt li fasil pou itilize e anpil lojisyèl fèt pou li.",
+            "terms": [
+              {
+                "term": "Desktop (biwo vityèl)",
+                "def": "Premye ekran ou wè a, ak icon aplikasyon yo sou li."
+              },
+              {
+                "term": "Taskbar",
+                "def": "Ba anba ekran an kote ou wè aplikasyon ki louvri ak bouton Démarrer/Start la."
+              },
+              {
+                "term": "File Explorer",
+                "def": "Aplikasyon pou gade ak òganize fichye/dosye yo sou Windows."
+              }
+            ],
+            "example": "Pou louvri Microsoft Word sou Windows, ou ka klike bouton Start la, tape \"Word\", epi apiye sou rezilta a — Windows demare aplikasyon an pou ou.",
+            "summary": "Windows se yon sistèm operasyon popilè pou òdinatè biwo, ak yon desktop, yon taskbar, ak zouti pou jere fichye.",
+            "question": {
+              "q": "Ki konpayi ki kreye Windows?",
+              "options": [
+                "Microsoft",
+                "Google",
+                "Apple",
+                "Samsung"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 8,
           "title": "Dekouvri Linux.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "linux",
+            "intro": "Linux se yon lòt gwo fanmi sistèm operasyon, men li gen yon pwen espesyal: li **gratis e louvri** (open-source), sa vle di nenpòt moun ka gade, chanje, oswa distribye kòd li. Li itilize anpil nan sèvè ak nan Android.",
+            "terms": [
+              {
+                "term": "Open-source (lojisyèl louvri)",
+                "def": "Yon lojisyèl kote kòd sous li disponib pou tout moun gade/modifye, pa jis konpayi ki fè l la."
+              },
+              {
+                "term": "Distribisyon (distro)",
+                "def": "Yon vèsyon Linux konplè, pare pou enstale — egzanp: Ubuntu, Debian."
+              },
+              {
+                "term": "Tèminal",
+                "def": "Yon fenèt kote ou tape kòmand tèks pou w kontwole òdinatè a dirèkteman."
+              }
+            ],
+            "example": "Pifò gwo sèvè entènèt nan mond lan (Google, Facebook, elatriye) fè tounen sou Linux, paske li estab e gratis — menm si pifò moun pa janm wè sa dirèkteman.",
+            "summary": "Linux se yon sistèm operasyon gratis e louvri, trè itilize nan sèvè ak andedan Android, menm si mwens moun itilize l dirèkteman sou òdinatè biwo.",
+            "question": {
+              "q": "Kisa ki fè Linux espesyal konpare ak Windows?",
+              "options": [
+                "Li gratis e kòd li louvri pou tout moun",
+                "Li pa ka itilize sou okenn òdinatè",
+                "Li se yon kalite imprimant",
+                "Li mande yon abònman chak mwa"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 9,
           "title": "Android ak sistèm mobil.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "android",
+            "intro": "Android se sistèm operasyon ki pi itilize sou telefòn ak tablèt atravè mond lan, devlope pa Google e ki baze sou Linux. iOS se lòt gran sistèm nan, ki itilize sèlman sou aparèy Apple (iPhone, iPad).",
+            "terms": [
+              {
+                "term": "Android",
+                "def": "Sistèm operasyon mobil Google, itilize pa anpil mak telefòn (Samsung, Tecno, elatriye)."
+              },
+              {
+                "term": "iOS",
+                "def": "Sistèm operasyon mobil Apple, itilize sèlman sou iPhone ak iPad."
+              },
+              {
+                "term": "App Store / Play Store",
+                "def": "Magazen dijital kote ou telechaje aplikasyon pou telefòn ou."
+              }
+            ],
+            "example": "Lè w achte yon telefòn Samsung, Tecno, oswa Infinix, li fè tounen sou Android. Lè w achte yon iPhone, li fè tounen sou iOS — se poutèt sa yon aplikasyon ki fèt pou iPhone pa toujou mache dirèkteman sou yon telefòn Android.",
+            "summary": "Android (Google) ak iOS (Apple) se de gran sistèm operasyon mobil yo — chak gen pwòp magazen aplikasyon ak fason pa yo pou fonksyone.",
+            "question": {
+              "q": "Ki konpayi ki devlope Android?",
+              "options": [
+                "Google",
+                "Apple",
+                "Microsoft",
+                "Samsung"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 10,
           "title": "Jesyon fichye, dosye ak dokiman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "files",
+            "intro": "Chak fwa ou sove yon foto, yon dokiman, oswa yon videyo, li depoze kòm yon **fichye** anndan yon **dosye** (folder). Byen konprann sa ede w jwenn bagay ou pi vit, e evite pèdi dokiman enpòtan.",
+            "terms": [
+              {
+                "term": "Fichye (file)",
+                "def": "Yon sèl eleman konsève — yon foto, yon dokiman Word, yon videyo."
+              },
+              {
+                "term": "Dosye (folder)",
+                "def": "Yon \"kazye\" vityèl ki ka kenbe plizyè fichye, pou òganize yo."
+              },
+              {
+                "term": "Chemen (path)",
+                "def": "Lis dosye ou dwe pase pou rive jwenn yon fichye, egzanp: Dokiman > Travay > Rapò.docx."
+              }
+            ],
+            "example": "Olye kite tout foto telefòn ou sèmen nan yon sèl gwo pil, ou ka kreye dosye tankou \"Fèt 2026\", \"Travay\", \"Fanmi\" — sa fè w jwenn yon foto an 2 segond olye 10 minit.",
+            "summary": "Yon òganizasyon fichye/dosye ki klè fè w jwenn enfòmasyon ou pi vit e evite pèdi travay ou.",
+            "question": {
+              "q": "Kisa yon \"dosye\" (folder) sèvi pou fè?",
+              "options": [
+                "Òganize plizyè fichye ansanm",
+                "Ogmante vitès entènèt la",
+                "Chaje batri telefòn nan",
+                "Enprime dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },

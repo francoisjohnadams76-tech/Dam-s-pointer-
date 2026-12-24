@@ -220,6 +220,11 @@ const ACADEMY_ICONS = {
   parts: "🧩",
   "hardware-software": "⚙️",
   peripherals: "⌨️",
+  os: "🖥️",
+  windows: "🪟",
+  linux: "🐧",
+  android: "🤖",
+  files: "📁",
 };
 
 let academyCurrentModuleId = null;
