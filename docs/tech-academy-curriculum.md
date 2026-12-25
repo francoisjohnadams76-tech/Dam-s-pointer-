@@ -3,8 +3,8 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Modil 1 rive Modil 18** gen 130 vrè leson ak
-> kontni konplè. Tout lòt 170 leson yo (Modil 19 rive Modil 30) parèt nan app la
+> **Eta aktyèl la (v1):** **Modil 1 rive Modil 22** gen 180 vrè leson ak
+> kontni konplè. Tout lòt 120 leson yo (Modil 23 rive Modil 30) parèt nan app la
 > kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
 > bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
 > Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
@@ -227,7 +227,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 129. Konprann otomatik nan kay entelijan.
 130. Entwodiksyon nan robotik.
 
-## MODIL 19 — Jesyon ak enstitisyon
+## MODIL 19 — Jesyon ak enstitisyon ✅
 
 131. Enfòmatik nan yon lekòl.
 132. Enfòmatik nan yon antrepriz.
@@ -240,7 +240,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 139. Jesyon pwojè teknolojik.
 140. Kijan teknoloji ede yon enstitisyon pran desizyon.
 
-## MODIL 20 — Karyè ak inovasyon teknolojik
+## MODIL 20 — Karyè ak inovasyon teknolojik ✅
 
 141. Diferan metye nan enfòmatik.
 142. Kijan pou prepare yon CV dijital.
@@ -253,7 +253,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 149. Enpak entèlijans atifisyèl sou sosyete a.
 150. Kreye yon pwojè final nan Tech Academy.
 
-## MODIL 21 — Word ak dokiman pwofesyonèl
+## MODIL 21 — Word ak dokiman pwofesyonèl ✅
 
 151. Kreye yon lèt administratif.
 152. Prepare yon rapò pwofesyonèl.
@@ -271,7 +271,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 164. Konvèti yon dokiman an PDF.
 165. Kreye yon liv dijital.
 
-## MODIL 22 — Excel ak analiz estatistik
+## MODIL 22 — Excel ak analiz estatistik ✅
 
 166. Konprann selil, liy ak kolòn.
 167. Itilize fòmil matematik.

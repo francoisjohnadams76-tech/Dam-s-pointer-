@@ -4684,52 +4684,312 @@
         {
           "number": 131,
           "title": "Enfòmatik nan yon lekòl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "school",
+            "intro": "Enfòmatik nan yon lekòl ede jere enfòmasyon elèv yo, fasilite kominikasyon ak paran, e ba pwofesè yo zouti pou prepare kou pi byen.",
+            "terms": [
+              {
+                "term": "Sistèm jesyon lekòl",
+                "def": "Lojisyèl ki konsève enfòmasyon elèv, nòt, ak prezans an yon sèl kote."
+              },
+              {
+                "term": "Dosye elèv",
+                "def": "Ansanm enfòmasyon konplè sou yon elèv — nòt, prezans, kontak paran."
+              }
+            ],
+            "example": "Olye kenbe nòt tout elèv yo sou papye, yon lekòl ka itilize yon sistèm dijital kote pwofesè chak klas antre nòt yo dirèkteman, e direksyon an wè yo imedyatman.",
+            "summary": "Enfòmatik fè jesyon lekòl la pi rapid, pi egzat, e pi fasil pou swiv pou tout moun konsène.",
+            "question": {
+              "q": "Ki avantaj yon sistèm jesyon lekòl dijital genyen sou papye?",
+              "options": [
+                "Li pi rapid, pi egzat, e pi fasil pou swiv",
+                "Li toujou mwens chè pase papye",
+                "Li elimine bezwen pwofesè yo",
+                "Li ranplase bezwen elèv yo vini lekòl"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 132,
           "title": "Enfòmatik nan yon antrepriz.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "business",
+            "intro": "Nan yon antrepriz, enfòmatik jere tout bagay soti nan kominikasyon anplwaye yo rive nan jesyon lajan ak lavant — li se kolòn vètebral operasyon chak jou.",
+            "terms": [
+              {
+                "term": "Lojisyèl jesyon antrepriz",
+                "def": "Zouti ki ede kowòdone divès aktivite yon biznis (lavant, depans, anplwaye)."
+              },
+              {
+                "term": "Efikasite operasyonèl",
+                "def": "Fè plis travay ak mwens tan/resous, souvan gras a bon zouti enfòmatik."
+              }
+            ],
+            "example": "Yon ti biznis ki itilize yon ti aplikasyon pou swiv kòmand ak stock li evite pèdi tan ap chèche enfòmasyon nan kaye separe.",
+            "summary": "Enfòmatik pèmèt yon antrepriz, menm piti, travay pi efikasman e pran pi bon desizyon.",
+            "question": {
+              "q": "Kisa \"efikasite operasyonèl\" vle di?",
+              "options": [
+                "Fè plis travay ak mwens tan ak resous",
+                "Achte plis materyèl enfòmatik",
+                "Ogmante pri pwodwi yo",
+                "Diminye kantite kliyan"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 133,
           "title": "Enfòmatik nan yon biwo administratif.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "office",
+            "intro": "Nan yon biwo administratif, enfòmatik senplifye kreyasyon dokiman, achivaj, ak kominikasyon ant anplwaye ak sèvis diferan.",
+            "terms": [
+              {
+                "term": "Achivaj dijital",
+                "def": "Konsève dokiman administratif an fòma elektwonik olye papye sèlman."
+              },
+              {
+                "term": "Workflow",
+                "def": "Chemen yon dokiman/demann swiv ant diferan moun/sèvis anvan l fini."
+              }
+            ],
+            "example": "Yon demann konje ki te konn pran plizyè jou pase ant biwo yo sou papye ka apwouve an kèk minit atravè yon senp imel oswa aplikasyon jesyon.",
+            "summary": "Dijitalizasyon yon biwo administratif akselere pwosesis e redui papye ak pèt tan.",
+            "question": {
+              "q": "Kisa \"achivaj dijital\" pèmèt yon biwo fè?",
+              "options": [
+                "Konsève dokiman an fòma elektwonik, fasil pou jwenn",
+                "Efase tout ansyen dosye otomatikman",
+                "Ranplase tout anplwaye yo",
+                "Chanje pri sèvis yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 134,
           "title": "Jesyon envantè dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "inventory",
+            "intro": "Jesyon envantè dijital swiv kantite pwodwi yon biznis genyen an stock, e avèti lè yon atik ap fini, pou evite rate vann oswa achte twòp.",
+            "terms": [
+              {
+                "term": "Envantè (stock)",
+                "def": "Kantite pwodwi yon biznis genyen disponib pou vann nan yon moman."
+              },
+              {
+                "term": "Sèy minimòm",
+                "def": "Yon limit ki deklanche yon alèt lè stock yon atik ap desann twò ba."
+              }
+            ],
+            "example": "Yon ti magazen ki swiv stock li nan yon tablo senp ka wè rapid ki pwodwi prèske fini, e kòmande plis anvan yo rive 0 nèt.",
+            "summary": "Yon bon jesyon envantè evite pèt lavant (atik fini) ak gaspiyaj lajan (twòp stock ki pa vann).",
+            "question": {
+              "q": "Ki avantaj yon \"sèy minimòm\" nan jesyon envantè?",
+              "options": [
+                "Li avèti anvan yon pwodwi fini nèt",
+                "Li ogmante pri pwodwi a otomatikman",
+                "Li efase pwodwi ki pa vann yo",
+                "Li chanje koulè etikèt yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 135,
           "title": "Jesyon anplwaye ak lojisyèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "hr",
+            "intro": "Lojisyèl jesyon anplwaye ede yon antrepriz swiv enfòmasyon anplwaye yo — kontra, salè, konje — yon fason òganize e pwoteje.",
+            "terms": [
+              {
+                "term": "Dosye anplwaye",
+                "def": "Ansanm enfòmasyon sou yon anplwaye — kontra, pozisyon, istorik."
+              },
+              {
+                "term": "Konfidansyalite",
+                "def": "Pwoteksyon enfòmasyon sansib anplwaye yo kont aksè san otorizasyon."
+              }
+            ],
+            "example": "Yon antrepriz ak 50 anplwaye jwenn li pi fasil swiv dat anivèsè kontra chak moun ak yon sistèm dijital pase ak dosye papye gaye nan plizyè klasè.",
+            "summary": "Yon bon sistèm jesyon anplwaye òganize enfòmasyon enpòtan e pwoteje yo kont pèt oswa aksè san otorizasyon.",
+            "question": {
+              "q": "Poukisa konfidansyalite enpòtan nan jesyon dosye anplwaye?",
+              "options": [
+                "Pou pwoteje enfòmasyon sansib kont aksè san otorizasyon",
+                "Pou ogmante salè otomatikman",
+                "Pou efase ansyen anplwaye yo",
+                "Pou chanje non konpayi a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 136,
           "title": "Jesyon prezans ak orè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "schedule",
+            "intro": "Jesyon prezans ak orè dijital swiv ki lè anplwaye yo rive/kite travay, e ede planifye orè travay yon fason ekitab ak efikas.",
+            "terms": [
+              {
+                "term": "Pwentaj (clock-in/out)",
+                "def": "Aksyon pou anrejistre lè yon anplwaye kòmanse/fini travay li."
+              },
+              {
+                "term": "Orè wotasyon",
+                "def": "Yon plan ki chanje kilès anplwaye k ap travay chak jou/semèn."
+              }
+            ],
+            "example": "Yon biznis ki itilize yon ti app pou pwentaj ka wè imedyatman si yon anplwaye an reta, olye tann yon rapò alafen mwa a.",
+            "summary": "Jesyon dijital prezans/orè bay plis transparans e fasilite planifikasyon travay la.",
+            "question": {
+              "q": "Kisa \"pwentaj\" (clock-in) pèmèt swiv?",
+              "options": [
+                "Lè yon anplwaye kòmanse/fini travay li",
+                "Kantite lajan yon anplwaye touche",
+                "Koulè inifòm travay la",
+                "Non kliyan yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 137,
           "title": "Kreye yon sistèm jesyon kliyan.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "crm",
+            "intro": "Yon sistèm jesyon kliyan (CRM) konsève istorik ak enfòmasyon chak kliyan, pou byen swiv relasyon ak yo e ofri yon pi bon sèvis.",
+            "terms": [
+              {
+                "term": "CRM (Customer Relationship Management)",
+                "def": "Sistèm ki jere enfòmasyon ak istorik relasyon ak kliyan yo."
+              },
+              {
+                "term": "Istorik kliyan",
+                "def": "Tout echanj/acha yon kliyan te fè ak yon biznis, konsève pou referans."
+              }
+            ],
+            "example": "Yon biznis ki konn ki pwodwi yon kliyan rejilye achte souvan ka ofri l rekòmandasyon pèsonalize, gras a enfòmasyon konsève nan yon CRM senp.",
+            "summary": "Yon CRM ede yon biznis konnen kliyan li yo pi byen e ofri yon sèvis pi pèsonalize.",
+            "question": {
+              "q": "Kisa yon CRM ede yon biznis fè?",
+              "options": [
+                "Swiv istorik ak enfòmasyon kliyan yo",
+                "Chanje kouran elektrik la",
+                "Konekte Bluetooth la",
+                "Enprime lis pri sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 138,
           "title": "Konprann rapò ak endikatè pèfòmans.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "kpi",
+            "intro": "Rapò ak endikatè pèfòmans (KPI) bay yon vi klè sou kijan yon antrepriz oswa sèvis ap mache, atravè chif konkrè olye enpresyon jeneral.",
+            "terms": [
+              {
+                "term": "KPI (Key Performance Indicator)",
+                "def": "Yon chif espesifik ki mezire pèfòmans yon aktivite."
+              },
+              {
+                "term": "Rapò pewodik",
+                "def": "Yon rezime regilye (chak semèn/mwa) sou endikatè enpòtan yo."
+              }
+            ],
+            "example": "Olye di \"biznis la ap mache byen\", yon rapò ak KPI ta di \"lavant yo monte 15% mwa sa a konpare ak mwa pase\" — pi presi e itil pou desizyon.",
+            "summary": "KPI tranfòme enpresyon vag an chif konkrè ki ka gide bon desizyon.",
+            "question": {
+              "q": "Poukisa yon KPI pi itil pase yon enpresyon jeneral?",
+              "options": [
+                "Li bay yon chif konkrè ak presi pou mezire pèfòmans",
+                "Li toujou pozitif",
+                "Li ranplase bezwen done",
+                "Li chanje chak jou san rezon"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 139,
           "title": "Jesyon pwojè teknolojik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "project-mgmt",
+            "intro": "Jesyon pwojè teknolojik mande planifye etap, swiv delè, e kowòdone moun k ap travay sou yon pwojè enfòmatik, pou l fini alè e byen fèt.",
+            "terms": [
+              {
+                "term": "Delè (deadline)",
+                "def": "Dat limit pou fini yon travay oswa yon etap pwojè."
+              },
+              {
+                "term": "Etap (milestone)",
+                "def": "Yon gwo pwen pwogrè enpòtan nan yon pwojè, ki montre kibò yo rive."
+              }
+            ],
+            "example": "Yon pwojè pou kreye yon sit entènèt ka divize an etap: design, devlopman, tès, epi lansman — chak ak pwòp delè pa li.",
+            "summary": "Yon bon jesyon pwojè divize gwo travay la an pi piti etap klè, ak delè, pou fasilite swiv pwogrè a.",
+            "question": {
+              "q": "Kisa yon \"milestone\" (etap) reprezante nan yon pwojè?",
+              "options": [
+                "Yon gwo pwen pwogrè enpòtan nan pwojè a",
+                "Kantite lajan pwojè a koute",
+                "Non moun k ap dirije pwojè a",
+                "Yon kalite lojisyèl"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 140,
           "title": "Kijan teknoloji ede yon enstitisyon pran desizyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "decision",
+            "intro": "Teknoloji bay desizè yo done ak zouti pou pran desizyon pi enfòme, olye baze sèlman sou enstenk oswa enpresyon.",
+            "terms": [
+              {
+                "term": "Desizyon ki baze sou done",
+                "def": "Yon chwa ki fèt apre analize chif/enfòmasyon konkrè, pa sèlman santiman."
+              },
+              {
+                "term": "Previzyon (forecast)",
+                "def": "Yon estimasyon sou sa k ap pase alavni, baze sou tandans done pase yo."
+              }
+            ],
+            "example": "Yon biznis ki wè, gras a done, ke lavant monte chak fen semèn ka deside mete plis anplwaye disponib jis pandan jou sa yo, olye tout semèn nan.",
+            "summary": "Teknoloji ak done pèmèt pran desizyon pi presi e redui erè ki baze sèlman sou enpresyon.",
+            "question": {
+              "q": "Kisa yon \"previzyon\" (forecast) ye?",
+              "options": [
+                "Yon estimasyon sou alavni baze sou tandans done pase",
+                "Yon kalite lojisyèl trètman tèks",
+                "Yon kalite kab rezo",
+                "Yon kalite batri"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -4741,52 +5001,320 @@
         {
           "number": 141,
           "title": "Diferan metye nan enfòmatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "career",
+            "intro": "Pi lwen pase teknisyen ak devlopè, domèn enfòmatik gen metye spesyalize tankou analis done, ekspè sekirite, ak jesyon pwojè — chak ak pwòp chemen fòmasyon.",
+            "terms": [
+              {
+                "term": "Analis done",
+                "def": "Moun ki egzamine done pou ede yon òganizasyon pran desizyon."
+              },
+              {
+                "term": "Ekspè sekirite (cybersecurity)",
+                "def": "Moun ki pwoteje sistèm enfòmatik kont atak ak vòl done."
+              },
+              {
+                "term": "Chèf pwojè teknik",
+                "def": "Moun ki kowòdone yon ekip pou fini yon pwojè enfòmatik alè."
+              }
+            ],
+            "example": "Yon moun ki renmen chif ak modèl ka vize metye analis done, pandan yon lòt ki renmen pwoteje sistèm ka vize sekirite enfòmatik — toude fè pati gwo domèn lan.",
+            "summary": "Domèn enfòmatik ofri anpil espesyalizasyon spesifik, pa sèlman \"pwogramè\" oswa \"teknisyen\".",
+            "question": {
+              "q": "Kisa yon \"ekspè sekirite\" (cybersecurity) fè?",
+              "options": [
+                "Li pwoteje sistèm enfòmatik kont atak/vòl done",
+                "Li enprime dokiman sèlman",
+                "Li vann pwodwi elektwonik",
+                "Li konsève foto sou telefòn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 142,
           "title": "Kijan pou prepare yon CV dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "cv",
+            "intro": "Yon CV dijital byen prepare mete aksan sou konpetans ak eksperyans ki pi enpòtan pou djòb ou vize a, nan yon fòma klè e fasil pou li.",
+            "terms": [
+              {
+                "term": "CV (Kourikoulòm Vitae)",
+                "def": "Dokiman ki rezime fòmasyon, eksperyans, ak konpetans yon moun."
+              },
+              {
+                "term": "Mo kle",
+                "def": "Mo espesifik ki gen rapò ak yon djòb, itil pou CV a pase premye filtraj."
+              }
+            ],
+            "example": "Yon CV pou yon pozisyon teknisyen antèn ta dwe mete aksan sou eksperyans enstalasyon ak sètifika teknik, pa sou eksperyans ki pa gen rapò.",
+            "summary": "Yon bon CV dijital se klè, byen fòmate, e adapte espesyalman ak djòb ou aplike pou li.",
+            "question": {
+              "q": "Poukisa adapte CV ou ak djòb espesifik ou aplike pou li enpòtan?",
+              "options": [
+                "Pou mete aksan sou eksperyans ki pi rapò ak pozisyon an",
+                "Pou fè CV a pi long posib",
+                "Pou kache tout eksperyans ou",
+                "Paske tout djòb mande menm CV egzakteman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 143,
           "title": "Kreye yon pòtfolyo pwofesyonèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "portfolio",
+            "intro": "Yon pòtfolyo pwofesyonèl montre travay konkrè ou te fè, pa sèlman sa w di w konn fè — li se pi bon prèv konpetans ou genyen.",
+            "terms": [
+              {
+                "term": "Pòtfolyo",
+                "def": "Yon koleksyon pwojè/travay ou te reyalize, pou montre konpetans ou."
+              },
+              {
+                "term": "Etid ka (case study)",
+                "def": "Yon eksplikasyon detaye sou yon pwojè — pwoblèm, solisyon, rezilta."
+              }
+            ],
+            "example": "Yon moun ki fè sit entènèt ka mete 3-4 sit li te kreye nan yon pòtfolyo an liy, ak yon ti eksplikasyon sou chak pwojè, pou lòt moun ka jije travay la dirèkteman.",
+            "summary": "Yon pòtfolyo konkrè vo plis pase yon lis konpetans san prèv — li montre sa w reyèlman kapab fè.",
+            "question": {
+              "q": "Ki avantaj yon pòtfolyo genyen sou yon senp lis konpetans?",
+              "options": [
+                "Li montre travay konkrè, pa sèlman yon deklarasyon",
+                "Li toujou pi kout pase yon CV",
+                "Li ranplase bezwen yon antrevi",
+                "Li pa gen okenn valè pou anplwayè yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 144,
           "title": "Kijan pou prezante yon pwojè teknolojik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "presentation",
+            "intro": "Byen prezante yon pwojè teknolojik mande klè sou pwoblèm li rezoud, kijan li fonksyone, ak enpak li genyen — pa sèlman detay teknik konplike.",
+            "terms": [
+              {
+                "term": "Pwoblèm-solisyon",
+                "def": "Fason pou prezante yon pwojè: ki pwoblèm li rezoud, ki jan li rezoud li."
+              },
+              {
+                "term": "Odyans sib",
+                "def": "Moun ou prezante pwojè a pou yo — ajiste nivo detay teknik selon yo."
+              }
+            ],
+            "example": "Devan yon envestisè ki pa teknik, pi bon konsantre sou enpak pwojè a (konbyen tan li sove, konbyen lajan li fè rantre) pase sou detay kòd la.",
+            "summary": "Yon bon prezantasyon adapte nivo detay li ak kiyès k ap koute l, toujou gade pwoblèm-solisyon kòm baz.",
+            "question": {
+              "q": "Poukisa ajiste nivo detay teknik selon odyans lan enpòtan?",
+              "options": [
+                "Paske tout moun pa gen menm nivo konesans teknik",
+                "Paske sa diminye valè pwojè a",
+                "Paske lalwa mande sa",
+                "Paske sa ogmante pri pwojè a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 145,
           "title": "Entwodiksyon nan antreprenarya dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "entrepreneur",
+            "intro": "Antreprenarya dijital se kreye yon biznis ki itilize teknoloji kòm baz li — yon sit, yon app, oswa yon sèvis an liy, souvan ak mwens kapital pase yon biznis tradisyonèl.",
+            "terms": [
+              {
+                "term": "Antreprenarya dijital",
+                "def": "Kreye e jere yon biznis ki baze sou teknoloji/entènèt."
+              },
+              {
+                "term": "Modèl biznis",
+                "def": "Fason yon biznis fè lajan — vann pwodwi, abònman, sèvis, elatriye."
+              }
+            ],
+            "example": "Yon moun ki kreye yon sèvis kote li ede ti biznis lokal yo kreye sit entènèt senp se yon fòm antreprenarya dijital, menm san yon gwo envestisman kòmansman.",
+            "summary": "Antreprenarya dijital ouvri opòtinite kreye biznis ak pwa teknoloji, souvan ak mwens baryè finansye pase biznis tradisyonèl.",
+            "question": {
+              "q": "Kisa yon \"modèl biznis\" dekri?",
+              "options": [
+                "Fason yon biznis fè lajan",
+                "Koulè logo biznis la",
+                "Kantite anplwaye yon biznis genyen",
+                "Non domèn sit biznis la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 146,
           "title": "Kijan pou kreye yon sèvis enfòmatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "service",
+            "intro": "Kreye yon sèvis enfòmatik (enstalasyon, sipò teknik, fòmasyon) mande idantifye yon bezwen reyèl nan kominote w e ofri yon solisyon klè ak yon pri jis.",
+            "terms": [
+              {
+                "term": "Ofri sèvis (value proposition)",
+                "def": "Sa espesifikman ou ofri bay kliyan ki rezoud yon pwoblèm pou yo."
+              },
+              {
+                "term": "Tarifikasyon",
+                "def": "Fason ou detèmine konbyen pou chaje pou yon sèvis."
+              }
+            ],
+            "example": "Yon moun ki wè anpil moun nan katye l gen pwoblèm ak Wi-Fi yo ka ofri yon sèvis senp: vizit, dyagnostik, ak konsèy pou amelyore siyal la, ak yon pri fiks pou vizit la.",
+            "summary": "Yon sèvis enfòmatik solid kòmanse ak yon bezwen reyèl idantifye e yon ofri klè pou rezoud li.",
+            "question": {
+              "q": "Ki premye bagay pou fè anvan kreye yon sèvis enfòmatik?",
+              "options": [
+                "Idantifye yon bezwen reyèl nan kominote a",
+                "Achte materyèl pi chè a disponib",
+                "Chanje non konpayi a chak mwa",
+                "Kopye yon sèvis san konprann bezwen an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 147,
           "title": "Konprann lisans lojisyèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "license",
+            "intro": "Lisans lojisyèl detèmine ki jan ou gen dwa itilize, modifye, oswa pataje yon lojisyèl — itilize yon lojisyèl san respekte lisans li ka mennen nan pwoblèm legal.",
+            "terms": [
+              {
+                "term": "Lisans gratis",
+                "def": "Yon lojisyèl ou ka itilize san peye, men ak kondisyon ki ka varye."
+              },
+              {
+                "term": "Lisans peye (komèsyal)",
+                "def": "Yon lojisyèl ki mande yon peman pou itilize li legalman."
+              },
+              {
+                "term": "Open-source",
+                "def": "Lojisyèl ak kòd louvri, souvan gratis, ak règ espesifik sou modifikasyon/redistribisyon."
+              }
+            ],
+            "example": "Itilize yon vèsyon \"pirat\" (san peye) yon lojisyèl peye pou yon biznis ka ekspoze biznis la a pwoblèm legal, menm si sanble senp fè l pou kont ou.",
+            "summary": "Konnen ak respekte lisans yon lojisyèl pwoteje w kont pwoblèm legal e soutni devlopè yo.",
+            "question": {
+              "q": "Ki rezon enpòtan pou respekte lisans yon lojisyèl?",
+              "options": [
+                "Pou evite pwoblèm legal e soutni travay devlopè yo",
+                "Paske sa fè lojisyèl la mache pi vit",
+                "Paske sa ogmante batri telefòn nan",
+                "Paske sa chanje koulè ekran an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 148,
           "title": "Teknoloji aksesib pou moun ki gen andikap.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "accessibility",
+            "intro": "Teknoloji aksesib fèt pou moun ki gen andikap (vizyèl, oditif, motè) ka itilize l tou — egzanp lekti ekran pou moun ki pa wè byen, oswa soutit pou moun ki pa tande byen.",
+            "terms": [
+              {
+                "term": "Aksesibilite",
+                "def": "Konsepsyon ki pèmèt moun ak andikap diferan itilize yon teknoloji/sèvis."
+              },
+              {
+                "term": "Lekti ekran (screen reader)",
+                "def": "Lojisyèl ki li tèks sou ekran an awotvwa pou moun ki pa wè byen."
+              }
+            ],
+            "example": "Yon sit entènèt ki dekri chak imaj li genyen ak tèks altènatif (alt text) pèmèt yon lekti ekran eksplike kisa imaj la ye bay yon moun ki pa wè byen.",
+            "summary": "Konsepsyon aksesib elaji ki moun ka benefisye de yon teknoloji, san okenn moun rete sou kote.",
+            "question": {
+              "q": "Kisa yon \"lekti ekran\" (screen reader) fè?",
+              "options": [
+                "Li li tèks sou ekran an awotvwa pou moun ki pa wè byen",
+                "Li chanje koulè ekran an",
+                "Li ogmante vitès Wi-Fi a",
+                "Li efase bri background la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 149,
           "title": "Enpak entèlijans atifisyèl sou sosyete a.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "Entèlijans atifisyèl ap chanje fason nou travay, aprann, e kominike — li ofri gwo opòtinite, men li soulve tou kesyon enpòtan sou travay ak responsablite.",
+            "terms": [
+              {
+                "term": "Transfòmasyon dijital",
+                "def": "Chanjman gwo echèl nan fason sosyete/biznis yo fonksyone, akòz teknoloji."
+              },
+              {
+                "term": "Etik AI",
+                "def": "Kesyon sou kijan pou itilize AI yon fason jis ak responsab."
+              }
+            ],
+            "example": "AI ka ede yon moun aprann pi vit (eksplikasyon pèsonalize) oswa ranplase sèten travay repetitif, se de efè kontradiktwa sosyete a ap jere an menm tan.",
+            "summary": "AI pote anpil benefis pou sosyete a, men li mande refleksyon sou enpak li sou travay, edikasyon, ak etik.",
+            "question": {
+              "q": "Ki youn nan efè AI ka genyen sou sosyete a?",
+              "options": [
+                "Li ka ranplase sèten travay repetitif pandan l kreye lòt opòtinite",
+                "Li pa gen okenn efè ditou",
+                "Li ranplase tout emosyon moun",
+                "Li elimine bezwen entènèt"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 150,
           "title": "Kreye yon pwojè final nan Tech Academy.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "project",
+            "intro": "Pwojè final la rasanble tout sa w aprann nan premye 150 leson yo an yon sèl gwo travay konkrè, ki montre kapasite w byen panse ak bati yon solisyon konplè.",
+            "terms": [
+              {
+                "term": "Pwojè final",
+                "def": "Yon gwo travay ki konbine plizyè konpetans aprann pandan yon fòmasyon."
+              },
+              {
+                "term": "Prezantasyon final",
+                "def": "Moman kote ou prezante/defann pwojè final ou devan lòt moun."
+              }
+            ],
+            "example": "Yon pwojè final ta ka: kreye yon ti sit pou yon biznis lokal, ak yon paj kontak ki mache, byen prezante, e dokimante klèman kijan li fèt.",
+            "summary": "Pwojè final la se moman pou w montre, atravè yon travay konkrè, tout wout ou fè nan premye mwatye fòmasyon Tech Academy a.",
+            "question": {
+              "q": "Ki objektif prensipal yon pwojè final nan yon fòmasyon?",
+              "options": [
+                "Montre kapasite konbine konpetans aprann yo nan yon travay konkrè",
+                "Fini fòmasyon an pi vit posib san travay",
+                "Ranplase tout lòt leson yo",
+                "Jwenn yon sètifika san okenn travay"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -4798,77 +5326,467 @@
         {
           "number": 151,
           "title": "Kreye yon lèt administratif.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Yon lèt administratif swiv yon estrikti fòmèl presi (dat, destinatè, objè, kò, siyati) ki fè l rekonèt kòm yon dokiman ofisyèl serye.",
+            "terms": [
+              {
+                "term": "Objè (sijè lèt la)",
+                "def": "Yon ti liy kout ki rezime poukisa w ap ekri lèt la."
+              },
+              {
+                "term": "Fòmil politès",
+                "def": "Fraz estanda pou kòmanse/fini yon lèt fòmèl respektye."
+              }
+            ],
+            "example": "Yon lèt pou mande yon sètifika travay dwe gen dat, non/tit destinatè a, yon objè klè (\"Demann sètifika travay\"), ak yon siyati konplè.",
+            "summary": "Yon lèt administratif byen estriktire (dat, objè, kò, siyati) parèt pwofesyonèl e fasil pou trete.",
+            "question": {
+              "q": "Kisa \"objè\" yon lèt administratif reprezante?",
+              "options": [
+                "Yon rezime kout sou poukisa w ap ekri lèt la",
+                "Non moun ki resevwa lèt la",
+                "Dat lèt la ekri",
+                "Siyati moun k ap ekri a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 152,
           "title": "Prepare yon rapò pwofesyonèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Yon rapò pwofesyonèl byen prepare gen yon estrikti klè: entwodiksyon, kò ak seksyon, ak konklizyon — ki fè l fasil pou swiv menm pou yon lektè prese.",
+            "terms": [
+              {
+                "term": "Plan rapò",
+                "def": "Lis seksyon prensipal yon rapò ap genyen, deside anvan w kòmanse ekri."
+              },
+              {
+                "term": "Rezime egzekitif",
+                "def": "Yon kout paragraf nan kòmansman ki rezime pwen prensipal rapò a."
+              }
+            ],
+            "example": "Yon rapò sou aktivite yon mwa ta ka gen: rezime egzekitif, rezilta prensipal, defi rankontre, ak rekòmandasyon — chak nan pwòp seksyon.",
+            "summary": "Yon bon rapò swiv yon plan klè, ak yon rezime ki pèmèt konprann pwen kle yo san li tout dokiman an.",
+            "question": {
+              "q": "Ki wòl yon \"rezime egzekitif\" jwe nan yon rapò?",
+              "options": [
+                "Li rezime pwen prensipal yo pou lektè prese",
+                "Li ranplase tout rès rapò a",
+                "Li se sèlman tit rapò a",
+                "Li gen lis moun ki patisipe yo sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 153,
           "title": "Kreye yon paj kouvèti.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Yon paj kouvèti byen fèt bay premye enpresyon pwofesyonèl yon dokiman — tit, non otè, dat, e pafwa logo, byen senn sou yon paj apa.",
+            "terms": [
+              {
+                "term": "Paj kouvèti",
+                "def": "Premye paj yon dokiman, ak tit ak enfòmasyon debaz, san kò tèks la."
+              },
+              {
+                "term": "Mizanpaj santre",
+                "def": "Fason eleman yo pozisyone nan mitan paj la pou yon bèl aparans."
+              }
+            ],
+            "example": "Yon rapò pwojè pou yon kliyan ta dwe gen yon paj kouvèti ak tit pwojè a, non ekip la, ak dat — anvan menm kòmanse kò rapò a.",
+            "summary": "Yon paj kouvèti senp e byen aliye bay yon dokiman yon ton pwofesyonèl depi premye paj la.",
+            "question": {
+              "q": "Kisa yon paj kouvèti dwe genyen prensipalman?",
+              "options": [
+                "Tit, non otè/ekip, ak dat",
+                "Tout kò tèks rapò a",
+                "Sèlman imaj san tèks",
+                "Lis tout referans yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 154,
           "title": "Mete nimewo paj nan yon dokiman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Mete nimewo paj otomatikman nan yon dokiman ede lektè yo navige e site yon pati espesifik pandan yon diskisyon oswa revizyon.",
+            "terms": [
+              {
+                "term": "Pye paj (footer)",
+                "def": "Zòn anba chak paj kote nimewo paj la souvan parèt."
+              },
+              {
+                "term": "Nimewotasyon otomatik",
+                "def": "Fonksyon Word ki ajoute/ajiste nimewo paj yo otomatikman lè dokiman an chanje."
+              }
+            ],
+            "example": "Nan yon rapò 20 paj, nimewo paj yo pèmèt yon lektè di \"gade paj 12\" pandan yon reyinyon, san konfizyon sou ki paj y ap pale de li.",
+            "summary": "Nimewotasyon otomatik fasilite referans ak navigasyon nan yon dokiman long.",
+            "question": {
+              "q": "Poukisa nimewo paj itil nan yon dokiman long?",
+              "options": [
+                "Yo fasilite referans ak navigasyon pou lektè yo",
+                "Yo chanje koulè dokiman an",
+                "Yo ranplase bezwen yon tit",
+                "Yo diminye gwosè fichye a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 155,
           "title": "Kreye yon tab matyè otomatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Yon tab matyè otomatik lis tout gwo seksyon yon dokiman ak nimewo paj yo, e li ajou tèt li lè w ajoute/retire kontni — li itilize tit ou te make nan dokiman an.",
+            "terms": [
+              {
+                "term": "Tab matyè (table of contents)",
+                "def": "Lis seksyon yon dokiman ak nimewo paj yo, souvan nan kòmansman."
+              },
+              {
+                "term": "Estil tit (heading style)",
+                "def": "Fòma espesyal ou aplike sou tit yo pou Word rekonèt yo otomatikman."
+              }
+            ],
+            "example": "Si w make chak gwo tit ak estil \"Tit 1\" nan Word, lojisyèl la ka jenere yon tab matyè konplè otomatikman, san w pa bezwen tape l alamen.",
+            "summary": "Itilize estil tit kòrèkteman pèmèt Word jenere e mete ajou tab matyè a otomatikman.",
+            "question": {
+              "q": "Kisa Word bezwen pou jenere yon tab matyè otomatik?",
+              "options": [
+                "Tit yo make ak yon estil tit espesyal",
+                "Yon kat grafik pwisan",
+                "Yon koneksyon entènèt",
+                "Yon kle USB"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 156,
           "title": "Mete imaj ak tèks ansanm.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Konbine imaj ak tèks byen (pozisyon, gwosè, espas) fè yon dokiman pi klè e pi atiran, olye kite imaj yo gaye san lojik.",
+            "terms": [
+              {
+                "term": "Anvlopman tèks (text wrap)",
+                "def": "Fason tèks la ajiste l otou yon imaj — anwo/anba, otou, elatriye."
+              },
+              {
+                "term": "Lejann (caption)",
+                "def": "Yon ti tèks anba yon imaj ki eksplike sa l montre."
+              }
+            ],
+            "example": "Yon rapò ki montre yon grafik ta dwe mete yon lejann anba l (\"Grafik 1: Lavant pa mwa\") pou lektè a konprann rapid sa l ap gade.",
+            "summary": "Bon pozisyonman imaj ak lejann klè fè yon dokiman pi fasil pou konprann vizyèlman.",
+            "question": {
+              "q": "Kisa yon \"lejann\" anba yon imaj fè?",
+              "options": [
+                "Li eksplike/idantifye sa imaj la montre",
+                "Li chanje koulè imaj la",
+                "Li efase imaj la",
+                "Li ogmante rezolisyon imaj la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 157,
           "title": "Kreye yon modèl fakti.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Yon modèl fakti reyitilizab gen tout chan estanda (dat, kliyan, atik, pri, total) deja fòmate, pou ou jis ranpli enfòmasyon chak fwa san rekreye dokiman an de zewo.",
+            "terms": [
+              {
+                "term": "Modèl (template)",
+                "def": "Yon dokiman pre-fòmate ou ka reyitilize plizyè fwa, chanje sèlman kontni an."
+              },
+              {
+                "term": "Chan varyab",
+                "def": "Pati nan modèl la ki chanje chak fwa (dat, non kliyan, montan)."
+              }
+            ],
+            "example": "Yon ti biznis ki itilize yon modèl fakti fiks sove tan chak fwa l vann yon bagay — li jis chanje non kliyan, atik, ak pri.",
+            "summary": "Yon modèl fakti byen fèt akselere travay repetitif e kenbe yon aparans konsistan ak pwofesyonèl.",
+            "question": {
+              "q": "Ki avantaj yon modèl fakti reyitilizab genyen?",
+              "options": [
+                "Li sove tan, w ap jis ranpli chan ki chanje yo",
+                "Li ranplase bezwen konnen pri yo",
+                "Li efase bezwen siyen fakti a",
+                "Li chanje non biznis la chak fwa"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 158,
           "title": "Prepare yon kontra sou Word.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Yon kontra ekri sou Word dwe klè sou kondisyon toude pati antann yo — dat, montan, sèvis, ak siyati — pou evite move konprann pita.",
+            "terms": [
+              {
+                "term": "Klòz (clause)",
+                "def": "Yon seksyon espesifik yon kontra ki defini yon kondisyon oswa obligasyon."
+              },
+              {
+                "term": "Siyati de pati",
+                "def": "Siyen toude pati yo bay yon kontra valè legal/moral."
+              }
+            ],
+            "example": "Yon kontra sèvis enstalasyon antèn ta dwe presize klèman pri total, dat enstalasyon, ak sa k enkli (materyèl, men d'œuv) pou evite konfizyon.",
+            "summary": "Yon kontra klè ak tout kondisyon byen presize pwoteje toude pati ki enplike yo.",
+            "question": {
+              "q": "Poukisa presizyon enpòtan nan yon kontra?",
+              "options": [
+                "Pou evite move konprann/konfli pita ant pati yo",
+                "Pou fè kontra a pi long",
+                "Paske lalwa mande anpil paj",
+                "Pou kache kondisyon yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 159,
           "title": "Kreye yon sètifika.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Yon sètifika rekonèt yon reyalizasyon oswa yon patisipasyon — li dwe gen yon design pwòp, non resevè a, ak rezon sètifika a byen vizib.",
+            "terms": [
+              {
+                "term": "Sètifika",
+                "def": "Yon dokiman ki rekonèt ofisyèlman yon reyalizasyon oswa patisipasyon."
+              },
+              {
+                "term": "Fon dekoratif (background)",
+                "def": "Yon design ki anbeli yon sètifika san jennen lizibilite tèks la."
+              }
+            ],
+            "example": "Yon sètifika pou fini yon fòmasyon Tech Academy ta dwe gen non elèv la, non fòmasyon an, ak dat, ak yon bèl prezantasyon santre.",
+            "summary": "Yon bon sètifika konbine klète enfòmasyon ak yon design atiran ki fè l santi l valab.",
+            "question": {
+              "q": "Kisa yon sètifika dwe toujou gen klèman?",
+              "options": [
+                "Non resevè a ak rezon sètifika a",
+                "Yon gwo paragraf san espas",
+                "Sèlman yon dat san okenn lòt enfòmasyon",
+                "Yon lis pri sèvis yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 160,
           "title": "Itilize antèt ak pye paj.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Antèt ak pye paj se zòn anlè ak anba chak paj yon dokiman, itil pou repete enfòmasyon konstan (tit, non konpayi, nimewo paj) san retape yo chak fwa.",
+            "terms": [
+              {
+                "term": "Antèt (header)",
+                "def": "Zòn anlè chak paj, souvan ak tit dokiman an oswa logo."
+              },
+              {
+                "term": "Pye paj (footer)",
+                "def": "Zòn anba chak paj, souvan ak nimewo paj oswa dat."
+              }
+            ],
+            "example": "Yon rapò ofisyèl ka gen non konpayi a nan antèt chak paj, e nimewo paj nan pye paj la — tou de parèt otomatikman san retape yo.",
+            "summary": "Antèt ak pye paj kenbe enfòmasyon konstan vizib sou tout paj yon dokiman, otomatikman.",
+            "question": {
+              "q": "Ki kalite enfòmasyon souvan mete nan antèt yon dokiman?",
+              "options": [
+                "Tit dokiman an oswa logo konpayi a",
+                "Kò prensipal tèks la",
+                "Sèlman imaj dekoratif",
+                "Modpas dokiman an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 161,
           "title": "Kreye yon dokiman ak plizyè kolòn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Divize yon dokiman an plizyè kolòn (tankou yon jounal) ka fè kèk kalite kontni pi fasil pou li, espesyalman pou bilten oswa flyè.",
+            "terms": [
+              {
+                "term": "Kolòn (columns)",
+                "def": "Divizyon vètikal yon paj an plizyè seksyon tèks pawalèl."
+              },
+              {
+                "term": "Mizanpaj jounal",
+                "def": "Yon prezantasyon ak plizyè kolòn, popilè nan jounal ak bilten."
+              }
+            ],
+            "example": "Yon bilten enfòmasyon mansyèl ak 2 kolòn pèmèt mete plis kontni sou yon paj san l parèt twò plen oswa twò long.",
+            "summary": "Kolòn miltip itil pou kèk fòma espesifik, men yo pa toujou adapte pou dokiman fòmèl estanda.",
+            "question": {
+              "q": "Pou ki kalite dokiman mizanpaj ak plizyè kolòn popilè?",
+              "options": [
+                "Bilten ak jounal",
+                "Kontra legal fòmèl",
+                "Sètifika",
+                "Lèt administratif"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 162,
           "title": "Itilize koreksyon òtograf.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Koreksyon òtograf otomatik Word la idantifye erè posib pandan w ap tape, men li pa toujou pafè — li enpòtan pou relire tèks la tou menm.",
+            "terms": [
+              {
+                "term": "Koreksyon òtograf",
+                "def": "Fonksyon ki idantifye otomatikman erè posib ekri nan yon tèks."
+              },
+              {
+                "term": "Faz grammatikal",
+                "def": "Erè ki gen rapò ak estrikti fraz la, pa sèlman ortograf mo yo."
+              }
+            ],
+            "example": "Koreksyon otomatik la ka pa remake si w itilize \"li\" olye \"lit\" pa aksidan, paske toude se mo ki egziste — se poutèt sa relekti imèn rete enpòtan.",
+            "summary": "Koreksyon otomatik se yon bon premye èd, men relekti atantif rete nesesè pou kenbe yon dokiman san erè.",
+            "question": {
+              "q": "Poukisa relekti manyèl rete enpòtan menm ak koreksyon otomatik aktive?",
+              "options": [
+                "Paske koreksyon otomatik pa ka detekte tout kalite erè",
+                "Paske koreksyon otomatik toujou gen rezon",
+                "Paske li ogmante vitès entènèt la",
+                "Paske sa chanje koulè tèks la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 163,
           "title": "Fè fizyon ak piblikasyon an seri.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "word",
+            "intro": "Fizyon ak piblikasyon an seri (mail merge) pèmèt kreye plizyè vèsyon pèsonalize yon menm dokiman (egzanp lèt) soti nan yon sèl modèl, konbine ak yon lis non.",
+            "terms": [
+              {
+                "term": "Fizyon ak piblikasyon (mail merge)",
+                "def": "Teknik pou jenere plizyè dokiman pèsonalize soti nan yon modèl ak yon lis done."
+              },
+              {
+                "term": "Lis sous (data source)",
+                "def": "Tablo (egzanp Excel) ak enfòmasyon pou ranpli chak vèsyon dokiman an."
+              }
+            ],
+            "example": "Yon lekòl ka jenere 200 sètifika pèsonalize (youn pou chak elèv) soti nan yon sèl modèl ak yon lis non elèv, olye ekri chak sètifika alamen.",
+            "summary": "Fizyon ak piblikasyon an seri sove anpil tan lè w bezwen jenere menm dokiman an ak enfòmasyon diferan pou plizyè moun.",
+            "question": {
+              "q": "Pou ki sitiyasyon mail merge pi itil?",
+              "options": [
+                "Lè w bezwen jenere menm dokiman an pou plizyè moun diferan",
+                "Lè w ap ekri yon sèl lèt pou yon sèl moun",
+                "Lè w ap kreye yon grafik Excel",
+                "Lè w ap chanje koulè yon dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 164,
           "title": "Konvèti yon dokiman an PDF.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "pdf",
+            "intro": "Konvèti yon dokiman Word an PDF kenbe fòmataj la egzakteman menm jan sou tout aparèy, e anpeche moun modifye kontni an fasil.",
+            "terms": [
+              {
+                "term": "PDF",
+                "def": "Fòma dokiman ki kenbe menm aparans sou nenpòt aparèy, difisil pou modifye."
+              },
+              {
+                "term": "Konvèsyon fichye",
+                "def": "Chanje yon dokiman soti nan yon fòma (docx) pou ale nan yon lòt (PDF)."
+              }
+            ],
+            "example": "Yon kontra voye an PDF asire kliyan an wè egzakteman menm prezantasyon ou te kreye a, san risk yon lòt lojisyèl deplase tèks la pa aksidan.",
+            "summary": "Konvèti an PDF se bon pratik pou pataje dokiman final ki pa dwe modifye, e ki dwe parèt menm jan pou tout moun.",
+            "question": {
+              "q": "Ki avantaj PDF genyen pou pataje yon dokiman final?",
+              "options": [
+                "Li kenbe fòmataj la egzakteman menm sou tout aparèy",
+                "Li fè dokiman an pi fasil pou modifye",
+                "Li toujou pi piti pase yon fichye Word",
+                "Li elimine bezwen enprime l"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 165,
           "title": "Kreye yon liv dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ebook",
+            "intro": "Yon liv dijital (e-book) se yon dokiman konplè ki ka li sou telefòn/tablèt/òdinatè — li ka kreye nan Word e ekspòte an PDF oswa lòt fòma pou lekti dijital.",
+            "terms": [
+              {
+                "term": "E-book",
+                "def": "Yon liv ki disponib nan fòma dijital pou li sou yon aparèy ekran."
+              },
+              {
+                "term": "Estrikti chapit",
+                "def": "Divizyon kontni an chapit/seksyon klè, itil pou yon liv dijital long."
+              }
+            ],
+            "example": "Yon moun ki konn byen sou yon sijè ka ekri yon gid pratik kout sou Word, ekspòte l an PDF, e pataje l kòm yon e-book gratis oswa peye bay lòt moun.",
+            "summary": "Kreye yon liv dijital se yon fason pou pataje konesans an gwo echèl, nan yon fòma fasil pou distribye.",
+            "question": {
+              "q": "Kisa yon \"e-book\" ye?",
+              "options": [
+                "Yon liv disponib nan fòma dijital pou li sou yon ekran",
+                "Yon kalite kab elektrik",
+                "Yon lojisyèl pou fè kalkil",
+                "Yon kalite enprimant"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -4880,77 +5798,471 @@
         {
           "number": 166,
           "title": "Konprann selil, liy ak kolòn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Chak selil nan Excel gen yon adrès inik ki konbine lèt kolòn lan ak nimewo liy lan (egzanp C5) — konprann sa se baz pou fè nenpòt kalkil oswa referans nan Excel.",
+            "terms": [
+              {
+                "term": "Adrès selil",
+                "def": "Idantifyan inik yon selil, konbinezon lèt kolòn + nimewo liy (egzanp B3)."
+              },
+              {
+                "term": "Plaj (range)",
+                "def": "Yon gwoup selil ansanm, egzanp A1:A10."
+              }
+            ],
+            "example": "Lè w ekri yon fòmil ki itilize \"=B3\", Excel pran valè ki nan selil B3 egzakteman, kèlkeswa sa li ye — se konsa referans selil mache.",
+            "summary": "Konprann adrès selil ak plaj se premye etap pou fè nenpòt kalkil Excel kòrèkteman.",
+            "question": {
+              "q": "Kisa adrès \"B3\" idantifye nan Excel?",
+              "options": [
+                "Yon selil espesifik, kwazman kolòn B ak liy 3",
+                "Yon nimewo pajinasyon",
+                "Yon kalite grafik",
+                "Yon fonksyon matematik"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 167,
           "title": "Itilize fòmil matematik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Excel ka fè kalkil matematik dirèkteman nan selil yo ak senp fòmil — adisyon, soustraksyon, miltiplikasyon, divizyon — ki kòmanse toujou ak yon siy egal (=).",
+            "terms": [
+              {
+                "term": "Fòmil (formula)",
+                "def": "Yon enstriksyon kalkil ou ekri nan yon selil, ki kòmanse ak =."
+              },
+              {
+                "term": "Operatè matematik",
+                "def": "Siy tankou +, -, *, / ki endike ki kalkil pou fè."
+              }
+            ],
+            "example": "Ekri \"=A1+A2\" nan yon selil ap otomatikman montre total valè ki nan A1 ak A2 — si youn nan yo chanje, rezilta a ajiste tèt li.",
+            "summary": "Fòmil debaz (+, -, *, /) kòmanse ak = e pèmèt kalkil otomatik ki ajiste lè done yo chanje.",
+            "question": {
+              "q": "Ak ki siy yon fòmil Excel toujou kòmanse?",
+              "options": [
+                "=",
+                "#",
+                "@",
+                "%"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 168,
           "title": "Itilize fonksyon SUM ak AVERAGE.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "SUM ak AVERAGE se de fonksyon debaz ki trè itilize: SUM adisyone yon seri valè, AVERAGE kalkile mwayèn yo otomatikman.",
+            "terms": [
+              {
+                "term": "SUM",
+                "def": "Fonksyon ki adisyone tout valè nan yon plaj selil."
+              },
+              {
+                "term": "AVERAGE",
+                "def": "Fonksyon ki kalkile mwayèn yon seri valè."
+              }
+            ],
+            "example": "Pou konnen total lavant yon semèn, `=SUM(B2:B8)` adisyone tout 7 jou yo an yon sèl kou, san w bezwen adisyone yo alamen.",
+            "summary": "SUM ak AVERAGE sove tan pou kalkil debaz ki souvan itilize sou gwo seri done.",
+            "question": {
+              "q": "Kisa fonksyon SUM fè?",
+              "options": [
+                "Li adisyone tout valè nan yon plaj selil",
+                "Li jwenn pi gwo valè a",
+                "Li klase done yo an lòd",
+                "Li chanje koulè selil yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 169,
           "title": "Itilize fonksyon MAX ak MIN.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "MAX ak MIN jwenn rapid pi gwo ak pi piti valè nan yon seri done, san w pa bezwen gade chak chif yon pa yon.",
+            "terms": [
+              {
+                "term": "MAX",
+                "def": "Fonksyon ki jwenn pi gwo valè nan yon plaj selil."
+              },
+              {
+                "term": "MIN",
+                "def": "Fonksyon ki jwenn pi piti valè nan yon plaj selil."
+              }
+            ],
+            "example": "Pou jwenn ki jou te gen pi gwo lavant nan yon mwa, `=MAX(B2:B32)` montre valè a dirèkteman, san w bezwen eskane 31 chif alamen.",
+            "summary": "MAX ak MIN idantifye ekstrèm (pi gwo/pi piti) nan yon seri done rapidman.",
+            "question": {
+              "q": "Kisa fonksyon MIN jwenn?",
+              "options": [
+                "Pi piti valè nan yon plaj selil",
+                "Mwayèn valè yo",
+                "Total valè yo",
+                "Kantite selil ki gen done"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 170,
           "title": "Konprann fonksyon IF.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Fonksyon IF pèmèt Excel pran yon \"desizyon\" otomatik: si yon kondisyon vre, montre yon rezilta; sinon, montre yon lòt.",
+            "terms": [
+              {
+                "term": "IF (SI)",
+                "def": "Fonksyon ki teste yon kondisyon e bay yon rezilta diferan selon si l vre oswa fo."
+              },
+              {
+                "term": "Kondisyon lojik",
+                "def": "Yon konparezon (egzanp >, <, =) ki bay vre oswa fo kòm rezilta."
+              }
+            ],
+            "example": "`=IF(B2>=60,\"Reyisi\",\"Echwe\")` montre otomatikman \"Reyisi\" si nòt la 60 oswa plis, sinon \"Echwe\" — san w pa tcheke chak nòt alamen.",
+            "summary": "IF bay Excel kapasite pran yon ti desizyon otomatik selon yon kondisyon ou defini.",
+            "question": {
+              "q": "Kisa fonksyon IF fè nan Excel?",
+              "options": [
+                "Li bay yon rezilta diferan selon si yon kondisyon vre oswa fo",
+                "Li adisyone tout chif yo tout tan",
+                "Li chanje koulè background la",
+                "Li efase done yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 171,
           "title": "Itilize filtè ak klasman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Filtè ak klasman (sort) ede w jwenn ak òganize done nan yon gwo tablo rapid — egzanp wè sèlman lavant pi plis pase yon sèten montan, klase pa dat.",
+            "terms": [
+              {
+                "term": "Filtè (filter)",
+                "def": "Montre sèlman liy ki satisfè yon kondisyon espesifik, kache lòt yo tanporèman."
+              },
+              {
+                "term": "Klasman (sort)",
+                "def": "Reòganize liy yo an lòd (kwasan, desann, alfabetik)."
+              }
+            ],
+            "example": "Nan yon tablo 500 kliyan, yon filtè ka montre sèlman sa ki nan yon vil espesifik, pandan yon klasman ka mete yo an lòd alfabetik.",
+            "summary": "Filtè ak klasman transfòme yon gwo tablo konfonn an yon vi klè e jere pou egzakteman sa w bezwen gade.",
+            "question": {
+              "q": "Kisa yon \"filtè\" fè nan Excel?",
+              "options": [
+                "Li montre sèlman liy ki satisfè yon kondisyon",
+                "Li efase tout done ki pa itil",
+                "Li kreye yon grafik otomatikman",
+                "Li chanje non kolòn yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 172,
           "title": "Kreye yon fich prezans.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Yon fich prezans swiv ki jou ak ki lè anplwaye/elèv yo prezan — yon tablo senp ak non, dat, ak estati (prezan/absan) ka ranplase yon kaye papye.",
+            "terms": [
+              {
+                "term": "Fich prezans",
+                "def": "Yon tablo ki swiv prezans moun yo jou pa jou."
+              },
+              {
+                "term": "Kòd estati",
+                "def": "Yon senbòl kout (P/A/R) pou endike prezan, absan, oswa an reta."
+              }
+            ],
+            "example": "Yon pwofesè ka kreye yon fich Excel ak non elèv yo an liy, ak yon kolòn pou chak jou klas la, pou make P (prezan) oswa A (absan) rapid.",
+            "summary": "Yon fich prezans Excel senp fasilite swiv ak kalkil total jou prezans/absans chak moun.",
+            "question": {
+              "q": "Ki itilite yon \"kòd estati\" (egzanp P/A) nan yon fich prezans?",
+              "options": [
+                "Li pèmèt make rapid si yon moun prezan oswa absan",
+                "Li chanje koulè tablo a",
+                "Li kalkile salè otomatikman",
+                "Li efase non moun ki absan yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 173,
           "title": "Kreye yon fich salè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Yon fich salè kalkile konbyen chak anplwaye dwe touche, baze sou orè travay, salè oswa, ak dediksyon si genyen — Excel ka otomatize anpil nan kalkil sa yo.",
+            "terms": [
+              {
+                "term": "Salè brit",
+                "def": "Total lajan anvan dediksyon yo."
+              },
+              {
+                "term": "Dediksyon",
+                "def": "Montan yo retire (egzanp asirans, taks) anvan peman final la."
+              }
+            ],
+            "example": "Yon fòmil Excel ka kalkile otomatikman salè final yon anplwaye lè w antre sèlman kantite èdtan li travay ak salè orè li.",
+            "summary": "Yon fich salè byen bati ak fòmil otomatik diminye erè kalkil manyèl e sove tan chak peryòd peman.",
+            "question": {
+              "q": "Kisa \"salè brit\" reprezante?",
+              "options": [
+                "Total lajan anvan dediksyon yo",
+                "Lajan final apre tout dediksyon",
+                "Kantite èdtan travay la",
+                "Pri yon pwodwi"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 174,
           "title": "Kreye yon tablo depans ak revni.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Yon tablo depans ak revni swiv lajan ki antre (revni) ak lajan ki sòti (depans), pou konnen si yon moun/biznis ap fè benefis oswa pèt.",
+            "terms": [
+              {
+                "term": "Revni",
+                "def": "Tout lajan ki antre — lavant, salè, elatriye."
+              },
+              {
+                "term": "Depans",
+                "def": "Tout lajan ki sòti — acha, bòdwo, elatriye."
+              },
+              {
+                "term": "Balans (solde)",
+                "def": "Diferans ant revni ak depans — pozitif si revni plis gwo."
+              }
+            ],
+            "example": "Yon fanmi ka swiv tout depans li chak mwa nan yon tablo senp, e wè imedyatman si yo depanse plis pase sa yo touche.",
+            "summary": "Yon tablo depans/revni byen fèt bay yon vi klè sou sante finansye yon moun oswa yon biznis.",
+            "question": {
+              "q": "Kisa yon \"balans\" pozitif vle di nan yon tablo depans/revni?",
+              "options": [
+                "Revni yo pi gwo pase depans yo",
+                "Depans yo pi gwo pase revni yo",
+                "Pa gen okenn done ankò",
+                "Tout lajan an depanse"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 175,
           "title": "Kreye yon tablo envantè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Yon tablo envantè nan Excel swiv kantite chak pwodwi yon biznis genyen, pri yo, ak valè total stock la — itil pou jesyon ak kòmand nouvo materyèl.",
+            "terms": [
+              {
+                "term": "Kantite an stock",
+                "def": "Konbyen inite yon pwodwi espesifik ki disponib kounye a."
+              },
+              {
+                "term": "Valè total stock",
+                "def": "Kantite × pri inite, pou konnen konbyen lajan ki envesti nan stock la."
+              }
+            ],
+            "example": "Yon fòmil `=kantite*pri` nan chak liy pèmèt Excel kalkile otomatikman valè total chak pwodwi nan stock la, ak yon total jeneral anba.",
+            "summary": "Yon tablo envantè byen bati bay vizibilite klè sou sa yon biznis genyen e konbyen li vo.",
+            "question": {
+              "q": "Kijan ou kalkile valè total stock yon sèl pwodwi?",
+              "options": [
+                "Kantite × pri inite",
+                "Kantite + pri inite",
+                "Pri inite sèlman",
+                "Kantite sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 176,
           "title": "Konprann pousantaj ak pwopòsyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "excel",
+            "intro": "Pousantaj ak pwopòsyon ede konpare valè youn ak lòt yon fason fasil pou konprann — tankou \"30% nan elèv yo reyisi\" olye jis di yon chif brit.",
+            "terms": [
+              {
+                "term": "Pousantaj",
+                "def": "Yon fraksyon eksprime sou baz 100 — egzanp 25% = 25 sou 100."
+              },
+              {
+                "term": "Pwopòsyon",
+                "def": "Relasyon ant yon pati ak tout antye a."
+              }
+            ],
+            "example": "Si 15 sou 50 elèv echwe yon tès, sa reprezante 30% — pi fasil pou konprann enpak la pase jis di \"15 elèv echwe\" san kontèks total la.",
+            "summary": "Pousantaj mete yon chif nan kontèks, fè l pi fasil pou konpare ak konprann.",
+            "question": {
+              "q": "Si 10 sou 40 moun reponn wi nan yon sondaj, ki pousantaj sa reprezante?",
+              "options": [
+                "25%",
+                "10%",
+                "40%",
+                "100%"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 177,
           "title": "Kreye yon grafik ba.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chart",
+            "intro": "Yon grafik ba konpare valè ant plizyè kategori vizyèlman — pi wo ba a, pi gwo valè a, fasil pou wè diferans ant yo yon kout je.",
+            "terms": [
+              {
+                "term": "Grafik ba",
+                "def": "Reprezantasyon ba vètikal/orizontal pou konpare valè ant kategori."
+              },
+              {
+                "term": "Aks (axis)",
+                "def": "Liy referans ki montre echèl valè yo sou yon grafik."
+              }
+            ],
+            "example": "Yon grafik ba ki konpare lavant 4 pwodwi diferan fè moun wè imedyatman ki pwodwi ki vann plis, san li chif yo youn pa youn.",
+            "summary": "Grafik ba se pi bon chwa pou konpare valè separe ant plizyè kategori diferan.",
+            "question": {
+              "q": "Pou ki objektif yon grafik ba itil anpil?",
+              "options": [
+                "Konpare valè ant plizyè kategori vizyèlman",
+                "Montre pousantaj nan yon sèk",
+                "Montre yon sèl chif inik",
+                "Kreye yon fòm Word"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 178,
           "title": "Kreye yon grafik sikilè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chart",
+            "intro": "Yon grafik sikilè (pie chart) montre kijan yon antye divize an pòsyon — chak pòsyon reprezante yon pousantaj nan total la.",
+            "terms": [
+              {
+                "term": "Grafik sikilè (pie chart)",
+                "def": "Yon sèk divize an pòsyon, chak reprezantan yon pati nan yon antye."
+              },
+              {
+                "term": "Legend",
+                "def": "Lis koulè/etikèt ki eksplike kisa chak pòsyon yon grafik reprezante."
+              }
+            ],
+            "example": "Yon grafik sikilè ki montre depans yon fanmi (lojman 40%, manje 30%, transpò 20%, lòt 10%) fè wè rapid ki kategori ki pran plis lajan.",
+            "summary": "Grafik sikilè pi adapte pou montre kijan yon antye divize an pati, pa pou konpare valè separe.",
+            "question": {
+              "q": "Ki kalite enfòmasyon yon grafik sikilè pi bon pou montre?",
+              "options": [
+                "Kijan yon antye divize an pòsyon/pousantaj",
+                "Evolisyon yon valè sou plizyè ane",
+                "Konparezon egzat ant de nimewo presi",
+                "Lis non moun"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 179,
           "title": "Kreye yon grafik evolisyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chart",
+            "intro": "Yon grafik evolisyon (line chart) montre kijan yon valè chanje sou tan, ak pwen konekte pa yon liy — pi bon pou wè tandans monte oswa desann.",
+            "terms": [
+              {
+                "term": "Grafik evolisyon (line chart)",
+                "def": "Yon liy ki konekte pwen done sou tan, pou montre yon tandans."
+              },
+              {
+                "term": "Tandans (trend)",
+                "def": "Direksyon jeneral done yo ap pran sou yon peryòd tan."
+              }
+            ],
+            "example": "Yon grafik evolisyon ki montre tanperati chak mwa pandan yon ane fè wè klèman ki mwa ki pi cho ak ki mwa ki pi frèt, ak jan li chanje pwogresivman.",
+            "summary": "Grafik evolisyon se chwa ideyal pou montre jan yon valè chanje etap pa etap sou yon peryòd tan.",
+            "question": {
+              "q": "Ki kalite grafik pi bon pou montre tandans sou tan?",
+              "options": [
+                "Grafik evolisyon (line chart)",
+                "Grafik sikilè sèlman",
+                "Yon tablo san okenn grafik",
+                "Yon dokiman Word"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 180,
           "title": "Kreye yon dashboard estatistik otomatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "dashboard",
+            "intro": "Konbine plizyè grafik ak chif enpòtan sou yon sèl fèy Excel kreye yon dashboard ki mete ajou tèt li otomatikman lè done sous yo chanje.",
+            "terms": [
+              {
+                "term": "Tablo kwaze (pivot table)",
+                "def": "Zouti Excel ki rezime gwo kantite done rapid, san fòmil manyèl konplike."
+              },
+              {
+                "term": "Mizajou otomatik",
+                "def": "Lè grafik/rezime yo chanje tèt yo lè done sous orijinal yo modifye."
+              }
+            ],
+            "example": "Yon dashboard lavant ki konbine yon grafik ba (pa pwodwi), yon grafik evolisyon (pa mwa), ak kèk gwo chif kle (total, mwayèn) bay yon vi konplè nan yon sèl gade.",
+            "summary": "Yon dashboard Excel byen bati konbine plizyè vi (grafik, tablo kwaze, chif kle) pou rezime done konplèks rapidman.",
+            "question": {
+              "q": "Ki avantaj yon dashboard ki \"mizajou otomatikman\" genyen?",
+              "options": [
+                "Li rete egzat san w pa rebati l chak fwa done yo chanje",
+                "Li efase tout ansyen done yo",
+                "Li ranplase bezwen antre nouvo done",
+                "Li chanje non fichye a chak jou"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
