@@ -3,12 +3,10 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Modil 1 rive Modil 26** gen 240 vrè leson ak
-> kontni konplè. Tout lòt 60 leson yo (Modil 27 rive Modil 30) parèt nan app la
-> kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
-> bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
-> Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
-> pwochen faz.
+> **Eta aktyèl la (v1):** **Tout 30 modil yo (300 leson)** kounye a gen
+> vrè kontni konplè (entwodiksyon, mo kle, egzanp, rezime, ak kesyon
+> revizyon). Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat Kategori Leson"
+> yo pa bati ditou pou kounye a — yo rete nan plan pou yon pwochen faz.
 
 ## Rezime pwogram nan
 
@@ -361,7 +359,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 239. Kreye yon asistan pou yon aplikasyon.
 240. Verifye presizyon repons AI yo.
 
-## MODIL 27 — Antretyen ak jesyon aparèy
+## MODIL 27 — Antretyen ak jesyon aparèy ✅
 
 241. Konprann sik lavi yon òdinatè.
 242. Idantifye kalite laptop ak desktop.
@@ -379,7 +377,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 254. Kreye yon fich swivi reparasyon.
 255. Prepare yon rapò dyagnostik pou yon kliyan.
 
-## MODIL 28 — Komès ak antreprenarya dijital
+## MODIL 28 — Komès ak antreprenarya dijital ✅
 
 256. Konprann ekonomi dijital.
 257. Kreye yon mak komèsyal.
@@ -397,7 +395,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 269. Kreye yon plan devlopman antrepriz.
 270. Prezante yon pwojè devan envestisè.
 
-## MODIL 29 — Teknoloji pou lekòl ak enstitisyon
+## MODIL 29 — Teknoloji pou lekòl ak enstitisyon ✅
 
 271. Kreye yon rejis elèv dijital.
 272. Kreye yon sistèm jesyon pwofesè.
@@ -415,7 +413,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 284. Kreye yon dashboard pou yon enstitisyon.
 285. Konprann transfòmasyon dijital yon òganizasyon.
 
-## MODIL 30 — Inovasyon ak pwojè pratik
+## MODIL 30 — Inovasyon ak pwojè pratik ✅
 
 286. Konprann enprimant 3D.
 287. Entwodiksyon nan modèl 3D.

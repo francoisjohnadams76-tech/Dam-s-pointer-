@@ -353,6 +353,12 @@ const ACADEMY_ICONS = {
   clientserver: "🖥️",
   mobiledata: "📲",
   networkdesign: "🗺️",
+  printer3d: "🖨️",
+  ar: "🕶️",
+  vr: "🥽",
+  drone: "🛸",
+  solar: "☀️",
+  "smart-city": "🏙️",
 };
 
 let academyCurrentModuleId = null;

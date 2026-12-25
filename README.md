@@ -130,24 +130,24 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
 
 - Kategori 🎓 Tech Academy nan meni prensipal la kounye a mennen nan yon
   vrè espas aprantisaj, pa yon paj "Vini talè".
-- **Estrikti konplè**: 30 modil, 300 tit leson (tout pwogram itilizatè a
-  te bay la — gade `docs/tech-academy-curriculum.md` pou vèsyon konplè,
-  tèks, ak pwochen etap yo).
-- **Kontni reyèl ekri pou Modil 1 rive Modil 26** (240 leson total): Baz
-  enfòmatik, Sistèm operasyon, Lojisyèl ak zouti biwo, Antretyen aparèy,
-  Rezo ak entènèt, Pwogramasyon, Repwogramasyon/firmwèr, Entèlijans
-  atifisyèl, Chatbot, Opòtinite ekonomik, Telefòn/mobil, Materyèl
-  enfòmatik, Entènèt/sèvis dijital, Grafik/konsepsyon dijital, Foto/son/
-  videyo, Done/bazdone, Devlopman aplikasyon, Elektwonik/teknoloji
-  entèlijan, Jesyon ak enstitisyon, Karyè ak inovasyon teknolojik, Word
-  ak dokiman pwofesyonèl, Excel ak analiz estatistik, Rezo ak
-  enfrastrikti, Kreyasyon sit entènèt, Devlopman aplikasyon enteraktif,
-  Entèlijans atifisyèl ak otomatizasyon — chak leson gen entwodiksyon,
-  mo kle ak definisyon, egzanp pratik, rezime, ak yon kesyon revizyon
-  (quiz) ak repons.
-- Tout lòt 60 leson yo (Modil 27 rive 30) parèt kòm "**Vini talè**" —
-  tit la deja rezève, men kontni an poko ekri. Sa evite fo fonksyonalite
-  pandan n ap ranpli rès la pita, modil pa modil.
+- **Estrikti konplè ak kontni konplè**: 30 modil, 300 leson — **tout**
+  gen vrè kontni konplè (gade `docs/tech-academy-curriculum.md` pou lis
+  konplè tit yo): Baz enfòmatik, Sistèm operasyon, Lojisyèl ak zouti
+  biwo, Antretyen aparèy, Rezo ak entènèt, Pwogramasyon, Repwogramasyon/
+  firmwèr, Entèlijans atifisyèl, Chatbot, Opòtinite ekonomik, Telefòn/
+  mobil, Materyèl enfòmatik, Entènèt/sèvis dijital, Grafik/konsepsyon
+  dijital, Foto/son/videyo, Done/bazdone, Devlopman aplikasyon,
+  Elektwonik/teknoloji entèlijan, Jesyon ak enstitisyon, Karyè ak
+  inovasyon teknolojik, Word ak dokiman pwofesyonèl, Excel ak analiz
+  estatistik, Rezo ak enfrastrikti, Kreyasyon sit entènèt, Devlopman
+  aplikasyon enteraktif, Entèlijans atifisyèl ak otomatizasyon,
+  Antretyen ak jesyon aparèy, Komès ak antreprenarya dijital, Teknoloji
+  pou lekòl ak enstitisyon, Inovasyon ak pwojè pratik — chak leson gen
+  entwodiksyon, mo kle ak definisyon, egzanp pratik, rezime, ak yon
+  kesyon revizyon (quiz) ak repons.
+- Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat Kategori Leson" yo pa bati
+  ditou pou kounye a — yo rete nan plan pou yon pwochen faz (gade
+  `docs/tech-academy-curriculum.md`).
 - **Swiv pwogrè**: chak leson ka make "fini", konte pa modil, sove
   lokalman (localStorage) nan telefòn ou.
 - **Kontinye kote w te rete**: ekran akèy Tech Academy a montre dènye

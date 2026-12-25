@@ -8006,77 +8006,411 @@
         {
           "number": 241,
           "title": "Konprann sik lavi yon òdinatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "maintenance",
+            "intro": "Yon òdinatè gen yon sik lavi: achte/enstale, itilize ak antretyen, aparèy vin pi ansyen e pi lan, jiska l oblije ranplase — konprann sik sa a ede planifye depans ak antretyen.",
+            "terms": [
+              {
+                "term": "Sik lavi yon aparèy",
+                "def": "Etap yon aparèy pase depi premye itilizasyon jiska ranplasman li."
+              }
+            ],
+            "example": "Yon òdinatè biwo ka itilize 4-6 ane anvan li vin twò lan pou lojisyèl modèn, e li lè pou konsidere yon ranplasman oswa mizajou gwo pyès.",
+            "summary": "Konprann sik lavi yon aparèy ede planifye bidjè ak antretyen alavans olye tann yon pàn.",
+            "question": {
+              "q": "Poukisa li itil konprann sik lavi yon òdinatè?",
+              "options": [
+                "Pou planifye antretyen ak ranplasman alavans",
+                "Pou chanje adrès IP li otomatikman",
+                "Paske li obligatwa pou enstale lojisyèl",
+                "Pou konekte l ak Wi-Fi pi vit"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 242,
           "title": "Idantifye kalite laptop ak desktop.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "hardware-software",
+            "intro": "Laptop (pòtab) ak desktop (fiks) gen chak yon seri avantaj — laptop pòtab e ekonomize espas, desktop pi fasil pou amelyore pyès ak souvan pi pwisan pou menm pri.",
+            "terms": [
+              {
+                "term": "Laptop",
+                "def": "Òdinatè pòtab ki konbine tout pyès nan yon sèl bwat, ak batri entegre."
+              },
+              {
+                "term": "Desktop",
+                "def": "Òdinatè fiks ak pyès separe, souvan pi fasil pou amelyore."
+              }
+            ],
+            "example": "Yon moun k ap vwayaje souvan ta chwazi yon laptop pou pòtabilite, pandan yon biwo fiks ka prefere yon desktop pou pèfòmans ak pri pi avantajè.",
+            "summary": "Chwa ant laptop ak desktop depann de bezwen pòtabilite kont bezwen pèfòmans/pri.",
+            "question": {
+              "q": "Ki avantaj prensipal yon laptop genyen konpare ak yon desktop?",
+              "options": [
+                "Li pòtab e gen batri entegre",
+                "Li toujou pi pwisan pase nenpòt desktop",
+                "Li pa janm bezwen chaje",
+                "Li pi fasil pou amelyore pyès"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 243,
           "title": "Konprann modèl ak referans pyès.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "parts",
+            "intro": "Chak pyès (RAM, pwosesè, disk) gen yon modèl ak referans espesifik ki endike karakteristik ak konpatibilite li ak lòt pyès.",
+            "terms": [
+              {
+                "term": "Referans pyès",
+                "def": "Kòd oswa non espesifik ki idantifye yon modèl pyès egzak."
+              }
+            ],
+            "example": "Konnen referans egzak yon kat RAM (egzanp DDR4-3200) ede w jwenn yon ranplasman konpatib si yon moso domaje.",
+            "summary": "Konnen modèl ak referans pyès yo ede w achte oswa ranplase pyès konpatib korèkteman.",
+            "question": {
+              "q": "Poukisa konnen referans egzak yon pyès enpòtan?",
+              "options": [
+                "Pou jwenn yon ranplasman konpatib",
+                "Pou chanje koulè ekran an",
+                "Pou konekte ak Wi-Fi pi vit",
+                "Pou efase viris otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 244,
           "title": "Konprann konpatibilite RAM.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ram",
+            "intro": "Pa tout kat RAM konpatib ak tout kat mè — tip (DDR4, DDR5), vitès, ak fòma (desktop/laptop) dwe koresponn ak sa kat mè a aksepte.",
+            "terms": [
+              {
+                "term": "Konpatibilite RAM",
+                "def": "Konkòdans ant tip, vitès, ak fòma yon kat RAM ak sa kat mè a sipòte."
+              }
+            ],
+            "example": "Enstale yon kat RAM DDR5 nan yon kat mè ki sipòte sèlman DDR4 pa ap mache, menm si fòm fizik la sanble pre.",
+            "summary": "Verifye konpatibilite RAM anvan achte evite achte yon pyès ki pa ap mache nan machin lan.",
+            "question": {
+              "q": "Ki eleman ou dwe verifye anvan achte kat RAM pou yon machin?",
+              "options": [
+                "Tip, vitès, ak fòma kat mè a sipòte",
+                "Koulè kat la sèlman",
+                "Mak faktori a sèlman",
+                "Pri kat la sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 245,
           "title": "Konprann konpatibilite depo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "storage",
+            "intro": "Menm jan ak RAM, depo (disk dur/SSD) gen konpatibilite ki depann de koneksyon (SATA, NVMe) kat mè a sipòte.",
+            "terms": [
+              {
+                "term": "Konpatibilite depo",
+                "def": "Konkòdans ant tip koneksyon yon disk (SATA, NVMe) ak sa kat mè a sipòte."
+              }
+            ],
+            "example": "Yon SSD NVMe mande yon pò M.2 espesifik sou kat mè a — si machin lan pa gen pò sa a, SSD sa a pa ka enstale dirèkteman.",
+            "summary": "Verifye tip koneksyon depo (SATA vs NVMe) anvan achte evite yon achte ki pa konpatib.",
+            "question": {
+              "q": "Ki de tip koneksyon kouran pou disk/SSD yo site nan leson sa a?",
+              "options": [
+                "SATA ak NVMe",
+                "USB ak HDMI",
+                "Bluetooth ak Wi-Fi",
+                "RJ45 ak RJ11"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 246,
           "title": "Konprann tanperati òdinatè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "cooling",
+            "intro": "Yon òdinatè ki two cho riske domaje pyès li yo oswa ralanti pèfòmans — konnen siy tanperati twò wo ede w entèveni anvan domaj grav.",
+            "terms": [
+              {
+                "term": "Surchofaj (overheating)",
+                "def": "Eta kote yon aparèy vin twò cho pou fonksyone kòrèkteman."
+              }
+            ],
+            "example": "Yon laptop ki toujou cho anpil ak vantilatè k ap fè bri fò souvan bezwen netwayaj enteryè pou retire pousyè ki bloke sikilasyon lè a.",
+            "summary": "Siveye tanperati yon aparèy ede evite pàn ki ta ka koute chè pou repare pita.",
+            "question": {
+              "q": "Ki konsekans posib yon òdinatè ki twò cho souvan?",
+              "options": [
+                "Domaj pyès ak ralantisman pèfòmans",
+                "Vitès entènèt ap monte otomatikman",
+                "RAM ap double gwosè li",
+                "Batri ap chaje pi vit"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 247,
           "title": "Idantifye siy yon aparèy bezwen antretyen.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "troubleshoot",
+            "intro": "Siy tankou bri etranj, ralantisman sibit, ekran ble, oswa bri vantilatè fò anonse yon aparèy ka bezwen antretyen anvan yon pàn total.",
+            "terms": [
+              {
+                "term": "Siy avètisman (warning sign)",
+                "def": "Yon endikasyon ki montre yon pwoblèm ap devlope anvan l vin grav."
+              }
+            ],
+            "example": "Yon òdinatè ki pran plis tan pase nòmal pou louvri menm lojisyèl li toujou louvri ka siyal yon disk ki kòmanse fè pàn.",
+            "summary": "Rekonèt siy avètisman bonè pèmèt prevansyon olye repare apre yon pàn total.",
+            "question": {
+              "q": "Ki youn nan siy ki ka montre yon aparèy bezwen antretyen?",
+              "options": [
+                "Ralantisman sibit oswa bri etranj",
+                "Yon chanjman koulè ekran dekoratif",
+                "Yon mizajou lojisyèl fèt san pwoblèm",
+                "Yon notifikasyon nòmal"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 248,
           "title": "Netwayaj ekstèn aparèy.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "maintenance",
+            "intro": "Netwayaj ekstèn regilye (ekran, klavye, pò) kenbe yon aparèy pwòp e evite pousyè/salte afekte boutong ak koneksyon yo.",
+            "terms": [
+              {
+                "term": "Netwayaj ekstèn",
+                "def": "Pwosesis pou retire salte ak pousyè sou sifas ak pò yon aparèy."
+              }
+            ],
+            "example": "Itilize yon twal mikrofib sèk pou netwaye ekran ak yon ti bwòs pou retire pousyè nan klavye evite domaj sou sifas delika yo.",
+            "summary": "Netwayaj ekstèn regilye se yon antretyen senp ki pwolonje lavi yon aparèy e kenbe l pwòp.",
+            "question": {
+              "q": "Ki objektif netwayaj ekstèn regilye yon aparèy?",
+              "options": [
+                "Evite pousyè/salte afekte boutong ak koneksyon",
+                "Ogmante RAM aparèy la",
+                "Chanje adrès IP li",
+                "Pwolonje lisans lojisyèl la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 249,
           "title": "Konprann mesaj erè sistèm.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "troubleshoot",
+            "intro": "Mesaj erè sistèm bay endikasyon sou kisa ki pa mache — li e konprann yo (olye fèmen yo san li) ede idantifye kòz yon pwoblèm pi vit.",
+            "terms": [
+              {
+                "term": "Mesaj erè (error message)",
+                "def": "Tèks sistèm oswa aplikasyon afiche pou endike yon pwoblèm espesifik."
+              }
+            ],
+            "example": "Yon mesaj erè ki site \"disk plen\" dirèkteman di w pwoblèm lan (pa gen plas), olye w chèche san direksyon nan tout sistèm nan.",
+            "summary": "Li ak konprann mesaj erè yo akselere pwosesis dyagnostik ak repare yon pwoblèm.",
+            "question": {
+              "q": "Poukisa li enpòtan li yon mesaj erè olye fèmen l san atansyon?",
+              "options": [
+                "Li souvan bay yon endikasyon dirèk sou kòz pwoblèm nan",
+                "Paske li toujou dekoratif san sans",
+                "Paske lalwa egzije sa",
+                "Paske li chanje koulè ekran an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 250,
           "title": "Konprann jesyon aplikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "maintenance",
+            "intro": "Jesyon aplikasyon enkli enstale, dezenstale, ak mete ajou lojisyèl regilyèman pou kenbe yon sistèm an bon sante e sekirize.",
+            "terms": [
+              {
+                "term": "Jesyon aplikasyon",
+                "def": "Pwosesis kontwole ki lojisyèl enstale, itilize, ak mete ajou sou yon aparèy."
+              }
+            ],
+            "example": "Dezenstale aplikasyon yon moun pa itilize ankò libere espas depo e diminye risk sekirite ki ka vini ak lojisyèl ki pa mete ajou.",
+            "summary": "Bon jesyon aplikasyon kenbe yon aparèy rapid, òganize, e pwoteje.",
+            "question": {
+              "q": "Ki avantaj dezenstale aplikasyon ou pa itilize ankò?",
+              "options": [
+                "Libere espas depo e diminye risk sekirite",
+                "Ogmante otomatikman vitès entènèt",
+                "Chanje adrès MAC aparèy la",
+                "Double gwosè RAM lan"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 251,
           "title": "Konprann jesyon batri.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "battery",
+            "intro": "Jesyon batri enkli bon pratik chaje (pa kite l desann a 0% souvan, pa toujou kite l nan 100%) pou pwolonje lavi batri a sou tan.",
+            "terms": [
+              {
+                "term": "Sik chaj",
+                "def": "Yon sik konplè chaj (0% a 100%) batri a fè sou tout lavi li."
+              }
+            ],
+            "example": "Kenbe batri yon laptop ant 20% ak 80% pifò tan, olye toujou chaje l 0-100%, ka pwolonje lavi batri a sou plizyè ane.",
+            "summary": "Bon jesyon batri pwolonje lavi itil batri a e evite degradasyon twò rapid.",
+            "question": {
+              "q": "Ki youn nan bon pratik pou pwolonje lavi yon batri?",
+              "options": [
+                "Evite kite batri a toujou desann a 0% oswa rete 100%",
+                "Toujou kite l chaje 24/24",
+                "Toujou kite l desann a 0% anvan chaje l",
+                "Chaje l ak nenpòt chajè san enpòtans"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 252,
           "title": "Konprann mizajou sistèm.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "update",
+            "intro": "Mizajou sistèm korije erè, fèmen twou sekirite, e pafwa ajoute nouvo fonksyon — enstale yo regilyèman kenbe yon aparèy an sekirite e stab.",
+            "terms": [
+              {
+                "term": "Mizajou sistèm",
+                "def": "Nouvo vèsyon lojisyèl sistèm ki korije erè oswa ajoute fonksyon."
+              }
+            ],
+            "example": "Yon mizajou sekirite ka fèmen yon twou ki ta pèmèt yon atakan antre nan sistèm nan — enstale l rapid diminye risk sa a.",
+            "summary": "Mete sistèm ajou regilyèman se youn nan pi bon pwoteksyon kont pwoblèm sekirite ak enstabilite.",
+            "question": {
+              "q": "Poukisa li enpòtan enstale mizajou sistèm regilyèman?",
+              "options": [
+                "Yo korije erè e fèmen twou sekirite",
+                "Yo toujou diminye vitès aparèy la",
+                "Yo efase tout done itilizatè yo",
+                "Yo obligatwa chanje modpas chak fwa"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 253,
           "title": "Òganize yon atelye enfòmatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "maintenance",
+            "intro": "Yon atelye enfòmatik byen òganize gen zouti ak pyès klase, yon espas travay klè, ak yon sistèm pou swiv aparèy ki antre pou reparasyon.",
+            "terms": [
+              {
+                "term": "Atelye enfòmatik",
+                "def": "Espas travay espesyalize pou dyagnostik ak repare aparèy enfòmatik."
+              }
+            ],
+            "example": "Yon ti biznis reparasyon ka òganize zouti yo (tounvis, pens, milti-mèt) sou yon tablo kote chak zouti gen pwòp plas li, pou jwenn yo rapid.",
+            "summary": "Yon atelye byen òganize ogmante efikasite ak pwofesyonalis sèvis reparasyon ou ofri.",
+            "question": {
+              "q": "Ki avantaj yon atelye enfòmatik byen òganize genyen?",
+              "options": [
+                "Efikasite pi wo ak travay pi pwofesyonèl",
+                "Li elimine bezwen zouti",
+                "Li otomatikman repare aparèy yo",
+                "Li ranplase bezwen klaye ak kliyan yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 254,
           "title": "Kreye yon fich swivi reparasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "docs",
+            "intro": "Yon fich swivi reparasyon anrejistre istwa chak aparèy ki pase nan atelye a — dat, pwoblèm, solisyon, ak pri — itil pou referans ak kliyan.",
+            "terms": [
+              {
+                "term": "Fich swivi reparasyon",
+                "def": "Dokiman ki anrejistre istorik enterasyon ak reparasyon yon aparèy espesifik."
+              }
+            ],
+            "example": "Si yon kliyan retounen ak menm aparèy la 2 mwa apre, fich swivi a montre rapid ki pwoblèm te deja trete e ki pyès te deja ranplase.",
+            "summary": "Yon fich swivi byen kenbe ede bay sèvis pi rapid e evite repete menm dyagnostik yo.",
+            "question": {
+              "q": "Ki enfòmasyon enpòtan yon fich swivi reparasyon ta dwe genyen?",
+              "options": [
+                "Dat, pwoblèm, solisyon, ak pri",
+                "Sèlman non kliyan an",
+                "Sèlman mak aparèy la",
+                "Sèlman adrès IP aparèy la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 255,
           "title": "Prepare yon rapò dyagnostik pou yon kliyan.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "docs",
+            "intro": "Yon rapò dyagnostik pou yon kliyan eksplike kleman ki pwoblèm aparèy la genyen, ki tès yo fè, ak ki solisyon yo rekòmande, nan yon lang senp.",
+            "terms": [
+              {
+                "term": "Rapò dyagnostik",
+                "def": "Dokiman ki rezime pwoblèm yon aparèy, tès fèt, ak solisyon rekòmande."
+              }
+            ],
+            "example": "Yon rapò ka di: \"Disk dur la ap fè bri etranj e pèdi done. Rekòmandasyon: ranplase ak yon SSD nouvo pou evite pèt done konplè.\"",
+            "summary": "Yon rapò dyagnostik klè bay kliyan konfyans e ede yo pran yon bon desizyon sou repare oswa ranplase.",
+            "question": {
+              "q": "Ki objektif yon rapò dyagnostik pou yon kliyan?",
+              "options": [
+                "Eksplike pwoblèm ak rekòmandasyon klèman",
+                "Kache enfòmasyon teknik yo nan men kliyan an",
+                "Ogmante pri reparasyon san rezon",
+                "Ranplase bezwen pou pale ak kliyan an"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -8088,77 +8422,407 @@
         {
           "number": 256,
           "title": "Konprann ekonomi dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ecommerce",
+            "intro": "Ekonomi dijital refere a tout aktivite ekonomik ki fèt atravè entènèt ak teknoloji dijital — vant sou entènèt, sèvis an liy, travay a distans.",
+            "terms": [
+              {
+                "term": "Ekonomi dijital",
+                "def": "Aktivite ekonomik ki depann de teknoloji dijital ak entènèt."
+              }
+            ],
+            "example": "Yon moun ki vann atizay li sou rezo sosyal, oswa yon pwofesè ki bay kou an liy, toulède fè pati ekonomi dijital la.",
+            "summary": "Ekonomi dijital louvri nouvo opòtinite biznis ki pa t egziste anvan entènèt.",
+            "question": {
+              "q": "Kisa ekonomi dijital reprezante?",
+              "options": [
+                "Aktivite ekonomik ki depann de teknoloji dijital ak entènèt",
+                "Sèlman lajan kach tradisyonèl",
+                "Sèlman biznis gwo konpayi entènasyonal",
+                "Yon kalite lajan vityèl espesifik"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 257,
           "title": "Kreye yon mak komèsyal.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "logo",
+            "intro": "Yon mak komèsyal (brand) se idantite yon antrepriz — non, logo, koulè, ak valè ki fè l rekonèt e diferan de konkiran yo.",
+            "terms": [
+              {
+                "term": "Mak komèsyal (brand)",
+                "def": "Idantite vizyèl ak valè ki idantifye yon antrepriz ak sa li reprezante."
+              }
+            ],
+            "example": "Yon ti biznis boulanjri ka chwazi yon non memorab, yon logo senp, ak koulè kalm pou kreye yon mak ki fè kliyan rekonèt yo fasilman.",
+            "summary": "Yon mak byen panse ede yon antrepriz rete nan tèt kliyan yo e diferansye l de konkiran yo.",
+            "question": {
+              "q": "Ki eleman ki fè pati yon mak komèsyal?",
+              "options": [
+                "Non, logo, koulè, ak valè antrepriz la",
+                "Sèlman pri pwodwi yo",
+                "Sèlman adrès biznis la",
+                "Sèlman kantite anplwaye"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 258,
           "title": "Kreye yon plan biznis.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "entrepreneur",
+            "intro": "Yon plan biznis dekri objektif, sèvis, mache sib, ak estrateji yon antrepriz — li itil pou gide desizyon ak konvenk envestisè.",
+            "terms": [
+              {
+                "term": "Plan biznis",
+                "def": "Dokiman ki dekri objektif, sèvis, mache, ak estrateji yon antrepriz."
+              }
+            ],
+            "example": "Yon plan biznis pou yon sèvis livrezon ta dekri kliyan sib yo, zòn sèvis, pri, ak kijan yo pral jwenn premye kliyan yo.",
+            "summary": "Yon plan biznis klè se yon zouti esansyèl pou lanse e dirije yon antrepriz san pèdi direksyon.",
+            "question": {
+              "q": "Ki objektif yon plan biznis?",
+              "options": [
+                "Dekri objektif, mache, ak estrateji antrepriz la",
+                "Enprime kat vizit",
+                "Chanje lwa sou taks yo",
+                "Kreye yon sit entènèt otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 259,
           "title": "Konprann depans ak benefis.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chart",
+            "intro": "Konprann diferans ant depans (lajan ki sòti) ak benefis (sa ki rete apre depans) esansyèl pou konnen si yon antrepriz ap pwofitab.",
+            "terms": [
+              {
+                "term": "Benefis (profit)",
+                "def": "Diferans ant revni ak depans total yon antrepriz."
+              }
+            ],
+            "example": "Yon biznis ki fè $1000 lavant ak $700 depans gen yon benefis $300 — konnen chif sa a ede konnen si biznis la vrèman pwofitab.",
+            "summary": "Swiv depans ak benefis regilyèman ede yon antreprenè pran bon desizyon sou direksyon biznis li.",
+            "question": {
+              "q": "Kijan ou kalkile benefis yon antrepriz?",
+              "options": [
+                "Revni total mwens depans total",
+                "Depans total sèlman",
+                "Revni total plis depans",
+                "Kantite kliyan sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 260,
           "title": "Prepare yon bidjè antrepriz.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chart",
+            "intro": "Yon bidjè antrepriz planifye davans konbyen lajan pral antre ak sòti chak mwa, pou evite sipriz ak jere resous yo byen.",
+            "terms": [
+              {
+                "term": "Bidjè antrepriz",
+                "def": "Plan finansye ki prevwa revni ak depans yon antrepriz sou yon peryòd."
+              }
+            ],
+            "example": "Yon bidjè mansyèl ka prevwa $500 pou materyèl, $200 pou piblisite, ak $300 pou lòt depans, pou konnen alavans si lajan an ap sifi.",
+            "summary": "Yon bidjè byen prepare ede yon antreprenè evite depans san kontwòl e planifye kwasans.",
+            "question": {
+              "q": "Ki objektif yon bidjè antrepriz?",
+              "options": [
+                "Planifye davans revni ak depans yo",
+                "Chanje non antrepriz la",
+                "Kreye yon logo otomatikman",
+                "Konekte ak rezo sosyal"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 261,
           "title": "Kreye yon katalòg sèvis.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "catalog",
+            "intro": "Yon katalòg sèvis prezante kleman tout sa yon antrepriz ofri, ak deskripsyon ak pri, pou kliyan konprann byen opsyon yo genyen.",
+            "terms": [
+              {
+                "term": "Katalòg sèvis",
+                "def": "Lis klè tout sèvis yon antrepriz ofri ak deskripsyon ak pri yo."
+              }
+            ],
+            "example": "Yon teknisyen reparasyon ka kreye yon katalòg ak twa sèvis: \"Dyagnostik - $20\", \"Chanje ekran - $80\", \"Netwayaj konplè - $30\".",
+            "summary": "Yon katalòg sèvis klè evite konfizyon ak ede kliyan deside pi fasil.",
+            "question": {
+              "q": "Ki itilite yon katalòg sèvis genyen pou yon antrepriz?",
+              "options": [
+                "Li montre kleman sèvis ak pri yo bay kliyan",
+                "Li ranplase bezwen pou gen kliyan",
+                "Li otomatikman ogmante pri yo",
+                "Li konekte ak yon routé"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 262,
           "title": "Konprann maketing dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "social",
+            "intro": "Maketing dijital se fè piblisite ak pwomosyon yon antrepriz atravè entènèt — rezo sosyal, imèl, oswa motè rechèch — pou touche plis kliyan.",
+            "terms": [
+              {
+                "term": "Maketing dijital",
+                "def": "Fè piblisite ak pwomosyon yon biznis atravè zouti ak platfòm dijital."
+              }
+            ],
+            "example": "Yon ti biznis ka itilize paj Facebook li pou pataje foto pwodwi, pri, ak temwayaj kliyan satisfè pou atire plis moun achte.",
+            "summary": "Maketing dijital ofri yon fason ekonomik pou touche plis moun pase piblisite tradisyonèl.",
+            "question": {
+              "q": "Kisa maketing dijital itilize pou fè piblisite?",
+              "options": [
+                "Zouti ak platfòm dijital (rezo sosyal, imèl, entènèt)",
+                "Sèlman radyo ak televizyon",
+                "Sèlman afich sou mi",
+                "Sèlman kat vizit enprime"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 263,
           "title": "Kreye yon kanpay piblisite.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "social",
+            "intro": "Yon kanpay piblisite se yon seri aksyon pwomosyon òganize otou yon objektif espesifik, tankou lanse yon nouvo pwodwi oswa ogmante vant pandan yon peryòd.",
+            "terms": [
+              {
+                "term": "Kanpay piblisite",
+                "def": "Yon seri aksyon pwomosyon òganize pou yon objektif ak peryòd espesifik."
+              }
+            ],
+            "example": "Yon boutik ka òganize yon kanpay \"Bon Fèt\" ak rabè 15% pandan de semèn, ak piblikasyon chak jou sou rezo sosyal pou anonse li.",
+            "summary": "Yon kanpay byen planifye konsantre efò pwomosyon yo sou yon objektif klè ak limite nan tan.",
+            "question": {
+              "q": "Kisa ki karakterize yon kanpay piblisite?",
+              "options": [
+                "Yon objektif espesifik ak yon peryòd limite",
+                "Yon sèl piblikasyon san okenn plan",
+                "Yon pri ki pa janm chanje",
+                "Yon logo nouvo chak jou"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 264,
           "title": "Jesyon kominote sou rezo sosyal.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "social",
+            "intro": "Jesyon kominote sou rezo sosyal enkli reponn kòmantè, kreye kontni regilye, ak kenbe yon relasyon pozitif ak moun ki swiv paj ou a.",
+            "terms": [
+              {
+                "term": "Jesyon kominote (community management)",
+                "def": "Pwosesis entèraji ak kenbe relasyon ak moun ki swiv yon mak sou rezo sosyal."
+              }
+            ],
+            "example": "Yon antrepriz ki reponn rapid ak amikal kòmantè ak kesyon kliyan sou Facebook bati konfyans e fidelite pi fò pase youn ki inyore yo.",
+            "summary": "Bon jesyon kominote transfòme swivè yo an kliyan fidèl e defansè mak la.",
+            "question": {
+              "q": "Ki enpòtans reponn kòmantè ak kesyon kliyan sou rezo sosyal?",
+              "options": [
+                "Li bati konfyans ak fidelite kliyan yo",
+                "Li otomatikman ogmante pri yo",
+                "Li ranplase bezwen yon katalòg",
+                "Li chanje non antrepriz la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 265,
           "title": "Prepare yon kalandriye piblikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "schedule",
+            "intro": "Yon kalandriye piblikasyon planifye davans ki kontni pral pibliye ki jou, pou kenbe yon prezans konsistan san eskanpwè chak jou.",
+            "terms": [
+              {
+                "term": "Kalandriye piblikasyon",
+                "def": "Plan ki organize alavans ki kontni pibliye ki jou sou rezo sosyal."
+              }
+            ],
+            "example": "Yon antrepriz ka planifye pibliye yon kontni edikatif lendi, yon pwomosyon mèkredi, ak yon temwayaj kliyan vandredi, chak semèn.",
+            "summary": "Yon kalandriye planifye byen kenbe yon prezans regilye e konsistan san estrès dènye minit.",
+            "question": {
+              "q": "Ki objektif yon kalandriye piblikasyon?",
+              "options": [
+                "Planifye davans kontni pou kenbe prezans regilye",
+                "Chanje logo mak la chak semèn",
+                "Efase ansyen piblikasyon yo",
+                "Konekte ak yon bazdone kliyan"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 266,
           "title": "Kreye yon sistèm kòmand.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "app-data",
+            "intro": "Yon sistèm kòmand swiv demann kliyan yo soti nan kòmann jiska livrezon, ede antrepriz jere stock ak livrezon san konfizyon.",
+            "terms": [
+              {
+                "term": "Sistèm kòmand",
+                "def": "Zouti ki swiv demann kliyan soti nan kòmann jiska livrezon konplete."
+              }
+            ],
+            "example": "Yon restoran ka itilize yon sistèm kòmand senp pou swiv ki kòmann an preparasyon, ki pare pou livrezon, ak ki deja livre.",
+            "summary": "Yon sistèm kòmand byen jere diminye erè ak amelyore satisfaksyon kliyan.",
+            "question": {
+              "q": "Pou ki objektif yon sistèm kòmand itil?",
+              "options": [
+                "Swiv demann kliyan soti nan kòmann jiska livrezon",
+                "Chanje adrès kliyan an otomatikman",
+                "Kreye logo pou antrepriz la",
+                "Enstale lojisyèl sou òdinatè"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 267,
           "title": "Kreye yon sistèm fakti dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chart",
+            "intro": "Yon sistèm fakti dijital kreye ak estoke fakti elektwonik pou kliyan, pi fasil pou swiv pase fakti papye e redui erè kalkil.",
+            "terms": [
+              {
+                "term": "Fakti dijital",
+                "def": "Yon dokiman fakti kreye ak jere elektwonikman olye sou papye."
+              }
+            ],
+            "example": "Yon antrepriz ka itilize yon tablo Excel oswa yon zouti espesyalize pou jenere fakti otomatikman ak total ak taks kalkile san erè.",
+            "summary": "Yon sistèm fakti dijital akselere pwosesis fakti e diminye risk erè kalkil manyèl.",
+            "question": {
+              "q": "Ki avantaj yon sistèm fakti dijital genyen konpare ak fakti papye?",
+              "options": [
+                "Pi fasil pou swiv ak diminye erè kalkil",
+                "Li ranplase bezwen pou gen kliyan",
+                "Li otomatikman diminye pri pwodwi",
+                "Li elimine bezwen taks"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 268,
           "title": "Konprann eksperyans kliyan.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "service",
+            "intro": "Eksperyans kliyan se tout santiman yon kliyan genyen lè l entèraji ak yon antrepriz — soti nan premye kontak jiska sèvis apre vant.",
+            "terms": [
+              {
+                "term": "Eksperyans kliyan (customer experience)",
+                "def": "Tout enpresyon ak santiman yon kliyan genyen nan relasyon l ak yon antrepriz."
+              }
+            ],
+            "example": "Yon kliyan ki resevwa yon repons rapid, yon sèvis koutwa, ak yon pwodwi ki byen anbale gen yon bon eksperyans, menm si pwodwi a senp.",
+            "summary": "Yon bon eksperyans kliyan fè moun retounen e rekòmande antrepriz la bay lòt moun.",
+            "question": {
+              "q": "Kisa \"eksperyans kliyan\" reprezante?",
+              "options": [
+                "Tout santiman kliyan genyen nan relasyon l ak antrepriz la",
+                "Sèlman pri pwodwi a",
+                "Sèlman kantite pwodwi disponib",
+                "Sèlman lokal fizik biznis la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 269,
           "title": "Kreye yon plan devlopman antrepriz.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "entrepreneur",
+            "intro": "Yon plan devlopman antrepriz dekri etap konkrè pou yon biznis grandi — nouvo sèvis, nouvo mache, oswa plis anplwaye, sou yon peryòd tan defini.",
+            "terms": [
+              {
+                "term": "Plan devlopman",
+                "def": "Etap konkrè yon antrepriz prevwa pou grandi sou tan."
+              }
+            ],
+            "example": "Yon ti biznis reparasyon ka gen yon plan devlopman: ane 1 sèvis lokal, ane 2 ouvri yon dezyèm pwen sèvis, ane 3 ofri fòmasyon pou lòt teknisyen.",
+            "summary": "Yon plan devlopman klè gide yon antreprenè pran desizyon estratejik olye reyaji san direksyon.",
+            "question": {
+              "q": "Ki objektif yon plan devlopman antrepriz?",
+              "options": [
+                "Dekri etap konkrè pou antrepriz la grandi",
+                "Chanje logo a chak ane",
+                "Elimine bezwen pou gen kliyan",
+                "Ranplase bezwen pou gen anplwaye"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 270,
           "title": "Prezante yon pwojè devan envestisè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "entrepreneur",
+            "intro": "Prezante yon pwojè devan envestisè mande yon mesaj klè: pwoblèm w ap rezoud, solisyon w, mache sib, ak kijan w pral itilize lajan yo envesti.",
+            "terms": [
+              {
+                "term": "Pitch envestisè",
+                "def": "Prezantasyon kout ki konvenk envestisè sipòte yon pwojè oswa antrepriz."
+              }
+            ],
+            "example": "Yon pitch ka kòmanse ak pwoblèm (\"Anpil ti biznis pa gen aksè a kontabilite senp\"), apre solisyon (\"yon app senp pou swiv lavant/depans\"), epi demann envestisman an.",
+            "summary": "Yon bon pitch klè ak konsantre bay envestisè konfyans nan yon pwojè e nan moun k ap prezante l la.",
+            "question": {
+              "q": "Ki eleman kle yon pitch devan envestisè ta dwe genyen?",
+              "options": [
+                "Pwoblèm, solisyon, mache sib, ak itilizasyon lajan an",
+                "Sèlman non antrepriz la",
+                "Sèlman koulè logo a",
+                "Sèlman kantite anplwaye kounye a"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -8170,77 +8834,411 @@
         {
           "number": 271,
           "title": "Kreye yon rejis elèv dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "school",
+            "intro": "Yon rejis elèv dijital ranplase kaye papye tradisyonèl ak yon fichye oswa aplikasyon ki kenbe enfòmasyon chak elèv — non, klas, kontak paran, nòt.",
+            "terms": [
+              {
+                "term": "Rejis elèv dijital",
+                "def": "Yon sistèm elektwonik ki estoke enfòmasyon chak elèv nan yon enstitisyon."
+              }
+            ],
+            "example": "Yon lekòl ka itilize yon tablo Excel ak yon liy pou chak elèv, kolòn pou non, klas, ak nimewo telefòn paran, pi fasil pou jwenn pase chèche nan kaye papye.",
+            "summary": "Yon rejis dijital byen bati fè jesyon enfòmasyon elèv pi rapid e pi fiyab pase sistèm papye.",
+            "question": {
+              "q": "Ki avantaj yon rejis elèv dijital genyen konpare ak yon kaye papye?",
+              "options": [
+                "Pi rapid pou jwenn ak jere enfòmasyon",
+                "Li elimine bezwen pou gen non elèv yo",
+                "Li otomatikman anseye kou yo",
+                "Li ranplase bezwen pwofesè"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 272,
           "title": "Kreye yon sistèm jesyon pwofesè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "hr",
+            "intro": "Yon sistèm jesyon pwofesè swiv enfòmasyon tankou matyè yo anseye, orè yo, ak dokiman administratif ki gen rapò ak chak pwofesè.",
+            "terms": [
+              {
+                "term": "Jesyon pwofesè",
+                "def": "Swivi enfòmasyon, orè, ak dokiman ki gen rapò ak kò pwofesoral yon enstitisyon."
+              }
+            ],
+            "example": "Yon direktè lekòl ka itilize yon tablo ki montre ki pwofesè anseye ki matyè, ki jou, ak nan ki salklas, pou fasilman fè chanjman orè.",
+            "summary": "Yon bon sistèm jesyon pwofesè ede administrasyon yon lekòl òganize anseyman an efikasman.",
+            "question": {
+              "q": "Ki kalite enfòmasyon yon sistèm jesyon pwofesè ta ka swiv?",
+              "options": [
+                "Matyè yo anseye ak orè yo",
+                "Sèlman adrès IP telefòn yo",
+                "Sèlman koulè machin yo",
+                "Sèlman nòt elèv yo sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 273,
           "title": "Kreye yon kanè dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "school",
+            "intro": "Yon kanè dijital ranplase kanè papye tradisyonèl, kenbe nòt, kòmantè, ak kondwit elèv yo nan yon fòma elektwonik paran ka gade.",
+            "terms": [
+              {
+                "term": "Kanè dijital",
+                "def": "Vèsyon elektwonik yon kanè lekòl ak nòt ak kòmantè elèv yo."
+              }
+            ],
+            "example": "Yon paran ka resevwa yon lyen pou gade kanè dijital pitit li chak trimès, san l pa bezwen ale lekòl la pou jwenn yon kopi papye.",
+            "summary": "Yon kanè dijital fasilite aksè paran yo a enfòmasyon akademik pitit yo nenpòt lè.",
+            "question": {
+              "q": "Ki avantaj yon kanè dijital genyen pou paran yo?",
+              "options": [
+                "Yo ka gade l san ale lekòl la fizikman",
+                "Li elimine bezwen pou gen nòt",
+                "Li otomatikman amelyore nòt elèv yo",
+                "Li ranplase bezwen pwofesè antyèman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 274,
           "title": "Kreye yon bibliyotèk dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "school",
+            "intro": "Yon bibliyotèk dijital bay aksè a liv, atik, ak resous edikatif an fòma elektwonik, san limit espas fizik yon bibliyotèk tradisyonèl.",
+            "terms": [
+              {
+                "term": "Bibliyotèk dijital",
+                "def": "Koleksyon liv ak resous edikatif ki aksesib an fòma elektwonik."
+              }
+            ],
+            "example": "Yon lekòl ak ti espas ka ofri elèv yo aksè a dè santèn liv nan fòma PDF, san yo pa bezwen yon gwo salklas plen ak etajè.",
+            "summary": "Yon bibliyotèk dijital elaji aksè a resous edikatif menm kote espas fizik limite.",
+            "question": {
+              "q": "Ki avantaj yon bibliyotèk dijital konpare ak youn fizik?",
+              "options": [
+                "Pa gen limit espas fizik pou estoke resous",
+                "Li elimine bezwen li liv antyèman",
+                "Li toujou pi chè pase bibliyotèk fizik",
+                "Li ranplase bezwen pwofesè"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 275,
           "title": "Kreye yon kalandriye akademik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "schedule",
+            "intro": "Yon kalandriye akademik planifye tout dat enpòtan ane lekòl la — kòmansman, egzamen, vakans — pou tout moun konnen alavans.",
+            "terms": [
+              {
+                "term": "Kalandriye akademik",
+                "def": "Plan ki montre dat enpòtan ane lekòl la (egzamen, vakans, aktivite)."
+              }
+            ],
+            "example": "Yon kalandriye akademik ka montre \"Egzamen final: 15-20 jen\" e \"Vakans Nwèl: 20 desanm - 6 janvye\" pou tout paran ak elèv ka planifye alavans.",
+            "summary": "Yon kalandriye akademik klè evite konfizyon sou dat enpòtan pou tout moun nan yon enstitisyon.",
+            "question": {
+              "q": "Ki objektif yon kalandriye akademik?",
+              "options": [
+                "Montre dat enpòtan ane lekòl la alavans",
+                "Swiv prezans elèv yo chak jou",
+                "Kreye nòt egzamen yo",
+                "Jere peman kòb lekòl"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 276,
           "title": "Kreye yon sistèm prezans.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "schedule",
+            "intro": "Yon sistèm prezans dijital swiv ki elèv prezan oswa absan chak jou, ka jenere rapò otomatik pou direksyon ak paran yo.",
+            "terms": [
+              {
+                "term": "Sistèm prezans dijital",
+                "def": "Zouti elektwonik ki swiv prezans/absans elèv/anplwaye chak jou."
+              }
+            ],
+            "example": "Yon lekòl ka itilize yon aplikasyon kote pwofesè make prezans sou telefòn yo, e sistèm nan jenere otomatikman yon rapò absans chak semèn.",
+            "summary": "Yon sistèm prezans dijital sove tan e diminye erè konpare ak liv prezans papye.",
+            "question": {
+              "q": "Ki avantaj yon sistèm prezans dijital ofri?",
+              "options": [
+                "Li sove tan e diminye erè konpare ak papye",
+                "Li elimine bezwen pou elèv yo vini lekòl",
+                "Li otomatikman amelyore nòt yo",
+                "Li chanje kalandriye akademik la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 277,
           "title": "Kreye yon sistèm enskripsyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "schedule",
+            "intro": "Yon sistèm enskripsyon dijital pèmèt paran enskri pitit yo nan yon lekòl an liy, ranpli fòm, e telechaje dokiman san ale fizikman.",
+            "terms": [
+              {
+                "term": "Enskripsyon dijital",
+                "def": "Pwosesis enskri yon elèv/itilizatè atravè yon fòm elektwonik olye papye."
+              }
+            ],
+            "example": "Yon paran ka ranpli yon fòm enskripsyon an liy pou pitit li, telechaje foto ak dokiman nesans, san yo pa bezwen fè liy nan biwo lekòl la.",
+            "summary": "Yon sistèm enskripsyon dijital fasilite pwosesis enskripsyon pou paran ak administrasyon lekòl.",
+            "question": {
+              "q": "Ki avantaj yon sistèm enskripsyon dijital genyen pou paran yo?",
+              "options": [
+                "Yo ka enskri san ale fizikman nan biwo a",
+                "Li elimine bezwen peye kòb lekòl",
+                "Li otomatikman akseptè tout elèv",
+                "Li ranplase bezwen dokiman nesans"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 278,
           "title": "Kreye yon rejis dokiman administratif.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "docs",
+            "intro": "Yon rejis dokiman administratif kenbe tras dokiman ofisyèl (kontra, sètifika, lèt ofisyèl) yon enstitisyon pwodwi oswa resevwa.",
+            "terms": [
+              {
+                "term": "Rejis dokiman administratif",
+                "def": "Yon sistèm ki kenbe tras dokiman ofisyèl yon enstitisyon pwodwi oswa resevwa."
+              }
+            ],
+            "example": "Yon lekòl ka kenbe yon rejis dijital ak chak sètifika yo te pwodwi, ak dat ak non elèv la, pou jwenn yon kopi rapid si l pèdi orijinal la.",
+            "summary": "Yon rejis byen kenbe fasilite retwouv rapid nenpòt dokiman ofisyèl enstitisyon an te pwodwi.",
+            "question": {
+              "q": "Ki objektif yon rejis dokiman administratif?",
+              "options": [
+                "Kenbe tras dokiman ofisyèl pou retwouv yo fasil",
+                "Kreye nouvo elèv otomatikman",
+                "Chanje kalandriye akademik la",
+                "Swiv prezans chak jou"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 279,
           "title": "Kreye yon sistèm jesyon ekipman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "inventory",
+            "intro": "Yon sistèm jesyon ekipman swiv materyèl yon enstitisyon genyen (òdinatè, pwojektè, chèz) — kote yo ye, ki eta yo, ak kiyès ki responsab yo.",
+            "terms": [
+              {
+                "term": "Jesyon ekipman",
+                "def": "Swivi materyèl ak ekipman yon enstitisyon posede ak itilize yo."
+              }
+            ],
+            "example": "Yon lekòl ka kenbe yon lis tout òdinatè li genyen, ki salklas yo ye, ak dat denye antretyen, pou planifye repare oswa ranplase alè.",
+            "summary": "Yon bon jesyon ekipman evite pèt materyèl e fasilite planifikasyon antretyen.",
+            "question": {
+              "q": "Ki objektif yon sistèm jesyon ekipman?",
+              "options": [
+                "Swiv materyèl yon enstitisyon genyen ak eta yo",
+                "Jere nòt elèv yo",
+                "Kreye kalandriye akademik",
+                "Swiv prezans pwofesè yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 280,
           "title": "Kreye yon sistèm jesyon stock.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "inventory",
+            "intro": "Yon sistèm jesyon stock swiv kantite founiti (papye, kreyon, materyèl netwayaj) yon enstitisyon genyen, pou evite manke yo sanzatann.",
+            "terms": [
+              {
+                "term": "Jesyon stock",
+                "def": "Swivi kantite founiti ak materyèl yon enstitisyon genyen disponib."
+              }
+            ],
+            "example": "Yon lekòl ka swiv kantite kreyon ak kaye li genyen nan depo a, pou kòmande plis anvan yo fin fèt nèt nan mitan ane lekòl la.",
+            "summary": "Yon bon jesyon stock evite ka ijans kote founiti enpòtan fin manke sibitman.",
+            "question": {
+              "q": "Poukisa yon enstitisyon ta vle swiv stock founiti li yo?",
+              "options": [
+                "Pou evite manke materyèl enpòtan sanzatann",
+                "Pou chanje kalandriye akademik la",
+                "Pou kreye nouvo pwofesè",
+                "Pou jere adrès IP rezo a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 281,
           "title": "Kreye yon sistèm rapò aktivite.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "project-mgmt",
+            "intro": "Yon sistèm rapò aktivite rezime sa k ap pase nan yon enstitisyon (evènman, pwojè, pwoblèm) pou direksyon ka pran desizyon enfòme.",
+            "terms": [
+              {
+                "term": "Rapò aktivite",
+                "def": "Dokiman ki rezime aktivite ak evènman ki pase sou yon peryòd nan yon enstitisyon."
+              }
+            ],
+            "example": "Yon direktè lekòl ka resevwa yon rapò chak mwa ki montre kantite aktivite espesyal, ensidan, ak pwogrè pwojè an kou.",
+            "summary": "Rapò aktivite regilye ede direksyon rete enfòme san yo pa oblije siveye tout bagay yo menm chak jou.",
+            "question": {
+              "q": "Ki objektif yon rapò aktivite nan yon enstitisyon?",
+              "options": [
+                "Rezime sa k ap pase pou ede pran desizyon enfòme",
+                "Swiv prezans elèv yo sèlman",
+                "Kreye nouvo kalandriye",
+                "Jere stock materyèl yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 282,
           "title": "Kreye yon sistèm jesyon randevou.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "schedule",
+            "intro": "Yon sistèm jesyon randevou òganize randevou (ak paran, founisè, vizitè) pou evite konfli orè ak bliye randevou enpòtan.",
+            "terms": [
+              {
+                "term": "Jesyon randevou",
+                "def": "Òganizasyon ak swivi randevou pwograme ak moun deyò oswa anndan yon enstitisyon."
+              }
+            ],
+            "example": "Yon dirèktè ka itilize yon kalandriye dijital pou planifye randevou ak paran yo, ak yon rapèl otomatik 1 jou anvan chak randevou.",
+            "summary": "Yon sistèm jesyon randevou byen fèt evite konfli orè e kenbe pwofesyonalis nan jesyon vizitè yo.",
+            "question": {
+              "q": "Ki avantaj yon sistèm jesyon randevou dijital genyen?",
+              "options": [
+                "Li evite konfli orè ak randevou bliye",
+                "Li otomatikman kreye nouvo elèv",
+                "Li ranplase bezwen pou gen biwo administratif",
+                "Li chanje kalandriye akademik"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 283,
           "title": "Konprann achiv ak klasifikasyon dokiman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "docs",
+            "intro": "Achiv ak klasifikasyon dokiman enkli òganize dokiman ansyen ak aktyèl yo nan yon fason ki fasil pou jwenn yo pita, swa sou papye oswa dijital.",
+            "terms": [
+              {
+                "term": "Achivaj (archiving)",
+                "def": "Pwosesis kenbe dokiman ansyen ki ka toujou enpòtan pou referans fiti."
+              },
+              {
+                "term": "Klasifikasyon",
+                "def": "Òganize dokiman an kategori lojik pou jwenn yo pi fasil."
+              }
+            ],
+            "example": "Yon lekòl ka klase dosye elèv gradye yo pa ane ak lèt alfabè, pou jwenn yon ansyen dosye rapid si yon ansyen elèv mande yon dokiman.",
+            "summary": "Bon achivaj ak klasifikasyon fè l posib jwenn nenpòt ansyen dokiman rapid lè gen bezwen.",
+            "question": {
+              "q": "Ki objektif klasifikasyon dokiman nan yon enstitisyon?",
+              "options": [
+                "Fè l pi fasil jwenn dokiman yo pita",
+                "Efase ansyen dokiman yo otomatikman",
+                "Chanje kontni dokiman yo",
+                "Kreye nouvo elèv"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 284,
           "title": "Kreye yon dashboard pou yon enstitisyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "dashboard",
+            "intro": "Yon dashboard pou yon enstitisyon konbine estatistik kle (kantite elèv, pousantaj prezans, pèfòmans akademik) nan yon sèl vi rapid pou dirijan yo.",
+            "terms": [
+              {
+                "term": "Dashboard enstitisyonèl",
+                "def": "Yon ekran rezime ki montre estatistik kle sou fonksyonman yon enstitisyon."
+              }
+            ],
+            "example": "Yon dashboard pou yon lekòl ka montre kantite elèv total, pousantaj prezans jeneral, ak mwayèn nòt chak klas, tout sou yon sèl ekran.",
+            "summary": "Yon dashboard byen fèt bay dirijan yon enstitisyon yon vi rapid sou sante jeneral fonksyonman li.",
+            "question": {
+              "q": "Ki kalite enfòmasyon yon dashboard enstitisyonèl ta ka montre?",
+              "options": [
+                "Kantite elèv, pousantaj prezans, ak pèfòmans akademik",
+                "Sèlman adrès IP rezo a",
+                "Sèlman koulè mi klas yo",
+                "Sèlman lis founiti yo achte"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 285,
           "title": "Konprann transfòmasyon dijital yon òganizasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "decision",
+            "intro": "Transfòmasyon dijital yon òganizasyon se pwosesis entegre teknoloji nan tout aspè fonksyonman li — administrasyon, kominikasyon, ansèyman — pou vin pi efikas.",
+            "terms": [
+              {
+                "term": "Transfòmasyon dijital",
+                "def": "Pwosesis adopte teknoloji pou chanje fason yon òganizasyon fonksyone fondalnatalman."
+              }
+            ],
+            "example": "Yon lekòl ki pase de kaye papye ak apèl telefòn a yon sistèm dijital konplè (rejis, kanè, kominikasyon paran) ap fè yon transfòmasyon dijital.",
+            "summary": "Transfòmasyon dijital se yon vwayaj pwogresif, pa yon chanjman total yon sèl jou, ki amelyore efikasite yon òganizasyon sou tan.",
+            "question": {
+              "q": "Kisa transfòmasyon dijital yon òganizasyon reprezante?",
+              "options": [
+                "Entegre teknoloji nan tout aspè fonksyonman li",
+                "Sèlman achte nouvo òdinatè",
+                "Sèlman chanje non òganizasyon an",
+                "Sèlman kreye yon paj Facebook"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -8252,77 +9250,407 @@
         {
           "number": 286,
           "title": "Konprann enprimant 3D.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "printer3d",
+            "intro": "Yon enprimant 3D kreye objè fizik koulye pa koulye, apati yon modèl dijital, itilize plastik oswa lòt materyèl ki fonn e sòlidifye nan fòm vle a.",
+            "terms": [
+              {
+                "term": "Enprimant 3D",
+                "def": "Machin ki kreye objè fizik koulye pa koulye apati yon modèl dijital."
+              }
+            ],
+            "example": "Yon moun ka dezanye yon pyès ranplasman pou yon aparèy sou òdinatè, e enprimant 3D la kreye vrè pyès fizik la an plastik.",
+            "summary": "Enprimant 3D transfòme modèl dijital an objè fizik reyèl, louvri nouvo posibilite pou kreyasyon ak reparasyon.",
+            "question": {
+              "q": "Kijan yon enprimant 3D kreye yon objè?",
+              "options": [
+                "Koulye pa koulye, apati yon modèl dijital",
+                "An yon sèl kou san okenn etap",
+                "Lè l enprime sou papye sèlman",
+                "Lè l telechaje l soti sou entènèt"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 287,
           "title": "Entwodiksyon nan modèl 3D.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "printer3d",
+            "intro": "Yon modèl 3D se yon reprezantasyon dijital yon objè ki gen longè, lajè, AK pwofondè, pèmèt gade l soti nan nenpòt ang sou yon ekran.",
+            "terms": [
+              {
+                "term": "Modèl 3D",
+                "def": "Reprezantasyon dijital yon objè ak twa dimansyon (longè, lajè, pwofondè)."
+              }
+            ],
+            "example": "Yon designer ka kreye yon modèl 3D yon chèz sou lojisyèl espesyalize anvan li menm fabrike vrè chèz la, pou teste jan li ye anvan.",
+            "summary": "Modèl 3D pèmèt vizyalize ak teste yon objè dijitalman anvan l egziste fizikman.",
+            "question": {
+              "q": "Ki diferans ant yon modèl 2D ak yon modèl 3D?",
+              "options": [
+                "Modèl 3D ajoute dimansyon pwofondè a",
+                "Yo se egzakteman menm bagay la",
+                "Modèl 2D toujou pi detaye",
+                "Modèl 3D pa ka gade sou ekran"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 288,
           "title": "Konprann reyalite ogmante (AR).",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ar",
+            "intro": "Reyalite ogmante (AR) ajoute eleman dijital (tèks, imaj, 3D) sou mond reyèl la atravè kamera yon telefòn, san ranplase mond reyèl la.",
+            "terms": [
+              {
+                "term": "Reyalite ogmante (AR)",
+                "def": "Teknoloji ki ajoute eleman dijital sou mond reyèl atravè kamera yon aparèy."
+              }
+            ],
+            "example": "Yon aplikasyon AR ka pèmèt ou pwente telefòn ou sou yon mèb nan yon magazen, e wè kijan li ta parèt nan salon kay ou anvan w achte l.",
+            "summary": "AR konbine mond reyèl ak dijital an tan reyèl, popilè nan jwèt, achte an liy, ak edikasyon.",
+            "question": {
+              "q": "Kisa reyalite ogmante (AR) fè?",
+              "options": [
+                "Li ajoute eleman dijital sou mond reyèl la",
+                "Li ranplase mond reyèl la konplètman",
+                "Li sèlman anrejistre videyo",
+                "Li konekte ak Wi-Fi otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 289,
           "title": "Konprann reyalite vityèl (VR).",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "vr",
+            "intro": "Reyalite vityèl (VR) plonje yon itilizatè nan yon mond konplètman dijital, souvan ak yon kas espesyal, diferan de AR ki ajoute sou mond reyèl la.",
+            "terms": [
+              {
+                "term": "Reyalite vityèl (VR)",
+                "def": "Teknoloji ki plonje itilizatè a nan yon anviwònman konplètman dijital."
+              }
+            ],
+            "example": "Yon moun ak yon kas VR ka \"vizite\" yon mize vityèl ki pa egziste fizikman, oswa antrene nan yon simulation san risk reyèl.",
+            "summary": "VR kreye yon eksperyans konplètman imèsif, diferan de AR ki melanje dijital ak mond reyèl la.",
+            "question": {
+              "q": "Ki diferans prensipal ant AR ak VR?",
+              "options": [
+                "VR plonje nan yon mond konplètman dijital, AR ajoute sou mond reyèl la",
+                "Yo se egzakteman menm teknoloji a",
+                "AR mande yon kas, VR pa mande anyen",
+                "VR itilize sèlman sou telefòn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 290,
           "title": "Konprann dron sivil ak aplikasyon yo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "drone",
+            "intro": "Dron sivil (san pilòt aboudavan) itilize pou foto ayeryen, siveyans teren, livrezon, ak agrikilti presizyon — anpil aplikasyon pratik.",
+            "terms": [
+              {
+                "term": "Dron sivil",
+                "def": "Yon aparèy volan san pilòt itilize pou objektif ki pa militè."
+              }
+            ],
+            "example": "Yon fèmye ka itilize yon dron ak kamera pou siveye sante kiltivasyon li sou yon gwo tè, san l pa bezwen mache tout teren an apye.",
+            "summary": "Dron sivil ofri yon fason ekonomik pou wè ak kolekte done sou gwo zòn soti nan anlè.",
+            "question": {
+              "q": "Ki youn nan aplikasyon pratik yon dron sivil ka itilize?",
+              "options": [
+                "Siveyans teren ak agrikilti presizyon",
+                "Sèlman jwèt timoun",
+                "Sèlman transpò moun",
+                "Sèlman kominikasyon telefòn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 291,
           "title": "Konprann enèji solè pou ekipman enfòmatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "solar",
+            "intro": "Enèji solè ka founi kouran pou ekipman enfòmatik nan zòn ki pa gen aksè fiyab a elektrisite tradisyonèl, atravè panno solè ak batri estokaj.",
+            "terms": [
+              {
+                "term": "Panno solè",
+                "def": "Aparèy ki konvèti limyè solèy an elektrisite."
+              }
+            ],
+            "example": "Yon sant kominotè ki pa gen bon aksè a elektrisite ka itilize panno solè ak batri pou kenbe routé ak ti sèvè yo ap fonksyone chak jou.",
+            "summary": "Enèji solè bay yon solisyon dirab pou alimante ekipman enfòmatik nan zòn ak aksè elektrik limite.",
+            "question": {
+              "q": "Pou ki objektif enèji solè itil pou ekipman enfòmatik?",
+              "options": [
+                "Founi kouran kote aksè elektrik tradisyonèl limite",
+                "Ogmante vitès entènèt otomatikman",
+                "Ranplase bezwen yon òdinatè",
+                "Chanje adrès IP otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 292,
           "title": "Konprann UPS ak kontinite elektrisite.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "power",
+            "intro": "Yon UPS (sous kouran san rete) bay elektrisite tanporè lè kouran prensipal la koupe, evite pèt done sou yon òdinatè oswa sèvè.",
+            "terms": [
+              {
+                "term": "UPS (Uninterruptible Power Supply)",
+                "def": "Aparèy ki bay elektrisite tanporè lè gen koupi kouran, pou evite pèt done."
+              }
+            ],
+            "example": "Yon sèvè ki konekte ak yon UPS ka rete ap fonksyone plizyè minit apre yon koupi kouran, kite tan pou sove travay ak fèmen pwòpteman.",
+            "summary": "Yon UPS pwoteje done ak ekipman kont domaj ki ka rive lè gen koupi kouran sanzatann.",
+            "question": {
+              "q": "Ki objektif yon UPS genyen?",
+              "options": [
+                "Bay elektrisite tanporè lè gen koupi kouran",
+                "Ogmante vitès pwosesè a",
+                "Konekte ak Wi-Fi otomatikman",
+                "Chanje adrès MAC aparèy la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 293,
           "title": "Konprann ekran entèaktif.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "display",
+            "intro": "Ekran entèaktif pèmèt itilizatè manipile kontni dirèkteman ak dwèt oswa yon plim, itilize souvan nan sal klas modèn ak reyinyon biznis.",
+            "terms": [
+              {
+                "term": "Ekran entèaktif (touch screen/smart board)",
+                "def": "Yon gwo ekran ki pèmèt manipilasyon dirèk ak dwèt oswa plim espesyal."
+              }
+            ],
+            "example": "Yon pwofesè ka itilize yon ekran entèaktif pou ekri, trase, ak deplase eleman dirèkteman ak dwèt li pandan yon kou, olye yon tablo nwa tradisyonèl.",
+            "summary": "Ekran entèaktif modènize fason moun anseye ak kolabore ak kontni vizyèl yo.",
+            "question": {
+              "q": "Ki avantaj yon ekran entèaktif genyen nan yon sal klas?",
+              "options": [
+                "Manipilasyon dirèk kontni ak dwèt oswa plim",
+                "Li elimine bezwen pwofesè",
+                "Li otomatikman enprime nòt yo",
+                "Li chanje kalandriye akademik la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 294,
           "title": "Konprann teknoloji asistans pou moun ki gen andikap.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "accessibility",
+            "intro": "Teknoloji asistans ede moun ki gen andikap itilize òdinatè ak aparèy — klavye espesyal, lektè ekran, kontwòl vokal — pou gen menm aksè ak lòt moun.",
+            "terms": [
+              {
+                "term": "Teknoloji asistans",
+                "def": "Zouti ki ede moun ki gen andikap itilize teknoloji dijital yo."
+              }
+            ],
+            "example": "Yon moun ki gen pwoblèm vizyon ka itilize yon lektè ekran ki li tout tèks a wot vwa, pandan yon lòt ki gen limit mouvman ka itilize kontwòl vokal pou dirije òdinatè a.",
+            "summary": "Teknoloji asistans garanti tout moun, kèlkeswa kapasite fizik yo, ka patisipe nan mond dijital la.",
+            "question": {
+              "q": "Pou ki objektif teknoloji asistans fèt?",
+              "options": [
+                "Ede moun ki gen andikap jwenn aksè egal a teknoloji",
+                "Ranplase bezwen pou gen òdinatè",
+                "Ogmante vitès entènèt otomatikman",
+                "Chanje lang aplikasyon an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 295,
           "title": "Konprann vil entelijan.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "smart-city",
+            "intro": "Yon vil entelijan itilize teknoloji ak done pou amelyore sèvis piblik — limyè lari ki ajiste otomatikman, jesyon trafik, kolekte fatra efikas.",
+            "terms": [
+              {
+                "term": "Vil entelijan (smart city)",
+                "def": "Yon vil ki itilize teknoloji ak done pou amelyore sèvis piblik ak kalite lavi."
+              }
+            ],
+            "example": "Yon vil entelijan ka itilize kapte pou detekte ki ri gen anpil trafik, e ajiste limyè sikilasyon otomatikman pou amelyore fliks lan.",
+            "summary": "Konsèp vil entelijan montre kijan teknoloji ka amelyore lavi chak jou nan yon kominote antye.",
+            "question": {
+              "q": "Kisa yon \"vil entelijan\" itilize pou amelyore sèvis piblik?",
+              "options": [
+                "Teknoloji ak done",
+                "Sèlman plis anplwaye",
+                "Sèlman plis bilding",
+                "Sèlman plis lajan san plan"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 296,
           "title": "Kreye yon pwojè sit entènèt.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "project",
+            "intro": "Kreye yon pwojè sit entènèt konplè mande konbine tout sa ou aprann: planifikasyon kontni, HTML/CSS pou estrikti ak aparans, ak pibliye l sou entènèt.",
+            "terms": [
+              {
+                "term": "Pwojè final",
+                "def": "Yon travay konplè ki konbine plizyè konpetans aprann pandan yon pwogram."
+              }
+            ],
+            "example": "Yon elèv ka kreye yon sit konplè pou yon ti biznis fiktif, ak paj akèy, sèvis, ak kontak, e pibliye l sou GitHub Pages pou montre travay la.",
+            "summary": "Yon pwojè sit entènèt konplè demontre kapasite pou aplike tout konpetans devlopman web ansanm.",
+            "question": {
+              "q": "Ki kalite konpetans yon pwojè sit entènèt konplè mande konbine?",
+              "options": [
+                "Planifikasyon kontni, HTML/CSS, ak pibliye sou entènèt",
+                "Sèlman kreye yon logo",
+                "Sèlman ekri yon lèt",
+                "Sèlman fè kalkil Excel"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 297,
           "title": "Kreye yon pwojè aplikasyon mobil.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "mobileapp",
+            "intro": "Yon pwojè aplikasyon mobil mande panse estrikti ekran, fonksyon prensipal, ak jan done yo estoke, menm san bati yon app natif konplè.",
+            "terms": [
+              {
+                "term": "Pwojè aplikasyon mobil",
+                "def": "Yon pwojè ki konsevwa ak panifye fonksyon yon aplikasyon pou telefòn."
+              }
+            ],
+            "example": "Yon elèv ka konsevwa estrikti yon app pou swiv depans pèsonèl — ekran prensipal, ekran ajoute depans, ekran rezime — menm si se yon ti pwototip senp.",
+            "summary": "Yon pwojè aplikasyon mobil ede aplike panse estrikti ak eksperyans itilizatè yo aprann nan Tech Academy.",
+            "question": {
+              "q": "Ki eleman enpòtan pou panifye nan yon pwojè aplikasyon mobil?",
+              "options": [
+                "Estrikti ekran yo ak fonksyon prensipal yo",
+                "Sèlman koulè icon aplikasyon an",
+                "Sèlman non aplikasyon an",
+                "Sèlman pri l pral vann"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 298,
           "title": "Kreye yon pwojè bazdone.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "database",
+            "intro": "Yon pwojè bazdone mande konsevwa tablo (egzanp kliyan, pwodwi, kòmand) ak relasyon ant yo, pou estoke ak jere done yon fason òganize.",
+            "terms": [
+              {
+                "term": "Pwojè bazdone",
+                "def": "Yon pwojè ki konsevwa estrikti tablo ak relasyon pou estoke done an fason òganize."
+              }
+            ],
+            "example": "Yon elèv ka konsevwa yon bazdone senp pou yon lekòl: tablo \"Elèv\", tablo \"Klas\", ak yon relasyon ki konekte chak elèv ak klas li ye a.",
+            "summary": "Yon pwojè bazdone demontre kapasite òganize done konplèks yon fason estriktire e efikas.",
+            "question": {
+              "q": "Kisa yon pwojè bazdone konsevwa prensipalman?",
+              "options": [
+                "Tablo ak relasyon ant yo pou estoke done",
+                "Yon logo pou yon antrepriz",
+                "Yon kalandriye akademik",
+                "Yon fòm kontak sou yon sit"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 299,
           "title": "Kreye yon pwojè otomatizasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "update",
+            "intro": "Yon pwojè otomatizasyon idantifye yon tach repetitif (egzanp anvoye yon rapèl, kalkile yon total) e kreye yon script oswa zouti ki fè l otomatikman.",
+            "terms": [
+              {
+                "term": "Otomatizasyon",
+                "def": "Itilize teknoloji pou fè yon tach san entèvansyon manyèl repete chak fwa."
+              }
+            ],
+            "example": "Yon elèv ka kreye yon ti script ki otomatikman kalkile mwayèn nòt yon lis elèv, olye fè kalkil la alamen chak fwa pou chak elèv.",
+            "summary": "Yon pwojè otomatizasyon montre kijan teknoloji ka sove tan sou tach repetitif nan lavi chak jou.",
+            "question": {
+              "q": "Ki objektif yon pwojè otomatizasyon?",
+              "options": [
+                "Fè yon tach repetitif otomatikman san entèvansyon manyèl",
+                "Kreye yon logo nouvo",
+                "Konekte ak yon routé Wi-Fi",
+                "Chanje kalandriye akademik la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 300,
           "title": "Prezante pwojè final Tech Academy.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "career",
+            "intro": "Prezante pwojè final Tech Academy a se dènye etap pwogram nan: moutre tout sa w aprann atravè yon pwojè konkrè, ak konfyans pou pale sou travay ou fè.",
+            "terms": [
+              {
+                "term": "Prezantasyon pwojè final",
+                "def": "Moman kote yon moun prezante travay li fè pandan yon fòmasyon konplè bay lòt moun."
+              }
+            ],
+            "example": "Yon elèv ki fin konplete tout 30 modil Tech Academy ka prezante yon pwojè final ki konbine plizyè konpetans — egzanp yon sit ak yon ti bazdone pou yon biznis lokal.",
+            "summary": "Prezantasyon pwojè final la se yon selebrasyon tout chemen aprantisaj la, e yon demonstrasyon konkrè nan konpetans aprann yo.",
+            "question": {
+              "q": "Ki objektif prensipal prezante yon pwojè final nan yon pwogram fòmasyon?",
+              "options": [
+                "Demontre konkrètman konpetans aprann pandan pwogram nan",
+                "Jis fini pwogram nan san okenn objektif espesifik",
+                "Ranplase bezwen pou gen yon sètifika",
+                "Chanje tit tout lòt modil yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     }
