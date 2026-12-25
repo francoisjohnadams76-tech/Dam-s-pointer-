@@ -3,8 +3,8 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Modil 1 rive Modil 22** gen 180 vrè leson ak
-> kontni konplè. Tout lòt 120 leson yo (Modil 23 rive Modil 30) parèt nan app la
+> **Eta aktyèl la (v1):** **Modil 1 rive Modil 26** gen 240 vrè leson ak
+> kontni konplè. Tout lòt 60 leson yo (Modil 27 rive Modil 30) parèt nan app la
 > kòm "Vini talè" ak tit yo deja la, pou yo ka ranpli pita san yo pa
 > bezwen refè estrikti a. Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat
 > Kategori Leson" yo pa bati ditou pou kounye a — yo rete nan plan pou yon
@@ -289,7 +289,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 179. Kreye yon grafik evolisyon.
 180. Kreye yon dashboard estatistik otomatik.
 
-## MODIL 23 — Rezo ak enfrastrikti enfòmatik
+## MODIL 23 — Rezo ak enfrastrikti enfòmatik ✅
 
 181. Konprann adrès IP.
 182. Konprann adrès MAC.
@@ -307,7 +307,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 194. Konprann konsomasyon done mobil.
 195. Konsepsyon yon rezo pou yon lekòl.
 
-## MODIL 24 — Kreyasyon sit entènèt
+## MODIL 24 — Kreyasyon sit entènèt ✅
 
 196. Estrikti yon paj HTML.
 197. Kreye yon meni navigasyon.
@@ -325,7 +325,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 209. Kreye yon katalòg pwodwi.
 210. Pibliye yon sit sou GitHub Pages.
 
-## MODIL 25 — Devlopman aplikasyon enteraktif
+## MODIL 25 — Devlopman aplikasyon enteraktif ✅
 
 211. Konprann estrikti yon aplikasyon.
 212. Kreye yon meni prensipal.
@@ -343,7 +343,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 224. Konprann fonksyònman service worker.
 225. Kreye yon aplikasyon pou itilize san entènèt.
 
-## MODIL 26 — Entèlijans atifisyèl ak otomatizasyon
+## MODIL 26 — Entèlijans atifisyèl ak otomatizasyon ✅
 
 226. Istwa entèlijans atifisyèl.
 227. Konprann aprantisaj otomatik.

@@ -342,6 +342,17 @@ const ACADEMY_ICONS = {
   accessibility: "♿",
   pdf: "📕",
   ebook: "📱",
+  ip: "🔢",
+  mac: "🏷️",
+  dns: "📇",
+  dhcp: "🪪",
+  ethernet: "🔌",
+  connector: "🔗",
+  wifiap: "📶",
+  speed: "⏱️",
+  clientserver: "🖥️",
+  mobiledata: "📲",
+  networkdesign: "🗺️",
 };
 
 let academyCurrentModuleId = null;

@@ -6274,77 +6274,443 @@
         {
           "number": 181,
           "title": "Konprann adrès IP.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ip",
+            "intro": "Chak aparèy ki konekte sou yon rezo (telefòn, òdinatè, routè) gen yon adrès IP — tankou yon adrès lakay nan mond dijital la, ki pèmèt done jwenn wout pou rive kote yo dwe rive.",
+            "terms": [
+              {
+                "term": "Adrès IP",
+                "def": "Yon seri nimewo inik ki idantifye yon aparèy sou yon rezo."
+              },
+              {
+                "term": "IP lokal vs piblik",
+                "def": "IP lokal valab sèlman nan rezo kay ou; IP piblik se sa entènèt la wè pou tout rezo w la."
+              }
+            ],
+            "example": "Lè w tape adrès yon sit entènèt, òdinatè w voye yon demann ki gen IP li pou sèvè a konnen kote pou l voye repons lan tounen.",
+            "summary": "Adrès IP se baz idantifikasyon pou nenpòt aparèy ki konekte sou yon rezo oswa sou entènèt.",
+            "question": {
+              "q": "Kisa yon adrès IP sèvi pou fè?",
+              "options": [
+                "Idantifye yon aparèy sou yon rezo",
+                "Chanje koulè ekran an",
+                "Mezire vitès pwosesè a",
+                "Enstale yon lojisyèl"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 182,
           "title": "Konprann adrès MAC.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "mac",
+            "intro": "Chak kat rezo (Wi-Fi oswa Ethernet) gen yon adrès MAC inik, mete nan faktori a, ki pa chanje menm si aparèy la chanje rezo.",
+            "terms": [
+              {
+                "term": "Adrès MAC",
+                "def": "Yon idantifyan fizik inik pou chak kat rezo, mete depi faktori a."
+              }
+            ],
+            "example": "Yon routé ka itilize adrès MAC pou blòke oswa otorize sèlman sèten aparèy espesifik sou rezo Wi-Fi li, san li pa gade adrès IP yo.",
+            "summary": "Adrès MAC se yon idantifyan fizik ki diferan ak IP, e ki pa chanje kèlkeswa rezo aparèy la konekte sou li.",
+            "question": {
+              "q": "Kisa ki diferan ant yon adrès MAC ak yon adrès IP?",
+              "options": [
+                "MAC la fiks sou materyèl la, IP la ka chanje selon rezo",
+                "Yo se menm bagay la, jis non diferan",
+                "MAC se pou entènèt, IP se pou rezo lokal sèlman",
+                "MAC chanje chak jou otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 183,
           "title": "Konprann DNS.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "dns",
+            "intro": "DNS se tankou yon anyè telefòn pou entènèt la: li konvèti non yon sit (egzanp google.com) an adrès IP ki pèmèt òdinatè w jwenn vrè sèvè a.",
+            "terms": [
+              {
+                "term": "DNS (Domain Name System)",
+                "def": "Sistèm ki konvèti non domèn an adrès IP."
+              }
+            ],
+            "example": "Lè w ekri \"google.com\" nan navigatè w, DNS tradwi sa an yon adrès IP tankou 142.250.xxx.xxx pou navigatè a ka konekte ak vrè sèvè a.",
+            "summary": "DNS fè li posib pou moun sèvi ak non fasil pou sonje olye adrès IP kout dwat.",
+            "question": {
+              "q": "Ki wòl DNS jwe sou entènèt?",
+              "options": [
+                "Li konvèti non yon sit an adrès IP",
+                "Li chanje vitès koneksyon an",
+                "Li kreye paj HTML otomatikman",
+                "Li pwoteje kont viris"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 184,
           "title": "Konprann DHCP.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "dhcp",
+            "intro": "DHCP otomatikman bay chak aparèy ki konekte sou yon rezo yon adrès IP, san pèsonn pa oblije antre li alamen.",
+            "terms": [
+              {
+                "term": "DHCP (Dynamic Host Configuration Protocol)",
+                "def": "Sèvis ki bay otomatikman adrès IP ak lòt reglaj rezo bay aparèy ki konekte."
+              }
+            ],
+            "example": "Lè telefòn ou konekte ak Wi-Fi kay ou, routé a itilize DHCP pou bay telefòn nan yon adrès IP otomatikman, san w pa tape anyen manyèlman.",
+            "summary": "DHCP simplifye konfigirasyon rezo lè li bay adrès IP otomatikman olye moun antre yo alamen.",
+            "question": {
+              "q": "Kisa DHCP fè pou yon aparèy ki konekte sou yon rezo?",
+              "options": [
+                "Li bay li yon adrès IP otomatikman",
+                "Li enstale lojisyèl otomatikman",
+                "Li chanje modpas Wi-Fi a",
+                "Li mezire vitès entènèt la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 185,
           "title": "Konprann rezo filè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "network",
+            "intro": "Yon rezo filè konekte aparèy yo ansanm ak kab fizik (Ethernet), ki bay yon koneksyon souvan pi stab e pi rapid pase Wi-Fi.",
+            "terms": [
+              {
+                "term": "Rezo filè",
+                "def": "Yon rezo kote aparèy yo konekte ak kab olye siyal san fil."
+              }
+            ],
+            "example": "Yon biwo ki fè anpil transfè gwo fichye ka prefere konekte òdinatè yo ak kab Ethernet pou evite ralanti ak koupi Wi-Fi ka genyen.",
+            "summary": "Rezo filè ofri stabilite ak vitès ki souvan siperyè a yon rezo san fil.",
+            "question": {
+              "q": "Ki avantaj prensipal yon rezo filè genyen konpare ak Wi-Fi?",
+              "options": [
+                "Koneksyon pi stab e souvan pi rapid",
+                "Li pa bezwen okenn kab",
+                "Li otomatikman pi bon mak",
+                "Li itilize mwens kouran"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 186,
           "title": "Konprann kab Ethernet.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ethernet",
+            "intro": "Kab Ethernet se kab prensipal ki itilize pou konekte aparèy nan yon rezo filè — li gen plizyè kategori (Cat5e, Cat6) ki detèmine vitès maksimòm li.",
+            "terms": [
+              {
+                "term": "Kab Ethernet",
+                "def": "Kab ki transpòte done nan yon rezo filè, ak konektè RJ45 nan bout li."
+              },
+              {
+                "term": "Kategori kab (Cat5e, Cat6...)",
+                "def": "Nivo ki detèmine vitès ak distans maksimòm yon kab Ethernet ka sipòte."
+              }
+            ],
+            "example": "Yon kab Cat6 ka sipòte vitès pi wo pase yon Cat5e sou menm distans, sa fè l pi bon chwa pou enstalasyon modèn.",
+            "summary": "Kategori kab Ethernet enpòtan paske yo detèmine vitès maksimòm ak distans yon koneksyon filè ka kenbe.",
+            "question": {
+              "q": "Kisa yon kategori kab Ethernet (tankou Cat6) detèmine?",
+              "options": [
+                "Vitès ak distans maksimòm kab la ka sipòte",
+                "Koulè kab la",
+                "Pri kab la sèlman",
+                "Mak faktori a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 187,
           "title": "Diferans ant konektè RJ45 ak USB.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "connector",
+            "intro": "Konektè RJ45 (pou rezo Ethernet) ak konektè USB gen fòm ak itilizasyon diferan — konnen diferans lan evite konfizyon lè w ap enstale ekipman.",
+            "terms": [
+              {
+                "term": "RJ45",
+                "def": "Konektè kare itilize pou konekte kab Ethernet nan yon pò rezo."
+              },
+              {
+                "term": "USB",
+                "def": "Konektè itilize pou konekte peryferik ak transfè done ant aparèy."
+              }
+            ],
+            "example": "Yon routé ap toujou gen pò RJ45 pou kab rezo, pandan l ka genyen yon pò USB separe pou konekte yon kle memwa oswa yon enprimant.",
+            "summary": "RJ45 ak USB se de kalite konektè ki sèvi a objektif konplètman diferan nan yon enstalasyon rezo.",
+            "question": {
+              "q": "Pou ki sèvis konektè RJ45 itilize?",
+              "options": [
+                "Pou konekte kab rezo Ethernet",
+                "Pou chaje telefòn",
+                "Pou konekte yon klavye san fil",
+                "Pou transfere done ant de telefòn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 188,
           "title": "Konprann pwen aksè Wi-Fi.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "wifiap",
+            "intro": "Yon pwen aksè Wi-Fi (access point) difize siyal san fil pou aparèy yo ka konekte sou rezo a san kab.",
+            "terms": [
+              {
+                "term": "Pwen aksè (Access Point)",
+                "def": "Aparèy ki kreye yon zòn siyal Wi-Fi pou aparèy san fil konekte sou yon rezo."
+              }
+            ],
+            "example": "Nan yon gwo biwo, plizyè pwen aksè Wi-Fi mete nan diferan zòn pou garanti siyal rive byen nan tout etaj yo, pa sèlman tou pre routé prensipal la.",
+            "summary": "Pwen aksè Wi-Fi ogmante pòte ak kalite siyal san fil nan yon espas, espesyalman nan gwo bilding.",
+            "question": {
+              "q": "Ki wòl yon pwen aksè Wi-Fi jwe?",
+              "options": [
+                "Li difize siyal san fil pou aparèy konekte san kab",
+                "Li chanje adrès IP otomatikman",
+                "Li kreye paj entènèt",
+                "Li ranplase kab Ethernet pou tout rezo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 189,
           "title": "Konprann vitès koneksyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "speed",
+            "intro": "Vitès koneksyon mezire konbyen done ka transfere nan yon segonn — pi wo vitès la, pi vit videyo, telechajman, ak paj entènèt chaje.",
+            "terms": [
+              {
+                "term": "Vitès koneksyon",
+                "def": "Kantite done ki ka transfere pa segonn, souvan mezire an Mbps."
+              },
+              {
+                "term": "Mbps",
+                "def": "Megabit pa segonn, inite ki mezire vitès transfè done."
+              }
+            ],
+            "example": "Yon koneksyon 50 Mbps pèmèt plizyè aparèy gade videyo an HD an menm tan san anpil blokaj, pandan yon koneksyon 2 Mbps ta lite.",
+            "summary": "Konprann vitès koneksyon ede w chwazi yon plan entènèt ki adapte ak bezwen itilizasyon w.",
+            "question": {
+              "q": "Nan ki inite vitès koneksyon entènèt yo souvan mezire?",
+              "options": [
+                "Mbps (megabit pa segonn)",
+                "Kilogram",
+                "Lit",
+                "Volt"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 190,
           "title": "Konprann bandwidth ak latans.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "speed",
+            "intro": "Bandwidth se kantite done maksimòm yon koneksyon ka transfere, pandan latans se tan li pran pou yon siyal fè yon ale-vini — de bagay diferan ki toulede afekte eksperyans entènèt ou.",
+            "terms": [
+              {
+                "term": "Bandwidth",
+                "def": "Kapasite maksimòm done yon koneksyon ka transpòte."
+              },
+              {
+                "term": "Latans (latency)",
+                "def": "Tan li pran pou yon siyal fè yon ale-vini ant de pwen."
+              }
+            ],
+            "example": "Yon jwèt videyo an liy ka mande latans ba pou aksyon yo reyaji byen vit, pandan telechaje yon gwo fichye mande plis bandwidth pase latans ba.",
+            "summary": "Bandwidth ak latans se de mezi diferan: youn se kapasite, lòt la se vitès reyaksyon.",
+            "question": {
+              "q": "Kisa latans mezire?",
+              "options": [
+                "Tan pou yon siyal fè yon ale-vini ant de pwen",
+                "Kantite total done yon disk ka kenbe",
+                "Pri yon plan entènèt",
+                "Nimewo IP yon aparèy"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 191,
           "title": "Konprann achitekti kliyan-sèvè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "clientserver",
+            "intro": "Achitekti kliyan-sèvè se fason pifò aplikasyon entènèt fonksyone: yon \"kliyan\" (telefòn/navigatè) mande enfòmasyon, yon \"sèvè\" reponn ak done yo.",
+            "terms": [
+              {
+                "term": "Kliyan",
+                "def": "Aparèy oswa aplikasyon ki fè demann enfòmasyon."
+              },
+              {
+                "term": "Sèvè",
+                "def": "Òdinatè oswa sistèm ki resevwa demann yo e voye repons."
+              }
+            ],
+            "example": "Lè w louvri yon rezo sosyal, telefòn ou (kliyan) mande dènye pòs yo nan men sèvè konpayi a, ki voye done yo tounen pou w gade.",
+            "summary": "Achitekti kliyan-sèvè se baz fonksyonman pifò sit entènèt ak aplikasyon modèn.",
+            "question": {
+              "q": "Nan achitekti kliyan-sèvè, ki wòl \"kliyan\" an jwe?",
+              "options": [
+                "Li fè demann enfòmasyon",
+                "Li estoke tout done pou tout moun",
+                "Li se routé prensipal rezo a",
+                "Li kreye adrès IP"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 192,
           "title": "Konprann pataj enprimant.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "printer",
+            "intro": "Pataj enprimant sou yon rezo pèmèt plizyè òdinatè itilize menm enprimant lan san yo pa bezwen chak gen pwòp enprimant pa yo.",
+            "terms": [
+              {
+                "term": "Enprimant rezo",
+                "def": "Yon enprimant ki konekte sou yon rezo pou plizyè itilizatè ka itilize l."
+              }
+            ],
+            "example": "Nan yon biwo ak 10 anplwaye, yon sèl enprimant rezo ka sèvi tout moun, chak moun ka voye dokiman enprime a soti nan pwòp òdinatè yo.",
+            "summary": "Pataj enprimant sou rezo diminye depans e fasilite aksè a enprime pou tout moun sou yon rezo.",
+            "question": {
+              "q": "Ki avantaj yon enprimant rezo genyen?",
+              "options": [
+                "Plizyè moun ka itilize menm enprimant lan",
+                "Li otomatikman pi vit pase yon enprimant lokal",
+                "Li ranplase bezwen yon òdinatè",
+                "Li elimine bezwen papye"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 193,
           "title": "Konprann pataj fichye sou rezo lokal.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "files",
+            "intro": "Pataj fichye sou rezo lokal pèmèt plizyè aparèy aksede, modifye, ak sove dokiman ansanm san yo pa bezwen itilize kle USB chak fwa.",
+            "terms": [
+              {
+                "term": "Pataj fichye (file sharing)",
+                "def": "Fonksyon ki pèmèt plizyè aparèy aksede menm fichye yo sou yon rezo."
+              },
+              {
+                "term": "Dosye pataje (shared folder)",
+                "def": "Yon dosye espesyal ki aksesib a tout moun otorize sou rezo a."
+              }
+            ],
+            "example": "Yon ekip travay ka mete tout dokiman pwojè yo nan yon dosye pataje sou rezo lokal, pou tout moun ka travay sou menm vèsyon fichye yo.",
+            "summary": "Pataj fichye sou rezo lokal fè kolaborasyon pi fasil san bezwen transfè manyèl chak fwa.",
+            "question": {
+              "q": "Kisa yon \"dosye pataje\" pèmèt fè?",
+              "options": [
+                "Plizyè moun aksede menm fichye yo sou rezo a",
+                "Chanje adrès IP otomatikman",
+                "Kreye yon sit entènèt",
+                "Pwoteje kont viris"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 194,
           "title": "Konprann konsomasyon done mobil.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "mobiledata",
+            "intro": "Konsomasyon done mobil se kantite enfòmasyon telefòn ou itilize sou rezo selilè a — konnen l ede evite depase limit plan done w yo oswa gen chaj siplemantè.",
+            "terms": [
+              {
+                "term": "Done mobil",
+                "def": "Koneksyon entènèt ki pase atravè rezo selilè operatè a (3G/4G/5G) olye Wi-Fi."
+              },
+              {
+                "term": "Kota done (data cap)",
+                "def": "Limit kantite done yon plan mobil otorize chak mwa."
+              }
+            ],
+            "example": "Gade videyo an estriming konsome plis done mobil pase li yon mesaj tèks — konnen sa ede chwazi lè pou itilize Wi-Fi olye done mobil.",
+            "summary": "Konprann konsomasyon done mobil ede jere depans ak evite depase kota chak mwa.",
+            "question": {
+              "q": "Ki aktivite ki konsome plis done mobil?",
+              "options": [
+                "Gade videyo an estriming",
+                "Voye yon mesaj tèks",
+                "Gade lè a sou telefòn",
+                "Louvri yon kalkilatris"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 195,
           "title": "Konsepsyon yon rezo pou yon lekòl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "networkdesign",
+            "intro": "Konsevwa yon rezo pou yon lekòl mande konsidere kantite aparèy, kote pwen aksè yo dwe mete, ak kijan pou separe rezo elèv ak rezo administrasyon pou sekirite.",
+            "terms": [
+              {
+                "term": "Plan rezo (network design)",
+                "def": "Òganizasyon jan aparèy ak ekipman rezo yo konekte ak pozisyone nan yon espas."
+              },
+              {
+                "term": "Segmantasyon rezo",
+                "def": "Separe yon rezo an plizyè pati pou rezon sekirite oswa pèfòmans."
+              }
+            ],
+            "example": "Yon lekòl ka mete yon rezo separe pou elèv yo (ak limit sou sit yo ka vizite) ak yon lòt rezo pou biwo administratif la, pou pwoteje done sansib yo.",
+            "summary": "Yon bon konsepsyon rezo konsidere kantite itilizatè, kouvèti siyal, ak sekirite depi nan kòmansman an.",
+            "question": {
+              "q": "Poukisa yon lekòl ta vle separe rezo elèv ak rezo administrasyon an?",
+              "options": [
+                "Pou rezon sekirite ak kontwòl aksè",
+                "Pou ogmante vitès Wi-Fi otomatikman",
+                "Paske se obligatwa pa lalwa toupatou",
+                "Pou diminye konsomasyon kouran"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -6356,77 +6722,447 @@
         {
           "number": 196,
           "title": "Estrikti yon paj HTML.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "html",
+            "intro": "Yon paj HTML bati ak eleman ki anbrase youn lòt — tit, paragraf, lis, imaj — chak youn make ak yon \"tag\" ki di navigatè a kijan pou l afiche kontni an.",
+            "terms": [
+              {
+                "term": "Tag HTML",
+                "def": "Yon mo ant < > ki make kòmansman/fen yon eleman nan yon paj (egzanp <p>, <h1>)."
+              },
+              {
+                "term": "Estrikti HTML",
+                "def": "Lòd lojik eleman yo nan yon dokiman: antèt, kò, pye paj."
+              }
+            ],
+            "example": "Yon estrikti debaz tankou <h1>Tit</h1><p>Yon paragraf.</p> montre navigatè a pou afiche \"Tit\" an gwo karaktè, ak paragraf la anba.",
+            "summary": "Konprann estrikti HTML se premye etap pou konstwi nenpòt paj entènèt.",
+            "question": {
+              "q": "Kisa yon \"tag\" HTML fè?",
+              "options": [
+                "Li make kòmansman/fen yon eleman nan paj la",
+                "Li chanje koulè background la otomatikman",
+                "Li konekte paj la ak yon bazdone",
+                "Li anpeche viris antre nan sit la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 197,
           "title": "Kreye yon meni navigasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "html",
+            "intro": "Yon meni navigasyon se seri lyen (tankou \"Akèy\", \"Sèvis\", \"Kontak\") ki pèmèt vizitè yon sit deplase ant diferan paj fasilman.",
+            "terms": [
+              {
+                "term": "Meni navigasyon",
+                "def": "Yon seri lyen ki pèmèt moun deplase ant diferan seksyon/paj yon sit."
+              },
+              {
+                "term": "Lyen (link)",
+                "def": "Yon eleman klikab ki mennen a yon lòt paj oswa seksyon."
+              }
+            ],
+            "example": "Yon sit antrepriz ka gen yon meni anwo paj la ak lyen \"Akèy\", \"Sèvis Nou Yo\", \"Kontak\", chak youn mennen vizitè a sou paj kòrèk la.",
+            "summary": "Yon meni navigasyon byen fèt fè vizitè yon sit jwenn enfòmasyon yo vle san difikilte.",
+            "question": {
+              "q": "Ki objektif prensipal yon meni navigasyon sou yon sit entènèt?",
+              "options": [
+                "Pèmèt vizitè deplase fasilman ant paj/seksyon",
+                "Chanje koulè tèks otomatikman",
+                "Konekte sit la ak rezo sosyal",
+                "Pwoteje done itilizatè yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 198,
           "title": "Mete imaj ak lyen sou yon sit.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "html",
+            "intro": "Mete imaj ak lyen nan yon paj HTML fè l pi vivan ak enteraktif — imaj montre kontni vizyèl, lyen pèmèt vizitè navige ale nan lòt paj oswa sit.",
+            "terms": [
+              {
+                "term": "Tag <img>",
+                "def": "Eleman HTML ki afiche yon imaj nan yon paj."
+              },
+              {
+                "term": "Tag <a>",
+                "def": "Eleman HTML ki kreye yon lyen klikab."
+              }
+            ],
+            "example": "Yon tag <img src=\"logo.png\"> afiche yon imaj logo, pandan yon tag <a href=\"kontak.html\">Kontakte Nou</a> kreye yon lyen ki mennen nan paj kontak la.",
+            "summary": "Imaj ak lyen se de nan eleman HTML ki pi itilize pou fè yon paj entènèt enteresan e enteraktif.",
+            "question": {
+              "q": "Ki tag HTML yo itilize pou afiche yon imaj?",
+              "options": [
+                "<img>",
+                "<link>",
+                "<style>",
+                "<body>"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 199,
           "title": "Kreye yon fòm kontak.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "html",
+            "intro": "Yon fòm kontak pèmèt vizitè yon sit voye yon mesaj dirèkteman nan paj la, ak chan tankou non, imèl, ak mesaj.",
+            "terms": [
+              {
+                "term": "Fòm (form)",
+                "def": "Yon seksyon HTML ki kolekte enfòmasyon itilizatè antre nan chan tèks."
+              },
+              {
+                "term": "Chan fòm (input field)",
+                "def": "Yon kazye kote itilizatè ka antre done (tèks, imèl, elatriye)."
+              }
+            ],
+            "example": "Yon antrepriz ka mete yon fòm kontak ak chan \"Non\", \"Imèl\", ak \"Mesaj\" pou kliyan poko gen kont ka kontakte yo dirèkteman.",
+            "summary": "Fòm kontak se yon fason senp pou vizitè yon sit kominike ak pwopriyetè sit la san bezwen imèl separe.",
+            "question": {
+              "q": "Pou ki objektif yon fòm kontak itil sou yon sit entènèt?",
+              "options": [
+                "Pèmèt vizitè voye yon mesaj dirèkteman",
+                "Chanje lang sit la otomatikman",
+                "Kreye yon kont bankè",
+                "Anpeche vizitè kite sit la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 200,
           "title": "Kreye yon paj prezantasyon antrepriz.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "html",
+            "intro": "Yon paj prezantasyon antrepriz montre sèvis, misyon, ak enfòmasyon kontak yon biznis bay vizitè yo — souvan premye bagay yon kliyan potansyèl wè.",
+            "terms": [
+              {
+                "term": "Paj prezantasyon (landing page)",
+                "def": "Premye paj yon sit ki prezante biznis la ak sa li ofri."
+              }
+            ],
+            "example": "Yon pleonbye ka kreye yon paj prezantasyon ak foto travay li, lis sèvis li ofri, ak nimewo telefòn pou kliyan rele l dirèkteman.",
+            "summary": "Yon paj prezantasyon byen fèt bay premye enpresyon kliyan sou yon antrepriz e ankouraje yo kontakte l.",
+            "question": {
+              "q": "Ki objektif yon paj prezantasyon antrepriz?",
+              "options": [
+                "Prezante biznis la ak sa li ofri bay vizitè yo",
+                "Estoke done kliyan yo sèlman",
+                "Ranplase yon fòm kontak",
+                "Kreye yon aplikasyon mobil"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 201,
           "title": "Itilize CSS pou koulè ak polis.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "css",
+            "intro": "CSS se lang ki kontwole aparans yon paj HTML — koulè, gwosè tèks, espas — san li pa chanje kontni an, sèlman jan li parèt.",
+            "terms": [
+              {
+                "term": "CSS",
+                "def": "Cascading Style Sheets — lang ki defini estil vizyèl yon paj HTML."
+              },
+              {
+                "term": "Pwopriyete CSS",
+                "def": "Yon reg ki defini yon aspè vizyèl espesifik (koulè, gwosè, elatriye)."
+              }
+            ],
+            "example": "Yon reg CSS tankou `h1 { color: blue; }` chanje koulè tout tit prensipal yo an ble, san li pa touche kontni tèks la.",
+            "summary": "CSS separe aparans yon paj de kontni li, sa fè l pi fasil pou chanje style san touche tèks la.",
+            "question": {
+              "q": "Kisa CSS kontwole nan yon paj entènèt?",
+              "options": [
+                "Aparans vizyèl la (koulè, gwosè, espas)",
+                "Done ki estoke nan yon bazdone",
+                "Konesyon rezo a",
+                "Sekirite modpas yo"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 202,
           "title": "Konprann CSS Flexbox.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "css",
+            "intro": "Flexbox se yon sistèm CSS ki fasilite aliyman ak distribisyon eleman nan yon liy oswa yon kolòn, san kalkil konplike.",
+            "terms": [
+              {
+                "term": "Flexbox",
+                "def": "Sistèm layout CSS pou aliyman fleksib eleman an liy oswa kolòn."
+              }
+            ],
+            "example": "Ak Flexbox, `display: flex; justify-content: space-between;` ka aliyen twa bwat egalman separe sou yon liy san kalkil manyèl pozisyon yo.",
+            "summary": "Flexbox senplifye jan ou aliyen ak distribye eleman sou yon paj entènèt.",
+            "question": {
+              "q": "Pou ki objektif Flexbox itil nan CSS?",
+              "options": [
+                "Aliyman ak distribisyon fasil eleman yo",
+                "Kreye bazdone",
+                "Konekte ak yon sèvè",
+                "Ekri kòd JavaScript"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 203,
           "title": "Konprann CSS Grid.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "css",
+            "intro": "CSS Grid pèmèt ou òganize yon paj an liy ak kolòn tankou yon tablo, itil pou layout konplèks ak plizyè seksyon.",
+            "terms": [
+              {
+                "term": "CSS Grid",
+                "def": "Sistèm layout CSS ki òganize eleman an liy ak kolòn tankou yon griy."
+              }
+            ],
+            "example": "Yon galri foto ak 12 imaj ka itilize Grid pou mete yo an 3 kolòn ak 4 liy otomatikman, san kalkil pozisyon chak imaj manyèlman.",
+            "summary": "CSS Grid se zouti ideyal pou kreye layout de dimansyon (liy ak kolòn) konplèks.",
+            "question": {
+              "q": "Ki diferans prensipal ant Flexbox ak Grid?",
+              "options": [
+                "Grid òganize an liy AK kolòn, Flexbox pi fò nan yon sèl direksyon",
+                "Yo fè egzakteman menm bagay la san okenn diferans",
+                "Flexbox se pou imaj, Grid se pou tèks sèlman",
+                "Grid pa travay sou telefòn"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 204,
           "title": "Kreye yon sit ki adapte ak telefòn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "css",
+            "intro": "Yon sit \"ki adapte ak telefòn\" (responsive) ajiste layout li selon gwosè ekran an, pou l rete fasil pou li sou telefòn, tablèt, ak òdinatè.",
+            "terms": [
+              {
+                "term": "Responsive design",
+                "def": "Konsepsyon ki fè yon paj ajiste layout li selon gwosè ekran an."
+              },
+              {
+                "term": "Media query",
+                "def": "Yon reg CSS ki aplike sèlman lè ekran an gen yon sèten gwosè."
+              }
+            ],
+            "example": "Yon media query tankou `@media (max-width: 600px) { ... }` ka chanje yon layout 3 kolòn an yon sèl kolòn lè moun gade sit la sou telefòn.",
+            "summary": "Yon sit responsive garanti bon eksperyans pou tout vizitè, kèlkeswa aparèy yo itilize.",
+            "question": {
+              "q": "Kisa yon \"media query\" pèmèt fè nan CSS?",
+              "options": [
+                "Aplike reg estil diferan selon gwosè ekran an",
+                "Konekte ak yon sèvè video",
+                "Kreye yon bazdone",
+                "Chanje lang paj la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 205,
           "title": "Kreye animasyon bouton.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "css",
+            "intro": "Animasyon bouton (tankou chanjman koulè lè w pase sourit sou li) fè yon sit parèt pi vivan e bay itilizatè yo yon siyal klè lè yo entèraji ak yon eleman.",
+            "terms": [
+              {
+                "term": "Transition CSS",
+                "def": "Reg ki fè yon chanjman vizyèl pase dousman olye brit."
+              },
+              {
+                "term": "Hover",
+                "def": "Eta yon eleman lè sourit la pase sou li san klike."
+              }
+            ],
+            "example": "Yon reg `button:hover { background: darkblue; transition: 0.3s; }` fè bouton an chanje koulè dousman lè sourit la pase sou li.",
+            "summary": "Yon ti animasyon sou bouton bay itilizatè yon reyaksyon vizyèl ki fè sit la santi l plis vivan.",
+            "question": {
+              "q": "Kisa règ CSS \"hover\" pèmèt ou kontwole?",
+              "options": [
+                "Aparans yon eleman lè sourit la pase sou li",
+                "Vitès koneksyon entènèt la",
+                "Kantite moun ki vizite sit la",
+                "Kote sèvè a ye"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 206,
           "title": "Konprann varyab JavaScript.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "javascript",
+            "intro": "Varyab JavaScript estoke valè (nimewo, tèks, elatriye) pou itilize pita nan yon paj entènèt, tankou yon ti bwat ki gen yon non ak yon kontni.",
+            "terms": [
+              {
+                "term": "Varyab",
+                "def": "Yon kontenè ki estoke yon valè ak yon non pou itilize l pita."
+              },
+              {
+                "term": "let / const",
+                "def": "Mo kle JavaScript pou deklare yon varyab."
+              }
+            ],
+            "example": "`let non = \"Mari\";` kreye yon varyab ki gen valè \"Mari\", ou ka itilize `non` pita nan kòd la pou afiche oswa modifye valè sa a.",
+            "summary": "Varyab se baz tout pwogramasyon JavaScript — yo estoke done pou itilize nan kalkil oswa afichaj.",
+            "question": {
+              "q": "Ki itilite yon varyab nan JavaScript?",
+              "options": [
+                "Estoke yon valè pou itilize l pita",
+                "Chanje koulè paj la dirèkteman",
+                "Kreye yon koneksyon entènèt",
+                "Enprime yon dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 207,
           "title": "Konprann kondisyon ak fonksyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "javascript",
+            "intro": "Kondisyon (if/else) pèmèt pwogram nan pran desizyon, pandan fonksyon yo gwoupe yon seri enstriksyon anba yon non pou itilize ankò pita.",
+            "terms": [
+              {
+                "term": "Kondisyon (if/else)",
+                "def": "Estrikti ki egzekite yon bout kòd si yon kondisyon vre, yon lòt si l fo."
+              },
+              {
+                "term": "Fonksyon",
+                "def": "Yon gwoup enstriksyon ou ka rele plizyè fwa ak yon sèl non."
+              }
+            ],
+            "example": "Yon fonksyon `verifyeAj(aj)` ka itilize `if (aj >= 18)` pou di \"Majè\" oswa \"Minè\", e w ka rele l plizyè fwa ak diferan aj.",
+            "summary": "Kondisyon ak fonksyon se zouti debaz ki fè yon paj entènèt enteraktif e dinamik.",
+            "question": {
+              "q": "Ki avantaj yon fonksyon ofri nan pwogramasyon?",
+              "options": [
+                "Ou ka rele l plizyè fwa san repete menm kòd la",
+                "Li otomatikman pi rapid pase tout lòt kòd",
+                "Li elimine bezwen varyab",
+                "Li chanje koulè tèks otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 208,
           "title": "Kreye yon kalkilatris sou entènèt.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "javascript",
+            "intro": "Yon kalkilatris sou entènèt konbine HTML (estrikti), CSS (aparans), ak JavaScript (lojik) pou kreye yon zouti enteraktif ki fè kalkil an tan reyèl.",
+            "terms": [
+              {
+                "term": "Evènman (event)",
+                "def": "Yon aksyon itilizatè fè (klike, tape) ki deklanche yon reyaksyon nan kòd la."
+              }
+            ],
+            "example": "Lè itilizatè klike sou bouton \"=\" nan yon kalkilatris, yon evènman \"click\" deklanche yon fonksyon JavaScript ki kalkile ak afiche rezilta a.",
+            "summary": "Yon kalkilatris sou entènèt se yon bon pwojè pratik ki konbine toule twa teknoloji baz web devlopman an.",
+            "question": {
+              "q": "Kisa yon \"evènman\" (event) reprezante nan JavaScript?",
+              "options": [
+                "Yon aksyon itilizatè fè ki deklanche yon reyaksyon",
+                "Yon kalite fichye CSS",
+                "Yon adrès IP",
+                "Yon kategori imaj"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 209,
           "title": "Kreye yon katalòg pwodwi.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "html",
+            "intro": "Yon katalòg pwodwi afiche lis atik yon biznis vann, ak imaj, pri, ak deskripsyon pou chak, souvan ranje an griy pou fasil pou navige.",
+            "terms": [
+              {
+                "term": "Katalòg pwodwi",
+                "def": "Yon lis vizyèl atik yon biznis ofri, ak imaj, pri, ak deskripsyon."
+              }
+            ],
+            "example": "Yon boutik sou entènèt ka itilize CSS Grid pou afiche 20 pwodwi an 4 kolòn, chak kat pwodwi ak foto, non, ak pri.",
+            "summary": "Yon katalòg pwodwi byen konsevwa fè kliyan jwenn e konpare atik yo ap gade yo fasilman.",
+            "question": {
+              "q": "Ki eleman yo souvan mete nan yon kat pwodwi nan yon katalòg?",
+              "options": [
+                "Imaj, non, ak pri atik la",
+                "Adrès IP sèvè a",
+                "Istorik navigasyon itilizatè a",
+                "Kòd sous HTML la"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 210,
           "title": "Pibliye yon sit sou GitHub Pages.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "hosting",
+            "intro": "GitHub Pages se yon sèvis gratis ki pèmèt ou pibliye yon sit statik (HTML/CSS/JS) dirèkteman soti nan yon depo GitHub, ak yon lyen piblik tout moun ka vizite.",
+            "terms": [
+              {
+                "term": "GitHub Pages",
+                "def": "Sèvis ebèjman gratis pou sit entènèt statik, dirèkteman nan yon depo GitHub."
+              },
+              {
+                "term": "Depo (repository)",
+                "def": "Yon espas sou GitHub kote kòd yon pwojè estoke."
+              }
+            ],
+            "example": "Apre w fin bati yon sit HTML senp, ou ka aktive GitHub Pages nan paramèt depo a, e sit la vin aksesib sou yon lyen tankou monnon.github.io.",
+            "summary": "GitHub Pages fè l posib pou nenpòt moun pibliye yon sit entènèt gratis, san bezwen peye pou ebèjman.",
+            "question": {
+              "q": "Ki kalite sit GitHub Pages ka ebèje gratis?",
+              "options": [
+                "Sit statik (HTML/CSS/JS)",
+                "Sèlman aplikasyon mobil",
+                "Bazdone gwo echèl",
+                "Videyo HD sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -6438,77 +7174,415 @@
         {
           "number": 211,
           "title": "Konprann estrikti yon aplikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "appmake",
+            "intro": "Yon aplikasyon byen bati gen yon estrikti klè: yon meni prensipal, ekran diferan pou chak fonksyon, ak yon fason pou pase ant yo san pèdi kote w ye.",
+            "terms": [
+              {
+                "term": "Estrikti aplikasyon",
+                "def": "Jan ekran ak fonksyon yon app yo òganize ak konekte youn ak lòt."
+              },
+              {
+                "term": "Navigasyon",
+                "def": "Fason itilizatè deplase ant diferan ekran nan yon app."
+              }
+            ],
+            "example": "Dam's Pointer gen yon estrikti ak yon meni prensipal ki mennen nan diferan seksyon (Satellite Explorer, Tech Academy, elatriye), chak ak pwòp ekran yo.",
+            "summary": "Yon estrikti klè fè yon aplikasyon fasil pou itilize e fasil pou devlopè ogmante pita.",
+            "question": {
+              "q": "Poukisa yon estrikti klè enpòtan nan yon aplikasyon?",
+              "options": [
+                "Li fè l fasil pou itilize ak pou ogmante pita",
+                "Li otomatikman diminye gwosè fichye yo",
+                "Li elimine bezwen yon meni",
+                "Li ranplase bezwen tès"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 212,
           "title": "Kreye yon meni prensipal.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "appmake",
+            "intro": "Yon meni prensipal se premye ekran itilizatè wè, ak bouton oswa kat ki mennen nan diferan fonksyon oswa seksyon aplikasyon an.",
+            "terms": [
+              {
+                "term": "Meni prensipal (dashboard)",
+                "def": "Ekran santral ki bay aksè rapid a tout gwo fonksyon yon app."
+              }
+            ],
+            "example": "Yon meni prensipal pou yon app lekòl ka gen bouton pou \"Nòt\", \"Orè\", \"Mesaj Pwofesè\", chak mennen nan seksyon ki koresponn.",
+            "summary": "Yon bon meni prensipal fè itilizatè jwenn nenpòt fonksyon rapid san konfizyon.",
+            "question": {
+              "q": "Ki wòl yon meni prensipal jwe nan yon aplikasyon?",
+              "options": [
+                "Li bay aksè rapid a tout gwo fonksyon yo",
+                "Li estoke done itilizatè yo",
+                "Li konekte ak entènèt otomatikman",
+                "Li tradwi lang aplikasyon an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 213,
           "title": "Kreye yon dashboard administratè.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "dashboard",
+            "intro": "Yon dashboard administratè bay moun ki jere yon aplikasyon yon vi santral sou done ak aktivite — itilizatè, estatistik, kontni — pou yo ka siveye e jere tout bagay.",
+            "terms": [
+              {
+                "term": "Dashboard administratè",
+                "def": "Yon ekran rezève pou moun ki jere yon aplikasyon, ak kontwòl ak estatistik."
+              }
+            ],
+            "example": "Yon dashboard administratè pou yon app lekòl ka montre kantite elèv enskri, dènye aktivite yo, ak bouton pou ajoute oswa modifye kontni.",
+            "summary": "Yon dashboard administratè bay moun ki responsab aplikasyon an kontwòl total sou jesyon li.",
+            "question": {
+              "q": "Pou ki moun yon dashboard administratè sipoze rezève?",
+              "options": [
+                "Moun ki jere/administre aplikasyon an",
+                "Tout itilizatè san eksepsyon",
+                "Sèlman vizitè nouvo yo",
+                "Pèsonn, li dekoratif sèlman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 214,
           "title": "Kreye yon sistèm rechèch.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ui-logic",
+            "intro": "Yon sistèm rechèch pèmèt itilizatè jwenn rapid sa yo chèche nan yon gwo lis kontni, tape kèk mo e wè rezilta ki koresponn.",
+            "terms": [
+              {
+                "term": "Sistèm rechèch (search)",
+                "def": "Fonksyon ki filtre yon lis selon mo itilizatè antre."
+              }
+            ],
+            "example": "Nan Tech Academy, yon sistèm rechèch ka pèmèt itilizatè tape \"Excel\" e imedyatman wè tout leson ki gen rapò ak Excel.",
+            "summary": "Yon bon sistèm rechèch sove tan itilizatè yo lè gen anpil kontni nan yon aplikasyon.",
+            "question": {
+              "q": "Ki objektif yon sistèm rechèch nan yon aplikasyon?",
+              "options": [
+                "Pèmèt itilizatè jwenn rapid kontni espesifik yo chèche",
+                "Chanje lang aplikasyon an",
+                "Kreye nouvo kont itilizatè",
+                "Konekte ak rezo sosyal"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 215,
           "title": "Kreye yon sistèm kategori.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ui-logic",
+            "intro": "Yon sistèm kategori òganize gwo kantite kontni an gwoup lojik, pou itilizatè ka navige dirèkteman nan sa ki enterese yo san chèche nan tout lis la.",
+            "terms": [
+              {
+                "term": "Kategori",
+                "def": "Yon gwoup kontni ki pataje yon tèm komen."
+              }
+            ],
+            "example": "Tech Academy òganize 300 leson yo an 30 modil (kategori), pou itilizatè ka ale dirèkteman nan \"Excel\" olye chèche nan tout 300 yo.",
+            "summary": "Yon sistèm kategori byen panse fè gwo kantite kontni parèt jere e fasil pou navige.",
+            "question": {
+              "q": "Ki avantaj yon sistèm kategori bay nan yon aplikasyon ak anpil kontni?",
+              "options": [
+                "Li òganize kontni an gwoup lojik pou fasil navige",
+                "Li diminye kalite kontni an",
+                "Li ranplase bezwen yon meni prensipal",
+                "Li efase ansyen kontni"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 216,
           "title": "Kreye yon lis favori.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ui-logic",
+            "intro": "Yon lis favori pèmèt itilizatè make kontni yo renmen oswa itilize souvan, pou yo ka jwenn yo rapid san chèche ankò chak fwa.",
+            "terms": [
+              {
+                "term": "Favori (bookmark)",
+                "def": "Yon mak itilizatè mete sou yon kontni pou jwenn li rapid pita."
+              }
+            ],
+            "example": "Yon elèv ka make leson \"Fonksyon IF\" kòm favori paske l vle retounen gade l plizyè fwa, san chèche nan tout modil 22 la chak fwa.",
+            "summary": "Yon lis favori amelyore eksperyans itilizatè lè l pèmèt aksè rapid a kontni enpòtan pou yo.",
+            "question": {
+              "q": "Ki itilite yon lis favori nan yon aplikasyon?",
+              "options": [
+                "Pèmèt jwenn rapid kontni itilizatè make kòm enpòtan",
+                "Efase otomatikman ansyen kontni",
+                "Kreye nouvo itilizatè",
+                "Chanje lang aplikasyon an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 217,
           "title": "Kreye yon sistèm nòt ak evalyasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "stats",
+            "intro": "Yon sistèm nòt ak evalyasyon pèmèt itilizatè bay oswa resevwa yon nòt (egzanp sou 5 etwal) ki rezime kalite oswa pèfòmans yon bagay.",
+            "terms": [
+              {
+                "term": "Evalyasyon (rating)",
+                "def": "Yon nòt ki rezime opinyon oswa pèfòmans sou yon kontni oswa yon moun."
+              }
+            ],
+            "example": "Yon app ka itilize yon sistèm 5 etwal pou itilizatè evalye yon pwodwi, e lòt itilizatè wè mwayèn nòt la anvan yo achte.",
+            "summary": "Sistèm nòt ak evalyasyon bay yon fason rapid pou mezire ak montre kalite yon bagay.",
+            "question": {
+              "q": "Ki objektif yon sistèm evalyasyon (rating)?",
+              "options": [
+                "Rezime opinyon oswa pèfòmans ak yon nòt senp",
+                "Chanje done itilizatè otomatikman",
+                "Konekte ak yon routé",
+                "Kreye paj HTML otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 218,
           "title": "Kreye yon sistèm pwogrè pou leson.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "stats",
+            "intro": "Yon sistèm pwogrè pou leson swiv konbyen leson yon elèv fin fè, e montre sa kòm yon pousantaj oswa yon kantite (egzanp \"8/15 leson fini\").",
+            "terms": [
+              {
+                "term": "Swiv pwogrè (progress tracking)",
+                "def": "Fonksyon ki anrejistre ak montre avansman yon itilizatè nan yon pwogram."
+              }
+            ],
+            "example": "Tech Academy montre \"3/5 leson fini\" pou chak modil, sa ankouraje elèv yo kontinye jiskaske yo fini tout modil la.",
+            "summary": "Yon sistèm pwogrè bay itilizatè motivasyon lè yo wè avansman yo klèman.",
+            "question": {
+              "q": "Ki benefis yon sistèm pwogrè bay yon elèv ki ap swiv leson?",
+              "options": [
+                "Li montre klèman konbyen li deja fini e motive l kontinye",
+                "Li elimine bezwen pou l fè egzamen",
+                "Li chanje tit leson yo",
+                "Li efase leson li deja fini"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 219,
           "title": "Kreye yon sistèm egzamen.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "test",
+            "intro": "Yon sistèm egzamen teste konesans itilizatè ak yon seri kesyon, souvan ak yon nòt final ki montre si yo reyisi oswa bezwen revize ankò.",
+            "terms": [
+              {
+                "term": "Egzamen (quiz/test)",
+                "def": "Yon seri kesyon ki evalye konesans oswa konpreyansyon yon moun sou yon sijè."
+              }
+            ],
+            "example": "Apre yon modil Tech Academy, yon egzamen final ka gen 10 kesyon chwa miltip ki kouvri tout leson modil la, ak yon nòt sou 10 alafen.",
+            "summary": "Yon sistèm egzamen bay yon fason objektif pou verifye si yon moun byen aprann yon kontni.",
+            "question": {
+              "q": "Ki objektif yon sistèm egzamen nan yon app edikatif?",
+              "options": [
+                "Evalye konesans itilizatè sou yon sijè",
+                "Chanje lang aplikasyon an",
+                "Ranplase bezwen leson yo",
+                "Kreye nouvo kont"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 220,
           "title": "Kreye yon sistèm sètifika dijital.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "cv",
+            "intro": "Yon sèvifika dijital se yon dokiman elektwonik ki rekonèt yon moun te fini oswa reyisi yon pwogram, itilizatè ka telechaje oswa pataje l.",
+            "terms": [
+              {
+                "term": "Sètifika dijital",
+                "def": "Yon dokiman elektwonik ki prouve yon moun te konplete yon fòmasyon oswa pwogram."
+              }
+            ],
+            "example": "Apre yon elèv fini tout 30 modil Tech Academy, app la ka jenere yon sètifika dijital ak non elèv la ak dat li fini pwogram nan.",
+            "summary": "Yon sètifika dijital bay rekonesans ofisyèl e motive itilizatè fini yon pwogram konplè.",
+            "question": {
+              "q": "Kisa yon sètifika dijital prouve?",
+              "options": [
+                "Yon moun te konplete yon fòmasyon oswa pwogram",
+                "Yon moun gen yon adrès IP espesifik",
+                "Yon aparèy konekte ak Wi-Fi",
+                "Yon sit entènèt pibliye"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 221,
           "title": "Konprann localStorage.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "offline",
+            "intro": "localStorage se yon espas memwa nan navigatè a kote yon aplikasyon ka sove done (tankou pwogrè, favori) ki rete menm si moun fèmen e re-louvri app la.",
+            "terms": [
+              {
+                "term": "localStorage",
+                "def": "Memwa nan navigatè a ki sove done yon sit/app sove menm apre fèmen li."
+              }
+            ],
+            "example": "Dam's Pointer itilize localStorage pou sove ki leson yon itilizatè deja fè, pou l pa pèdi pwogrè l lè l fèmen app la.",
+            "summary": "localStorage pèmèt yon aplikasyon sonje enfòmasyon itilizatè san bezwen yon sèvè oswa koneksyon entènèt.",
+            "question": {
+              "q": "Ki avantaj localStorage ofri pou yon app web?",
+              "options": [
+                "Li sove done ki rete menm apre fèmen app la",
+                "Li otomatikman konekte ak entènèt",
+                "Li chanje koulè tèks la",
+                "Li anpeche viris"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 222,
           "title": "Konprann JSON.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "data",
+            "intro": "JSON se yon fòma senp pou òganize done an estrikti (lis, objè) ki fasil pou òdinatè li ak ekri — li itilize toupatou nan devlopman aplikasyon.",
+            "terms": [
+              {
+                "term": "JSON (JavaScript Object Notation)",
+                "def": "Yon fòma tèks pou òganize done an estrikti kle-valè ak lis."
+              }
+            ],
+            "example": "Done Tech Academy yo estoke nan yon fichye JSON kote chak modil se yon objè ak yon lis leson ladan, fasil pou pwogram lis e modifye.",
+            "summary": "JSON se yon fason estanda pou òganize ak echanje done ant diferan pati yon aplikasyon.",
+            "question": {
+              "q": "Pou ki objektif JSON itil nan devlopman aplikasyon?",
+              "options": [
+                "Òganize done an estrikti fasil pou li ak ekri",
+                "Kreye koulè CSS",
+                "Konekte ak yon routé Wi-Fi",
+                "Enprime dokiman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 223,
           "title": "Kreye yon manifest PWA.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "pwa",
+            "intro": "Yon manifest PWA se yon fichye ki bay enfòmasyon sou yon aplikasyon web (non, icon, koulè) pou l ka enstale tankou yon app natif sou telefòn.",
+            "terms": [
+              {
+                "term": "Manifest PWA",
+                "def": "Fichye JSON ki dekri yon aplikasyon web progresif (non, icon, koulè, elatriye)."
+              },
+              {
+                "term": "PWA (Progressive Web App)",
+                "def": "Yon sit entènèt ki ka enstale e itilize tankou yon aplikasyon natif."
+              }
+            ],
+            "example": "Grasa a yon manifest, Dam's Pointer ka parèt sou ekran prensipal yon telefòn ak yon icon, tankou nenpòt lòt app telechaje.",
+            "summary": "Yon manifest PWA se sa ki fè yon sit entènèt kapab enstale tankou yon vrè aplikasyon.",
+            "question": {
+              "q": "Ki wòl yon fichye manifest jwe pou yon PWA?",
+              "options": [
+                "Li bay enfòmasyon pou l ka enstale tankou yon app natif",
+                "Li estoke done itilizatè yo",
+                "Li konekte ak yon bazdone",
+                "Li tradwi lang aplikasyon an"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 224,
           "title": "Konprann fonksyònman service worker.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "offline",
+            "intro": "Service worker se yon ti pwogram ki travay an background pou kenbe fichye aplikasyon an disponib menm san koneksyon entènèt, e pèmèt notifikasyon.",
+            "terms": [
+              {
+                "term": "Service worker",
+                "def": "Yon script ki travay an background nan navigatè a pou jere kach ak fonksyone san entènèt."
+              }
+            ],
+            "example": "Grasa a yon service worker, Dam's Pointer ka kontinye fonksyone menm lè telefòn nan an mòd avyon, paske fichye yo deja anrejistre lokalman.",
+            "summary": "Service worker se teknoloji ki fè yon aplikasyon web ka travay san entènèt (offline-first).",
+            "question": {
+              "q": "Ki fonksyon prensipal yon service worker ofri?",
+              "options": [
+                "Fè aplikasyon an fonksyone menm san entènèt",
+                "Chanje koulè aplikasyon an",
+                "Kreye nouvo itilizatè",
+                "Konekte telefòn ak Bluetooth"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 225,
           "title": "Kreye yon aplikasyon pou itilize san entènèt.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "offline",
+            "intro": "Yon aplikasyon ki fèt pou itilize san entènèt konbine done lokal (JSON), localStorage, ak service worker pou l toujou fonksyone kèlkeswa koneksyon an.",
+            "terms": [
+              {
+                "term": "Offline-first",
+                "def": "Apwòch konsepsyon kote yon app fèt pou fonksyone san entènèt an premye."
+              }
+            ],
+            "example": "Dam's Pointer fèt pou teknisyen ki travay nan zòn san bon koneksyon entènèt — tout fonksyon prensipal li yo (konpa, GPS) travay san wifi oswa done mobil.",
+            "summary": "Apwòch offline-first enpòtan anpil pou itilizatè ki nan zòn ak koneksyon limite oswa pa gen ditou.",
+            "question": {
+              "q": "Poukisa apwòch \"offline-first\" itil pou yon app tankou Dam's Pointer?",
+              "options": [
+                "Paske teknisyen yo ka travay nan zòn san bon koneksyon entènèt",
+                "Paske li ranplase bezwen GPS",
+                "Paske li diminye gwosè ekran an",
+                "Paske li obligatwa pou tout app"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
@@ -6520,77 +7594,407 @@
         {
           "number": 226,
           "title": "Istwa entèlijans atifisyèl.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "Entèlijans atifisyèl (AI) kòmanse kòm yon ide syantifik nan ane 1950 yo, pase ane de deba ak pwogrè, jiska rive nan aplikasyon pwisan jodi a tankou chatbot ak rekonesans imaj.",
+            "terms": [
+              {
+                "term": "Entèlijans atifisyèl (AI)",
+                "def": "Kapasite yon machin pou fè tach ki nòmalman mande entèlijans imen."
+              }
+            ],
+            "example": "Soti nan premye pwogram echèk yo nan ane 1950 yo jiska asistan vokal modèn jodi a, AI te evolye anpil atravè dè deseni rechèch ak inovasyon.",
+            "summary": "Konprann istwa AI ede situye jan teknoloji modèn yo soti nan dè deseni rechèch ak eksperimantasyon.",
+            "question": {
+              "q": "Depi ki epòk envestigasyon sou entèlijans atifisyèl te kòmanse?",
+              "options": [
+                "Depi ane 1950 yo",
+                "Depi ane 2020 sèlman",
+                "Depi 100 ane anvan nesans òdinatè",
+                "Li pa gen istwa, li parèt sibitman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 227,
           "title": "Konprann aprantisaj otomatik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "Aprantisaj otomatik (machine learning) se yon branch AI kote òdinatè \"aprann\" modèl apati gwo kantite done, olye yon moun pwograme chak reg yon pa yon.",
+            "terms": [
+              {
+                "term": "Aprantisaj otomatik (machine learning)",
+                "def": "Branch AI kote yon pwogram aprann modèl apati done, san reg eksplisit pwograme."
+              }
+            ],
+            "example": "Yon sistèm ki aprann rekonèt chat nan foto pa gade dè milye imaj chat, jiskaske l ka idantifye yon chat nan yon nouvo foto li poko janm wè.",
+            "summary": "Aprantisaj otomatik pèmèt òdinatè amelyore pèfòmans yo apati eksperyans (done), menm jan moun aprann.",
+            "question": {
+              "q": "Kisa ki diferansye aprantisaj otomatik de pwogramasyon tradisyonèl?",
+              "options": [
+                "Pwogram nan aprann modèl apati done, pa reg pwograme pa yon moun",
+                "Li pa itilize okenn done",
+                "Li toujou pi rapid pase tout lòt kalite pwogram",
+                "Li mande pa gen okenn òdinatè"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 228,
           "title": "Konprann rezo newòn.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "Rezo newòn se yon estrikti enspirire pa sèvo imen, ak \"koush\" nœud konekte ki trete enfòmasyon pou rekonèt modèl nan done.",
+            "terms": [
+              {
+                "term": "Rezo newòn (neural network)",
+                "def": "Yon modèl matematik enspirire pa sèvo imen, òganize an koush ki trete enfòmasyon."
+              }
+            ],
+            "example": "Yon rezo newòn ka aprann rekonèt chif ekri alamen lè l analize dè milye egzanp chif 0-9 ekri ak diferan men.",
+            "summary": "Rezo newòn se baz tekik pou anpil sistèm AI modèn, ki rekonèt modèl konplèks nan done.",
+            "question": {
+              "q": "Kisa yon rezo newòn enspire pa?",
+              "options": [
+                "Fonksyonman sèvo imen",
+                "Estrikti yon rezo Wi-Fi",
+                "Yon tablo Excel",
+                "Yon dosye pataje"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 229,
           "title": "Konprann modèl lang.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chatbot",
+            "intro": "Yon modèl lang se yon kalite AI ki antrene sou gwo kantite tèks pou l ka konprann ak jenere lang imen natirèl, tankou reponn kesyon oswa ekri tèks.",
+            "terms": [
+              {
+                "term": "Modèl lang (language model)",
+                "def": "Yon sistèm AI ki antrene pou konprann ak jenere tèks nan lang imen."
+              }
+            ],
+            "example": "Yon modèl lang ka li yon kesyon an Kreyòl, konprann sans li, e jenere yon repons koerant, menm si li poko janm wè menm kesyon an egzakteman anvan.",
+            "summary": "Modèl lang se baz teknoloji ki fè chatbot ak asistan vokal yo ka kominike ak moun yon fason natirèl.",
+            "question": {
+              "q": "Pou ki objektif yon modèl lang antrene?",
+              "options": [
+                "Konprann ak jenere tèks nan lang imen",
+                "Konekte aparèy sou yon rezo",
+                "Kreye imaj sèlman",
+                "Mezire vitès entènèt"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 230,
           "title": "Konprann AI jeneratif.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "AI jeneratif se yon kalite AI ki ka kreye nouvo kontni (tèks, imaj, mizik) orijinal, olye jis analize oswa klase done ki deja egziste.",
+            "terms": [
+              {
+                "term": "AI jeneratif",
+                "def": "AI ki kreye nouvo kontni (tèks, imaj, son) olye jis analize done ki egziste."
+              }
+            ],
+            "example": "Yon zouti AI jeneratif ka kreye yon imaj nouvo apati yon deskripsyon tèks, oswa ekri yon paragraf apati yon sèl fraz enstriksyon.",
+            "summary": "AI jeneratif reprezante yon gwo etap paske li ka pwodui kontni nouvo e orijinal, pa sèlman analize sa ki egziste deja.",
+            "question": {
+              "q": "Kisa AI jeneratif kapab fè ki diferan de lòt kalite AI?",
+              "options": [
+                "Kreye nouvo kontni orijinal (tèks, imaj, son)",
+                "Sèlman kalkile adisyon senp",
+                "Sèlman konekte aparèy sou rezo",
+                "Sèlman estoke fichye"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 231,
           "title": "Kreye bon enstriksyon pou AI.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chatbot",
+            "intro": "Pou jwenn bon repons nan men yon AI, ou dwe bay enstriksyon klè ak presi — di egzakteman sa w vle, ki fòma, e ki kontèks, olye yon demann vag.",
+            "terms": [
+              {
+                "term": "Enstriksyon (prompt)",
+                "def": "Tèks ou ekri pou mande yon AI fè oswa reponn yon bagay."
+              }
+            ],
+            "example": "Olye mande \"ekri yon bagay sou chen\", yon pi bon enstriksyon ta \"ekri 3 fraz sou avantaj gen yon chen pou sekirite yon kay\" — pi presi, pi bon rezilta.",
+            "summary": "Kalite enstriksyon ou bay yon AI gen gwo enpak sou kalite repons ou resevwa.",
+            "question": {
+              "q": "Kisa ki fè yon bon enstriksyon (prompt) pou yon AI?",
+              "options": [
+                "Li klè, presi, e bay kontèks",
+                "Li pi kout posib san detay",
+                "Li toujou an angle sèlman",
+                "Li pa gen okenn enpòtans sou rezilta a"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 232,
           "title": "Itilize AI pou prepare dokiman.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "docs",
+            "intro": "AI ka ede prepare dokiman — rezime tèks long, korije erè, oswa ekri yon premye vèsyon yon lèt oswa rapò, pou sove tan ekriti.",
+            "terms": [
+              {
+                "term": "Asistans ekriti AI",
+                "def": "Itilize yon zouti AI pou ede redije, korije oswa rezime dokiman."
+              }
+            ],
+            "example": "Yon antreprenè ka itilize AI pou jenere yon premye vèsyon yon lèt pwopozisyon biznis, apre l ajiste detay espesifik li menm.",
+            "summary": "AI se yon zouti itil pou akselere preparasyon dokiman, men revizyon imen rete enpòtan.",
+            "question": {
+              "q": "Ki kalite èd AI ka bay pou prepare dokiman?",
+              "options": [
+                "Rezime, korije, oswa jenere yon premye vèsyon tèks",
+                "Enprime dokiman an otomatikman",
+                "Voye dokiman an pa lapòs",
+                "Konekte ak yon bazdone"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 233,
           "title": "Itilize AI pou tradiksyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "Zouti AI pou tradiksyon konvèti tèks soti nan yon lang pou ale nan yon lòt rapidman, itil pou kominike ak moun ki pale lòt lang.",
+            "terms": [
+              {
+                "term": "Tradiksyon machin",
+                "def": "Itilize yon pwogram AI pou konvèti tèks soti nan yon lang pou ale nan yon lòt."
+              }
+            ],
+            "example": "Yon antrepriz ka itilize AI pou tradui yon kontra soti nan Kreyòl pou ale nan angle, anvan l voye l bay yon patnè entènasyonal.",
+            "summary": "Tradiksyon AI fasilite kominikasyon ant moun ki pale diferan lang, byenke revizyon imen rekòmande pou dokiman ofisyèl.",
+            "question": {
+              "q": "Pou ki objektif zouti tradiksyon AI itil?",
+              "options": [
+                "Konvèti tèks soti nan yon lang pou ale nan yon lòt",
+                "Chanje koulè yon dokiman",
+                "Kreye yon sit entènèt",
+                "Konekte ak yon routé"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 234,
           "title": "Itilize AI pou aprann lang.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "AI ka ede moun aprann yon lòt lang atravè egzèsis pèsonalize, korije pwononsyasyon, oswa konvèsasyon pratik ak yon chatbot.",
+            "terms": [
+              {
+                "term": "Aprantisaj lang ak AI",
+                "def": "Itilize zouti AI pou pratike ak amelyore konesans yon lang nouvo."
+              }
+            ],
+            "example": "Yon elèv ka pratike konvèsasyon angle ak yon chatbot AI ki korije erè gramatikal li an tan reyèl, san l pa bezwen yon pwofesè prezan.",
+            "summary": "AI ofri yon fason aksesib ak flekxib pou moun pratike ak amelyore yon lòt lang nenpòt lè.",
+            "question": {
+              "q": "Kijan AI ka ede nan aprantisaj lang?",
+              "options": [
+                "Atravè egzèsis pèsonalize ak konvèsasyon pratik",
+                "Lè l elimine bezwen pratike lang lan",
+                "Lè l chanje adrès IP itilizatè a",
+                "Lè l enstale nouvo lojisyèl otomatikman"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 235,
           "title": "Itilize AI pou konsepsyon grafik.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "design",
+            "intro": "Zouti AI pou konsepsyon grafik ka jenere logo, afich, oswa imaj apati yon deskripsyon tèks, sove tan pou kreyatè yo nan premye etap travay la.",
+            "terms": [
+              {
+                "term": "AI pou grafik",
+                "def": "Zouti AI ki jenere oswa ede kreye kontni vizyèl (imaj, logo, afich)."
+              }
+            ],
+            "example": "Yon antreprenè ka itilize yon zouti AI pou jenere plizyè ide logo apati yon deskripsyon senp, e chwazi pi bon an pou amelyore ak yon designer.",
+            "summary": "AI pou grafik akselere pwosesis kreyatif, byenke jijman ak gou imen rete enpòtan pou rezilta final la.",
+            "question": {
+              "q": "Ki avantaj yon zouti AI pou grafik ka ofri yon kreyatè?",
+              "options": [
+                "Li jenere ide vizyèl rapid apati yon deskripsyon",
+                "Li ranplase bezwen pou gen gou vizyèl",
+                "Li otomatikman enprime afich yo",
+                "Li konekte ak yon rezo sosyal"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 236,
           "title": "Konprann rekonesans imaj.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "camera",
+            "intro": "Rekonesans imaj se kapasite yon pwogram AI pou idantifye objè, moun, oswa sèn nan yon foto oswa videyo, tankou rekonèt yon figi oswa yon plak machin.",
+            "terms": [
+              {
+                "term": "Rekonesans imaj",
+                "def": "Kapasite AI pou idantifye objè oswa kontni nan yon imaj."
+              }
+            ],
+            "example": "Yon sistèm sekirite ka itilize rekonesans imaj pou detekte otomatikman lè yon machin antre nan yon pakin, e li plak li.",
+            "summary": "Rekonesans imaj se yon teknoloji AI ki itilize nan anpil domèn, soti nan sekirite rive nan medsin.",
+            "question": {
+              "q": "Kisa rekonesans imaj pèmèt yon sistèm AI fè?",
+              "options": [
+                "Idantifye objè oswa kontni nan yon imaj/videyo",
+                "Chanje koulè yon paj entènèt",
+                "Konekte ak Wi-Fi otomatikman",
+                "Kreye yon tablo Excel"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 237,
           "title": "Konprann sentèz vokal.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "Sentèz vokal se teknoloji AI ki konvèti tèks ekri an vwa pale, itilize nan asistan vokal ak zouti aksesibilite pou moun ki pa wè byen.",
+            "terms": [
+              {
+                "term": "Sentèz vokal (text-to-speech)",
+                "def": "Teknoloji ki konvèti tèks ekri an vwa pale otomatikman."
+              }
+            ],
+            "example": "Yon aplikasyon pou moun ki gen pwoblèm vizyon ka itilize sentèz vokal pou li tèks sou ekran an a wot vwa, san bezwen li li yo menm.",
+            "summary": "Sentèz vokal amelyore aksesibilite e pèmèt kominikasyon ak machin atravè vwa.",
+            "question": {
+              "q": "Kisa sentèz vokal (text-to-speech) fè?",
+              "options": [
+                "Li konvèti tèks ekri an vwa pale",
+                "Li konvèti vwa an tèks ekri",
+                "Li chanje lang yon dokiman",
+                "Li detekte objè nan yon imaj"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 238,
           "title": "Konprann transkripsyon odyo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "ai",
+            "intro": "Transkripsyon odyo se pwosesis konvèti pawòl pale an tèks ekri otomatikman, itil pou sòti nòt yon reyinyon oswa soutitraj yon videyo.",
+            "terms": [
+              {
+                "term": "Transkripsyon odyo (speech-to-text)",
+                "def": "Konvèsyon otomatik pawòl pale an tèks ekri."
+              }
+            ],
+            "example": "Apre yon reyinyon anrejistre, yon zouti AI ka transkri tout konvèsasyon an tèks otomatikman, sove tan moun ta pran pou ekri l alamen.",
+            "summary": "Transkripsyon odyo fasilite kreyasyon nòt, soutit, ak dokiman soti nan anrejistreman vokal.",
+            "question": {
+              "q": "Kisa transkripsyon odyo konvèti?",
+              "options": [
+                "Pawòl pale an tèks ekri",
+                "Tèks ekri an imaj",
+                "Imaj an videyo",
+                "Tèks an kòd HTML"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 239,
           "title": "Kreye yon asistan pou yon aplikasyon.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "chatbot",
+            "intro": "Kreye yon asistan AI pou yon aplikasyon mande konekte yon modèl lang ak kontni espesifik aplikasyon an, pou l reponn kesyon ki gen rapò ak sèvis la sèlman.",
+            "terms": [
+              {
+                "term": "Asistan AI entegre",
+                "def": "Yon chatbot konekte espesyalman ak kontni/sèvis yon aplikasyon espesifik."
+              }
+            ],
+            "example": "Dam's Pointer ta ka gen yon asistan ki reponn sèlman kesyon sou enstalasyon antèn, san li pa eseye reponn kesyon jeneral san rapò.",
+            "summary": "Yon asistan AI byen entegre bay itilizatè yon fason rapid pou jwenn èd espesyalize nan yon app espesifik.",
+            "question": {
+              "q": "Ki avantaj yon asistan AI espesyalize pou yon aplikasyon espesifik?",
+              "options": [
+                "Li reponn kesyon ki gen rapò ak sèvis aplikasyon an espesifikman",
+                "Li ranplase tout lòt fonksyon aplikasyon an",
+                "Li otomatikman pi vit pase nenpòt lòt AI",
+                "Li elimine bezwen pou gen dokimantasyon"
+              ],
+              "answerIndex": 0
+            }
+          }
         },
         {
           "number": 240,
           "title": "Verifye presizyon repons AI yo.",
-          "ready": false
+          "ready": true,
+          "content": {
+            "icon": "test",
+            "intro": "Repons yon AI pa toujou san erè — verifye presizyon yo (konpare ak sous serye, bon sans) rete yon etap enpòtan anvan w fè konfyans total nan yon repons AI.",
+            "terms": [
+              {
+                "term": "Verifikasyon (fact-checking)",
+                "def": "Pwosesis konfime si yon enfòmasyon kòrèk anvan w fè konfyans ladan l."
+              }
+            ],
+            "example": "Si yon AI bay yon chif estatistik enpòtan pou yon rapò ofisyèl, li saj verifye chif sa a nan yon sous ofisyèl anvan l enkli nan dokiman an.",
+            "summary": "Toujou verifye enfòmasyon enpòtan yon AI bay, espesyalman pou desizyon enpòtan oswa dokiman ofisyèl.",
+            "question": {
+              "q": "Poukisa li enpòtan pou verifye presizyon repons yon AI bay?",
+              "options": [
+                "Paske AI ka pafwa fè erè oswa bay enfòmasyon ki pa egzat",
+                "Paske AI pa janm bay okenn repons",
+                "Paske sa diminye vitès pwogram nan",
+                "Paske lalwa mande sa pou tout aplikasyon"
+              ],
+              "answerIndex": 0
+            }
+          }
         }
       ]
     },
