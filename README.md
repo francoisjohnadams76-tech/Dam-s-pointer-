@@ -3,6 +3,8 @@
 Zouti rapid ki ede teknisyen jwenn bon direksyon ak bon pozisyon pou enstale
 antèn Starlink, Canal+ ak lòt sèvis, san yo pa pèdi tan ap chèche siyal.
 
+<!-- redeploy-trigger: 2026-12-27 -->
+
 Tout kalkil fèt **lokalman nan telefòn lan** (JavaScript pi, GPS + bousòl
 telefòn nan) — done sèvis/satelit yo chaje soti nan fichye JSON lokal yo,
 donk app la kontinye mache menm lè koneksyon entènèt fèb.
