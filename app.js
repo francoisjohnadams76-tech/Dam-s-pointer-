@@ -1,4 +1,4 @@
-/* Dam's Pointer — lojik prensipal la
+/* Dam's Tech — lojik prensipal la
    Tout kalkil fèt lokalman nan telefòn lan, san koneksyon entènèt obligatwa
    (done sèvis/satelit yo chaje soti nan fichye JSON lokal yo). */
 

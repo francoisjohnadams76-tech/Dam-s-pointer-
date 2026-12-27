@@ -1,4 +1,4 @@
-# Dam's Pointer
+# Dam's Tech
 
 Zouti rapid ki ede teknisyen jwenn bon direksyon ak bon pozisyon pou enstale
 antèn Starlink, Canal+ ak lòt sèvis, san yo pa pèdi tan ap chèche siyal.

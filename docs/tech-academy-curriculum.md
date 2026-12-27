@@ -11,7 +11,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 ## Rezime pwogram nan
 
 - Non akademi an: **Tech Academy**
-- Non aplikasyon an: **Dam's Pointer**
+- Non aplikasyon an: **Dam's Tech**
 - Total leson (vizyon final): **300**
 - Total modil: **30**
 - Aparèy enfòmatik pou prezante (seksyon apa): **100**

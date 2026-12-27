@@ -4163,7 +4163,7 @@
                 "def": "Yon script ki pèmèt yon PWA travay san entènèt e jere notifikasyon."
               }
             ],
-            "example": "Dam's Pointer li menm se yon egzanp PWA: li ka enstale sou telefòn ou tankou yon app, e li fonksyone menm san koneksyon entènèt, gras a yon manifest ak yon service worker.",
+            "example": "Dam's Tech li menm se yon egzanp PWA: li ka enstale sou telefòn ou tankou yon app, e li fonksyone menm san koneksyon entènèt, gras a yon manifest ak yon service worker.",
             "summary": "PWA konbine fasilite yon sit entènèt (pa bezwen Play Store) ak kapasite yon aplikasyon natif (enstalasyon, offline).",
             "question": {
               "q": "Ki youn nan avantaj yon PWA genyen?",
@@ -4198,7 +4198,7 @@
                 "def": "Premye fwa yon app chaje, ki souvan mande entènèt pou telechaje tout fichye nesesè yo."
               }
             ],
-            "example": "Dam's Pointer konsève tout fichye ak done satelit li yo lokalman apre premye chaj la, sa ki fè yon teknisyen ka kontinye itilize l menm nan yon zòn san siyal.",
+            "example": "Dam's Tech konsève tout fichye ak done satelit li yo lokalman apre premye chaj la, sa ki fè yon teknisyen ka kontinye itilize l menm nan yon zòn san siyal.",
             "summary": "Yon app \"san entènèt\" travay paske li konsève sa l bezwen lokalman, olye depann de yon koneksyon aktif tout tan.",
             "question": {
               "q": "Kisa ki pèmèt yon app kontinye fonksyone san entènèt?",
@@ -7188,7 +7188,7 @@
                 "def": "Fason itilizatè deplase ant diferan ekran nan yon app."
               }
             ],
-            "example": "Dam's Pointer gen yon estrikti ak yon meni prensipal ki mennen nan diferan seksyon (Satellite Explorer, Tech Academy, elatriye), chak ak pwòp ekran yo.",
+            "example": "Dam's Tech gen yon estrikti ak yon meni prensipal ki mennen nan diferan seksyon (Satellite Explorer, Tech Academy, elatriye), chak ak pwòp ekran yo.",
             "summary": "Yon estrikti klè fè yon aplikasyon fasil pou itilize e fasil pou devlopè ogmante pita.",
             "question": {
               "q": "Poukisa yon estrikti klè enpòtan nan yon aplikasyon?",
@@ -7458,7 +7458,7 @@
                 "def": "Memwa nan navigatè a ki sove done yon sit/app sove menm apre fèmen li."
               }
             ],
-            "example": "Dam's Pointer itilize localStorage pou sove ki leson yon itilizatè deja fè, pou l pa pèdi pwogrè l lè l fèmen app la.",
+            "example": "Dam's Tech itilize localStorage pou sove ki leson yon itilizatè deja fè, pou l pa pèdi pwogrè l lè l fèmen app la.",
             "summary": "localStorage pèmèt yon aplikasyon sonje enfòmasyon itilizatè san bezwen yon sèvè oswa koneksyon entènèt.",
             "question": {
               "q": "Ki avantaj localStorage ofri pou yon app web?",
@@ -7516,7 +7516,7 @@
                 "def": "Yon sit entènèt ki ka enstale e itilize tankou yon aplikasyon natif."
               }
             ],
-            "example": "Grasa a yon manifest, Dam's Pointer ka parèt sou ekran prensipal yon telefòn ak yon icon, tankou nenpòt lòt app telechaje.",
+            "example": "Grasa a yon manifest, Dam's Tech ka parèt sou ekran prensipal yon telefòn ak yon icon, tankou nenpòt lòt app telechaje.",
             "summary": "Yon manifest PWA se sa ki fè yon sit entènèt kapab enstale tankou yon vrè aplikasyon.",
             "question": {
               "q": "Ki wòl yon fichye manifest jwe pou yon PWA?",
@@ -7543,7 +7543,7 @@
                 "def": "Yon script ki travay an background nan navigatè a pou jere kach ak fonksyone san entènèt."
               }
             ],
-            "example": "Grasa a yon service worker, Dam's Pointer ka kontinye fonksyone menm lè telefòn nan an mòd avyon, paske fichye yo deja anrejistre lokalman.",
+            "example": "Grasa a yon service worker, Dam's Tech ka kontinye fonksyone menm lè telefòn nan an mòd avyon, paske fichye yo deja anrejistre lokalman.",
             "summary": "Service worker se teknoloji ki fè yon aplikasyon web ka travay san entènèt (offline-first).",
             "question": {
               "q": "Ki fonksyon prensipal yon service worker ofri?",
@@ -7570,10 +7570,10 @@
                 "def": "Apwòch konsepsyon kote yon app fèt pou fonksyone san entènèt an premye."
               }
             ],
-            "example": "Dam's Pointer fèt pou teknisyen ki travay nan zòn san bon koneksyon entènèt — tout fonksyon prensipal li yo (konpa, GPS) travay san wifi oswa done mobil.",
+            "example": "Dam's Tech fèt pou teknisyen ki travay nan zòn san bon koneksyon entènèt — tout fonksyon prensipal li yo (konpa, GPS) travay san wifi oswa done mobil.",
             "summary": "Apwòch offline-first enpòtan anpil pou itilizatè ki nan zòn ak koneksyon limite oswa pa gen ditou.",
             "question": {
-              "q": "Poukisa apwòch \"offline-first\" itil pou yon app tankou Dam's Pointer?",
+              "q": "Poukisa apwòch \"offline-first\" itil pou yon app tankou Dam's Tech?",
               "options": [
                 "Paske teknisyen yo ka travay nan zòn san bon koneksyon entènèt",
                 "Paske li ranplase bezwen GPS",
@@ -7955,7 +7955,7 @@
                 "def": "Yon chatbot konekte espesyalman ak kontni/sèvis yon aplikasyon espesifik."
               }
             ],
-            "example": "Dam's Pointer ta ka gen yon asistan ki reponn sèlman kesyon sou enstalasyon antèn, san li pa eseye reponn kesyon jeneral san rapò.",
+            "example": "Dam's Tech ta ka gen yon asistan ki reponn sèlman kesyon sou enstalasyon antèn, san li pa eseye reponn kesyon jeneral san rapò.",
             "summary": "Yon asistan AI byen entegre bay itilizatè yon fason rapid pou jwenn èd espesyalize nan yon app espesifik.",
             "question": {
               "q": "Ki avantaj yon asistan AI espesyalize pou yon aplikasyon espesifik?",
