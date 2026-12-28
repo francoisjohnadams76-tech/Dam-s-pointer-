@@ -8,11 +8,11 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 > revizyon). Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a
 > — li rete nan plan pou yon pwochen faz.
 >
-> **Seksyon "100 Aparèy Enfòmatik" kòmanse bati** (nan bouton "Device
-> Knowledge Center" nan meni prensipal la): estrikti konplè a (10
-> kategori × 10 aparèy = 100 aparèy) deja la nan `data/devices.json`,
-> ak premye kategori a (**Òdinatè ak Akseswa**, 10 aparèy) ki gen vrè
-> kontni. Lòt 9 kategori yo ("Vini talè") ap ranpli pitpiti.
+> **Seksyon "100 Aparèy Enfòmatik" ap bati pitpiti** (nan bouton
+> "Device Knowledge Center" nan meni prensipal la): estrikti konplè a
+> (10 kategori × 10 aparèy = 100 aparèy) deja la nan `data/devices.json`,
+> ak **30/100 aparèy** (Kategori 1-3) ki gen vrè kontni. Lòt 7
+> kategori yo ("Vini talè") ap ranpli pitpiti.
 
 ## Rezime pwogram nan
 
@@ -446,15 +446,21 @@ eksplikasyon itilizasyon, ak egzanp kote yo itilize l. Li bati kòm
 bouton "**Device Knowledge Center**" nan meni prensipal la, ak done yo
 nan `data/devices.json` (10 kategori × 10 aparèy = 100).
 
-Eta a kounye a:
+Eta a kounye a (30/100 aparèy gen vrè kontni):
 - ✅ **Kategori 1 — Òdinatè ak Akseswa** (10 aparèy): Laptop, Òdinatè
   biwo, Klavye, Sourit, Ekran monitè, Webcam, Kas ak mikwo, Opalè,
-  Estasyon dock, Sipò laptop — tout gen vrè kontni.
-- ⏳ Kategori 2-10 (90 aparèy) — tit yo deja rezève, kontni ap vini
-  pitpiti: Rezo ak Entènèt, Satelit ak Antèn, Enprimant ak Eskanè,
-  Telefòn ak Aparèy Mobil, Estokaj ak Sovgad, Sekirite ak Siveyans,
-  Enèji ak Ekipman Sipò, Odyovizyèl ak Prezantasyon, Divès Aparèy
-  Teknolojik.
+  Estasyon dock, Sipò laptop.
+- ✅ **Kategori 2 — Rezo ak Entènèt** (10 aparèy): Routeur Wi-Fi,
+  Modèm, Switch rezo, Pwen aksè Wi-Fi, Ogmantatè siyal Wi-Fi, Kab
+  Ethernet, Adaptè rezo USB, Modèm fib optik (ONT), Pare-dife, Sèvè
+  NAS.
+- ✅ **Kategori 3 — Satelit ak Antèn** (10 aparèy): Antèn parabolik,
+  Dekodè Canal+, Tèminal Starlink, LNB, Kab kowaksyal, Motè rotasyon
+  antèn, Konpa pou enstalasyon, GPS pòtab, Modèm satelit, Mèt siyal.
+- ⏳ Kategori 4-10 (70 aparèy) — tit yo deja rezève, kontni ap vini
+  pitpiti: Enprimant ak Eskanè, Telefòn ak Aparèy Mobil, Estokaj ak
+  Sovgad, Sekirite ak Siveyans, Enèji ak Ekipman Sipò, Odyovizyèl ak
+  Prezantasyon, Divès Aparèy Teknolojik.
 
 ## Seksyon apa: 24 Bwat Kategori Leson (pa bati ankò)
 

@@ -105,52 +105,92 @@
         {
           "number": 11,
           "name": "Routeur Wi-Fi",
-          "ready": false
+          "ready": true,
+          "icon": "📡",
+          "function": "Aparèy ki resevwa koneksyon Entènèt (soti nan modèm oswa fib optik) epi pataje l an Wi-Fi ak kab ak plizyè aparèy anndan yon kay oswa biznis.",
+          "explanation": "Routeur a kreye yon rezo lokal (LAN) epi li distribye Entènèt bay telefòn, laptop, ak lòt aparèy ki konekte sou li, swa pa kab Ethernet swa pa Wi-Fi san fil. Li gen yon non rezo (SSID) ak yon modpas ou konfigire pou pwoteje l.",
+          "example": "Yon kay ki gen Starlink konekte antèn Starlink lan nan yon routeur Wi-Fi pou tout moun nan kay la ka konekte telefòn ak laptop yo san kab."
         },
         {
           "number": 12,
           "name": "Modèm",
-          "ready": false
+          "ready": true,
+          "icon": "📶",
+          "function": "Aparèy ki konvèti siyal Entènèt ki soti nan founisè sèvis la (pa kab, fib, oswa liy telefòn) an yon fòma òdinatè ak routeur ka itilize.",
+          "explanation": "Modèm lan se pon ant rezo founisè a (egzanp konpayi kab oswa fib optik la) ak rezo lakay ou. San modèm, routeur a pa ka konekte ak Entènèt tout bon. Gen kèk aparèy ki konbine modèm ak routeur nan yon sèl bwat (yo rele l «gateway»).",
+          "example": "Yon founisè Entènèt enstale yon modèm nan kay yon kliyan pou konekte liy fib optik la anvan yo branche yon routeur Wi-Fi dèyè l."
         },
         {
           "number": 13,
           "name": "Switch rezo",
-          "ready": false
+          "ready": true,
+          "icon": "🔀",
+          "function": "Aparèy ki konekte plizyè aparèy ansanm sou yon rezo lokal pa kab, pou yo ka pataje done ak Entènèt san chak aparèy pa bezwen pwòp koneksyon pa yo.",
+          "explanation": "Switch la gen plizyè pò (pò 5, 8, 16, 24 elatriye) kote ou ka branche kab Ethernet soti nan plizyè òdinatè, enprimant, oswa kamera. Li diferan ak yon routeur paske li pa jere Wi-Fi ni li pa bay aparèy yo aksè Entènèt pou kont li — li ogmante kantite pò ki disponib sou yon rezo deja egziste.",
+          "example": "Yon biwo ki gen plis òdinatè pase pò ki disponib sou routeur a ajoute yon switch pou konekte tout òdinatè yo pa kab nan menm rezo a."
         },
         {
           "number": 14,
           "name": "Pwen aksè Wi-Fi (access point)",
-          "ready": false
+          "ready": true,
+          "icon": "📡",
+          "function": "Aparèy ki kreye oswa ogmante yon siyal Wi-Fi nan yon zòn espesifik, souvan itilize nan gwo espas tankou biwo oswa lekòl.",
+          "explanation": "Yon pwen aksè (access point) konekte ak rezo prensipal la pa kab Ethernet epi li difize Wi-Fi nan zòn kote li ye a. Kontrèman ak yon routeur senp, yon pwen aksè pwofesyonèl souvan konekte ak plizyè lòt pwen aksè pou kouvri yon gwo bilding san moun pa pèdi siyal lè yo deplase.",
+          "example": "Yon lekòl enstale plizyè pwen aksè nan diferan etaj bilding lan pou tout salklas yo gen bon siyal Wi-Fi."
         },
         {
           "number": 15,
           "name": "Ogmantatè siyal Wi-Fi (repeater)",
-          "ready": false
+          "ready": true,
+          "icon": "🔁",
+          "function": "Aparèy ki kaptire yon siyal Wi-Fi ki deja egziste epi reemèt li pi lwen, pou ogmante distans oswa zòn kouvèti rezo a.",
+          "explanation": "Lè siyal Wi-Fi a fèb nan yon pati kay ou (egzanp yon chanm ki lwen routeur a), yon ogmantatè siyal (repeater/extender) pran siyal ki deja la a epi li double l pi lwen. Li fasil pou enstale men li ka diminye vitès koneksyon an yon ti kras konpare ak yon koneksyon dirèk nan routeur a.",
+          "example": "Yon fanmi ki gen yon kay de etaj mete yon ogmantatè siyal nan etaj anwo a paske routeur a chita nan rechòchòt anba a."
         },
         {
           "number": 16,
           "name": "Kab Ethernet",
-          "ready": false
+          "ready": true,
+          "icon": "🔌",
+          "function": "Kab ki konekte aparèy rezo yo fizikman (òdinatè, routeur, switch) pou yo echanje done pa fil, souvan pi rapid e pi estab pase Wi-Fi.",
+          "explanation": "Kab Ethernet gen konektè RJ45 nan de bout li. Li gen plizyè kategori (Cat5e, Cat6, Cat6a) ki detèmine vitès ak distans maksimòm li ka fonksyone byen. Yon koneksyon pa kab jeneralman pi fyab pase Wi-Fi paske li pa soufri enèfèrans siyal.",
+          "example": "Yon teknisyen k ap enstale yon kamera siveyans tire yon kab Ethernet soti nan switch la rive nan kamera a pou l gen yon koneksyon solid san koupi."
         },
         {
           "number": 17,
           "name": "Adaptè rezo USB",
-          "ready": false
+          "ready": true,
+          "icon": "🔌",
+          "function": "Yon ti aparèy ki konekte nan yon pò USB pou bay yon òdinatè ki pa gen Wi-Fi oswa pò rezo kapasite pou konekte ak yon rezo san fil oswa pa kab.",
+          "explanation": "Si yon laptop pa gen Wi-Fi entegre oswa si pò Ethernet li a kraze, yon adaptè rezo USB bay yon solisyon rapid: ou plòge l nan yon pò USB epi li ajoute kapasite Wi-Fi oswa Ethernet bay òdinatè a san ou pa bezwen ouvri l.",
+          "example": "Yon vye laptop ki pa gen Wi-Fi entegre itilize yon ti adaptè USB Wi-Fi pou l ka konekte san kab."
         },
         {
           "number": 18,
           "name": "Modèm fib optik (ONT)",
-          "ready": false
+          "ready": true,
+          "icon": "💡",
+          "function": "Aparèy ki resevwa siyal fib optik la (limyè) epi konvèti l an siyal elektrik yon routeur ka itilize.",
+          "explanation": "ONT (Optical Network Terminal) se pwen kote kab fib optik founisè a antre nan kay la epi li tradwi siyal limyè a an done nòmal pou yon routeur. Li diferan de yon modèm tradisyonèl paske li travay espesifikman ak fib optik, ki pi rapid pase kab kwiv.",
+          "example": "Yon founisè fib optik enstale yon ONT sou miray kay yon kliyan anvan yo konekte l ak yon routeur Wi-Fi pou distribye Entènèt."
         },
         {
           "number": 19,
           "name": "Pare-dife (firewall) aparèy",
-          "ready": false
+          "ready": true,
+          "icon": "🛡️",
+          "function": "Aparèy (oswa lojisyèl) ki kontwole trafik k ap antre ak sòti nan yon rezo pou bloke koneksyon danjere oswa aksè ki pa otorize.",
+          "explanation": "Pare-dife a (firewall) egzamine chak pakèt done ki eseye antre oswa sòti nan rezo a, epi li konpare l ak yon seri règ sekirite. Si yon koneksyon sanble sispèk oswa pa otorize, li bloke l anvan l rive jwenn aparèy nan rezo a.",
+          "example": "Yon antrepriz ki jere done sansib enstale yon aparèy pare-dife apa ant rezo entèn li ak Entènèt pou ogmante pwoteksyon kont atak."
         },
         {
           "number": 20,
           "name": "Sèvè NAS",
-          "ready": false
+          "ready": true,
+          "icon": "💽",
+          "function": "Yon ti sèvè ki konekte sou rezo lokal la pou estoke ak pataje fichye ant plizyè aparèy, san ou pa bezwen pase pa Entènèt oswa cloud.",
+          "explanation": "NAS (Network Attached Storage) se tankou yon gwo disk dur ki rete branche tout tan sou rezo a; nenpòt òdinatè oswa telefòn ki konekte sou menm rezo a ka aksede, anrejistre, oswa telechaje fichye sou li. Anpil modèl NAS fè sovgad otomatik tou.",
+          "example": "Yon ti biznis itilize yon aparèy NAS pou tout anplwaye yo ka anrejistre ak pataje dokiman san yo pa voye yo pa imèl chak fwa."
         }
       ]
     },
@@ -162,52 +202,92 @@
         {
           "number": 21,
           "name": "Antèn parabolik",
-          "ready": false
+          "ready": true,
+          "icon": "📡",
+          "function": "Yon antèn fòm chodyè (koub) ki rasanble siyal yon satelit jewostasyonè epi konsantre l sou yon sèl pwen pou l ka trete pa yon resèptè.",
+          "explanation": "Koub antèn parabolik la fèt eksprè pou reflechi siyal radyo ki soti byen lwen nan espas (plizyè milye kilomèt) vè yon sèl pwen fokis kote LNB la chita. Pi gwo antèn lan, pi fò siyal li ka kaptire — enpòtan nan zòn kote siyal la fèb.",
+          "example": "Yon tali enstale yon antèn parabolik sou tèt yon kay pou resevwa chanèl Canal+ oswa lòt sèvis televizyon satelit."
         },
         {
           "number": 22,
           "name": "Dekodè Canal+",
-          "ready": false
+          "ready": true,
+          "icon": "📺",
+          "function": "Aparèy ki konekte ant antèn parabolik la ak televizyon an, ki dekode siyal satelit la an imaj ak son ou ka gade.",
+          "explanation": "Dekodè Canal+ a resevwa siyal nimerik kodye ki soti nan LNB antèn nan atravè yon kab kowaksyal, epi li dekripte/dekode l dapre abònman kliyan an gen, pou l afiche chanèl yo sou televizyon an. Li souvan bezwen yon kat abònman (smart card) ladan l pou l fonksyone.",
+          "example": "Apre yon teknisyen fin aliyen antèn parabolik la byen, li konekte dekodè Canal+ a ak televizyon an pou verifye chanèl yo ap pase byen."
         },
         {
           "number": 23,
           "name": "Terminal Starlink",
-          "ready": false
+          "ready": true,
+          "icon": "🛰️",
+          "function": "Yon antèn espesyal ki konekte ak satelit ki tou pre tè a (òbit ba) pou bay Entènèt rapid menm nan zòn ki lwen tout enfrastrikti.",
+          "explanation": "Kontrèman ak antèn parabolik Canal+ ki vize yon sèl satelit fiks, tèminal Starlink lan swiv otomatikman plizyè satelit k ap deplase vit nan syèl la (òbit ba). Li konekte ak yon routeur Starlink pou bay Entènèt lakay oswa nan biznis.",
+          "example": "Yon lekòl nan yon zòn ki pa gen fib optik enstale yon tèminal Starlink sou tèt bilding lan pou gen Entènèt rapid."
         },
         {
           "number": 24,
           "name": "LNB (tèt rechèpsyon)",
-          "ready": false
+          "ready": true,
+          "icon": "🔆",
+          "function": "Ti pyès ki chita egzakteman nan pwen fokis antèn parabolik la pou kaptire siyal satelit la epi konvèti l an yon siyal yon dekodè ka itilize.",
+          "explanation": "LNB (Low-Noise Block) la se «zòrèy» antèn nan: li resevwa siyal ki frape koub antèn nan, li amplifye l epi li konvèti frekans siyal la an yon frekans ki ka vwayaje nan kab kowaksyal rive jis nan dekodè a. Pozisyon ak wotasyon (skew) LNB la trè enpòtan pou siyal la klè.",
+          "example": "Lè yon teknisyen ap fè reglaj fen sou yon antèn Canal+, li vire LNB la dousman jiskaske nivo siyal la nan dekodè a rive nan pi gwo valè l."
         },
         {
           "number": 25,
           "name": "Kab kowaksyal",
-          "ready": false
+          "ready": true,
+          "icon": "🔗",
+          "function": "Kab espesyal ki transpòte siyal satelit la soti nan LNB antèn nan rive nan dekodè oswa modèm nan.",
+          "explanation": "Kab kowaksyal la gen yon fil kwiv nan mitan l antoure pa yon blende metalik ki pwoteje siyal la kont enèfèrans. Li gen konektè espesyal (F-connector) nan de bout li. Yon move konèksyon oswa yon kab domaje ka lakòz siyal fèb oswa pèt nèt.",
+          "example": "Yon teknisyen chanje yon kab kowaksyal ki gen wouye nan konektè a paske sa t ap bay yon siyal ki enstab sou dekodè a."
         },
         {
           "number": 26,
           "name": "Motè rotasyon antèn (actuator)",
-          "ready": false
+          "ready": true,
+          "icon": "⚙️",
+          "function": "Yon ti motè ki vire antèn parabolik la otomatikman pou l ka pwente diferan satelit (diferan pozisyon longitid) san moun pa bezwen deplase antèn nan alamen.",
+          "explanation": "Pou moun ki vle jwenn plizyè satelit ak yon sèl antèn, yo enstale yon actuator (motè lineyè) ki konekte ak resèptè a; lè ou chanje chanèl pou yon lòt satelit, motè a vire antèn nan otomatikman nan bon direksyon an dapre yon kalkil deja konfigire.",
+          "example": "Yon kliyan ki vle gade plizyè pakèt chanèl ki soti sou diferan satelit enstale yon antèn ak yon motè rotasyon pou l pa bezwen de antèn apa."
         },
         {
           "number": 27,
           "name": "Konpa pou enstalasyon",
-          "ready": false
+          "ready": true,
+          "icon": "🧭",
+          "function": "Aparèy ki montre direksyon mayetik (Nò, Sid, Lès, Lwès) pou ede yon teknisyen oryante antèn nan nan bon azimit la pandan yon enstalasyon.",
+          "explanation": "Anvan GPS ak telefòn entelijan, teknisyen yo te konte sou yon konpa fizik pou jwenn direksyon apwoksimatif yon satelit anvan yo fè reglaj fen. Jodi a, aplikasyon tankou Dam's Tech ranplase konpa fizik la ak bousòl entegre nan telefòn lan, men konpa toujou itil kòm referans oswa lè batri telefòn fin ale.",
+          "example": "Yon teknisyen ki nan yon zòn kote telefòn li pa gen bon siyal GPS itilize yon konpa fizik pou l jwenn direksyon apwoksimatif anvan l fè reglaj fen ak zouti dijital yo."
         },
         {
           "number": 28,
           "name": "GPS pòtab",
-          "ready": false
+          "ready": true,
+          "icon": "📍",
+          "function": "Yon ti aparèy ki detèmine pozisyon egzat (latitid ak lonjitid) yon kote ap jwenn siyal satelit GPS, san li pa bezwen koneksyon Entènèt.",
+          "explanation": "GPS pòtab la kominike ak satelit GPS (diferan de satelit televizyon/Entènèt) pou kalkile pozisyon egzat li sou tè a. Nan kontèks enstalasyon antèn, konnen pozisyon egzat ou se yon etap enpòtan pou kalkile azimit ak elevasyon kòrèk pou vize yon satelit jewostasyonè.",
+          "example": "Yon teknisyen k ap travay nan yon zòn kote telefòn pa gen bon siyal itilize yon ti GPS pòtab apa pou jwenn kowòdone egzat kote l ye."
         },
         {
           "number": 29,
           "name": "Modèm satelit",
-          "ready": false
+          "ready": true,
+          "icon": "📶",
+          "function": "Aparèy ki konekte ant antèn satelit Entènèt la ak rezo lakay la, ki konvèti siyal satelit la an koneksyon Entènèt nòmal.",
+          "explanation": "Pou sèvis tankou Starlink, modèm satelit la (souvan entegre nan routeur Starlink lan) resevwa done ki soti nan tèminal la epi li konvèti yo an yon rezo Wi-Fi/Ethernet nòmal ou ka konekte laptop, telefòn, elatriye sou li.",
+          "example": "Apre antèn Starlink lan fin aliyen, modèm/routeur Starlink lan otomatikman kreye yon rezo Wi-Fi tout moun lakay la ka konekte sou li."
         },
         {
           "number": 30,
           "name": "Mèt siyal (signal meter)",
-          "ready": false
+          "ready": true,
+          "icon": "📊",
+          "function": "Yon aparèy oswa yon fonksyon ki mezire fòs (kalite) siyal yon antèn ap resevwa, pou ede teknisyen a konnen si aliyman an bon.",
+          "explanation": "Mèt siyal la (signal meter) bay yon valè oswa yon jòj vizyèl ki montre pousantaj fòs siyal la. Pandan yon enstalasyon, teknisyen an ajiste pozisyon antèn nan dousman jiskaske valè sa a rive nan pi gwo nivo posib anvan l fikse antèn nan pou tout bon. Aplikasyon tankou Dam's Tech itilize done GPS/bousòl pou kalkile direksyon, men siyal reyèl la toujou tcheke sou dekodè/routeur a.",
+          "example": "Yon teknisyen gade valè siyal la sou ekran dekodè a pandan l ap vire antèn nan dousman, jiskaske li jwenn pozisyon ki bay pi bon siyal la."
         }
       ]
     },
