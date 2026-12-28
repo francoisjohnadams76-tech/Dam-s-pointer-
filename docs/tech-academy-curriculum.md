@@ -5,8 +5,14 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
 > **Eta aktyèl la (v1):** **Tout 30 modil yo (300 leson)** kounye a gen
 > vrè kontni konplè (entwodiksyon, mo kle, egzanp, rezime, ak kesyon
-> revizyon). Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat Kategori Leson"
-> yo pa bati ditou pou kounye a — yo rete nan plan pou yon pwochen faz.
+> revizyon). Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a
+> — li rete nan plan pou yon pwochen faz.
+>
+> **Seksyon "100 Aparèy Enfòmatik" kòmanse bati** (nan bouton "Device
+> Knowledge Center" nan meni prensipal la): estrikti konplè a (10
+> kategori × 10 aparèy = 100 aparèy) deja la nan `data/devices.json`,
+> ak premye kategori a (**Òdinatè ak Akseswa**, 10 aparèy) ki gen vrè
+> kontni. Lòt 9 kategori yo ("Vini talè") ap ranpli pitpiti.
 
 ## Rezime pwogram nan
 
@@ -433,12 +439,22 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
 ---
 
-## Seksyon apa: 100 Aparèy Enfòmatik (pa bati ankò)
+## Seksyon apa: 100 Aparèy Enfòmatik ✅ (kòmanse bati)
 
-Yon katalòg 100 aparèy, chak ak: non, foto, kategori, fonksyon,
-eksplikasyon itilizasyon, ak egzanp kote yo itilize l. Rete nan plan —
-chemen natirèl pou bati l se kòm yon seksyon apa (tankou Satellite
-Explorer), ak yon fichye JSON `data/devices.json` ki ka grandi pitpiti.
+Yon katalòg 100 aparèy, chak ak: non, foto (ikòn), kategori, fonksyon,
+eksplikasyon itilizasyon, ak egzanp kote yo itilize l. Li bati kòm
+bouton "**Device Knowledge Center**" nan meni prensipal la, ak done yo
+nan `data/devices.json` (10 kategori × 10 aparèy = 100).
+
+Eta a kounye a:
+- ✅ **Kategori 1 — Òdinatè ak Akseswa** (10 aparèy): Laptop, Òdinatè
+  biwo, Klavye, Sourit, Ekran monitè, Webcam, Kas ak mikwo, Opalè,
+  Estasyon dock, Sipò laptop — tout gen vrè kontni.
+- ⏳ Kategori 2-10 (90 aparèy) — tit yo deja rezève, kontni ap vini
+  pitpiti: Rezo ak Entènèt, Satelit ak Antèn, Enprimant ak Eskanè,
+  Telefòn ak Aparèy Mobil, Estokaj ak Sovgad, Sekirite ak Siveyans,
+  Enèji ak Ekipman Sipò, Odyovizyèl ak Prezantasyon, Divès Aparèy
+  Teknolojik.
 
 ## Seksyon apa: 24 Bwat Kategori Leson (pa bati ankò)
 

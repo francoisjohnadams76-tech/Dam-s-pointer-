@@ -48,6 +48,7 @@ const state = {
   services: [],
   satellites: [],
   academy: { modules: [] },
+  devices: { categories: [] },
   service: null,
   satellite: null,
   position: null, // { lat, lon, accuracy }
@@ -63,14 +64,16 @@ const state = {
 const $ = (sel) => document.querySelector(sel);
 
 async function loadData() {
-  const [servicesRes, satellitesRes, academyRes] = await Promise.all([
+  const [servicesRes, satellitesRes, academyRes, devicesRes] = await Promise.all([
     fetch("data/services.json").then((r) => r.json()),
     fetch("data/satellites.json").then((r) => r.json()),
     fetch("data/academy.json").then((r) => r.json()),
+    fetch("data/devices.json").then((r) => r.json()),
   ]);
   state.services = servicesRes;
   state.satellites = satellitesRes;
   state.academy = academyRes;
+  state.devices = devicesRes;
 }
 
 /* ---------- Ekran yo ---------- */
@@ -101,9 +104,8 @@ const MAIN_CATEGORIES = [
     id: "device-knowledge",
     icon: "📱",
     title: "Device Knowledge Center",
-    desc: "Enfo ak gid sou aparèy (routeur, dekodè, modèm, elatriye).",
-    action: "placeholder",
-    planned: ["Rekonesans modèl aparèy atravè QR Code", "Fich teknik pou chak aparèy", "Gid ki ka konsilte offline"],
+    desc: "Katalòg 100 aparèy enfòmatik — non, kategori, fonksyon ak egzanp itilizasyon.",
+    action: "device-catalog",
   },
   {
     id: "component-knowledge",
@@ -194,6 +196,9 @@ function openCategory(cat) {
   } else if (cat.action === "academy") {
     showScreen("screen-academy");
     renderAcademyHome();
+  } else if (cat.action === "device-catalog") {
+    showScreen("screen-devices");
+    renderDeviceCategoryList();
   } else {
     openPlaceholder(cat);
   }
@@ -210,6 +215,112 @@ function openPlaceholder(cat) {
     list.appendChild(li);
   });
   showScreen("screen-placeholder");
+}
+
+/* ---------- Device Knowledge Center (katalòg 100 aparèy) ---------- */
+
+let devicesCurrentCategoryId = null;
+
+function renderDeviceCategoryList() {
+  const wrap = $("#device-category-list");
+  wrap.innerHTML = "";
+  $("#device-search").value = "";
+  $("#device-search").oninput = (e) => renderDeviceCategoryList2(e.target.value.trim().toLowerCase());
+  renderDeviceCategoryList2("");
+}
+
+function renderDeviceCategoryList2(searchTerm) {
+  const wrap = $("#device-category-list");
+  wrap.innerHTML = "";
+  (state.devices.categories || []).forEach((cat) => {
+    const matchesCat = cat.name.toLowerCase().includes(searchTerm);
+    const matchingDevices = cat.devices.filter((d) => d.name.toLowerCase().includes(searchTerm));
+    if (searchTerm && !matchesCat && matchingDevices.length === 0) return;
+
+    const readyCount = cat.devices.filter((d) => d.ready).length;
+    const btn = document.createElement("button");
+    btn.className = "academy-module-card";
+    btn.innerHTML = `
+      <div class="academy-module-number">${cat.icon}</div>
+      <div class="academy-module-body">
+        <div class="academy-module-title">${cat.name}</div>
+        <div class="academy-module-sub">${cat.devices.length} aparèy${readyCount ? ` · ${readyCount} pare` : ""}</div>
+      </div>
+      <div class="service-card-arrow">›</div>
+    `;
+    btn.addEventListener("click", () => openDeviceCategory(cat.id));
+    wrap.appendChild(btn);
+  });
+
+  if (!wrap.children.length) {
+    const empty = document.createElement("p");
+    empty.className = "lead";
+    empty.textContent = "Pa gen kategori ki matche rechèch la.";
+    wrap.appendChild(empty);
+  }
+}
+
+function openDeviceCategory(categoryId) {
+  devicesCurrentCategoryId = categoryId;
+  const cat = state.devices.categories.find((c) => c.id === categoryId);
+  if (!cat) return;
+  $("#device-category-title").textContent = `${cat.icon} ${cat.name}`;
+  const readyCount = cat.devices.filter((d) => d.ready).length;
+  $("#device-category-progress").textContent = `${readyCount}/${cat.devices.length} fich pare`;
+
+  const list = $("#device-list");
+  list.innerHTML = "";
+  cat.devices.forEach((dev) => {
+    const row = document.createElement("button");
+    row.className = "academy-lesson-row" + (dev.ready ? "" : " notready");
+    row.innerHTML = `
+      <span class="academy-lesson-check">📦</span>
+      <div class="academy-lesson-body">
+        <div class="academy-lesson-title-row">${dev.name}</div>
+      </div>
+      ${dev.ready ? "" : '<span class="academy-badge-soon">Vini talè</span>'}
+    `;
+    row.addEventListener("click", () => openDeviceDetail(categoryId, dev.number));
+    list.appendChild(row);
+  });
+
+  showScreen("screen-devices-category");
+}
+
+function openDeviceDetail(categoryId, deviceNumber) {
+  const cat = state.devices.categories.find((c) => c.id === categoryId);
+  if (!cat) return;
+  const idx = cat.devices.findIndex((d) => d.number === deviceNumber);
+  if (idx === -1) return;
+  const dev = cat.devices[idx];
+  devicesCurrentCategoryId = categoryId;
+
+  $("#device-detail-kicker").textContent = cat.name;
+  $("#device-detail-title").textContent = dev.name;
+
+  const ready = dev.ready;
+  $("#device-detail-ready").hidden = !ready;
+  $("#device-detail-notready").hidden = ready;
+
+  if (ready) {
+    $("#device-detail-icon").textContent = dev.icon || "📦";
+    $("#device-detail-function").textContent = dev.function || "";
+    $("#device-detail-explanation").textContent = dev.explanation || "";
+    $("#device-detail-example").textContent = dev.example || "";
+  } else {
+    $("#device-detail-icon").textContent = "🔒";
+  }
+
+  const prevDevice = cat.devices[idx - 1];
+  const nextDevice = cat.devices[idx + 1];
+  const prevBtn = $("#device-prev-btn");
+  const nextBtn = $("#device-next-btn");
+  prevBtn.disabled = !prevDevice;
+  nextBtn.disabled = !nextDevice;
+  prevBtn.onclick = () => prevDevice && openDeviceDetail(categoryId, prevDevice.number);
+  nextBtn.onclick = () => nextDevice && openDeviceDetail(categoryId, nextDevice.number);
+
+  showScreen("screen-device-detail");
 }
 
 /* ---------- Tech Academy ---------- */
@@ -1213,6 +1324,9 @@ document.addEventListener("click", (e) => {
     if (target === "screen-academy") renderAcademyHome();
     else if (target === "screen-academy-module" && academyCurrentModuleId) {
       openAcademyModule(academyCurrentModuleId);
+    } else if (target === "screen-devices") renderDeviceCategoryList();
+    else if (target === "screen-devices-category" && devicesCurrentCategoryId) {
+      openDeviceCategory(devicesCurrentCategoryId);
     }
   }
 });

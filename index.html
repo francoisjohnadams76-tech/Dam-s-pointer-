@@ -94,6 +94,56 @@
         </div>
       </section>
 
+      <!-- EKRAN: Device Knowledge Center — lis kategori aparèy -->
+      <section id="screen-devices" class="screen">
+        <button class="back-btn" data-back="screen-home">← Retounen</button>
+        <h2>📱 Device Knowledge Center</h2>
+        <p class="lead">Katalòg 100 aparèy enfòmatik — chwazi yon kategori.</p>
+        <input id="device-search" class="search-input" type="search" placeholder="Chèche yon kategori oswa yon aparèy..." />
+        <div id="device-category-list" class="academy-module-list"></div>
+      </section>
+
+      <!-- EKRAN: Device Knowledge Center — lis aparèy nan yon kategori -->
+      <section id="screen-devices-category" class="screen">
+        <button class="back-btn" data-back="screen-devices">← Retounen</button>
+        <h2 id="device-category-title">—</h2>
+        <p class="lead" id="device-category-progress"></p>
+        <div id="device-list" class="academy-lesson-list"></div>
+      </section>
+
+      <!-- EKRAN: Device Knowledge Center — yon sèl fich aparèy -->
+      <section id="screen-device-detail" class="screen">
+        <button class="back-btn" data-back="screen-devices-category">← Retounen</button>
+        <div class="academy-lesson-head">
+          <span class="academy-lesson-icon" id="device-detail-icon"></span>
+          <div>
+            <div class="academy-lesson-kicker" id="device-detail-kicker">—</div>
+            <h2 id="device-detail-title">—</h2>
+          </div>
+        </div>
+
+        <div id="device-detail-ready">
+          <h3 class="academy-section-title">Fonksyon</h3>
+          <p id="device-detail-function"></p>
+
+          <h3 class="academy-section-title">Eksplikasyon itilizasyon</h3>
+          <p id="device-detail-explanation"></p>
+
+          <h3 class="academy-section-title">Egzanp</h3>
+          <p id="device-detail-example"></p>
+        </div>
+
+        <div id="device-detail-notready" class="placeholder-card" hidden>
+          <div class="placeholder-badge">Vini talè</div>
+          <p class="lead" style="margin-top:8px">Fich konplè pou aparèy sa a poko ekri. Non li deja rezève nan katalòg la.</p>
+        </div>
+
+        <div class="academy-lesson-nav">
+          <button id="device-prev-btn" class="btn-secondary">← Aparèy anvan</button>
+          <button id="device-next-btn" class="btn-secondary">Aparèy apre →</button>
+        </div>
+      </section>
+
       <!-- EKRAN: Tech Academy — lis modil yo -->
       <section id="screen-academy" class="screen">
         <button class="back-btn" data-back="screen-home">← Retounen</button>

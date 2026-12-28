@@ -1,0 +1,614 @@
+{
+  "categories": [
+    {
+      "id": "c1",
+      "icon": "💻",
+      "name": "Òdinatè ak Akseswa",
+      "devices": [
+        {
+          "number": 1,
+          "name": "Laptop",
+          "ready": true,
+          "icon": "💻",
+          "function": "Yon òdinatè pòtab konplè (ekran, klavye, pwosesè, batri) ki fèt pou ou ka transpòte l fasilman epi travay nenpòt kote san ou pa bezwen branche l nan yon kouran tout tan.",
+          "explanation": "Laptop la gen tout pyès yon òdinatè bezwen anndan yon sèl bwat: pwosesè (CPU), memwa (RAM), depo (disk), ekran, klavye ak sourit entegre, ak yon batri ki chaje pou l ka fonksyone san kab kouran pandan plizyè èdtan. Ou louvri l, ou tann li demare (boot), epi ou ka travay sou lojisyèl tankou Word, Excel, oswa navige sou Entènèt.",
+          "example": "Yon teknisyen k ap fè yon enstalasyon Starlink pote yon laptop sou teren an pou l konfigire routeur a ak aplikasyon Starlink lan, menm kote pa gen kouran elektrik disponib."
+        },
+        {
+          "number": 2,
+          "name": "Òdinatè biwo (desktop)",
+          "ready": true,
+          "icon": "🖥️",
+          "function": "Yon òdinatè ki gen pati yo separe (ekran, tour santral, klavye, sourit) epi ki rete fiks sou yon biwo — li pa fèt pou transpòte l tankou yon laptop.",
+          "explanation": "Tour santral la (yo rele l «CPU case» tou) kenbe tout pyès enpòtan yo (katmè, pwosesè, RAM, disk dur, alimantasyon). Ou dwe konekte l ak yon pran kouran fiks, yon ekran apa, yon klavye ak yon sourit. Li jeneralman pi pwisan e pi fasil pou reparasyon pase yon laptop paske ou ka chanje chak pyès pou kont li.",
+          "example": "Yon biwo oswa yon sant sèvis kliyan ki rete nan menm kote chak jou prefere itilize òdinatè biwo paske yo pi solid epi pi bon mache pou menm pwisans pase yon laptop."
+        },
+        {
+          "number": 3,
+          "name": "Klavye",
+          "ready": true,
+          "icon": "⌨️",
+          "function": "Aparèy ak bouton (touch) ou peze pou ekri lèt, chif, ak senbòl sou òdinatè a, epi bay kòmand tankou Enter, Ctrl, oswa flèch yo.",
+          "explanation": "Chak bouton klavye a voye yon siyal bay òdinatè a lè w peze l, epi lojisyèl la konvèti siyal sa a an lèt oswa aksyon sou ekran an. Gen klavye ki konekte ak kab (USB) ak gen lòt ki san fil (Bluetooth oswa yon ti resevè USB).",
+          "example": "Yon moun k ap ranpli yon fòm enskripsyon oswa ekri yon rapò nan Word sèvi ak klavye a pou tape tout tèks la."
+        },
+        {
+          "number": 4,
+          "name": "Sourit",
+          "ready": true,
+          "icon": "🖱️",
+          "function": "Yon ti aparèy ou deplase sou tab la pou kontwole yon pwenti (kurseur) sou ekran an, epi klike pou chwazi oswa aktive bagay.",
+          "explanation": "Sourit la gen yon kapteur anba l ki detekte mouvman men ou, epi li voye enfòmasyon sa a bay òdinatè a pou l deplase pwenti a sou ekran an. De bouton prensipal yo (goch/dwat) ak molèt la pèmèt ou klike ak fè skwòl (monte/desann yon paj).",
+          "example": "Yon moun k ap navige sou Entènèt sèvi ak sourit la pou klike sou yon lyen oswa fè skwòl nan yon paj wèb ki long."
+        },
+        {
+          "number": 5,
+          "name": "Ekran monitè",
+          "ready": true,
+          "icon": "🖼️",
+          "function": "Yon ekran ou konekte ak yon tour santral (òdinatè biwo) pou w ka wè sa k ap pase nan òdinatè a — tèks, imaj, videyo, elatriye.",
+          "explanation": "Monitè a resevwa siyal videyo soti nan katmè grafik òdinatè a (atravè yon kab tankou HDMI oswa VGA) epi li afiche l sou ekran an. Gwosè ekran an (an pous), rezolisyon (egzanp 1920x1080), ak frekans rafrechisman (Hz) detèmine kalite imaj la.",
+          "example": "Yon moun k ap travay sou plizyè dokiman anmenmtan ka itilize de monitè kole ansanm pou l gen plis espas pou l travay."
+        },
+        {
+          "number": 6,
+          "name": "Webcam",
+          "ready": true,
+          "icon": "📷",
+          "function": "Yon ti kamera ki konekte ak òdinatè a pou kaptire imaj oswa videyo an dirèk, sitou pou apèl videyo oswa reyinyon sou Entènèt.",
+          "explanation": "Webcam lan gen yon ti lantiy ak yon kapteur ki anrejistre imaj epi voye l dirèkteman bay lojisyèl la (tankou Zoom oswa WhatsApp) atravè yon koneksyon USB oswa entegre nan laptop la. Gen modèl ki gen mikwo entegre tou pou son.",
+          "example": "Yon teknisyen k ap fè yon fòmasyon sou Entènèt ak kliyan li yo itilize webcam lan pou yo ka wè youn lòt pandan reyinyon an."
+        },
+        {
+          "number": 7,
+          "name": "Kas ak mikwo (headset)",
+          "ready": true,
+          "icon": "🎧",
+          "function": "Yon aparèy ou mete sou tèt ou ki gen opalè (pou tande son) ak yon mikwo (pou pale) ansanm, itil pou apèl oswa koute mizik san deranje moun bò kote w.",
+          "explanation": "Kas la konekte nan telefòn oswa òdinatè a atravè yon kab (jack 3.5mm oswa USB) oswa san fil (Bluetooth). Mikwo entegre a kaptire vwa w pandan opalè yo voye son an dirèkteman nan zòrèy ou, sa ki diminye bri anviwonnman an pandan yon apèl.",
+          "example": "Yon moun k ap fè yon apèl videyo nan yon kote ki gen anpil bri (tankou yon mache) mete kas la pou lòt moun lan ka tande l pi byen."
+        },
+        {
+          "number": 8,
+          "name": "Opalè (speakers)",
+          "ready": true,
+          "icon": "🔊",
+          "function": "Aparèy ki konvèti siyal elektrik soti nan òdinatè a an son ou ka tande, pou mizik, videyo, oswa nenpòt lòt odyo.",
+          "explanation": "Opalè yo konekte ak òdinatè a atravè yon kab odyo (jack 3.5mm), USB, oswa Bluetooth. Yo pi fò pase son ki soti nan laptop oswa telefòn lan sèlman, e kèk modèl gen yon «subwoofer» apa pou son grav yo pi fò.",
+          "example": "Yon sant fòmasyon itilize opalè pou tout moun nan sal la ka tande yon videyo oswa prezantasyon san yo pa bezwen kas."
+        },
+        {
+          "number": 9,
+          "name": "Estasyon dock (docking station)",
+          "ready": true,
+          "icon": "🔌",
+          "function": "Yon baz ou konekte laptop ou ladan l yon sèl fwa, ki bay ou aksè a plizyè pò (ekran, USB, rezo) menm si laptop la pa gen anpil pò pou kont li.",
+          "explanation": "Dock stasyon an aji tankou yon pon ki ogmante kantite pò yon laptop ka ofri. Ou konekte laptop la nan dock la ak yon sèl kab (souvan USB-C), epi dock la deja konekte ak yon klavye, sourit, de monitè, ak kab rezo — konsa ou pa gen pou w debranche chak aksesw apa chak jou.",
+          "example": "Yon anplwaye k ap travay nan biwo chak jou konekte laptop li nan dock stasyon an pou l gen aksè a gwo ekran biwo a san l pa deplake kab yo chak maten."
+        },
+        {
+          "number": 10,
+          "name": "Sipò laptop",
+          "ready": true,
+          "icon": "📐",
+          "function": "Yon sipò ki leve laptop la pi wo epi enkline l pou l nan yon pozisyon ki pi konfòtab pou je ak kou ou, epi ki amelyore circilasyon lè anba l.",
+          "explanation": "Lè w poze yon laptop sou tab plat, ekran an souvan twò ba pou je w, sa ki fè ou bese tèt ou pandan lontan. Yon sipò laptop monte wotè ekran an jiska nivo je w, epi li kreye yon espas anba laptop la pou l pa chofe twòp.",
+          "example": "Yon moun k ap travay sou laptop pandan plizyè èdtan chak jou itilize yon sipò ansanm ak yon klavye ak sourit apa pou pwoteje kou ak do l."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "icon": "🌐",
+      "name": "Rezo ak Entènèt",
+      "devices": [
+        {
+          "number": 11,
+          "name": "Routeur Wi-Fi",
+          "ready": false
+        },
+        {
+          "number": 12,
+          "name": "Modèm",
+          "ready": false
+        },
+        {
+          "number": 13,
+          "name": "Switch rezo",
+          "ready": false
+        },
+        {
+          "number": 14,
+          "name": "Pwen aksè Wi-Fi (access point)",
+          "ready": false
+        },
+        {
+          "number": 15,
+          "name": "Ogmantatè siyal Wi-Fi (repeater)",
+          "ready": false
+        },
+        {
+          "number": 16,
+          "name": "Kab Ethernet",
+          "ready": false
+        },
+        {
+          "number": 17,
+          "name": "Adaptè rezo USB",
+          "ready": false
+        },
+        {
+          "number": 18,
+          "name": "Modèm fib optik (ONT)",
+          "ready": false
+        },
+        {
+          "number": 19,
+          "name": "Pare-dife (firewall) aparèy",
+          "ready": false
+        },
+        {
+          "number": 20,
+          "name": "Sèvè NAS",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "icon": "🛰️",
+      "name": "Satelit ak Antèn",
+      "devices": [
+        {
+          "number": 21,
+          "name": "Antèn parabolik",
+          "ready": false
+        },
+        {
+          "number": 22,
+          "name": "Dekodè Canal+",
+          "ready": false
+        },
+        {
+          "number": 23,
+          "name": "Terminal Starlink",
+          "ready": false
+        },
+        {
+          "number": 24,
+          "name": "LNB (tèt rechèpsyon)",
+          "ready": false
+        },
+        {
+          "number": 25,
+          "name": "Kab kowaksyal",
+          "ready": false
+        },
+        {
+          "number": 26,
+          "name": "Motè rotasyon antèn (actuator)",
+          "ready": false
+        },
+        {
+          "number": 27,
+          "name": "Konpa pou enstalasyon",
+          "ready": false
+        },
+        {
+          "number": 28,
+          "name": "GPS pòtab",
+          "ready": false
+        },
+        {
+          "number": 29,
+          "name": "Modèm satelit",
+          "ready": false
+        },
+        {
+          "number": 30,
+          "name": "Mèt siyal (signal meter)",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "icon": "🖨️",
+      "name": "Enprimant ak Eskanè",
+      "devices": [
+        {
+          "number": 31,
+          "name": "Enprimant lazè",
+          "ready": false
+        },
+        {
+          "number": 32,
+          "name": "Enprimant jè lank",
+          "ready": false
+        },
+        {
+          "number": 33,
+          "name": "Enprimant foto",
+          "ready": false
+        },
+        {
+          "number": 34,
+          "name": "Eskanè dokiman",
+          "ready": false
+        },
+        {
+          "number": 35,
+          "name": "Enprimant etikèt",
+          "ready": false
+        },
+        {
+          "number": 36,
+          "name": "Machin fotokopi",
+          "ready": false
+        },
+        {
+          "number": 37,
+          "name": "Enprimant 3D",
+          "ready": false
+        },
+        {
+          "number": 38,
+          "name": "Enprimant tikè (resi)",
+          "ready": false
+        },
+        {
+          "number": 39,
+          "name": "Enprimant tèmik",
+          "ready": false
+        },
+        {
+          "number": 40,
+          "name": "Plotè (gran fòma)",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "icon": "📱",
+      "name": "Telefòn ak Aparèy Mobil",
+      "devices": [
+        {
+          "number": 41,
+          "name": "Smartphone Android",
+          "ready": false
+        },
+        {
+          "number": 42,
+          "name": "iPhone",
+          "ready": false
+        },
+        {
+          "number": 43,
+          "name": "Tablèt",
+          "ready": false
+        },
+        {
+          "number": 44,
+          "name": "Mont entèlijan (smartwatch)",
+          "ready": false
+        },
+        {
+          "number": 45,
+          "name": "Ekoutè san fil",
+          "ready": false
+        },
+        {
+          "number": 46,
+          "name": "Chaje pòtab (power bank)",
+          "ready": false
+        },
+        {
+          "number": 47,
+          "name": "Sipò telefòn pou machin",
+          "ready": false
+        },
+        {
+          "number": 48,
+          "name": "Kat SIM",
+          "ready": false
+        },
+        {
+          "number": 49,
+          "name": "Adaptè chaje",
+          "ready": false
+        },
+        {
+          "number": 50,
+          "name": "Pwotèj ekran ak koki",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "icon": "💾",
+      "name": "Estokaj ak Sovgad",
+      "devices": [
+        {
+          "number": 51,
+          "name": "Disk dur entèn (HDD)",
+          "ready": false
+        },
+        {
+          "number": 52,
+          "name": "SSD",
+          "ready": false
+        },
+        {
+          "number": 53,
+          "name": "Kle USB",
+          "ready": false
+        },
+        {
+          "number": 54,
+          "name": "Kat memwa (SD card)",
+          "ready": false
+        },
+        {
+          "number": 55,
+          "name": "Disk dur ekstèn pòtab",
+          "ready": false
+        },
+        {
+          "number": 56,
+          "name": "Lektè kat memwa",
+          "ready": false
+        },
+        {
+          "number": 57,
+          "name": "Grav CD/DVD",
+          "ready": false
+        },
+        {
+          "number": 58,
+          "name": "Sèvè sovgad lokal",
+          "ready": false
+        },
+        {
+          "number": 59,
+          "name": "Bwat estokaj nan nyaj",
+          "ready": false
+        },
+        {
+          "number": 60,
+          "name": "Tep sovgad (backup tape)",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "icon": "🛡️",
+      "name": "Sekirite ak Siveyans",
+      "devices": [
+        {
+          "number": 61,
+          "name": "Kamera siveyans (CCTV)",
+          "ready": false
+        },
+        {
+          "number": 62,
+          "name": "Anrejistrè videyo (DVR/NVR)",
+          "ready": false
+        },
+        {
+          "number": 63,
+          "name": "Detektè mouvman",
+          "ready": false
+        },
+        {
+          "number": 64,
+          "name": "Sistèm alam",
+          "ready": false
+        },
+        {
+          "number": 65,
+          "name": "Sirèn",
+          "ready": false
+        },
+        {
+          "number": 66,
+          "name": "Senso pòt ak fenèt",
+          "ready": false
+        },
+        {
+          "number": 67,
+          "name": "Lektè badge aksè",
+          "ready": false
+        },
+        {
+          "number": 68,
+          "name": "Serrure elektwonik",
+          "ready": false
+        },
+        {
+          "number": 69,
+          "name": "Entèfòn videyo",
+          "ready": false
+        },
+        {
+          "number": 70,
+          "name": "Kamera Wi-Fi pou kay (IP camera)",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "icon": "🔋",
+      "name": "Enèji ak Ekipman Sipò",
+      "devices": [
+        {
+          "number": 71,
+          "name": "Onduleur (UPS)",
+          "ready": false
+        },
+        {
+          "number": 72,
+          "name": "Panno solè",
+          "ready": false
+        },
+        {
+          "number": 73,
+          "name": "Batri enèji solè",
+          "ready": false
+        },
+        {
+          "number": 74,
+          "name": "Regilatè tansyon",
+          "ready": false
+        },
+        {
+          "number": 75,
+          "name": "Jeneratè kouran",
+          "ready": false
+        },
+        {
+          "number": 76,
+          "name": "Multimèt",
+          "ready": false
+        },
+        {
+          "number": 77,
+          "name": "Tès kab rezo (cable tester)",
+          "ready": false
+        },
+        {
+          "number": 78,
+          "name": "Pwotèj sivoltaj (surge protector)",
+          "ready": false
+        },
+        {
+          "number": 79,
+          "name": "Adaptè kouran",
+          "ready": false
+        },
+        {
+          "number": 80,
+          "name": "Chaje solè pòtab",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "icon": "🎬",
+      "name": "Odyovizyèl ak Prezantasyon",
+      "devices": [
+        {
+          "number": 81,
+          "name": "Pwojektè",
+          "ready": false
+        },
+        {
+          "number": 82,
+          "name": "Ekran pwojeksyon",
+          "ready": false
+        },
+        {
+          "number": 83,
+          "name": "Televizyon entèlijan (Smart TV)",
+          "ready": false
+        },
+        {
+          "number": 84,
+          "name": "Sistèm son",
+          "ready": false
+        },
+        {
+          "number": 85,
+          "name": "Mikwo",
+          "ready": false
+        },
+        {
+          "number": 86,
+          "name": "Kamera videyo",
+          "ready": false
+        },
+        {
+          "number": 87,
+          "name": "Tablo blan entèaktif",
+          "ready": false
+        },
+        {
+          "number": 88,
+          "name": "Kle HDMI san fil (dongle)",
+          "ready": false
+        },
+        {
+          "number": 89,
+          "name": "Konsòl jwèt videyo",
+          "ready": false
+        },
+        {
+          "number": 90,
+          "name": "Dron ak kamera",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "icon": "🧰",
+      "name": "Divès Aparèy Teknolojik",
+      "devices": [
+        {
+          "number": 91,
+          "name": "Kalkilatris",
+          "ready": false
+        },
+        {
+          "number": 92,
+          "name": "Destriktè papye",
+          "ready": false
+        },
+        {
+          "number": 93,
+          "name": "Laminatè",
+          "ready": false
+        },
+        {
+          "number": 94,
+          "name": "Etikètè (label maker)",
+          "ready": false
+        },
+        {
+          "number": 95,
+          "name": "Routeur mobil 4G/5G (MiFi)",
+          "ready": false
+        },
+        {
+          "number": 96,
+          "name": "Lektè kòd ba (barcode scanner)",
+          "ready": false
+        },
+        {
+          "number": 97,
+          "name": "Tèminal pwen vant (POS)",
+          "ready": false
+        },
+        {
+          "number": 98,
+          "name": "Robo aspiratè entèlijan",
+          "ready": false
+        },
+        {
+          "number": 99,
+          "name": "Anpoul entèlijan (smart bulb)",
+          "ready": false
+        },
+        {
+          "number": 100,
+          "name": "Ekran tactile pou biwo",
+          "ready": false
+        }
+      ]
+    }
+  ]
+}

@@ -147,9 +147,8 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
   pou lekòl ak enstitisyon, Inovasyon ak pwojè pratik — chak leson gen
   entwodiksyon, mo kle ak definisyon, egzanp pratik, rezime, ak yon
   kesyon revizyon (quiz) ak repons.
-- Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat Kategori Leson" yo pa bati
-  ditou pou kounye a — yo rete nan plan pou yon pwochen faz (gade
-  `docs/tech-academy-curriculum.md`).
+- Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a — li rete
+  nan plan pou yon pwochen faz (gade `docs/tech-academy-curriculum.md`).
 - **Swiv pwogrè**: chak leson ka make "fini", konte pa modil, sove
   lokalman (localStorage) nan telefòn ou.
 - **Kontinye kote w te rete**: ekran akèy Tech Academy a montre dènye
@@ -159,8 +158,12 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
 - *Sant Administrasyon* (kreye/modifye/efase/pibliye leson, estatistik,
   jesyon videyo) **pa bati** — li mande yon vrè sèvè ak baz done pataje,
   sa k ap rete pou yon pwochen faz lè gen enfrastrikti pou sa.
-- Seksyon "100 Aparèy Enfòmatik" ak "24 Bwat Kategori" yo rete nan plan,
-  dokimante nan `docs/tech-academy-curriculum.md`, pa bati ankò.
+- **Device Knowledge Center**: katalòg 100 aparèy enfòmatik (10
+  kategori × 10 aparèy), nan `data/devices.json`. Kategori 1 (Òdinatè
+  ak Akseswa, 10 aparèy) gen vrè kontni; lòt 9 kategori yo ("Vini
+  talè") ap ranpli pitpiti.
+- Seksyon "24 Bwat Kategori" rete nan plan, dokimante nan
+  `docs/tech-academy-curriculum.md`, pa bati ankò.
 
 ## Deplwaman
 
