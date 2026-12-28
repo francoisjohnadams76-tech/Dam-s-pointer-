@@ -590,52 +590,92 @@
         {
           "number": 61,
           "name": "Kamera siveyans (CCTV)",
-          "ready": false
+          "ready": true,
+          "icon": "📹",
+          "function": "Yon kamera ki anrejistre videyo an kontinyèl sou yon kote espesifik pou siveyans ak sekirite, souvan konekte ak yon ekran oswa yon sistèm anrejistreman.",
+          "explanation": "Kamera siveyans (CCTV) la pran imaj videyo tout tan epi li voye yo bay yon anrejistrè (DVR/NVR) oswa dirèkteman sou Entènèt pou wè an dirèk. Gen modèl ki gen vizyon lannwit (infrarouj) pou kontinye wè menm san limyè.",
+          "example": "Yon magazen enstale kamera siveyans nan antre ak nan kès la pou dekouraje vòl ak kenbe prèv si gen yon enside."
         },
         {
           "number": 62,
           "name": "Anrejistrè videyo (DVR/NVR)",
-          "ready": false
+          "ready": true,
+          "icon": "📼",
+          "function": "Aparèy ki resevwa siyal videyo ki soti nan plizyè kamera siveyans epi ki anrejistre yo sou yon disk pou ou ka gade yo pita.",
+          "explanation": "DVR (Digital Video Recorder) travay ak kamera analòg konekte pa kab, pandan NVR (Network Video Recorder) travay ak kamera IP ki konekte sou rezo a. Toulède anrejistre videyo a sou yon disk dur epi yo pèmèt ou rechèche yon moman espesifik pita.",
+          "example": "Pwopriyetè yon biznis gade anrejistreman DVR a apre yon ensidan pou idantifye sa k te pase anvan."
         },
         {
           "number": 63,
           "name": "Detektè mouvman",
-          "ready": false
+          "ready": true,
+          "icon": "🚨",
+          "function": "Yon kapteur ki idantifye lè yon moun oswa yon objè ap deplase nan yon zòn espesifik, souvan konekte ak yon sistèm alam.",
+          "explanation": "Detektè mouvman an itilize teknoloji infrarouj (PIR) pou l reyaji ak chanjman nan chalè/mouvman nan champ vizyon li. Lè l detekte yon mouvman san atant, li ka deklannche yon alam, limyè, oswa anrejistreman kamera otomatikman.",
+          "example": "Yon antrepo enstale detektè mouvman nan chak kwen pou deklannche alam si yon moun antre apre lè travay."
         },
         {
           "number": 64,
           "name": "Sistèm alam",
-          "ready": false
+          "ready": true,
+          "icon": "🔔",
+          "function": "Yon sistèm konplè ki detekte entrizyon oswa danje epi li avèti moun yo (sirèn, mesaj, apèl) pou pwoteje yon kay oswa biznis.",
+          "explanation": "Sistèm alam nan konekte detektè (pòt, fenèt, mouvman) ak yon panèl kontwòl santral ki deklannche yon sirèn epi ka voye yon notifikasyon oswa apèl bay pwopriyetè a oswa yon konpayi sekirite lè gen yon deklanchman.",
+          "example": "Yon fanmi ki vwayaje konte sou sistèm alam lakay yo pou resevwa yon notifikasyon si gen yon moun ki eseye antre pandan yo absan."
         },
         {
           "number": 65,
           "name": "Sirèn",
-          "ready": false
+          "ready": true,
+          "icon": "📣",
+          "function": "Yon aparèy ki fè yon gwo bri fò lè yon alam deklannche, pou avèti moun bò kote a oswa dekouraje yon moun ki eseye antre san otorizasyon.",
+          "explanation": "Sirèn nan konekte ak panèl kontwòl sistèm alam nan; lè yon kapteur detekte yon pwoblèm, panèl la voye yon siyal bay sirèn nan ki pwodwi yon son fò ki ka tande byen lwen, souvan ak limyè kli-kli tou.",
+          "example": "Yon biznis gen yon sirèn ekstèn ki fè bri fò si yon moun eseye kraze antre nan magazen an apre lè fèmen."
         },
         {
           "number": 66,
           "name": "Senso pòt ak fenèt",
-          "ready": false
+          "ready": true,
+          "icon": "🚪",
+          "function": "Yon ti kapteur ki detekte si yon pòt oswa yon fenèt ouvè oswa fèmen, epi li avèti sistèm alam nan si sa pa dwe fèt.",
+          "explanation": "Senso a gen de pati — yon pati sou pòt/fenèt la, yon lòt sou ankadreman an. Lè yo separe (pòt la ouvè), sikui a kase epi senso a voye yon siyal bay panèl kontwòl alam nan pou l deklannche yon reyaksyon.",
+          "example": "Yon kay gen senso sou tout pòt antre pou yo konnen imedyatman si yon moun ouvri yo pandan y ap dòmi."
         },
         {
           "number": 67,
           "name": "Lektè badge aksè",
-          "ready": false
+          "ready": true,
+          "icon": "🪪",
+          "function": "Yon aparèy ki li yon kat oswa badge espesyal pou verifye idantite yon moun anvan l louvri yon pòt oswa aksede yon zòn.",
+          "explanation": "Lektè badge aksè a konekte ak yon serrure elektwonik; lè ou pase badge ou devan l, li verifye enfòmasyon ki sou badge a kont yon lis moun otorize, epi si sa valab, li louvri pòt la otomatikman.",
+          "example": "Yon biwo itilize lektè badge nan antre prensipal la pou sèlman anplwaye yo gen aksè, san yo pa bezwen kle fizik."
         },
         {
           "number": 68,
           "name": "Serrure elektwonik",
-          "ready": false
+          "ready": true,
+          "icon": "🔐",
+          "function": "Yon kalite serrure ki louvri ak yon kòd, yon badge, oswa yon siyal dijital, olye d yon kle tradisyonèl.",
+          "explanation": "Serrure elektwonik la itilize yon motè elektrik oswa yon elektroeman pou l louvri oswa fèmen, dapre enstriksyon ki soti nan yon klavye kòd, yon lektè badge, oswa menm yon aplikasyon telefòn. Li fasil pou chanje kòd aksè san yo pa bezwen chanje tout serrure a.",
+          "example": "Yon lokasyon Airbnb itilize yon serrure elektwonik pou l voye yon kòd tanporè bay chak kliyan san yo pa bezwen pataje yon kle fizik."
         },
         {
           "number": 69,
           "name": "Entèfòn videyo",
-          "ready": false
+          "ready": true,
+          "icon": "🔔",
+          "function": "Yon sistèm ki pèmèt ou wè ak pale ak moun ki nan pòt antre a anvan ou louvri pòt la, sitou itil pou sekirite.",
+          "explanation": "Entèfòn videyo a gen yon kamera ak yon opalè/mikwo nan pòt la, konekte ak yon ekran anndan kay la (oswa yon aplikasyon telefòn). Lè yon moun sonnen, ou ka wè ki moun li ye epi pale avè l anvan ou deside louvri pòt la oswa non.",
+          "example": "Yon kay gen yon entèfòn videyo nan baryè antre a pou pwopriyetè a ka verifye idantite vizitè anvan li louvri baryè a a distans."
         },
         {
           "number": 70,
           "name": "Kamera Wi-Fi pou kay (IP camera)",
-          "ready": false
+          "ready": true,
+          "icon": "📷",
+          "function": "Yon kamera siveyans ki konekte ak Wi-Fi epi ki pèmèt ou gade videyo an dirèk soti nan telefòn ou, menm lè ou lwen kay la.",
+          "explanation": "Kontrèman ak yon kamera CCTV tradisyonèl, yon kamera IP konekte dirèkteman sou rezo Wi-Fi a epi li voye videyo a sou Entènèt, sa ki pèmèt ou kontwole l epi gade l atravè yon aplikasyon telefòn kèlkeswa kote ou ye.",
+          "example": "Yon moun ki vwayaje enstale yon kamera Wi-Fi lakay yo pou yo ka tcheke si tout bagay anfòm lè y ap gade sou aplikasyon telefòn yo."
         }
       ]
     },
@@ -647,52 +687,92 @@
         {
           "number": 71,
           "name": "Onduleur (UPS)",
-          "ready": false
+          "ready": true,
+          "icon": "🔋",
+          "function": "Yon aparèy ki kenbe yon ti batri chaje pou l ka bay kouran pou yon kout tan si kouran lari koupe, lè kont pou w sove travay ou epi etenn aparèy san danje.",
+          "explanation": "Onduleur a (UPS - Uninterruptible Power Supply) konekte ant pran kouran an ak aparèy sansib ou (òdinatè, routeur, sèvè). Lè kouran koupe, li chanje otomatikman san okenn koupi pou li ba w kèk minit pou w sove travay epi fèmen aparèy yo kòrèkteman, oswa pou l kenbe routeur/modèm ou limen pandan yon ti blackout.",
+          "example": "Yon ti biznis konekte kès (pwen vant) yo ak yon UPS pou yo ka fini yon vant san pwoblèm menm si gen yon ti koupi kouran."
         },
         {
           "number": 72,
           "name": "Panno solè",
-          "ready": false
+          "ready": true,
+          "icon": "☀️",
+          "function": "Yon panno ki konvèti enèji solèy la dirèkteman an elektrisite, itil kote pa gen oswa gen move kouran elektrik.",
+          "explanation": "Panno solè a gen selil fotovoltaik ki pwodwi yon kouran elektrik lè limyè solèy frape yo. Enèji sa a ka itilize dirèkteman oswa estoke nan yon batri pou itilize pita, lannwit oswa lè tan nyaje.",
+          "example": "Yon lekòl nan yon zòn ki pa gen kouran rezo enstale panno solè pou founi elektrisite bay routeur Starlink ak limyè."
         },
         {
           "number": 73,
           "name": "Batri enèji solè",
-          "ready": false
+          "ready": true,
+          "icon": "🔋",
+          "function": "Yon batri espesyal ki estoke enèji ki soti nan panno solè pou itilize l lè solèy pa ap klere (lannwit oswa tan nyaje).",
+          "explanation": "Batri enèji solè a (souvan yon batri lityòm oswa jèl) chaje pandan jounen an gras ak panno solè yo, epi li depoze enèji sa a dousman lè gen bezwen, tankou lannwit oswa pandan yon jou ki pa gen anpil solèy.",
+          "example": "Yon kay ki gen yon sistèm solè konplè itilize batri enèji solè pou kontinye gen limyè ak Entènèt menm apre solèy fin kouche."
         },
         {
           "number": 74,
           "name": "Regilatè tansyon",
-          "ready": false
+          "ready": true,
+          "icon": "⚡",
+          "function": "Aparèy ki kontwole ak estabilize kouran elektrik ki antre nan yon aparèy, pou pwoteje l kont vòltaj ki two wo oswa twò ba.",
+          "explanation": "Nan anpil zòn, kouran elektrik pa toujou estab — li ka monte oswa desann twò brital. Regilatè tansyon an jwenn siyal sa yo epi li ajiste l pou l rete nan yon nivo sekiritè anvan li rive nan aparèy sansib yo tankou òdinatè oswa televizyon.",
+          "example": "Yon moun ki konekte yon televizyon ak yon routeur nan yon zòn kote kouran enstab itilize yon regilatè tansyon pou pwoteje ekipman yo."
         },
         {
           "number": 75,
           "name": "Jeneratè kouran",
-          "ready": false
+          "ready": true,
+          "icon": "⚙️",
+          "function": "Yon machin ki fè pwòp elektrisite pa l lè l boule gaz oswa gazolin, itil kote pa gen kouran rezo nan tout ditou.",
+          "explanation": "Jeneratè a gen yon motè ki vire yon altènatè pou pwodwi kouran elektrik. Li ka demare alamen oswa otomatikman (modèl «otomatik») lè kouran rezo koupe, epi li founi elektrisite jiskaske gaz la fini oswa kouran rezo a retounen.",
+          "example": "Yon antrepriz ki bezwen sèvè yo rete limen tout tan konekte yon jeneratè ki demare otomatikman si kouran lari koupe pandan plis pase kèk minit."
         },
         {
           "number": 76,
           "name": "Multimèt",
-          "ready": false
+          "ready": true,
+          "icon": "🔌",
+          "function": "Yon zouti mezi ki tcheke vòltaj, kouran, ak rezistans elektrik — esansyèl pou teste si yon kab oswa aparèy elektrik ap fonksyone byen.",
+          "explanation": "Multimèt la gen de pwent (pwòb) ou touche sou pyès elektrik yo; li montre yon valè nimerik sou ekran li ki endike vòltaj yon pran kouran, kontinwite yon kab, oswa si yon batri toujou chaje byen.",
+          "example": "Yon teknisyen itilize yon multimèt pou tcheke si yon pran kouran bay bon vòltaj anvan l konekte yon ekipman sansib tankou yon routeur Starlink."
         },
         {
           "number": 77,
           "name": "Tès kab rezo (cable tester)",
-          "ready": false
+          "ready": true,
+          "icon": "🧪",
+          "function": "Yon ti aparèy ki verifye si yon kab rezo (Ethernet) konekte byen soti nan yon bout rive nan lòt bout la, san koupi oswa move konèksyon.",
+          "explanation": "Tès kab la konekte nan de bout yon kab Ethernet epi li voye yon siyal pou verifye chak fil anndan kab la konekte kòrèkteman. Si gen yon fil kase oswa mal konekte, aparèy la montre ki fil ki gen pwoblèm.",
+          "example": "Yon teknisyen k ap tire yon nouvo kab rezo tcheke l ak yon tès kab anvan l konekte l pou konfime li pap gen koneksyon entèrmitan."
         },
         {
           "number": 78,
           "name": "Pwotèj sivoltaj (surge protector)",
-          "ready": false
+          "ready": true,
+          "icon": "🔌",
+          "function": "Yon aparèy ki pwoteje ekipman elektwonik kont yon kout kouran brital (surge) ki ka domaje yo pèmanaman.",
+          "explanation": "Pwotèj sivoltaj la (surge protector) chita ant pran kouran an ak aparèy la; si gen yon ogmantasyon brital nan vòltaj (egzanp apre loray), li absòbe oswa devye ekstra enèji a pou l pa rive nan aparèy sansib yo.",
+          "example": "Pandan sezon loray, yon moun konekte tout ekipman elektwonik enpòtan yo (TV, routeur, òdinatè) atravè yon pwotèj sivoltaj pou evite domaj si gen loray."
         },
         {
           "number": 79,
           "name": "Adaptè kouran",
-          "ready": false
+          "ready": true,
+          "icon": "🔋",
+          "function": "Yon ti aparèy ki konvèti kouran kay la an kouran ki bon pou chaje aparèy elektwonik san domaje yo.",
+          "explanation": "Adaptè kouran an (power adapter) pran kouran ki soti nan pran kouran mi a epi li ajiste vòltaj ak kouran an pou li bon pou aparèy espesifik la (laptop, routeur, elatriye) — chak aparèy ka bezwen yon adaptè ak bon spesifikasyon.",
+          "example": "Yon routeur Starlink itilize pwòp adaptè kouran li pou konvèti kouran kay la an bon vòltaj pou fonksyone kòrèkteman."
         },
         {
           "number": 80,
           "name": "Chaje solè pòtab",
-          "ready": false
+          "ready": true,
+          "icon": "🔆",
+          "function": "Yon ti chajè pòtab ki itilize yon panno solè pou chaje telefòn oswa lòt ti aparèy menm lè ou pa gen aksè a yon pran kouran.",
+          "explanation": "Chaje solè pòtab la gen yon ti panno fotovoltaik entegre ki chaje yon batri entèn lè l ekspoze a limyè solèy; apre sa, ou ka konekte telefòn ou sou li atravè yon pò USB pou l rechaje, menm nan kote ki pa gen kouran ditou.",
+          "example": "Yon teknisyen k ap travay plizyè jou nan yon zòn ki pa gen elektrisite pote yon chaje solè pòtab pou kenbe telefòn li chaje."
         }
       ]
     },
@@ -704,52 +784,92 @@
         {
           "number": 81,
           "name": "Pwojektè",
-          "ready": false
+          "ready": true,
+          "icon": "📽️",
+          "function": "Yon aparèy ki pwojte yon imaj gwo fòma soti nan yon òdinatè oswa telefòn sou yon mi oswa yon ekran, itil pou prezantasyon ak fòmasyon.",
+          "explanation": "Pwojektè a resevwa siyal videyo (atravè HDMI oswa san fil) epi li itilize yon lanp fò ak sistèm lantiy pou aji li agrandi imaj la epi pwojte l sou yon sifas plat. Pi gwo distans ant pwojektè a ak mi a, pi gwo imaj la vin ye.",
+          "example": "Yon fòmatè itilize yon pwojektè pou montre yon leson Tech Academy a yon gwo gwoup teknisyen anmenmtan."
         },
         {
           "number": 82,
           "name": "Ekran pwojeksyon",
-          "ready": false
+          "ready": true,
+          "icon": "🖼️",
+          "function": "Yon sifas blan espesyal ki fèt pou resevwa imaj yon pwojektè, ki bay yon kalite imaj pi bon pase yon mi senp.",
+          "explanation": "Ekran pwojeksyon an gen yon materyèl ki reflete limyè pwojektè a de yon fason egal, san li pa kreye lonbray oswa reflè dezaranjan tankou yon mi pentire ta ka fè. Gen modèl fiks sou mi epi gen lòt ki ka monte ak demonte fasilman.",
+          "example": "Yon sal fòmasyon enstale yon ekran pwojeksyon pliyab ki ka monte lè gen prezantasyon epi remonte lè sal la sèvi pou lòt bagay."
         },
         {
           "number": 83,
           "name": "Televizyon entèlijan (Smart TV)",
-          "ready": false
+          "ready": true,
+          "icon": "📺",
+          "function": "Yon televizyon ki konekte dirèkteman ak Entènèt pou ou ka gade videyo sou liy (streaming), navige Entènèt, oswa enstale aplikasyon dirèkteman sou li.",
+          "explanation": "Smart TV a gen yon ti òdinatè entegre ladan l ki pèmèt li konekte Wi-Fi epi fè woule aplikasyon tankou YouTube oswa Netflix san yon aparèy apa. Li ka sèvi tou kòm yon gwo ekran pou konekte yon laptop oswa yon kamera siveyans.",
+          "example": "Yon biwo itilize Smart TV a kòm ekran prensipal pou reyinyon videyo konferans san bezwen yon pwojektè apa."
         },
         {
           "number": 84,
           "name": "Sistèm son",
-          "ready": false
+          "ready": true,
+          "icon": "🔊",
+          "function": "Yon ansanm opalè ki bay son pi fò e pi bon kalite pase opalè entegre yon televizyon oswa laptop, souvan itil pou evènman oswa prezantasyon.",
+          "explanation": "Sistèm son an ka gen plizyè opalè (sa yo rele yon «ansanm») plis yon subwoofer pou son grav yo, konekte ak yon sous (televizyon, mikwo, oswa lektè mizik) pa kab oswa Bluetooth, pou kouvri yon gwo espas ak bon son.",
+          "example": "Yon evènman ki gen yon gwo foul itilize yon sistèm son pou tout moun ka tande anons ak mizik klèman."
         },
         {
           "number": 85,
           "name": "Mikwo",
-          "ready": false
+          "ready": true,
+          "icon": "🎤",
+          "function": "Yon aparèy ki kaptire vwa ou epi konvèti l an siyal elektrik pou anplifye l atravè yon sistèm son oswa anrejistre l.",
+          "explanation": "Mikwo a gen yon ti manbràn ki vibre lè son frape l, epi li konvèti vibrasyon sa yo an siyal elektrik. Siyal sa a voye nan yon anplifikatè oswa yon aparèy anrejistreman pou son an vin pi fò oswa konsève.",
+          "example": "Yon fòmatè itilize yon mikwo pandan yon gwo seyans fòmasyon pou tout patisipan yo nan sal la ka tande l klèman."
         },
         {
           "number": 86,
           "name": "Kamera videyo",
-          "ready": false
+          "ready": true,
+          "icon": "🎥",
+          "function": "Yon aparèy ki kaptire imaj k ap deplase (videyo) pou dokimante, anseye, oswa fè prezantasyon.",
+          "explanation": "Kamera videyo a anrejistre yon seri imaj rapid youn apre lòt pou kreye yon videyo ki ka revwa pita. Gen modèl pwofesyonèl ak gwo kalite imaj ak lòt ki senp, konekte ak yon òdinatè oswa yon telefòn.",
+          "example": "Yon ekip filmaj itilize yon kamera videyo pou anrejistre yon tutoryèl sou kòman pou enstale yon antèn pou Tech Academy."
         },
         {
           "number": 87,
           "name": "Tablo blan entèaktif",
-          "ready": false
+          "ready": true,
+          "icon": "🖊️",
+          "function": "Yon ekran digital ou ka ekri oswa desinen sou li dirèkteman ak dwèt oswa yon plim espesyal, souvan konekte ak yon òdinatè pou prezantasyon.",
+          "explanation": "Tablo blan entèaktif la konbine yon gwo ekran tactile ak lojisyèl prezantasyon; fòmatè a ka ekri, soulve, oswa dirije sou yon dokiman dirèkteman sou ekran an, epi tout sa li ekri ka sove tankou yon fichye dijital.",
+          "example": "Yon sant fòmasyon itilize yon tablo blan entèaktif pou montre ak anote dyagram rezo pandan yon leson sou Rezo Entènèt."
         },
         {
           "number": 88,
           "name": "Kle HDMI san fil (dongle)",
-          "ready": false
+          "ready": true,
+          "icon": "📡",
+          "function": "Yon ti aparèy ou plòge nan pò HDMI yon televizyon pou ka pwojte kontni ki soti nan telefòn oswa òdinatè ou san kab.",
+          "explanation": "Kle HDMI san fil la (tankou Chromecast) konekte ak Wi-Fi ou epi li resevwa siyal videyo ki voye soti nan telefòn oswa laptop pa yon aplikasyon oswa lojisyèl ki konpatib, san okenn kab dirèk ant aparèy yo.",
+          "example": "Yon moun pwojte videyo Tech Academy a soti nan telefòn li sou gwo televizyon an gras ak yon kle HDMI san fil."
         },
         {
           "number": 89,
           "name": "Konsòl jwèt videyo",
-          "ready": false
+          "ready": true,
+          "icon": "🎮",
+          "function": "Yon aparèy ki konekte ak yon televizyon pou jwe jwèt videyo, souvan ak manèt (kontwolè) apa pou chak jwè.",
+          "explanation": "Konsòl jwèt la (tankou PlayStation, Xbox) gen pwòp pwosesè ak kat grafik li ki fèt espesyalman pou kouri jwèt videyo byen rapid, epi li konekte ak yon televizyon atravè HDMI ansanm ak manèt san fil pou jwè yo.",
+          "example": "Yon sant jwèt lokal mete plizyè konsòl jwèt pou jèn yo ka jwe ansanm aprè lekòl."
         },
         {
           "number": 90,
           "name": "Dron ak kamera",
-          "ready": false
+          "ready": true,
+          "icon": "🚁",
+          "function": "Yon ti aparèy vole san pilòt ki gen yon kamera entegre, itilize pou pran foto oswa videyo soti anlè, oswa pou enspeksyon.",
+          "explanation": "Dron nan kontwole a distans atravè yon telekomand oswa yon aplikasyon telefòn; kamera ki monte sou li voye imaj an dirèk bay kontwolè a pandan dron nan ap vole, sa ki pèmèt kaptire imaj ak ang ki ta difisil oswa danjere pou jwenn alamen.",
+          "example": "Yon teknisyen itilize yon dron pou enspekte estati yon antèn ki enstale sou tèt yon gwo bilding san li pa bezwen monte sou tèt bilding lan."
         }
       ]
     },
@@ -761,52 +881,92 @@
         {
           "number": 91,
           "name": "Kalkilatris",
-          "ready": false
+          "ready": true,
+          "icon": "🔢",
+          "function": "Yon ti aparèy senp ki fè kalkil matematik rapid (adisyon, soustraksyon, miltiplikasyon, divizyon, ak kalkil pi avanse pou kèk modèl).",
+          "explanation": "Kalkilatris la gen yon klavye chif ak operasyon, yon ti ekran ki montre rezilta a, epi yon ti pwosesè entèn senp ki fè operasyon yo imedyatman. Gen modèl debaz (4 operasyon) ak modèl syantifik/finansye ki fè kalkil pi konplèks.",
+          "example": "Yon komèsan itilize yon kalkilatris pou kalkile total yon vant ak restan monnen pou bay kliyan an."
         },
         {
           "number": 92,
           "name": "Destriktè papye",
-          "ready": false
+          "ready": true,
+          "icon": "📄",
+          "function": "Yon machin ki koupe papye an ti moso fen pou detwi dokiman konfidansyèl san moun pa ka li yo apre.",
+          "explanation": "Destriktè papye a pase fèy papye a nan yon seri lanm ki koupe l an ti bann etwat oswa an ti konfèti, ki fè enfòmasyon ki te sou papye a vin enposib pou rekonstwi oswa li.",
+          "example": "Yon biwo detwi tout fòm ak kontra ki gen enfòmasyon pèsonèl kliyan yo apre yo fin trete yo pou pwoteje konfidansyalite."
         },
         {
           "number": 93,
           "name": "Laminatè",
-          "ready": false
+          "ready": true,
+          "icon": "📑",
+          "function": "Yon aparèy ki kole yon kouch plastik fen sou tou de kote yon fèy papye pou pwoteje l kont dlo, pousyè, ak izi.",
+          "explanation": "Laminatè a chofe fèy plastik espesyal yo (pòch laminasyon) ki antoure dokiman an epi li fonn yon ti kras pou kole yo ansanm solidman otou papye a, ki bay dokiman an yon fini solid e ki ka dire pi lontan.",
+          "example": "Yon biwo laminen sètifika ak kat idantifikasyon pou yo pa fasil chire oswa mouye."
         },
         {
           "number": 94,
           "name": "Etikètè (label maker)",
-          "ready": false
+          "ready": true,
+          "icon": "🏷️",
+          "function": "Yon ti aparèy pòtab ki enprime etikèt adezif pou make kat, dosye, kab, oswa lòt bagay ak non oswa kòd.",
+          "explanation": "Etikètè a (label maker) gen yon ti klavye oswa konekte ak yon aplikasyon telefòn; ou tape tèks ou vle a epi li enprime l sou yon ti wouvo rouvo papye oswa plastik adezif ou ka kole sou nenpòt sifas.",
+          "example": "Yon teknisyen itilize yon etikètè pou make chak kab rezo ak non zòn kote li mennen, pou fasilite depanaj pita."
         },
         {
           "number": 95,
           "name": "Routeur mobil 4G/5G (MiFi)",
-          "ready": false
+          "ready": true,
+          "icon": "📶",
+          "function": "Yon ti aparèy pòtab ki kreye yon rezo Wi-Fi apati yon kat SIM, pou bay Entènèt mobil ak plizyè aparèy an menm tan.",
+          "explanation": "Routeur mobil (MiFi) la itilize yon kat SIM pou konekte ak rezo done mobil (4G oswa 5G) epi li pataje koneksyon sa a an Wi-Fi bay laptop, tablèt, oswa telefòn ki konekte sou li, san bezwen fib oswa kab.",
+          "example": "Yon teknisyen k ap travay nan yon zòn ki pa gen fib optik itilize yon routeur mobil MiFi pou l gen Entènèt pandan l ap fè rapò enstalasyon."
         },
         {
           "number": 96,
           "name": "Lektè kòd ba (barcode scanner)",
-          "ready": false
+          "ready": true,
+          "icon": "📟",
+          "function": "Yon aparèy ki li kòd ba (barcode) ki sou yon pwodwi pou idantifye l rapid san ou pa bezwen tape nimewo a alamen.",
+          "explanation": "Lektè kòd ba a itilize yon reyon limyè (lazè oswa kamera) pou li liy nwa ak blan yo nan yon kòd ba epi konvèti yo an yon nimewo oswa kòd ke yon lojisyèl itilize pou idantifye pwodwi a imedyatman nan sistèm envantè oswa vant.",
+          "example": "Yon magazen itilize yon lektè kòd ba nan kès la pou skane pri chak atik rapidman pandan yon vant."
         },
         {
           "number": 97,
           "name": "Tèminal pwen vant (POS)",
-          "ready": false
+          "ready": true,
+          "icon": "💳",
+          "function": "Yon aparèy konplè ki jere vant yon biznis — li kalkile pri, aksepte peman, epi enprime resi, souvan konekte ak yon lojisyèl envantè.",
+          "explanation": "Tèminal POS la (Point of Sale) konbine yon ekran/tablèt, yon lektè kat bankè, epi souvan yon enprimant tikè ak yon lektè kòd ba nan yon sèl sistèm pou trete vant yo pi vit e pi òganize pase yon kès tradisyonèl.",
+          "example": "Yon ti restoran itilize yon tèminal POS pou pran kòmand kliyan yo, kalkile total la, epi aksepte peman kat bankè tout nan yon sèl aparèy."
         },
         {
           "number": 98,
           "name": "Robo aspiratè entèlijan",
-          "ready": false
+          "ready": true,
+          "icon": "🤖",
+          "function": "Yon ti robo ki netwaye planche yon kay otomatikman, souvan kontwolab atravè yon aplikasyon telefòn.",
+          "explanation": "Robo aspiratè a gen kapteur ki detekte miray ak obstak pou l ka navige nan yon chanm san èd moun, epi li aspire pousyè pandan l ap deplase. Kèk modèl ka pwograme pou l netwaye nan yon lè espesifik chak jou.",
+          "example": "Yon fanmi ki okipe pwograme robo aspiratè yo pou l netwaye pandan yo nan travay, konsa planche a toujou pwòp lè yo rantre."
         },
         {
           "number": 99,
           "name": "Anpoul entèlijan (smart bulb)",
-          "ready": false
+          "ready": true,
+          "icon": "💡",
+          "function": "Yon anpoul ou ka kontwole a distans (koulè, limenozite, orè) atravè yon aplikasyon telefòn oswa yon asistan vokal.",
+          "explanation": "Anpoul entèlijan an konekte ak Wi-Fi lakay ou epi li resevwa kòmand soti nan yon aplikasyon pou chanje koulè, diminye oswa ogmante limyè a, oswa pwograme l pou l limen/etenn otomatikman nan sèten lè.",
+          "example": "Yon moun pwograme anpoul entèlijan yo pou yo limen otomatikman a 6è diswa san yo pa bezwen peze okenn switch."
         },
         {
           "number": 100,
           "name": "Ekran tactile pou biwo",
-          "ready": false
+          "ready": true,
+          "icon": "🖥️",
+          "function": "Yon gwo ekran tactile ou ka itilize pou prezantasyon, anotasyon, oswa jesyon reyinyon nan yon biwo oswa sal konferans.",
+          "explanation": "Ekran tactile pou biwo a konbine yon gwo ekran ak yon sistèm detèksyon tactile, souvan konekte ak yon lojisyèl kolaborasyon, ki pèmèt plizyè moun ekri, dire, oswa anote dirèkteman sou ekran an pandan yon reyinyon san bezwen tablo blan tradisyonèl.",
+          "example": "Yon sal konferans biznis enstale yon ekran tactile pou ekip la ka kolabore sou yon prezantasyon ansanm pandan yon reyinyon."
         }
       ]
     }

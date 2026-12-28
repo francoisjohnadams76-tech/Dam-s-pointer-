@@ -8,11 +8,10 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 > revizyon). Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a
 > — li rete nan plan pou yon pwochen faz.
 >
-> **Seksyon "100 Aparèy Enfòmatik" ap bati pitpiti** (nan bouton
-> "Device Knowledge Center" nan meni prensipal la): estrikti konplè a
-> (10 kategori × 10 aparèy = 100 aparèy) deja la nan `data/devices.json`,
-> ak **60/100 aparèy** (Kategori 1-6) ki gen vrè kontni. Lòt 4
-> kategori yo ("Vini talè") ap ranpli pitpiti.
+> **Seksyon "100 Aparèy Enfòmatik" fini** (nan bouton "Device
+> Knowledge Center" nan meni prensipal la): **tout 100 aparèy yo** (10
+> kategori × 10) kounye a gen vrè kontni (fonksyon, eksplikasyon
+> itilizasyon, ak egzanp), nan `data/devices.json`.
 
 ## Rezime pwogram nan
 
@@ -439,38 +438,45 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
 ---
 
-## Seksyon apa: 100 Aparèy Enfòmatik ✅ (kòmanse bati)
+## Seksyon apa: 100 Aparèy Enfòmatik ✅ (fini)
 
 Yon katalòg 100 aparèy, chak ak: non, foto (ikòn), kategori, fonksyon,
 eksplikasyon itilizasyon, ak egzanp kote yo itilize l. Li bati kòm
 bouton "**Device Knowledge Center**" nan meni prensipal la, ak done yo
-nan `data/devices.json` (10 kategori × 10 aparèy = 100).
+nan `data/devices.json` (10 kategori × 10 aparèy = 100 — **tout gen
+vrè kontni**).
 
-Eta a kounye a (60/100 aparèy gen vrè kontni):
-- ✅ **Kategori 1 — Òdinatè ak Akseswa** (10 aparèy): Laptop, Òdinatè
-  biwo, Klavye, Sourit, Ekran monitè, Webcam, Kas ak mikwo, Opalè,
-  Estasyon dock, Sipò laptop.
-- ✅ **Kategori 2 — Rezo ak Entènèt** (10 aparèy): Routeur Wi-Fi,
-  Modèm, Switch rezo, Pwen aksè Wi-Fi, Ogmantatè siyal Wi-Fi, Kab
-  Ethernet, Adaptè rezo USB, Modèm fib optik (ONT), Pare-dife, Sèvè
-  NAS.
-- ✅ **Kategori 3 — Satelit ak Antèn** (10 aparèy): Antèn parabolik,
-  Dekodè Canal+, Tèminal Starlink, LNB, Kab kowaksyal, Motè rotasyon
-  antèn, Konpa pou enstalasyon, GPS pòtab, Modèm satelit, Mèt siyal.
-- ✅ **Kategori 4 — Enprimant ak Eskanè** (10 aparèy): Enprimant
-  lazè, Enprimant jè lank, Enprimant foto, Eskanè dokiman, Enprimant
-  etikèt, Machin fotokopi, Enprimant 3D, Enprimant tikè, Enprimant
-  tèmik, Plotè.
-- ✅ **Kategori 5 — Telefòn ak Aparèy Mobil** (10 aparèy): Smartphone
-  Android, iPhone, Tablèt, Mont entèlijan, Ekoutè san fil, Power
-  bank, Sipò telefòn pou machin, Kat SIM, Adaptè chaje, Pwotèj ekran
-  ak koki.
-- ✅ **Kategori 6 — Estokaj ak Sovgad** (10 aparèy): HDD, SSD, Kle
-  USB, Kat memwa, Disk dur ekstèn, Lektè kat memwa, Grav CD/DVD,
-  Sèvè sovgad lokal, Estokaj nan nyaj, Tep sovgad.
-- ⏳ Kategori 7-10 (40 aparèy) — tit yo deja rezève, kontni ap vini
-  pitpiti: Sekirite ak Siveyans, Enèji ak Ekipman Sipò, Odyovizyèl ak
-  Prezantasyon, Divès Aparèy Teknolojik.
+- ✅ **Kategori 1 — Òdinatè ak Akseswa**: Laptop, Òdinatè biwo, Klavye,
+  Sourit, Ekran monitè, Webcam, Kas ak mikwo, Opalè, Estasyon dock,
+  Sipò laptop.
+- ✅ **Kategori 2 — Rezo ak Entènèt**: Routeur Wi-Fi, Modèm, Switch
+  rezo, Pwen aksè Wi-Fi, Ogmantatè siyal Wi-Fi, Kab Ethernet, Adaptè
+  rezo USB, Modèm fib optik (ONT), Pare-dife, Sèvè NAS.
+- ✅ **Kategori 3 — Satelit ak Antèn**: Antèn parabolik, Dekodè
+  Canal+, Tèminal Starlink, LNB, Kab kowaksyal, Motè rotasyon antèn,
+  Konpa pou enstalasyon, GPS pòtab, Modèm satelit, Mèt siyal.
+- ✅ **Kategori 4 — Enprimant ak Eskanè**: Enprimant lazè, Enprimant
+  jè lank, Enprimant foto, Eskanè dokiman, Enprimant etikèt, Machin
+  fotokopi, Enprimant 3D, Enprimant tikè, Enprimant tèmik, Plotè.
+- ✅ **Kategori 5 — Telefòn ak Aparèy Mobil**: Smartphone Android,
+  iPhone, Tablèt, Mont entèlijan, Ekoutè san fil, Power bank, Sipò
+  telefòn pou machin, Kat SIM, Adaptè chaje, Pwotèj ekran ak koki.
+- ✅ **Kategori 6 — Estokaj ak Sovgad**: HDD, SSD, Kle USB, Kat
+  memwa, Disk dur ekstèn, Lektè kat memwa, Grav CD/DVD, Sèvè sovgad
+  lokal, Estokaj nan nyaj, Tep sovgad.
+- ✅ **Kategori 7 — Sekirite ak Siveyans**: Kamera CCTV, DVR/NVR,
+  Detektè mouvman, Sistèm alam, Sirèn, Senso pòt/fenèt, Lektè badge,
+  Serrure elektwonik, Entèfòn videyo, Kamera IP (Wi-Fi).
+- ✅ **Kategori 8 — Enèji ak Ekipman Sipò**: Onduleur (UPS), Panno
+  solè, Batri enèji solè, Regilatè tansyon, Jeneratè, Multimèt, Tès
+  kab, Pwotèj sivoltaj, Adaptè kouran, Chaje solè pòtab.
+- ✅ **Kategori 9 — Odyovizyèl ak Prezantasyon**: Pwojektè, Ekran
+  pwojeksyon, Smart TV, Sistèm son, Mikwo, Kamera videyo, Tablo blan
+  entèaktif, Kle HDMI san fil, Konsòl jwèt, Dron.
+- ✅ **Kategori 10 — Divès Aparèy Teknolojik**: Kalkilatris,
+  Destriktè papye, Laminatè, Etikètè, Routeur mobil (MiFi), Lektè
+  kòd ba, Tèminal POS, Robo aspiratè, Anpoul entèlijan, Ekran
+  tactile pou biwo.
 
 ## Seksyon apa: 24 Bwat Kategori Leson (pa bati ankò)
 

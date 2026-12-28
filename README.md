@@ -158,11 +158,13 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
 - *Sant Administrasyon* (kreye/modifye/efase/pibliye leson, estatistik,
   jesyon videyo) **pa bati** — li mande yon vrè sèvè ak baz done pataje,
   sa k ap rete pou yon pwochen faz lè gen enfrastrikti pou sa.
-- **Device Knowledge Center**: katalòg 100 aparèy enfòmatik (10
-  kategori × 10 aparèy), nan `data/devices.json`. Kategori 1-6
-  (Òdinatè ak Akseswa, Rezo ak Entènèt, Satelit ak Antèn, Enprimant ak
-  Eskanè, Telefòn ak Aparèy Mobil, Estokaj ak Sovgad — 60 aparèy) gen
-  vrè kontni; lòt 4 kategori yo ("Vini talè") ap ranpli pitpiti.
+- **Device Knowledge Center**: katalòg **100 aparèy enfòmatik fini**
+  (10 kategori × 10 aparèy), nan `data/devices.json` — Òdinatè ak
+  Akseswa, Rezo ak Entènèt, Satelit ak Antèn, Enprimant ak Eskanè,
+  Telefòn ak Aparèy Mobil, Estokaj ak Sovgad, Sekirite ak Siveyans,
+  Enèji ak Ekipman Sipò, Odyovizyèl ak Prezantasyon, Divès Aparèy
+  Teknolojik — chak aparèy gen fonksyon, eksplikasyon itilizasyon, ak
+  egzanp.
 - Seksyon "24 Bwat Kategori" rete nan plan, dokimante nan
   `docs/tech-academy-curriculum.md`, pa bati ankò.
 
