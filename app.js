@@ -666,7 +666,50 @@ function openAcademyLesson(moduleId, lessonNumber) {
       termsList.appendChild(li);
     });
 
-    renderAcademyQuiz(c.question);
+    const theoryWrap = $("#academy-lesson-theory");
+    theoryWrap.innerHTML = "";
+    (Array.isArray(c.theory) ? c.theory : c.theory ? [c.theory] : []).forEach((para) => {
+      const p = document.createElement("p");
+      p.textContent = para;
+      theoryWrap.appendChild(p);
+    });
+
+    const stepsWrap = $("#academy-lesson-steps-wrap");
+    const stepsList = $("#academy-lesson-steps");
+    stepsList.innerHTML = "";
+    if (c.steps && c.steps.length) {
+      c.steps.forEach((s) => {
+        const li = document.createElement("li");
+        li.textContent = s;
+        stepsList.appendChild(li);
+      });
+      stepsWrap.hidden = false;
+    } else {
+      stepsWrap.hidden = true;
+    }
+
+    const pitfallsWrap = $("#academy-lesson-pitfalls-wrap");
+    const pitfallsList = $("#academy-lesson-pitfalls");
+    pitfallsList.innerHTML = "";
+    if (c.pitfalls && c.pitfalls.length) {
+      c.pitfalls.forEach((p) => {
+        const li = document.createElement("li");
+        li.textContent = p;
+        pitfallsList.appendChild(li);
+      });
+      pitfallsWrap.hidden = false;
+    } else {
+      pitfallsWrap.hidden = true;
+    }
+
+    const diagramWrap = $("#academy-lesson-diagram-wrap");
+    if (c.diagramSvg) {
+      $("#academy-lesson-diagram").innerHTML = c.diagramSvg;
+      diagramWrap.hidden = false;
+    } else {
+      $("#academy-lesson-diagram").innerHTML = "";
+      diagramWrap.hidden = true;
+    }
   } else {
     $("#academy-lesson-icon").textContent = "🔒";
   }
@@ -689,39 +732,6 @@ function openAcademyLesson(moduleId, lessonNumber) {
   nextBtn.onclick = () => nextLesson && openAcademyLesson(moduleId, nextLesson.number);
 
   showScreen("screen-academy-lesson");
-}
-
-function renderAcademyQuiz(question) {
-  const quizWrap = $("#academy-lesson-quiz");
-  if (!question) {
-    quizWrap.hidden = true;
-    return;
-  }
-  quizWrap.hidden = false;
-  $("#academy-quiz-question").textContent = question.q;
-  const feedback = $("#academy-quiz-feedback");
-  feedback.hidden = true;
-  feedback.textContent = "";
-
-  const optionsWrap = $("#academy-quiz-options");
-  optionsWrap.innerHTML = "";
-  question.options.forEach((opt, i) => {
-    const btn = document.createElement("button");
-    btn.textContent = opt;
-    btn.addEventListener("click", () => {
-      Array.from(optionsWrap.children).forEach((b) => (b.disabled = true));
-      if (i === question.answerIndex) {
-        btn.classList.add("correct");
-        feedback.textContent = "✅ Bon repons!";
-      } else {
-        btn.classList.add("wrong");
-        optionsWrap.children[question.answerIndex].classList.add("correct");
-        feedback.textContent = "❌ Pa bon — gade bon repons lan an vèt.";
-      }
-      feedback.hidden = false;
-    });
-    optionsWrap.appendChild(btn);
-  });
 }
 
 const SERVICE_ICONS = {

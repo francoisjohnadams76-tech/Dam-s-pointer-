@@ -144,9 +144,13 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
   estatistik, Rezo ak enfrastrikti, Kreyasyon sit entènèt, Devlopman
   aplikasyon enteraktif, Entèlijans atifisyèl ak otomatizasyon,
   Antretyen ak jesyon aparèy, Komès ak antreprenarya dijital, Teknoloji
-  pou lekòl ak enstitisyon, Inovasyon ak pwojè pratik — chak leson gen
-  entwodiksyon, mo kle ak definisyon, egzanp pratik, rezime, ak yon
-  kesyon revizyon (quiz) ak repons.
+  pou lekòl ak enstitisyon, Inovasyon ak pwojè pratik.
+- **Nouvo fòma pi pwofon (v2)**: pa gen kesyon/egzamen ankò — chak
+  leson kounye a gen entwodiksyon, teyori (plizyè paragraf), mo kle,
+  egzanp pratik detaye, etap pa etap (kote sa aplikab), pyèj pou
+  evite, ak yon rezime, pou yon total **~5,000-7,000 karaktè pa
+  leson**. Modil 1 (5 leson) deja nan nouvo fòma a; Modil 2-30 (295
+  leson) toujou nan ansyen fòma kout la, ap konvèti pa gwoup.
 - Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a — li rete
   nan plan pou yon pwochen faz (gade `docs/tech-academy-curriculum.md`).
 - **Swiv pwogrè**: chak leson ka make "fini", konte pa modil, sove

@@ -3,10 +3,21 @@
 Dokiman sa a kenbe **tout** pwogram Tech Academy itilizatè a te bay la, kòm
 referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 
-> **Eta aktyèl la (v1):** **Tout 30 modil yo (300 leson)** kounye a gen
-> vrè kontni konplè (entwodiksyon, mo kle, egzanp, rezime, ak kesyon
-> revizyon). Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a
-> — li rete nan plan pou yon pwochen faz.
+> **Eta aktyèl la (v2 — kontni ap vin pi rich):** Nouvo fòma pi
+> pwofon (v2) ranplase ansyen fòma kout la (v1): pa gen kesyon/egzamen
+> ankò nan chak leson — espas la itilize pou plis teyori, plis mo kle,
+> egzanp plis detaye, etap pratik (kote sa aplikab), ak pyèj pou
+> evite. Sib la se **~5,000-7,000 karaktè pou chak leson** (anviwon 2x
+> sa ki te genyen anvan).
+>
+> - ✅ **Modil 1 — Baz enfòmatik** (5 leson): deja nan nouvo fòma v2 a,
+>   ~4,900 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 2-30** (295 leson): toujou nan ansyen fòma kout (v1,
+>   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
+>   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
+>
+> Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a — li
+> rete nan plan pou yon pwochen faz.
 >
 > **Seksyon "100 Aparèy Enfòmatik" fini** (nan bouton "Device
 > Knowledge Center" nan meni prensipal la): **tout 100 aparèy yo** (10

@@ -372,33 +372,48 @@ p.lead { color: var(--fg-dim); font-size: 14px; margin: 0 0 20px; }
 }
 .academy-terms b { color: var(--accent); }
 
-.academy-quiz {
+.academy-rich-text p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.academy-rich-text p:last-child { margin-bottom: 0; }
+
+.academy-diagram-wrap {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 14px;
-  margin-top: 8px;
+  padding: 12px;
+  margin: 10px 0 4px;
 }
-.academy-quiz-options {
+.academy-diagram-wrap svg { width: 100%; height: auto; display: block; }
+
+.academy-steps {
+  margin: 0;
+  padding-left: 20px;
   display: flex;
   flex-direction: column;
   gap: 8px;
-  margin-top: 8px;
 }
-.academy-quiz-options button {
-  background: transparent;
+.academy-steps li { font-size: 13px; line-height: 1.5; }
+
+.academy-pitfalls {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.academy-pitfalls li {
+  background: var(--card);
   border: 1px solid var(--border);
+  border-left: 3px solid var(--danger);
   border-radius: 10px;
-  padding: 10px 12px;
-  text-align: left;
-  color: var(--fg);
-  font: inherit;
+  padding: 8px 12px;
   font-size: 13px;
-  cursor: pointer;
 }
-.academy-quiz-options button.correct { border-color: var(--ok, #3ddc84); color: var(--ok, #3ddc84); }
-.academy-quiz-options button.wrong { border-color: var(--danger); color: var(--danger); }
-.academy-quiz-feedback { margin-top: 8px; font-size: 13px; }
+.academy-pitfalls li::before { content: "⚠️ "; }
 
 .academy-lesson-nav {
   display: flex;

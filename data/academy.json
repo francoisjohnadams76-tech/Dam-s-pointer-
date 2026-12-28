@@ -11,7 +11,16 @@
           "ready": true,
           "content": {
             "icon": "computer",
-            "intro": "Enfòmatik se syans ki etidye kijan yo trete, konsève ak voye enfòmasyon avèk machin tankou òdinatè ak telefòn. Mo a soti nan \"enfòmasyon\" + \"otomatik\" — otreman di, se fè machin trete enfòmasyon pou nou, pi vit e pi presi pase yon moun ta fè l ak men.",
+            "intro": "Enfòmatik se syans ki etidye kijan yo trete, konsève ak voye enfòmasyon avèk machin tankou òdinatè, telefòn, ak tablèt. Mo a soti nan \"enfòmasyon\" konbine ak \"otomatik\" — otreman di, se fè yon machin trete enfòmasyon pou nou, pi vit e pi presi pase yon moun ta fè l ak men ak papye. Jodi a, enfòmatik la toupatou: nan telefòn ou genyen nan men w, nan kès yon magazen, nan avyon k ap vole, nan lopital kote doktè yo kenbe dosye pasyan, e menm nan antèn satelit ou pral aprann aliyen ak app sa a.",
+            "theory": [
+              "Nan fondasyon l, enfòmatik repoze sou yon lide senp men pwisan: nenpòt enfòmasyon — yon tèks, yon imaj, yon son, yon videyo — ka tranfòme an yon seri chif (0 ak 1, yo rele sa \"binè\") yon machin ka manipile. Yon òdinatè pa \"konprann\" mo tankou yon moun; li jis trete bilyon ti siyal elektrik ki reprezante enfòmasyon sa a anba fòm nimerik. Se pou sa yo rele enfòmasyon ki trete konsa \"done nimerik\" (digital data).",
+              "Pwosesis debaz la toujou swiv menm modèl la, kèlkeswa kalite aparèy la: ou antre yon done (Antre/Input), machin nan trete l (Trètman/Processing), epi li bay yon rezilta (Sòti/Output). Egzanp: ou tape yon kesyon nan telefòn ou (antre), telefòn lan chèche repons lan (trètman), epi li afiche repons lan sou ekran an (sòti). Menm modèl sa a aplike pou yon kalkilatris senp jiska yon gwo sèvè Google k ap trete milyon rechèch chak segonn.",
+              "Konprann enfòmatik se pa sèlman konnen kijan pou itilize yon aparèy — se konprann lojik ki dèyè l, pou w ka itilize nenpòt nouvo aparèy ki parèt, dyagnostike yon pwoblèm, epi eksplike yon kliyan ki jan yon bagay fonksyone. Se baz tout lòt sijè w ap aprann nan Tech Academy a: rezo, satelit, lojisyèl, ak menm antreprenarya dijital.",
+              "Gen yon dènye eleman ki akonpaye modèl Antre-Trètman-Sòti a: memwa (estokaj). Yon machin bezwen konsève rezilta travay li fè a — pou l sèvi pita, oswa pou l voye bay yon lòt aparèy. Se poutèt sa chak aparèy enfòmatik gen yon fòm estokaj, kit se yon ti chip memwa nan yon kalkilatris, kit se yon gwo sèvè ki konsève dosye milyon kliyan. San estokaj, chak aparèy ta blije refè menm kalkil la chak fwa li limen, san li pa janm sonje anyen.",
+              "Poukisa chif binè (0 ak 1) espesyalman? Paske yon sikui elektrik pi fasil pou l fè de eta klè: swa kouran an ap pase (1), swa li pa ap pase (0). Si yo ta eseye bati yon machin ki travay dirèkteman ak lèt oswa chif desimal (0-9), sikui a ta pi konplike e pi fasil pou l fè erè. Lè w konbine anpil chif 0 ak 1 ansanm (yo rele chak chif yon \"bit\"), ou ka reprezante nenpòt nimewo, lèt, koulè, oswa son — se poutèt sa 8 bit ansanm (yo rele sa yon \"oktè\" oswa \"byte\") ka reprezante 256 valè diferan, ase pou kode tout lèt alfabè a ansanm ak chif ak senbòl.",
+              "Yon lòt fason pou wè sa: imajine yon seri entèwiptè limyè (switch) ranje an liy. Chak entèwiptè ka swa limen (1) swa etenn (0). Si w gen 8 entèwiptè, ou ka kreye 256 konbinezon diferan limyè-etenn — chak konbinezon ka reprezante yon bagay diferan (yon lèt, yon koulè, yon ti pati nan yon foto). Se egzakteman sa k ap pase anndan chip memwa ak pwosesè yon òdinatè, men ak bilyon \"entèwiptè\" mikroskopik ki chanje eta yo plizyè milya fwa chak segonn.",
+              "Finalman, enpòtan pou konprann diferans ant \"enfòmatik\" ak \"pwogramasyon\". Pwogramasyon se yon aspè espesifik nan enfòmatik — aksyon ekri enstriksyon (kòd) pou di yon machin ki sa pou l fè etap pa etap. Enfòmatik, pou kont li, se tout domèn nan antye: pwogramasyon, rezo, materyèl, sekirite, baz done, ak menm fason moun itilize teknoloji nan lavi chak jou yo. Yon teknisyen ka travay nan enfòmatik san janm ekri yon sèl liy kòd — egzanp, enstale materyèl, konfigire rezo, oswa fòme lòt moun itilize aparèy yo."
+            ],
             "terms": [
               {
                 "term": "Enfòmasyon",
@@ -19,25 +28,40 @@
               },
               {
                 "term": "Done (data)",
-                "def": "Fòm brit enfòmasyon an pran anndan yon machin, anvan li vin gen sans pou yon moun."
+                "def": "Fòm brit enfòmasyon an pran anndan yon machin, anvan li vin gen sans pou yon moun li."
+              },
+              {
+                "term": "Done nimerik (digital)",
+                "def": "Done ki reprezante anba fòm chif binè (0 ak 1) pou yon machin ka trete yo."
               },
               {
                 "term": "Trètman",
                 "def": "Travay yon òdinatè fè sou done pou chanje yo, konbine yo, oswa fè kalkil ak yo."
+              },
+              {
+                "term": "Antre / Sòti (Input/Output)",
+                "def": "Antre se enfòmasyon ki rantre nan yon machin (egzanp tape sou klavye); Sòti se rezilta machin lan bay (egzanp yon imaj sou ekran)."
+              },
+              {
+                "term": "Bit",
+                "def": "Pi piti inite enfòmasyon nan yon machin — yon sèl chif binè, swa 0 swa 1."
+              },
+              {
+                "term": "Oktè (Byte)",
+                "def": "Yon gwoup de 8 bit ansanm; ase pou reprezante yon lèt, yon chif, oswa yon senbòl."
+              },
+              {
+                "term": "Pwogramasyon",
+                "def": "Aksyon ekri enstriksyon (kòd) pou di yon machin ki sa pou l fè, etap pa etap — se yon sèl pati nan gwo domèn enfòmatik la."
               }
             ],
-            "example": "Lè w voye yon mesaj WhatsApp, telefòn ou tranfòme tèks la an done, voye done sa yo sou rezo a, epi telefòn moun k ap resevwa a retranfòme yo an tèks ou ka li. Tout etap sa yo se enfòmatik.",
-            "summary": "Enfòmatik se fason machin trete ak jere enfòmasyon — soti nan yon senp kalkilatris rive nan pi gwo sèvè nan mond lan.",
-            "question": {
-              "q": "Kisa mo \"enfòmatik\" vle di?",
-              "options": [
-                "Fè machin trete enfòmasyon otomatikman",
-                "Yon kalite kouran elektrik",
-                "Yon lang pwogramasyon",
-                "Yon kalite kab rezo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè w voye yon mesaj WhatsApp, telefòn ou tranfòme tèks la an done nimerik, li konprese ak kode done sa yo, li voye yo pase nan antèn selilè oswa Wi-Fi ou sou rezo Entènèt la, epi telefòn moun k ap resevwa a retranfòme done sa yo an tèks li ka li sou ekran l. Tout sa fèt nan mwens pase yon segonn, e chak etap ladan l se yon aplikasyon konkrè prensip enfòmatik nou sot aprann yo: antre, trètman, ak sòti.\n\nYon lòt egzanp pi teknik: lè yon teknisyen itilize aplikasyon Dam's Tech pou aliyen yon antèn Starlink, telefòn lan resevwa (antre) siyal GPS ak bousòl aparèy la, li kalkile (trètman) ang azimit ak elevasyon ki bon pou direksyon satelit la, epi li afiche (sòti) yon fleche ak chif sou ekran pou gide men teknisyen an pandan l ap vire antèn nan. Se menm prensip Antre-Trètman-Sòti a, aplike nan yon sitiyasyon pwofesyonèl konkrè.",
+            "pitfalls": [
+              "Konfonn \"enfòmatik\" ak \"itilize Facebook oswa WhatsApp\" sèlman — enfòmatik la pi laj pase rezo sosyal, li kouvri tout fason machin trete enfòmasyon.",
+              "Panse yon òdinatè \"konprann\" oswa \"reflechi\" tankou yon moun — an reyalite li jis swiv enstriksyon presi (pwogram) san l pa gen okenn santiman oswa konesans pwòp tèt li."
+            ],
+            "summary": "Enfòmatik se syans ki fè machin trete enfòmasyon — soti nan yon senp kalkilatris rive nan pi gwo sèvè nan mond lan — toujou swiv menm modèl debaz la: Antre, Trètman, Sòti, ak Estokaj. Nan fondasyon, tout sa reprezante anba fòm chif binè (0 ak 1), ki konbine an bit ak oktè pou kode tout kalite enfòmasyon — tèks, imaj, son. Konprann prensip debaz sa yo se fondasyon tout lòt sijè teknolojik ou pral aprann nan Tech Academy a.",
+            "diagramSvg": "<svg viewBox=\"0 0 300 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"30\" width=\"80\" height=\"40\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"48\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Antre</text><rect x=\"110\" y=\"30\" width=\"80\" height=\"40\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Trètman</text><rect x=\"212\" y=\"30\" width=\"80\" height=\"40\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"252\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Sòti</text><path d=\"M88 50 L108 50\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#arr1)\"/><path d=\"M190 50 L210 50\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#arr1)\"/><defs><marker id=\"arr1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"currentColor\"/></marker></defs></svg>"
           }
         },
         {
@@ -46,29 +70,57 @@
           "ready": true,
           "content": {
             "icon": "history",
-            "intro": "Òdinatè pa t toujou gwo machin anwo biwo oswa ti telefòn nan men nou. Li pran plis pase 70 lane pou l rive kote l ye jodi a — soti nan machin ki te plen yon chanm antye, rive nan yon telefòn ki gen plis pouvwa pase machin sa yo.",
+            "intro": "Òdinatè yo pa toujou te egziste jan nou konnen yo jodi a. Yo evolye sou plizyè jenerasyon, soti nan gwo machin ki te plen yon sal antye rive nan telefòn entèlijan ki pi pwisan pase òdinatè sa yo men ki ka antre nan pòch ou. Konprann istwa sa a ede ou apresye kijan chak nouvo teknoloji bati sou sa ki te la anvan l, e kijan pwogrè kontinye rapid jodi a.",
+            "theory": [
+              "Premye jenerasyon òdinatè yo (ane 1940) te itilize gwo tib vid (vacuum tubes) ki te chofe anpil, konsome anpil elektrisite, e ki te okipe espas yon chanm antye pou fè kalkil yon kalkilatris senp jodi a ta fè an yon segonn. Dezyèm jenerasyon an (ane 1950-60) ranplase tib yo ak transistè, ki pi piti e pi efikas. Twazyèm jenerasyon an (ane 1960-70) entwodui sikui entegre (circuits intégrés), ki pèmèt mete anpil transistè sou yon sèl ti chip.",
+              "Katriyèm jenerasyon an, ki kòmanse nan ane 1970 e ki kontinye jiska jodi a, bati sou mikwoprosesè — yon sèl chip ki gen tout sèvo kalkil yon òdinatè ladan l. Se envansyon sa a ki pèmèt kreyasyon òdinatè pèsonèl (PC) nan ane 1980, epi apre sa laptop, telefòn entèlijan, ak tablèt. Chak jenerasyon te vin pi piti, pi rapid, e pi bon mache — yon prensip enjeni yo rele \"Lwa Moore\", ki te obsève kantite transistè sou yon chip ap double anviwon chak 2 ane.",
+              "Jodi a, nou nan yon nouvo etap ankò ak enfòmatik ki konekte ak Entènèt (Entènèt de bagay — IoT), enfòmatik nan nyaj (cloud), ak entèlijans atifisyèl. Kilè ou aliyen yon antèn Starlink ak telefòn ou, ou itilize teknoloji ki ta parèt enposib pou moun ki t ap travay sou premye òdinatè yo nan ane 1940.",
+              "Pandan tout evolisyon sa a, de bagay toujou rete konstan: machin yo toujou travay ak chif binè (0 ak 1) nan fondasyon yo, e toujou gen yon moun ki bezwen konprann machin lan pou l konfigire l, repare l, oswa anseye lòt moun itilize l. Se rezon ki fè metye teknisyen rete esansyèl menm jan li te ye depi premye jenerasyon òdinatè yo — teknoloji a chanje, men bezwen moun ki konprann li a rete.",
+              "Nan Ayiti ak nan anpil peyi an devlopman, evolisyon sa a te rive pi ta pase nan peyi endistriyalize yo, men li rive menm vitès kounye a: telefòn entèlijan, Entènèt satelit (Starlink), ak panno solè rive menm kote ki pa gen enfrastrikti tradisyonèl tankou kouran oswa fib optik. Sa vle di yon teknisyen jodi a ka travay dirèkteman ak pi dènye teknoloji yo, san li pa oblije pase pa tout etap istorik yo youn pa youn.",
+              "Yon lòt pwen enpòtan nan istwa enfòmatik la se wòl fanm ak gason ki te pyonye domèn nan — egzanp, Ada Lovelace, ki konsidere kòm premye moun ki ekri yon \"pwogram\" (yon seri enstriksyon pou yon machin) nan ane 1840, byen anvan menm premye òdinatè elektwonik yo te egziste. Istwa sa a montre lide pwogramasyon an pi ansyen pase machin ki egzekite l yo.",
+              "Konnen istwa sa a pa jis yon kesyon kiryozite — li ede yon teknisyen konprann poukisa sèten estanda ak fòma toujou egziste jodi a (egzanp, poukisa yon oktè gen 8 bit, oswa poukisa klavye yo òganize jan yo ye), paske anpil nan chwa sa yo soti nan desizyon teknik ki te pran depi dekad anvan, e ki rete paske chanje yo ta mande chanje tout yon ekosistèm aparèy ak lojisyèl."
+            ],
             "terms": [
               {
-                "term": "Jenerasyon òdinatè",
-                "def": "Chak gran etap nan evolisyon teknoloji òdinatè — tib, transistò, sikwi entegre, mikwoprosesè."
+                "term": "Tib vid (vacuum tube)",
+                "def": "Premye teknoloji ki te pèmèt yon machin fè kalkil elektwonik, men ki te gwo, cho, e fragil."
+              },
+              {
+                "term": "Transistè",
+                "def": "Yon ti pyès elektwonik ki ranplase tib vid yo — pi piti, pi rapid, e konsome pi mwens enèji."
+              },
+              {
+                "term": "Sikui entegre",
+                "def": "Yon ti chip ki gen anpil transistè ladan l, baz tout pwosesè modèn."
               },
               {
                 "term": "Mikwoprosesè",
-                "def": "Ti pyès elektwonik ki fè tout kalkil yon òdinatè modèn — sa ki fè òdinatè vin piti e rapid."
+                "def": "Yon sèl chip ki kontni tout sèvo kalkil yon òdinatè — envansyon ki rann òdinatè pèsonèl posib."
+              },
+              {
+                "term": "Lwa Moore",
+                "def": "Obsèvasyon ki di kantite transistè yo ka mete sou yon chip double anviwon chak 2 ane."
+              },
+              {
+                "term": "Òdinatè pèsonèl (PC)",
+                "def": "Yon òdinatè ki fèt pou yon sèl moun itilize lakay li oswa nan biwo, kontrèman ak gwo òdinatè santral konpayi t ap pataje anvan."
+              },
+              {
+                "term": "Entènèt de bagay (IoT)",
+                "def": "Lide ki konekte aparèy òdinè (frigo, montre, kamera) ak Entènèt pou yo echanje done ak lòt aparèy."
+              },
+              {
+                "term": "Pwogram",
+                "def": "Yon seri enstriksyon òganize ki di yon machin ki sa pou l fè, etap pa etap, pou rive nan yon rezilta espesifik."
               }
             ],
-            "example": "Premye gwo òdinatè yo (ane 1940) te plen yon chanm antye e yo te pran plizyè moun pou fè yo fonksyone. Jodi a, yon sèl telefòn nan pòch ou gen plis kapasite pase machin sa yo te genyen.",
-            "summary": "Òdinatè vin pi piti, pi rapid, e pi abòdab chak dekad — teknoloji a ap kontinye evolye menm jan an jodi a.",
-            "question": {
-              "q": "Kisa ki te fè òdinatè vin pi piti e pi rapid avèk tan?",
-              "options": [
-                "Envansyon mikwoprosesè yo",
-                "Ogmantasyon pri elektrisite",
-                "Diminisyon kantite itilizatè",
-                "Chanjman koulè ekran yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Konpare yon òdinatè ENIAC (1945), ki te peze prèske 30 tòn e ki te okipe yon sal antye, ak yon telefòn entèlijan modèn ki rantre nan pòch ou e ki fè plis kalkil pou yon segonn pase ENIAC te fè pandan tout egzistans li. Sa montre kijan evolisyon teknoloji chanje lavi nou radikalman nan mwens pase yon syèk.\n\nYon lòt egzanp konkrè: yon biznis ki te bezwen achte yon gwo òdinatè santral koute dè milye dola nan ane 1970 pou fè jis kalkil kontabilite debaz, kapab jodi a fè menm kalkil yo (e plis ankò) sou yon aplikasyon telefòn gratis oswa bon mache, ki disponib pou prèske tout moun, menm nan zòn ki pa gen gwo enfrastrikti teknolojik.",
+            "pitfalls": [
+              "Panse pwogrè teknolojik te fèt tout sèl — anreyalite chak envansyon te bati sou envansyon anvan l, youn apre lòt.",
+              "Sipoze aparèy ki pi vye yo te \"initil\" — anpil prensip (antre/trètman/sòti, memwa, kalkil binè) rete menm jan jodi a.",
+              "Panse pwochèn jenerasyon teknoloji ap toujou vini nan menm fòm ak sa nou konnen kounye a — chak jenerasyon te sezi moun lè l te parèt, paske li te sanble totalman diferan de sa ki te egziste anvan l."
+            ],
+            "summary": "Òdinatè evolye nan plizyè jenerasyon — tib vid, transistè, sikui entegre, mikwoprosesè — chak fwa vin pi piti, pi rapid, e pi bon mache, jiskaske yo rive nan telefòn entèlijan ak aparèy konekte nou genyen jodi a. Konnen istwa sa a ede w konprann poukisa estanda jodi a ye jan yo ye, e ba ou konfyans pou w suiv pwochen vag teknolojik yo san yo pa dekontwole w."
           }
         },
         {
@@ -77,37 +129,58 @@
           "ready": true,
           "content": {
             "icon": "parts",
-            "intro": "Yon òdinatè gen plizyè gwo pati ki travay ansanm: li antre enfòmasyon, li trete yo, li konsève yo, epi li montre rezilta a. Konnen pati sa yo ede w konprann kijan tout machin enfòmatik fonksyone, menm yon telefòn.",
+            "intro": "Yon òdinatè, kèlkeswa fòm li (laptop, desktop, telefòn), konstwi ak plizyè pyès ki travay ansanm pou fè l fonksyone. Konnen non ak wòl chak pyès enpòtan ede w konprann sa k ap pase anndan yon aparèy lè l ap mache byen, oswa lè l gen pwoblèm.",
+            "theory": [
+              "Pyès santral la se pwosesè a (CPU — Central Processing Unit), ki se \"sèvo\" òdinatè a: li egzekite tout enstriksyon pwogram yo, youn apre lòt, a yon vitès ekstrèmman rapid (mezire an milya operasyon pa segonn). Pwosesè a travay men nan men ak memwa vif la (RAM), ki kenbe done ak pwogram k ap itilize kounye a pou pwosesè a ka jwenn yo rapid. Kontrèman ak disk dur oswa SSD, RAM pèdi tout kontni l lè w etenn òdinatè a — se poutèt sa yo rele l \"memwa tanporè\".",
+              "Depo pèmanan an (disk dur HDD oswa SSD) kenbe tout fichye, pwogram, ak sistèm opere a menm lè aparèy la etenn. Katmè grafik la (GPU) trete tout sa ki afiche sou ekran, espesyalman imaj ak videyo konplèks. Katmè manman (motherboard) se gwo plak sikui ki konekte tout lòt pyès yo ansanm, pèmèt yo kominike youn ak lòt.",
+              "Finalman, blòk alimantasyon an (power supply) konvèti kouran kay la an bon vòltaj pou chak pyès, pandan sistèm refwadisman an (ventilatè, radyatè) anpeche pwosesè a ak lòt pyès yo chofe twòp pandan y ap travay fò.",
+              "Tout pyès sa yo konekte youn ak lòt atravè yon seri \"bis\" (bus) — chemen elektrik ki pèmèt done vwayaje ant pwosesè a, RAM, ak lòt pyès yo a gwo vitès. Lè yon òdinatè \"lan\", souvan se paske youn nan pyès sa yo (pi souvan RAM oswa disk dur) rive nan limit kapasite l, e tout lòt pyès yo oblije tann pou li.",
+              "Pwosesè modèn yo souvan gen plizyè \"kè\" (core) — se tankou plizyè ti sèvo ki travay ansanm nan menm chip la, chak kapab trete yon travay diferan an menm tan. Yon pwosesè 4 kè, pa egzanp, ka trete 4 travay diferan sanzatann, ki fè òdinatè a kapab jere plizyè aplikasyon anmenmtan san l pa blije twòp. Vitès yon pwosesè mezire an Gigahertz (GHz), ki montre konbyen operasyon li ka fè chak segonn.",
+              "RAM lan mezire an gigaoktè (GB) tou, men li gen yon wòl totalman diferan de disk/SSD: plis RAM yon aparèy genyen, se plis pwogram li ka kenbe \"ouvè\" anmenmtan san li pa blije fèmen youn pou louvri yon lòt. Yon aparèy ak 4GB RAM ka vin lan rapid lè w ouvri anpil aplikasyon; yon aparèy ak 8GB oswa 16GB jere plis travay anmenmtan san pwoblèm.",
+              "Konesans sa yo esansyèl pou yon teknisyen k ap konseye yon kliyan sou ki aparèy pou achte: si yon moun bezwen fè travay debaz (navige Entènèt, WhatsApp, dokiman), yon pwosesè ak RAM modès ase; men si moun nan bezwen fè edisyon videyo oswa jwèt, li bezwen yon pwosesè pi fò, plis RAM, ak souvan yon katmè grafik apa (diskrèt) olye yon katmè grafik entegre nan pwosesè a."
+            ],
             "terms": [
               {
-                "term": "Antre (Input)",
-                "def": "Sa ki pèmèt antre enfòmasyon — klavye, sourit, ekran tactile, mikwofòn."
+                "term": "Pwosesè (CPU)",
+                "def": "Sèvo òdinatè a, ki egzekite tout enstriksyon pwogram yo."
               },
               {
-                "term": "Trètman (CPU)",
-                "def": "Sèvo òdinatè a — li fè tout kalkil ak desizyon yo."
+                "term": "Memwa vif (RAM)",
+                "def": "Memwa tanporè ki kenbe done pwogram k ap itilize kounye a; pèdi kontni l lè aparèy etenn."
               },
               {
-                "term": "Depo (memwa)",
-                "def": "Kote done yo konsève — tanporèman (RAM) oswa dirabman (disk/SSD)."
+                "term": "Disk dur / SSD",
+                "def": "Depo pèmanan ki kenbe fichye ak pwogram menm lè aparèy la etenn."
               },
               {
-                "term": "Sòti (Output)",
-                "def": "Sa ki montre rezilta a — ekran, opalè, enprimant."
+                "term": "Katmè manman (motherboard)",
+                "def": "Gwo plak sikui ki konekte tout lòt pyès òdinatè a ansanm."
+              },
+              {
+                "term": "Katmè grafik (GPU)",
+                "def": "Pyès ki trete espesyalman imaj ak videyo pou afichaj sou ekran."
+              },
+              {
+                "term": "Kè (core)",
+                "def": "Yon ti sèvo endepandan anndan yon pwosesè; plizyè kè pèmèt trete plizyè travay anmenmtan."
+              },
+              {
+                "term": "Gigahertz (GHz)",
+                "def": "Inite ki mezire vitès yon pwosesè — konbyen operasyon li ka fè chak segonn."
+              },
+              {
+                "term": "Bis (bus)",
+                "def": "Chemen elektrik ki pèmèt done vwayaje ant pyès diferan yon òdinatè."
               }
             ],
-            "example": "Lè w tape yon mo sou klavye ou (antre), òdinatè a trete l nan CPU a, konsève l nan memwa, epi li parèt sou ekran an (sòti) — kat etap sa yo fèt an yon fraksyon segond.",
-            "summary": "Chak òdinatè — gwo oswa piti — gen 4 fonksyon debaz: antre, trètman, depo, ak sòti.",
-            "question": {
-              "q": "Ki pati ki fè kalkil ak desizyon yo nan yon òdinatè?",
-              "options": [
-                "CPU a (trètman)",
-                "Ekran an",
-                "Kab elektrik la",
-                "Antèn Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè ou louvri yon aplikasyon sou telefòn ou, sistèm opere a kopye done pwogram nan soti nan depo pèmanan an (memwa flash telefòn nan) epi mete yo nan RAM pou pwosesè a ka travay rapid ak yo. Se poutèt sa yon telefòn ki gen plis RAM souvan louvri aplikasyon pi vit e jere plizyè aplikasyon anmenmtan san l pa blije.\n\nYon lòt egzanp: yon teknisyen k ap sèvi ak yon laptop pou fè edisyon videyo rapò enstalasyon li yo bezwen yon laptop ak bon pwosesè (plizyè kè, bon vitès GHz), bon kantite RAM (16GB oswa plis), ak yon katmè grafik diskrèt — paske edisyon videyo mande anpil kalkil anmenmtan. Yon laptop debaz ak pwosesè fèb ak 4GB RAM ta pran plizyè fwa plis tan pou menm travay la, oswa li ta menm \"jele\".",
+            "pitfalls": [
+              "Konfonn RAM ak depo (disk/SSD) — RAM se memwa tanporè, depo a se kote fichye yo rete pou tout tan.",
+              "Panse yon òdinatè ki gen gwo depo (egzanp 1 teraoktè) ap mache pi vit — se pwosesè ak RAM ki detèmine vitès, depo a sèlman detèmine konbyen w ka estoke.",
+              "Mete yon aparèy nan yon sak fèmen oswa yon kote cho pandan l ap travay fò — sa anpeche sistèm refwadisman an fè travay li, ki ka lakòz aparèy la ralanti oswa menm etenn pou pwoteje tèt li.",
+              "Jije pèfòmans yon aparèy sèlman sou kantite RAM li, san gade pwosesè a — yon aparèy ka gen anpil RAM men yon pwosesè fèb, ki pa pral bay bon pèfòmans pou travay egzijan."
+            ],
+            "summary": "Yon òdinatè konstwi ak plizyè pyès ki travay ansanm: pwosesè (sèvo, ak kè ak vitès GHz), RAM (memwa tanporè pou pwogram k ap itilize kounye a), disk/SSD (depo pèmanan), katmè manman (koneksyon ant tout pyès yo), katmè grafik (imaj/videyo), ak sistèm alimantasyon/refwadisman. Konnen wòl chak pyès ede w chwazi oswa konseye bon aparèy pou yon travay espesifik."
           }
         },
         {
@@ -116,33 +189,58 @@
           "ready": true,
           "content": {
             "icon": "hardware-software",
-            "intro": "Gen de gwo kategori nan tout machin enfòmatik: Hardware (materyèl) se tout pyès fizik ou ka touche, e Software (lojisyèl) se pwogram ki bay materyèl la enstriksyon sou sa pou l fè.",
+            "intro": "Nan enfòmatik, gen de gwo kategori ki fè yon aparèy fonksyone: materyèl (hardware), ki se tout pyès fizik ou ka touche, ak lojisyèl (software), ki se pwogram ak enstriksyon ki di materyèl la ki sa pou l fè. San lojisyèl, materyèl la se jis yon bwat mouri; san materyèl, lojisyèl la pa gen anyen pou l fonksyone sou li.",
+            "theory": [
+              "Materyèl la gwoupe an plizyè kategori: inite santral (pwosesè, RAM, motherboard), peryferik antre (klavye, sourit, kamera), peryferik sòti (ekran, opalè, enprimant), ak depo (disk dur, kle USB). Tout sa yo se bagay ou ka touche fizikman.",
+              "Lojisyèl la, pou kont li, divize an de gwo gwoup: lojisyèl sistèm (sistèm opere a — tankou Windows, Android, iOS — ki jere tout resous materyèl la epi pèmèt lòt pwogram fonksyone), ak lojisyèl aplikasyon (pwogram espesifik tankou Word, WhatsApp, oswa yon jwèt, ki fèt pou fè yon travay espesifik pou itilizatè a). Sistèm opere a aji tankou yon \"entèprèt\" ant materyèl la ak lojisyèl aplikasyon yo, ak ant materyèl la ak ou menm (itilizatè a).",
+              "Yon twazyèm kalite lojisyèl enpòtan se firmwè (firmware) — yon ti pwogram ki enstale dirèkteman anndan yon pyès materyèl (tankou yon routeur oswa yon enprimant) pou kontwole fonksyonman debaz li, menm anvan sistèm opere konplè a demare.",
+              "Relasyon ant materyèl ak lojisyèl la konpare souvan ak kò moun ak lespri l: materyèl la se kò a (sa ou ka touche), lojisyèl la se lespri a (enstriksyon ki dirije kò a). Menm jan yon kò an bon sante bezwen yon lespri ki klè pou fonksyone byen, yon bon materyèl bezwen lojisyèl ki byen ekri e byen mete ajou pou l bay pi bon pèfòmans li.",
+              "Lojisyèl yo ekri ak lang pwogramasyon (egzanp Python, JavaScript, Java) ke pwogramè yo itilize pou bay òdinatè a enstriksyon presi. Apre yo fin ekri kòd la, yon lòt pwogram (konpilatè oswa entèprèt) tradwi l an lang binè (0 ak 1) pwosesè a ka konprann dirèkteman — paske pwosesè a, kèlkeswa jan nou eksplike l, pa janm konprann anyen pase chif binè.",
+              "Gen de kalite lojisyèl selon kijan yo distribye: lojisyèl \"pwopriyetè\" (egzanp Windows, iOS), ke yon konpayi posede e kontwole, ak lojisyèl \"kòd ouvè\" (open source, egzanp Android bati sou Linux), kote kòd sous la disponib piblikman e nenpòt moun ka egzamine l oswa modifye l. Chak apwòch gen avantaj: pwopriyetè souvan ofri plis sipò ofisyèl, pandan kòd ouvè ofri plis flexibilite ak transparans.",
+              "Yon lòt distenksyon enpòtan: lojisyèl \"lokal\" (ki enstale e fonksyone dirèkteman sou aparèy ou, san Entènèt) kont lojisyèl \"nan nyaj\" (cloud), ki fonksyone sou sèvè lwen e ou aksede yo atravè Entènèt (egzanp Gmail, Google Docs). Yon aplikasyon tankou Dam's Tech se yon egzanp lojisyèl ki fonksyone lokal (offline) prèske konplètman, pou l mache menm nan zòn ki pa gen bon koneksyon Entènèt."
+            ],
             "terms": [
               {
-                "term": "Hardware (Materyèl)",
-                "def": "Tout pyès fizik: ekran, klavye, CPU, kat memwa, elatriye."
+                "term": "Materyèl (Hardware)",
+                "def": "Tout pyès fizik yon aparèy ou ka touche — pwosesè, ekran, klavye, elatriye."
               },
               {
-                "term": "Software (Lojisyèl)",
-                "def": "Pwogram ak enstriksyon ki fè materyèl la fonksyone — sistèm operasyon, aplikasyon."
+                "term": "Lojisyèl (Software)",
+                "def": "Pwogram ak enstriksyon ki di materyèl la ki sa pou l fè."
               },
               {
-                "term": "Aplikasyon (App)",
-                "def": "Yon lojisyèl espesifik ki fèt pou yon travay — tankou WhatsApp oswa yon kalkilatris."
+                "term": "Sistèm opere (OS)",
+                "def": "Lojisyèl prensipal ki jere resous materyèl yo epi pèmèt lòt pwogram fonksyone (egzanp Windows, Android)."
+              },
+              {
+                "term": "Lojisyèl aplikasyon",
+                "def": "Pwogram espesifik ki fè yon travay pou itilizatè a (egzanp Word, WhatsApp)."
+              },
+              {
+                "term": "Firmwè (Firmware)",
+                "def": "Ti pwogram ki enstale dirèkteman nan yon pyès materyèl pou kontwole fonksyonman debaz li."
+              },
+              {
+                "term": "Lang pwogramasyon",
+                "def": "Yon sistèm règ ak mo (egzanp Python, JavaScript) pwogramè itilize pou ekri enstriksyon yon òdinatè ka egzekite."
+              },
+              {
+                "term": "Kòd ouvè (Open Source)",
+                "def": "Lojisyèl kote kòd sous li disponib piblikman, nenpòt moun ka egzamine oswa modifye l."
+              },
+              {
+                "term": "Nan nyaj (Cloud)",
+                "def": "Lojisyèl oswa estokaj ki fonksyone sou sèvè lwen, ou aksede yo atravè Entènèt olye yo enstale dirèkteman sou aparèy ou."
               }
             ],
-            "example": "Yon telefòn san okenn lojisyèl se jis yon bwat plastik ak elektwonik anndan l — se Android oswa iOS (lojisyèl) ki ba li lavi e ki pèmèt ou itilize aplikasyon yo.",
-            "summary": "Materyèl se kò a, lojisyèl se sa ki bay kò a lavi — ou bezwen toude pou yon machin fonksyone.",
-            "question": {
-              "q": "Kisa ki egzanp yon lojisyèl (software)?",
-              "options": [
-                "Yon aplikasyon tankou WhatsApp",
-                "Yon kab USB",
-                "Yon kat memwa (RAM)",
-                "Yon ekran òdinatè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon routeur Wi-Fi gen materyèl (antèn, chip rezo, pò Ethernet) ansanm ak firmwè ki kontwole kijan l distribye siyal la. Lè w konekte telefòn ou sou li, telefòn ou (ki gen pwòp materyèl ak sistèm opere Android li) kominike ak lojisyèl routeur a — tout sa se yon danse ant materyèl ak lojisyèl k ap travay ansanm san ou pa menm wè l.\n\nYon lòt egzanp: aplikasyon Dam's Tech la se yon lojisyèl aplikasyon ki enstale lokal sou telefòn ou (pou l mache san Entènèt), pandan li itilize kèk fonksyon materyèl telefòn lan dirèkteman (GPS, bousòl, kamera) atravè sistèm opere Android oswa iOS la, san l pa bezwen konekte ak yon sèvè cloud pou fè kalkil debaz li yo.",
+            "pitfalls": [
+              "Panse yon aparèy ki gen bon materyèl ap toujou pi rapid — yon lojisyèl mal optimize ka fè menm pi bon materyèl la mache dousman.",
+              "Blye mete ajou firmwè yon aparèy (routeur, enprimant) — vye firmwè ka gen pwoblèm sekirite oswa bug ki korije nan vèsyon pi resan.",
+              "Enstale lojisyèl soti nan sous ou pa konnen — sa ka enstale pwogram malveyan (viris) ki domaje sistèm opere a oswa vòlè enfòmasyon pèsonèl.",
+              "Depann 100% sou lojisyèl nan nyaj (cloud) nan yon zòn ki gen koneksyon Entènèt ki fèb oswa enstab — yon aplikasyon ki fonksyone lokal (tankou Dam's Tech) rete itil menm lè Entènèt pa disponib."
+            ],
+            "summary": "Materyèl se tout pyès fizik yon aparèy; lojisyèl se pwogram ki di materyèl la ki sa pou l fè, ekri ak yon lang pwogramasyon epi tradwi an chif binè pou pwosesè a konprann. Sistèm opere a se pon ant yo de, firmwè a kontwole fonksyonman debaz anndan chak pyès materyèl, e lojisyèl ka fonksyone lokal oswa nan nyaj selon bezwen itilizatè a."
           }
         },
         {
@@ -151,33 +249,63 @@
           "ready": true,
           "content": {
             "icon": "peripherals",
-            "intro": "Klavye ak sourit se de zouti ki pèmèt ou kominike ak yon òdinatè. Gen tou anpil lòt periferik (aparèy ki konekte ak òdinatè a) ki ede w fè plis bagay — enprimant, kle USB, kamera.",
+            "intro": "Klavye, sourit, ak lòt peryferik yo se zouti prensipal ou itilize pou \"pale\" ak yon òdinatè. Menmsi yo sanble senp, konnen bon teknik ak ti rakousi (raccourci) ki egziste pou yo ka fè w travay pi rapid e ak mwens fatig pandan lontan.",
+            "theory": [
+              "Klavye a divize an plizyè zòn: touch lèt ak chif prensipal yo, touch fonksyon yo (F1-F12) ki fè aksyon espesyal selon pwogram nan, touch kontwòl yo (Ctrl, Alt, Shift) ki, konbine ak lòt touch, kreye rakousi klavye, ak touch flèch yo pou deplase kurseur san sourit. Konnen rakousi debaz tankou Ctrl+C (kopye), Ctrl+V (kole), Ctrl+Z (anile), ak Ctrl+S (sove) ka fè w travay anpil pi vit pase lè w ap chèche chak fonksyon nan meni yo ak sourit la.",
+              "Sourit la gen de bouton prensipal (goch pou seleksyone/aktive, dwat pou louvri yon meni opsyon) ak yon molèt pou fè skwòl. Yon klik rapid de fwa (double-clic) souvan louvri yon fichye oswa pwogram. Pou aparèy tactile (telefòn, tablèt), jès tankou \"pinch\" (ratresi/elaji ak de dwèt) ranplase molèt la pou zoom.",
+              "Bon pozisyon kò a enpòtan tou: men ou dwe rete nan yon pozisyon natirèl sou klavye a san ou pa plwaye ponyèt ou twòp, epi ekran an dwe nan nivo je ou pou w pa bese tèt ou pandan lontan. Sa evite doulè nan ponyèt, kou, ak do pandan long seyans travay.",
+              "Gen lòt peryferik enpòtan tou ki pa klavye/sourit: kamera (webcam) pou apèl videyo, opalè ak mikwo pou son, ak enprimant/eskanè pou dokiman papye. Chak peryferik konekte ak òdinatè a atravè yon pò (USB, Bluetooth, elatriye), e sistèm opere a bezwen yon \"driver\" — yon ti lojisyèl espesyal — pou l konprann kijan pou kominike ak chak peryferik korèkteman.",
+              "Pou aparèy mobil (telefòn, tablèt), ekran tactile a ranplase klavye/sourit fizik yo pou pifò tach — men gen rakousi ak jès espesyal tou: glise soti sou kote ekran an pou retounen, apiye lontan sou yon zòn pou wè plis opsyon, oswa itilize yon klavye vityèl ki adapte selon lang w ap tape a. Konnen jès sa yo ka fè itilizasyon telefòn pi rapid, menm jan rakousi klavye fè l pou laptop.",
+              "Lè yon peryferik pa fonksyone (egzanp yon sourit ki pa reponn, oswa yon enprimant òdinatè a pa rekonèt), premye pa pou dyagnostike se tcheke koneksyon fizik la (kab byen branche, batri chaje pou aparèy san fil), apre sa tcheke si sistèm opere a rekonèt aparèy la (souvan nan paramèt/settings), epi finalman tcheke si bon driver la enstale. Pifò pwoblèm peryferik rezoud ak youn nan twa etap sa yo.",
+              "Pou yon teknisyen k ap fè travay sou teren, konnen byen itilize peryferik yo pa jis yon kesyon konfò — li gen enpak dirèk sou kalite travay la: yon rapò ki pran de fwa mwens tan pou ekri gras ak rakousi klavye, oswa yon foto ki pran byen vit ak yon webcam/kamera byen konfigire, se tan anplis pou travay ak lòt kliyan."
+            ],
             "terms": [
               {
-                "term": "Klavye",
-                "def": "Zouti ak bouton pou antre lèt, chif ak senbòl."
+                "term": "Rakousi klavye",
+                "def": "Konbinezon touch (egzanp Ctrl+C) ki fè yon aksyon rapid san pase pa meni yo."
               },
               {
-                "term": "Sourit (Mouse)",
-                "def": "Zouti pou deplase yon kursè sou ekran an e klike sou bagay."
+                "term": "Peryferik",
+                "def": "Nenpòt aparèy ki konekte ak òdinatè a pou antre oswa sòti done (klavye, sourit, enprimant, elatriye)."
               },
               {
-                "term": "Periferik",
-                "def": "Nenpòt aparèy ou konekte ak yon òdinatè pou ajoute yon fonksyon — enprimant, kle USB, elatriye."
+                "term": "Kurseur",
+                "def": "Ti pwenti ki parèt sou ekran an pou montre kote sourit la oswa pozisyon ekri a ye."
+              },
+              {
+                "term": "Jès tactile",
+                "def": "Mouvman dwèt (tape, glise, pinch) ki kontwole yon ekran tactile."
+              },
+              {
+                "term": "Driver (pilòt)",
+                "def": "Ti lojisyèl espesyal ki pèmèt sistèm opere a kominike korèkteman ak yon peryferik espesifik."
+              },
+              {
+                "term": "Ekran tactile",
+                "def": "Yon ekran ki detekte touch dwèt ou dirèkteman, ranplase klavye/sourit fizik sou telefòn ak tablèt."
+              },
+              {
+                "term": "Dyagnostik peryferik",
+                "def": "Pwosesis verifye koneksyon fizik, rekonesans sistèm, ak driver yon aparèy lè l pa fonksyone."
               }
             ],
-            "example": "Lè w ap ranpli yon dokiman Word, ou itilize klavye a pou ekri tèks la, e sourit la pou chwazi ki pati nan tèks la ou vle fòmate.",
-            "summary": "Klavye ak sourit se zouti debaz pou pale ak yon òdinatè; byen konnen rakousi debaz yo fè w travay pi vit.",
-            "question": {
-              "q": "Kisa yon \"periferik\" ye?",
-              "options": [
-                "Yon aparèy ou konekte ak òdinatè a pou ajoute yon fonksyon",
-                "Yon kalite viris enfòmatik",
-                "Non yon sistèm operasyon",
-                "Yon kalite kouran elektrik"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap ranpli yon rapò enstalasyon sou laptop li itilize Ctrl+C ak Ctrl+V pou kopye menm enfòmasyon (non kliyan, dat) soti nan yon dokiman pou kole yo nan yon lòt, olye li retape yo chak fwa — sa sove l plizyè minit chak jou.\n\nYon lòt egzanp: lè yon sourit san fil sispann reponn pandan yon reyinyon, teknisyen an swiv twa etap dyagnostik yo — li tcheke si batri sourit la chaje, li tcheke si ti resevè USB a byen branche, epi li tcheke nan paramèt Bluetooth/USB sistèm opere a si aparèy la rekonèt — anvan li konkli sourit la kraze pou tout bon.",
+            "steps": [
+              "Mete men ou nan yon pozisyon natirèl sou klavye a, ak ponyèt ou pa plwaye twòp.",
+              "Aprann kote touch prensipal yo ye san w pa gade klavye a tout tan (dactilografi).",
+              "Memorize kèk rakousi debaz: Ctrl+C (kopye), Ctrl+V (kole), Ctrl+Z (anile), Ctrl+S (sove).",
+              "Pou sourit la, itilize klik dwat pou wè plis opsyon sou yon fichye oswa yon zòn ekran.",
+              "Pran yon ti poz chak 20-30 minit pou repoze je ak ponyèt ou pandan long seyans travay.",
+              "Lè yon peryferik pa reponn, tcheke koneksyon fizik li, apre sa si sistèm opere a rekonèt li, epi finalman si bon driver la enstale.",
+              "Pou aparèy tactile, aprann jès debaz yo (glise pou retounen, apiye lontan pou plis opsyon) pou w travay pi vit."
+            ],
+            "pitfalls": [
+              "Rete nan menm pozisyon san bouje pandan plizyè èdtan — sa ka lakòz doulè nan ponyèt ak do alontèm.",
+              "Pa konnen rakousi debaz yo epi pèdi tan ap chèche chak fonksyon nan meni ak sourit la.",
+              "Konekte yon peryferik san enstale bon driver li lè sistèm opere a mande sa — sa ka fè peryferik la pa fonksyone byen oswa ditou.",
+              "Konkli yon peryferik \"kraze\" san fè twa etap dyagnostik debaz yo (koneksyon, rekonesans, driver) anvan."
+            ],
+            "summary": "Klavye ak sourit se zouti prensipal pou kominike ak yon òdinatè, pandan jès tactile ranplase yo sou aparèy mobil. Konnen rakousi debaz, kenbe bon pozisyon kò a, ak swiv yon demach dyagnostik senp lè yon peryferik pa reponn fè w travay pi vit, pi konfòtab, e pi efikas lè gen pwoblèm."
           }
         }
       ]
