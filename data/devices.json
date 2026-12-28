@@ -299,52 +299,92 @@
         {
           "number": 31,
           "name": "Enprimant lazè",
-          "ready": false
+          "ready": true,
+          "icon": "🖨️",
+          "function": "Enprimant ki itilize poud (toner) ak chalè pou enprime tèks ak imaj sou papye, rapid e ekonomik pou gwo volim paj.",
+          "explanation": "Enprimant lazè a chofe toner an (yon poud fen) sou papye a atravè yon sistèm ki itilize elektrisite estatik ak chalè pou l tache byen sou fèy la. Li pi rapid ak pi bon mache pou chak paj konpare ak enprimant jè lank lè w ap enprime anpil dokiman tèks.",
+          "example": "Yon biwo ki enprime kontra ak rapò chak jou itilize yon enprimant lazè paske li ekonomik e rapid pou gwo volim paj tèks."
         },
         {
           "number": 32,
           "name": "Enprimant jè lank",
-          "ready": false
+          "ready": true,
+          "icon": "🖨️",
+          "function": "Enprimant ki pwojte ti gout lank likid sou papye pou kreye tèks ak imaj, bon pou enprime koulè ak foto.",
+          "explanation": "Enprimant jè lank gen tèt enprimant ak ti twou ki pwojte lank an gout trè fen sou papye a pou fòme karaktè ak imaj. Li bay koulè ki pi klere e pi presi pase anpil enprimant lazè, men li ka pi lan e lank la ka koute plis pou gwo volim.",
+          "example": "Yon moun ki bezwen enprime foto fanmi oswa flyè koulè pou yon ti biznis itilize yon enprimant jè lank."
         },
         {
           "number": 33,
           "name": "Enprimant foto",
-          "ready": false
+          "ready": true,
+          "icon": "🖼️",
+          "function": "Yon enprimant espesyal ki fèt pou bay kalite imaj pi wo pou foto, souvan ak papye foto espesyal ki glise.",
+          "explanation": "Enprimant foto itilize plis koulè lank (souvan 6 oswa plis) konpare ak yon enprimant jè lank nòmal pou l ka pwodwi gradyasyon koulè ak detay pi fen, menm jan ak yon foto developman pwofesyonèl.",
+          "example": "Yon moun ki fè foto maryaj oswa evènman itilize yon enprimant foto pou bay kliyan yo foto ki gen bèl kalite san yo pa gen pou ale nan yon laboratwa foto."
         },
         {
           "number": 34,
           "name": "Eskanè dokiman",
-          "ready": false
+          "ready": true,
+          "icon": "🖨️",
+          "function": "Aparèy ki li yon dokiman fizik (papye) epi konvèti l an yon fichye nimerik (imaj oswa PDF) ou ka anrejistre sou òdinatè.",
+          "explanation": "Eskanè a pase yon limyè sou dokiman an epi li kaptire chak ti detay sou papye a pou l rekonstwi yon imaj dijital egzat. Kèk eskanè gen lojisyèl rekonesans tèks (OCR) ki konvèti imaj la an tèks ou ka modifye nan Word.",
+          "example": "Yon moun k ap fè yon demand pou yon travay eskane kat idantite l ak diplòm li yo pou l ka voye yo pa imèl."
         },
         {
           "number": 35,
           "name": "Enprimant etikèt",
-          "ready": false
+          "ready": true,
+          "icon": "🏷️",
+          "function": "Yon ti enprimant espesyal ki fèt pou enprime etikèt (lèt oswa chif) sou ti papye adezif, souvan pou pri, kòd ba, oswa non pwodwi.",
+          "explanation": "Enprimant etikèt yo konekte ak lojisyèl jesyon envantè oswa vant pou enprime rapidman yon seri etikèt tankou pri, kòd ba, oswa dat ekspirasyon, dirèkteman sou wouvo papye adezif ki prekoupe oswa prevni.",
+          "example": "Yon magazen itilize yon enprimant etikèt pou kole pri ak kòd ba sou chak pwodwi anvan yo mete yo sou etajè a."
         },
         {
           "number": 36,
           "name": "Machin fotokopi",
-          "ready": false
+          "ready": true,
+          "icon": "📠",
+          "function": "Aparèy ki fè kopi egzat yon dokiman papye sou yon lòt fèy papye, souvan konbine ak fonksyon enprimant ak eskanè.",
+          "explanation": "Machin fotokopi a eskane dokiman orijinal la rapidman epi li enprime yon kopi idantik imedyatman, san pase pa yon òdinatè. Anpil machin fotokopi modèn se «multifonksyon» — yo konbine fotokopi, enprimant, ak eskanè nan yon sèl bwat.",
+          "example": "Yon sant fotokopi fè plizyè kopi yon diplòm pou yon kliyan ki bezwen plizyè orijinal pou diferan demand administratif."
         },
         {
           "number": 37,
           "name": "Enprimant 3D",
-          "ready": false
+          "ready": true,
+          "icon": "🧊",
+          "function": "Aparèy ki kreye yon objè fizik an 3 dimansyon lè l ap depoze matyè (souvan plastik fonn) kouch pa kouch dapre yon modèl dijital.",
+          "explanation": "Enprimant 3D la swiv yon fichye modèl 3D (dapre dimansyon presi) epi li depoze matyè premye a (plastik, rezin, elatriye) yon kouch sou yon lòt jiskaske objè konplè a fòme. Li itil pou pwototip, pyès rechanj, oswa objè dekoratif.",
+          "example": "Yon lekòl teknik itilize yon enprimant 3D pou elèv yo aprann konsepsyon pyès mekanik ak pwototip senp."
         },
         {
           "number": 38,
           "name": "Enprimant tikè (resi)",
-          "ready": false
+          "ready": true,
+          "icon": "🧾",
+          "function": "Ti enprimant rapid ki enprime resi (tikè vant) sou yon woulo papye mens, souvan jwenn nan kès magazen ak restoran.",
+          "explanation": "Enprimant tikè a konekte ak yon sistèm pwen vant (POS/kès). Lè yon vant fèt, li enprime rapidman yon ti resi ki montre atik yo achte, pri yo, ak total la, souvan sou yon woulo papye tèmik espesyal.",
+          "example": "Yon ti boutik konekte yon enprimant tikè ak telefòn oswa tablèt ki jere vant yo pou bay chak kliyan yon resi apre achte."
         },
         {
           "number": 39,
           "name": "Enprimant tèmik",
-          "ready": false
+          "ready": true,
+          "icon": "🔥",
+          "function": "Yon kalite enprimant ki itilize chalè dirèkteman sou papye espesyal pou kreye imaj, san lank ni toner.",
+          "explanation": "Enprimant tèmik la chofe papye ki gen yon kouch chimik sansib ak chalè; kote chalè a touche, papye a vin nwa, san okenn lank oswa toner. Se sa ki fè machin tikè yo souvan rele «tèmik» — yo rapid, silansye, e pa bezwen chanje katouch lank.",
+          "example": "Kèk magazen itilize enprimant tèmik pou enprime tikè resi rapid san yo pa gen pou chanje katouch lank chak semèn."
         },
         {
           "number": 40,
           "name": "Plotè (gran fòma)",
-          "ready": false
+          "ready": true,
+          "icon": "📐",
+          "function": "Yon gwo enprimant ki fèt pou enprime desen oswa dokiman ki pi gwo pase yon fèy papye nòmal, tankou plan achitekti oswa afich.",
+          "explanation": "Plotè a (plotter) kapab enprime sou gwo wouvo papye laj, souvan itilize pou plan konstriksyon, kat jeyografik, afich piblisite, oswa gwo bannyè. Kèk modèl itilize teknoloji jè lank, lòt itilize kouto pou koupe dekoupay presi.",
+          "example": "Yon biwo achitek itilize yon plotè pou enprime plan konstriksyon yon kay nan gwo fòma 1:50."
         }
       ]
     },
@@ -356,52 +396,92 @@
         {
           "number": 41,
           "name": "Smartphone Android",
-          "ready": false
+          "ready": true,
+          "icon": "📱",
+          "function": "Yon telefòn entèlijan ki fonksyone ak sistèm Android, ki pèmèt ou pale, voye mesaj, navige Entènèt, epi enstale aplikasyon.",
+          "explanation": "Android se sistèm opere Google devlope, ki enstale sou telefòn plizyè mak diferan (Samsung, Xiaomi, Tecno, elatriye). Li pèmèt itilizatè telechaje aplikasyon nan Google Play Store epi pèsonalize telefòn lan lajman.",
+          "example": "Yon teknisyen itilize aplikasyon Dam's Tech sou telefòn Android li pou aliyen antèn Starlink oswa Canal+ gras ak GPS ak bousòl telefòn lan."
         },
         {
           "number": 42,
           "name": "iPhone",
-          "ready": false
+          "ready": true,
+          "icon": "📱",
+          "function": "Telefòn entèlijan konpayi Apple fè, ki fonksyone ak sistèm opere pwòp li (iOS), konekte ak lòt aparèy Apple.",
+          "explanation": "iPhone itilize sistèm iOS, ki fèmen (ou pa ka chanje l pou yon lòt sistèm) men li konsidere trè estab ak sekirize. Li sèlman enstale aplikasyon soti nan App Store, epi li konekte byen ak lòt pwodwi Apple tankou Mac, iPad, ak Apple Watch.",
+          "example": "Yon moun ki gen yon iPhone ka itilize aplikasyon Dam's Tech tou si l disponib sou App Store, oswa li ka itilize vèsyon wèb la nan navigatè a."
         },
         {
           "number": 43,
           "name": "Tablèt",
-          "ready": false
+          "ready": true,
+          "icon": "📲",
+          "function": "Yon aparèy ak yon gwo ekran tactile, ant yon telefòn ak yon laptop an gwosè, souvan itilize pou li, gade videyo, oswa travay lejè.",
+          "explanation": "Tablèt la fonksyone menm jan ak yon telefòn (Android oswa iOS/iPadOS) men li gen yon ekran pi gwo, ki fè l pi konfòtab pou gade kontni, li dokiman, oswa fè prezantasyon. Kèk modèl gen posiblite konekte yon klavye apa pou travay tankou yon laptop.",
+          "example": "Yon pwofesè itilize yon tablèt pou montre leson Tech Academy a bay yon gwoup elèv sou yon gwo ekran pataje."
         },
         {
           "number": 44,
           "name": "Mont entèlijan (smartwatch)",
-          "ready": false
+          "ready": true,
+          "icon": "⌚",
+          "function": "Yon mont ki konekte ak telefòn ou pou montre notifikasyon, swiv sante w (kè, pa), epi fè kèk fonksyon telefòn san ou pa sòti li nan pòch ou.",
+          "explanation": "Mont entèlijan an konekte ak telefòn lan pa Bluetooth epi li afiche apèl, mesaj, ak notifikasyon dirèkteman sou ponyèt ou. Anpil modèl gen kapteur ki swiv batman kè, pa mache, ak kalite dòmi.",
+          "example": "Yon teknisyen k ap travay resevwa yon notifikasyon kout sou mont li san l pa gen pou l rete pran telefòn nan pòch li."
         },
         {
           "number": 45,
           "name": "Ekoutè san fil",
-          "ready": false
+          "ready": true,
+          "icon": "🎧",
+          "function": "Ti ekoutè ki konekte ak telefòn pa Bluetooth, san okenn kab, pou koute mizik oswa fè apèl men lib.",
+          "explanation": "Ekoutè san fil yo konekte ak telefòn oswa òdinatè pa Bluetooth; yo chaje nan yon ti bwat chaje epi yo ka itilize pandan plizyè èdtan san ou pa bezwen debranche okenn kab. Gen modèl ki gen anilasyon bri (noise cancelling) ki bloke son anviwònman an.",
+          "example": "Yon moun k ap mache nan lari pale sou telefòn atravè ekoutè san fil san li pa kenbe telefòn nan men l."
         },
         {
           "number": 46,
           "name": "Chaje pòtab (power bank)",
-          "ready": false
+          "ready": true,
+          "icon": "🔋",
+          "function": "Yon batri pòtab ou ka chaje davans ki pèmèt ou rechaje telefòn oswa lòt aparèy lè ou pa gen aksè a yon pran kouran.",
+          "explanation": "Power bank la gen yon kapasite estokaj enèji (mezire an mAh); ou chaje l davans nan yon pran kouran, epi apre w ka konekte telefòn ou sou li pa kab USB pou l rechaje l menm si ou pa bò kote kouran.",
+          "example": "Yon teknisyen k ap travay nan yon zòn ki pa gen kouran elektrik pou plizyè èdtan pote yon power bank pou l pa pèdi batri telefòn li pandan l ap itilize aplikasyon GPS la."
         },
         {
           "number": 47,
           "name": "Sipò telefòn pou machin",
-          "ready": false
+          "ready": true,
+          "icon": "🚗",
+          "function": "Yon ti sipò ki fikse telefòn ou nan machin ou pou w ka gade kat jewografik oswa navigasyon san ou pa kenbe telefòn nan men ou.",
+          "explanation": "Sipò telefòn pou machin lan fikse sou tablo bò oswa ved machin nan ak yon vantouz oswa yon pens, epi li kenbe telefòn ou an sekirite nan yon pozisyon ou ka wè byen pandan w ap kondui, san sa pa jennen vizyon ou.",
+          "example": "Yon teknisyen ki gen anpil randevou nan diferan kote nan vil la itilize yon sipò telefòn pou machin pou li ka swiv wout la ak GPS san l pa kenbe telefòn nan."
         },
         {
           "number": 48,
           "name": "Kat SIM",
-          "ready": false
+          "ready": true,
+          "icon": "💳",
+          "function": "Yon ti kat elektwonik ou mete nan telefòn ou pou l ka konekte ak rezo yon konpayi telefòn (apèl, SMS, done Entènèt mobil).",
+          "explanation": "Kat SIM la kenbe enfòmasyon idantite abonman an (nimewo telefòn, done kont) epi li idantifye telefòn ou bay rezo mobil la. San yon kat SIM valab, telefòn ou ka sèlman konekte ak Wi-Fi men li pa ka fè apèl tradisyonèl oswa itilize done mobil.",
+          "example": "Yon moun k ap vwayaje chanje kat SIM li pou yon lòt ki travay ak yon rezo lokal diferan nan zòn kote li ye a."
         },
         {
           "number": 49,
           "name": "Adaptè chaje",
-          "ready": false
+          "ready": true,
+          "icon": "🔌",
+          "function": "Yon ti aparèy ki konekte nan yon pran kouran pou konvèti kouran kay la an yon kouran telefòn ou ka chaje avè l san danje.",
+          "explanation": "Adaptè chaje a (yo rele l tou «chaje mi») pran kouran altènatif (AC) ki soti nan pran kouran kay la epi li konvèti l an kouran kontinyèl (DC) ki gen bon vòltaj pou chaje batri telefòn oswa laptop san domaje l.",
+          "example": "Yon moun ki gen yon telefòn ki chaje rapid achte yon adaptè chaje ki sipòte chaj rapid pou diminye tan chaj la de mwatye."
         },
         {
           "number": 50,
           "name": "Pwotèj ekran ak koki",
-          "ready": false
+          "ready": true,
+          "icon": "🛡️",
+          "function": "Yon ti aksesw ki pwoteje ekran ak kò telefòn ou kont grafiyen, chòk, oswa kraze lè l tonbe.",
+          "explanation": "Pwotèj ekran an (yon fen fim vè oswa plastik) kole dirèkteman sou ekran telefòn lan pou l absòbe grafiyen anvan yo touche ekran reyèl la. Koki a (yon kouvèti plastik oswa silikòn) antoure tout kò telefòn lan pou amòti chòk si l tonbe.",
+          "example": "Yon teknisyen k ap travay sou teren tout tan itilize yon koki solid ak yon pwotèj ekran pou pwoteje telefòn li kont tonbe oswa pousyè."
         }
       ]
     },
@@ -413,52 +493,92 @@
         {
           "number": 51,
           "name": "Disk dur entèn (HDD)",
-          "ready": false
+          "ready": true,
+          "icon": "💽",
+          "function": "Yon pyès anndan òdinatè a ki anrejistre tout done ou (fichye, lojisyèl, sistèm opere) sou yon disk ki vire mekanikman.",
+          "explanation": "HDD la gen plak ki vire byen vit anndan li, epi yon ti tèt li/ekri ki pase sou plak yo pou li oswa ekri enfòmasyon magnetikman. Li ofri anpil espas estokaj pou yon pri rezonab, men li pi lan e pi fragil pase yon SSD paske li gen pati k ap bouje.",
+          "example": "Yon konpayi ki bezwen anpil espas pou estoke videyo ak dosye achiv chwazi yon HDD gwo kapasite paske li pi bon mache pou chak gigaoktè."
         },
         {
           "number": 52,
           "name": "SSD",
-          "ready": false
+          "ready": true,
+          "icon": "💾",
+          "function": "Yon pyès ki anrejistre done ou san okenn pati k ap bouje, sa ki fè l pi rapid e pi solid pase yon HDD tradisyonèl.",
+          "explanation": "SSD (Solid State Drive) itilize ti puce memwa flash (menm teknoloji ak kle USB men pi rapid e pi fyab) pou estoke done, san okenn disk k ap vire. Li fè òdinatè demare pi vit e ouvri pwogram pi rapid pase yon HDD.",
+          "example": "Yon teknisyen ki vle yon laptop ki demare rapid pou travay sou teren chwazi yon modèl ak SSD olye HDD."
         },
         {
           "number": 53,
           "name": "Kle USB",
-          "ready": false
+          "ready": true,
+          "icon": "🔑",
+          "function": "Yon ti aparèy pòtab ki konekte nan yon pò USB pou estoke ak transpòte fichye ant diferan òdinatè fasilman.",
+          "explanation": "Kle USB a (flash drive) itilize menm teknoloji memwa flash ak yon SSD, men nan yon ti fòma pòtab. Ou plòge l nan yon pò USB, ou kopye fichye sou li, epi ou ka retire l pou pote l nan yon lòt òdinatè.",
+          "example": "Yon teknisyen transfere fòm ak dokiman rapò enstalasyon soti nan laptop li sou yon kle USB pou l voye yo bay biwo prensipal la."
         },
         {
           "number": 54,
           "name": "Kat memwa (SD card)",
-          "ready": false
+          "ready": true,
+          "icon": "🗂️",
+          "function": "Yon ti kat memwa plat ki estoke done, souvan itilize nan kamera, telefòn, ak lòt ti aparèy pòtab.",
+          "explanation": "Kat SD la (Secure Digital) gen diferan kapasite ak vitès; li ale nan yon ti fant espesyal nan kamera, telefòn, oswa yon lektè kat pou transfere foto, videyo, oswa lòt done nan yon aparèy pi gwo tankou yon òdinatè.",
+          "example": "Yon fotograf ki pran foto yon enstalasyon pou dokimantasyon itilize yon kat SD nan kamera l pou estoke tout foto yo."
         },
         {
           "number": 55,
           "name": "Disk dur ekstèn pòtab",
-          "ready": false
+          "ready": true,
+          "icon": "💼",
+          "function": "Yon disk dur ou ka transpòte fasilman ki konekte nan yon pò USB pou estoke oswa sovgad gwo kantite done soti nan yon òdinatè.",
+          "explanation": "Disk dur ekstèn nan se tankou yon HDD oswa SSD nòmal men nan yon ti bwat ki gen pwòp kab USB pa l. Ou konekte l nan nenpòt òdinatè pou kopye fichye sou li, epi ou ka deplake l pou pote l yon lòt kote oswa sèvi l tankou yon sovgad sekirite.",
+          "example": "Yon biznis fè sovgad chak semèn tout dosye enpòtan yo sou yon disk dur ekstèn ki kenbe apa pou si gen yon pwoblèm ak òdinatè prensipal la."
         },
         {
           "number": 56,
           "name": "Lektè kat memwa",
-          "ready": false
+          "ready": true,
+          "icon": "📥",
+          "function": "Yon ti aparèy ki konekte ak òdinatè a pou li ka li done sou yon kat memwa (SD, microSD) dirèkteman.",
+          "explanation": "Pifò laptop pa gen yon fant kat SD entegre ankò; yon lektè kat memwa aji tankou yon pon — ou mete kat la ladan l, ou konekte l nan yon pò USB nan òdinatè a, epi òdinatè a rekonèt kat la tankou yon disk ekstèn.",
+          "example": "Yon moun k ap transfere foto yon kamera k ap itilize yon kat microSD jwenn yon lektè kat pou l ka transfere foto yo dirèkteman sou laptop li san kab kamera espesyal."
         },
         {
           "number": 57,
           "name": "Grav CD/DVD",
-          "ready": false
+          "ready": true,
+          "icon": "💿",
+          "function": "Yon aparèy ki kapab «grave» (ekri) done sou disk CD oswa DVD, epi ki ka li yo tou.",
+          "explanation": "Grav CD/DVD la itilize yon reyon lazè pou make done sou sifas yon disk vid (CD-R, DVD-R), ki kreye yon kopi pèmanan dokiman, foto, oswa videyo. Teknoloji sa a vin mwens popilè kounye a paske kle USB ak cloud ranplase l, men li toujou itil pou achiv ansyen oswa fòma espesifik.",
+          "example": "Yon biwo legal grave kopi dosye enpòtan sou DVD pou achivaj alontèm paske yo gen egzijans legal sou fòma sa a."
         },
         {
           "number": 58,
           "name": "Sèvè sovgad lokal",
-          "ready": false
+          "ready": true,
+          "icon": "🗄️",
+          "function": "Yon ti sèvè ki rete nan lokal yon biznis pou fè sovgad otomatik tout done enpòtan san yo pa depann sèlman sou cloud.",
+          "explanation": "Sèvè sovgad lokal la (souvan menm bagay ak yon NAS, men konsantre sou sovgad) pwograme pou l kopye fichye enpòtan yo regilyèman, otomatikman, san yon moun pa bezwen fè sa alamen chak jou. Si gen yon pwoblèm ak yon òdinatè, done yo rete an sekirite sou sèvè a.",
+          "example": "Yon klinik medikal enstale yon sèvè sovgad lokal pou sove dosye pasyan yo chak swa san yo pa depann sèlman sou Entènèt."
         },
         {
           "number": 59,
           "name": "Bwat estokaj nan nyaj",
-          "ready": false
+          "ready": true,
+          "icon": "☁️",
+          "function": "Yon espas estokaj ki rete sou Entènèt (pa fizikman lakay ou), kote ou ka mete fichye epi jwenn yo soti nenpòt kote ki gen Entènèt.",
+          "explanation": "Estokaj nan nyaj la (cloud storage) itilize sèvè Google, Dropbox, oswa yon lòt founisè pou kenbe kopi dijital fichye ou yo. Ou aksede yo atravè yon aplikasyon oswa navigatè, epi anpil fwa yo synchonize otomatikman ant plizyè aparèy.",
+          "example": "Yon teknisyen sove foto rapò enstalasyon li yo nan yon dosye cloud pou l ka jwenn yo ankò menm si telefòn li pèdi."
         },
         {
           "number": 60,
           "name": "Tep sovgad (backup tape)",
-          "ready": false
+          "ready": true,
+          "icon": "📼",
+          "function": "Yon kalite sovgad ki itilize bann mayetik espesyal pou estoke gwo kantite done pou yon peryòd long tan.",
+          "explanation": "Tep sovgad la (backup tape) se yon teknoloji ansyen men toujou itilize pa gwo antrepriz pou achivaj alontèm paske li bon mache pou chak gigaoktè ak li ka dire anpil ane san pèdi done si yo byen konsève, menm si li pi lan pou aksede done a konpare ak yon disk dur.",
+          "example": "Yon gwo enstitisyon finansye itilize tep sovgad pou achive dosye transaksyon ki egzije pa lwa pou kenbe pandan plizyè ane."
         }
       ]
     },

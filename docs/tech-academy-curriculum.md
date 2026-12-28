@@ -11,7 +11,7 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 > **Seksyon "100 Aparèy Enfòmatik" ap bati pitpiti** (nan bouton
 > "Device Knowledge Center" nan meni prensipal la): estrikti konplè a
 > (10 kategori × 10 aparèy = 100 aparèy) deja la nan `data/devices.json`,
-> ak **30/100 aparèy** (Kategori 1-3) ki gen vrè kontni. Lòt 7
+> ak **60/100 aparèy** (Kategori 1-6) ki gen vrè kontni. Lòt 4
 > kategori yo ("Vini talè") ap ranpli pitpiti.
 
 ## Rezime pwogram nan
@@ -446,7 +446,7 @@ eksplikasyon itilizasyon, ak egzanp kote yo itilize l. Li bati kòm
 bouton "**Device Knowledge Center**" nan meni prensipal la, ak done yo
 nan `data/devices.json` (10 kategori × 10 aparèy = 100).
 
-Eta a kounye a (30/100 aparèy gen vrè kontni):
+Eta a kounye a (60/100 aparèy gen vrè kontni):
 - ✅ **Kategori 1 — Òdinatè ak Akseswa** (10 aparèy): Laptop, Òdinatè
   biwo, Klavye, Sourit, Ekran monitè, Webcam, Kas ak mikwo, Opalè,
   Estasyon dock, Sipò laptop.
@@ -457,9 +457,19 @@ Eta a kounye a (30/100 aparèy gen vrè kontni):
 - ✅ **Kategori 3 — Satelit ak Antèn** (10 aparèy): Antèn parabolik,
   Dekodè Canal+, Tèminal Starlink, LNB, Kab kowaksyal, Motè rotasyon
   antèn, Konpa pou enstalasyon, GPS pòtab, Modèm satelit, Mèt siyal.
-- ⏳ Kategori 4-10 (70 aparèy) — tit yo deja rezève, kontni ap vini
-  pitpiti: Enprimant ak Eskanè, Telefòn ak Aparèy Mobil, Estokaj ak
-  Sovgad, Sekirite ak Siveyans, Enèji ak Ekipman Sipò, Odyovizyèl ak
+- ✅ **Kategori 4 — Enprimant ak Eskanè** (10 aparèy): Enprimant
+  lazè, Enprimant jè lank, Enprimant foto, Eskanè dokiman, Enprimant
+  etikèt, Machin fotokopi, Enprimant 3D, Enprimant tikè, Enprimant
+  tèmik, Plotè.
+- ✅ **Kategori 5 — Telefòn ak Aparèy Mobil** (10 aparèy): Smartphone
+  Android, iPhone, Tablèt, Mont entèlijan, Ekoutè san fil, Power
+  bank, Sipò telefòn pou machin, Kat SIM, Adaptè chaje, Pwotèj ekran
+  ak koki.
+- ✅ **Kategori 6 — Estokaj ak Sovgad** (10 aparèy): HDD, SSD, Kle
+  USB, Kat memwa, Disk dur ekstèn, Lektè kat memwa, Grav CD/DVD,
+  Sèvè sovgad lokal, Estokaj nan nyaj, Tep sovgad.
+- ⏳ Kategori 7-10 (40 aparèy) — tit yo deja rezève, kontni ap vini
+  pitpiti: Sekirite ak Siveyans, Enèji ak Ekipman Sipò, Odyovizyèl ak
   Prezantasyon, Divès Aparèy Teknolojik.
 
 ## Seksyon apa: 24 Bwat Kategori Leson (pa bati ankò)
