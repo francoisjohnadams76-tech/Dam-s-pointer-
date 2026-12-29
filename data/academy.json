@@ -961,7 +961,15 @@
           "ready": true,
           "content": {
             "icon": "maintenance",
-            "intro": "Antretyen òdinatè se tout ti aksyon regilye ki fè yon machin kontinye mache byen pandan lontan — netwayaj, mizajou, ak evite twòp aplikasyon ouvri an menm tan.",
+            "intro": "Antretyen òdinatè se tout ti aksyon regilye ki fè yon machin kontinye mache byen pandan lontan — netwayaj, mizajou, ak evite twòp aplikasyon ouvri an menm tan. Yon teknisyen pwofesyonèl pa sèlman rezoud pwoblèm lè yo rive; li aprann kliyan li yo kijan pou yo evite pwoblèm yo rive menm, sa ki fè konfyans ant teknisyen an ak kliyan an vin pi fò.",
+            "theory": [
+              "Antretyen enfòmatik divize an de gwo kategori: antretyen prevantif ak antretyen kourativ. Antretyen prevantif se tout sa w fè AVAN yon pwoblèm rive — netwayaj regilye, mizajou, sovgad, kontwòl tanperati — pandan antretyen kourativ se sa w fè APRE yon pwoblèm deja parèt. Yon teknisyen ki konsantre sèlman sou kourativ ap toujou kouri dèyè pwoblèm; youn ki aplike bon pratik prevantif evite pifò ladan yo rive menm.",
+              "Youn nan pi gwo kòz machin ki ralanti se akimilasyon fichye tanporè ak pwogram ki demare otomatikman ak sistèm nan (startup programs). Chak lojisyèl ou enstale ka ajoute tèt li nan lis demaraj otomatik, e apre plizyè mwa, yon òdinatè ka gen 20-30 pwogram k ap eseye demare an menm tan — sa ki eksplike poukisa yon machin ki te rapid nan kòmansman vin lan apre sis mwa itilizasyon.",
+              "Mizajou (updates) pa sèlman ajoute nouvo fonksyonalite — yo souvan korije \"vilnerabilite\" sekirite ke pirat ta ka eksplwate. Yon sistèm ki pa janm fè mizajou se tankou yon kay ak yon pòt ki pa fèmen byen: li ka mache nòmalman pandan lontan, men li ekspoze a yon risk ki ka materyalize nenpòt ki moman. Se poutèt sa yon teknisyen toujou rekòmande aktive mizajou otomatik pou sistèm operasyon an ak antivirus la.",
+              "Vitès yon disk tou enpòtan nan pèfòmans jeneral: yon disk tradisyonèl (HDD, ak pyès ki vire mekanikman) pi lan pase yon SSD (Solid State Drive, san okenn pyès k ap bouje). Chanje yon HDD pou yon SSD sou yon vye machin se youn nan amelyorasyon ki bay pi gwo rezilta pou pri a — souvan yon machin ki te pran 3 minit pou l limen ka vin limen an mwens pase 30 segond apre chanjman sa a.",
+              "Netwayaj disk (disk cleanup) ak defragmantasyon se de operasyon diferan: netwayaj retire fichye ki pa itil ankò (tanporè, cache, poubèl), pandan defragmantasyon reòganize done sou disk la pou aksè pi rapid. Defragmantasyon nesesè sèlman pou HDD tradisyonèl — fè l sou yon SSD pa itil e ka menm redui lavi SSD a, paske teknoloji SSD pa mache menm jan ak HDD.",
+              "Yon lòt bon pratik se gade jan machin nan jere espas disk li: lè yon disk rive prèske plen (mwens pase 10-15% espas lib), sistèm operasyon an vin ralanti anpil paske li pa gen ase espas pou kreye fichye tanporè ki nesesè pou travay nòmal li. Yon teknisyen k ap resevwa yon plent \"machin nan vin lan\" toujou tcheke premye kantite espas disk lib disponib anvan l egzamine lòt posibilite."
+            ],
             "terms": [
               {
                 "term": "Antretyen prevantif",
@@ -974,20 +982,39 @@
               {
                 "term": "Redemare (restart)",
                 "def": "Etenn epi relimen yon machin — sa souvan rezoud ti blokaj tanporè."
+              },
+              {
+                "term": "Pwogram demaraj (Startup programs)",
+                "def": "Lojisyèl ki konfigire pou demare otomatikman chak fwa òdinatè a limen."
+              },
+              {
+                "term": "SSD (Solid State Drive)",
+                "def": "Yon kalite disk estokaj san pyès mekanik k ap bouje, pi rapid pase yon HDD tradisyonèl."
+              },
+              {
+                "term": "Defragmantasyon",
+                "def": "Operasyon ki reòganize done sou yon HDD pou aksè pi rapid; pa nesesè sou SSD."
+              },
+              {
+                "term": "Espas disk lib",
+                "def": "Kantite plas ki rete disponib sou yon disk; lè l ba, sistèm nan ralanti."
               }
             ],
-            "example": "Si yon òdinatè kòmanse vin lan apre plizyè mwa, souvan senpleman efase fichye ki pa itil yo ak fè yon redemare ka amelyore vitès li anpil.",
-            "summary": "Yon ti antretyen regilye (mizajou, netwayaj, redemare) ede yon machin dire pi lontan e mache pi byen.",
-            "question": {
-              "q": "Kisa \"antretyen prevantif\" vle di?",
-              "options": [
-                "Fè aksyon AVAN yon pwoblèm rive, pou evite l",
-                "Ranplase òdinatè a chak mwa",
-                "Pa janm limen òdinatè a",
-                "Efase tout done yo chak semèn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Si yon òdinatè kòmanse vin lan apre plizyè mwa, souvan senpleman efase fichye tanporè yo, dezaktive kèk pwogram demaraj ki pa nesesè, ak fè yon redemare ka amelyore vitès li anpil san okenn depans.\n\nYon lòt egzanp pratik: yon teknisyen k ap antreteni machin yon biwo etabli yon woutin mansyèl — tcheke espas disk disponib, konfime mizajou sistèm aktive, verifye antivirus ajou, ak netwaye dosye download ki akimile fichye enstalasyon vye lojisyèl.",
+            "steps": [
+              "Louvri jesyonè pwogram demaraj (Task Manager > Startup sou Windows) epi dezaktive sa ki pa nesesè chak jou.",
+              "Egzekite zouti netwayaj disk entegre a (Disk Cleanup sou Windows, Storage Management sou macOS) pou retire fichye tanporè.",
+              "Tcheke e enstale tout mizajou sistèm operasyon ki annatant yo.",
+              "Konfime antivirus/pwoteksyon an ajou e aktif.",
+              "Redemare machin nan pou aplike tout chanjman yo pwòpman."
+            ],
+            "pitfalls": [
+              "Kwè ke yon òdinatè pa janm bezwen antretyen si l ap mache \"byen\" — pwoblèm yo akimile tranzisyon e yo vin parèt tout yon sèl kou, souvan nan yon moman ki pa pratik.",
+              "Dezaktive antivirus oswa pwoteksyon sekirite paske l \"ralanti\" machin nan — risk sa a pi gwo pase benefis vitès la.",
+              "Fè defragmantasyon sou yon SSD, panse l ap amelyore pèfòmans — operasyon sa a pa sèvi anyen sou SSD e ka menm redui lavi l.",
+              "Kite yon disk rive plen nèt (0% espas lib) san jere l — sa ka lakòz sistèm nan vin konplètman initilizab, pa jis lan."
+            ],
+            "summary": "Yon antretyen regilye divize an prevantif (anvan pwoblèm) ak kourativ (apre), e li enkli jesyon pwogram demaraj, mizajou, netwayaj, ak chwa bon materyèl (tankou SSD) — tout sa ansanm alonje lavi yon machin e kenbe l rapid pandan lontan."
           }
         },
         {
@@ -996,7 +1023,16 @@
           "ready": true,
           "content": {
             "icon": "parts",
-            "intro": "Konnen non ak wòl chak pyès yon òdinatè ede w pale ak yon teknisyen, oswa chwazi bon pyès lè w ap achte oswa repare yon machin.",
+            "intro": "Konnen non ak wòl chak pyès yon òdinatè ede w pale ak yon teknisyen, oswa chwazi bon pyès lè w ap achte oswa repare yon machin. Pou yon teknisyen k ap travay sou teren an, konnen pyès yo pa yon ka opsyonèl — se baz tout dyagnostik li ap fè.",
+            "theory": [
+              "Carte mère (motherboard) se pyès santral ki konekte tout lòt eleman yon òdinatè ansanm: pwosesè, memwa, disk, ak kat grafik. Li gen plizyè \"soket\" ak \"pò\" ki detèmine ki kalite pyès w ka konekte sou li — pa egzanp, yon pwosesè Intel pa antre nan yon soket ki fèt pou AMD. Lè yon teknisyen achte pyès ranplasman, premye bagay li verifye se konpatibilite ak carte mère a.",
+              "Pwosesè (CPU, Central Processing Unit) se \"sèvo\" òdinatè a — li egzekite tout kalkil ak enstriksyon pwogram yo. De karakteristik kle mezire pèfòmans yon pwosesè: frekans li (mezire an GHz, ki endike vitès chak kalkil) ak kantite \"nwayo\" (cores) li genyen, ki pèmèt li fè plizyè tach an menm tan. Yon pwosesè ak plis nwayo pi bon pou miltitàch (plizyè aplikasyon ouvri an menm tan).",
+              "Memwa RAM (Random Access Memory) se espas tanporè kote òdinatè a estoke done l ap itilize aktyèlman, kontrèman ak disk la ki estoke done pèmanan. Plis RAM yon machin genyen, plis li ka kenbe aplikasyon ouvri an menm tan san ralanti. Yon sentòm klasik manke RAM se lè yon machin vin trè lan le gen plizyè aplikasyon ouvri, men redevini rapid lè w fèmen sèten ladan yo.",
+              "Kat grafik (GPU, Graphics Processing Unit) jere tout afichaj vizyèl — imaj, videyo, ak jwèt. Gen de kalite: \"entegre\" (integrated), ki fè pati menm chip ak pwosesè a e konsome mwens enèji, ak \"dedye\" (dedicated/discrete), ki se yon kat separe pi pwisan, nesesè pou jwèt modèn, editasyon videyo, oswa travay konsepsyon 3D.",
+              "Alimantasyon (Power Supply Unit, PSU) konvèti kouran elektrik kay la (kouran altène, AC) an kouran kontinyèl (DC) ke pyès enteryè yo ka itilize. Yon PSU ki pa gen kapasite sifizan pou tout pyès machin lan (espesyalman ak yon kat grafik pwisan) ka lakòz rede san ekspli oswa machin ki pa limen ditou — sa souvan rate lè moun ajoute yon pyès pwisan san verifye kapasite PSU a.",
+              "Lè w ap monte oswa ranplase yon pyès enteryè, prekosyon kont elektrisite estatik (ESD, Electrostatic Discharge) enpòtan anpil — yon ti chòk elektrik ou pa menm santi ka detwi definitivman yon pyès sansib tankou RAM oswa carte mère. Teknisyen pwofesyonèl itilize yon braslè antistatik (anti-static wristband) ki konekte a tè pou dechaje elektrisite kò yo anvan yo manyen pyès enteryè yo.",
+              "Estokaj (disk dik oswa SSD) konekte sou carte mère a atravè yon pò SATA oswa, pou SSD pi modèn, dirèkteman sou yon pò NVMe ki pi rapid toujou. Konnen ki kalite pò yon carte mère genyen enpòtan anvan achte yon disk ranplasman, paske yon SSD NVMe pa ka konekte sou yon pò SATA sèlman san yon adaptatè."
+            ],
             "terms": [
               {
                 "term": "Carte mère (motherboard)",
@@ -1009,20 +1045,36 @@
               {
                 "term": "Ventilatè/refwadisman",
                 "def": "Sistèm ki anpeche pyès yo vin twò cho pandan machin lan ap travay."
+              },
+              {
+                "term": "Pwosesè (CPU)",
+                "def": "Pyès ki egzekite kalkil ak enstriksyon pwogram yo; mezire an GHz ak kantite nwayo."
+              },
+              {
+                "term": "RAM (Memwa vif)",
+                "def": "Espas tanporè kote done aplikasyon ki aktivman itilize yo estoke; pa pèmanan."
+              },
+              {
+                "term": "GPU (Kat grafik)",
+                "def": "Pyès ki jere afichaj vizyèl; ka entegre (nan chip pwosesè a) oswa dedye (kat separe)."
+              },
+              {
+                "term": "ESD (Electrostatic Discharge)",
+                "def": "Dechaj elektrisite estatik ki ka domaje pyès elektwonik sansib yo san teknisyen an pa menm santi l."
+              },
+              {
+                "term": "Chipset",
+                "def": "Jwe wòl koòdinatè sou carte mère a, jere kominikasyon ant pwosesè, memwa, ak peryferik yo."
               }
             ],
-            "example": "Lè yon teknisyen di w \"pwoblèm lan se carte mère a\", li vle di se gwo plak santral la ki domaje, pa jis yon ti pyès senp pou chanje.",
-            "summary": "Chak pyès gen yon wòl espesifik; konnen yo ede w konprann dyagnostik ak repè yo bay ou.",
-            "question": {
-              "q": "Kisa yon \"carte mère\" (motherboard) fè?",
-              "options": [
-                "Li konekte tout lòt pyès òdinatè a ansanm",
-                "Li konsève foto ak videyo sèlman",
-                "Li se non lojisyèl sistèm operasyon an",
-                "Li ranplase sourit la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon teknisyen di w \"pwoblèm lan se carte mère a\", li vle di se gwo plak santral la ki domaje, pa jis yon ti pyès senp pou chanje — sa souvan mande ranplase tout carte mère a, yon reparasyon ki ka koute prèske menm pri ak yon nouvo machin.\n\nEgzanp anplis: yon kliyan ki vle jwe jwèt modèn oswa fè editasyon videyo bezwen konseye sou yon kat grafik dedye ak omwen 8GB RAM, pandan yon kliyan ki sèlman navige entènèt ak ekri dokiman ka satisfè ak yon pwosesè ak kat grafik entegre senp.",
+            "pitfalls": [
+              "Achte yon pyès (tankou RAM oswa kat grafik) san tcheke konpatibilite ak carte mère a anvan — sa ka lakòz pyès la pa menm antre fizikman nan machin nan.",
+              "Ajoute yon kat grafik pwisan san verifye si PSU a gen kapasite sifizan pou founi enèji bay li — sa ka lakòz enstabilite oswa machin ki pa limen.",
+              "Neglije netwaye pousyè nan sistèm refwadisman an (ventilatè, radyatè) — akimilasyon pousyè fè machin nan chofe twòp e redui lavi pyès yo.",
+              "Manyen pyès enteryè sansib (RAM, pwosesè) san pwoteksyon kont elektrisite estatik — menm yon ti dechaj envizib ka domaje yo pou tout tan."
+            ],
+            "summary": "Chak pyès (carte mère, pwosesè, RAM, GPU, alimantasyon) gen yon wòl espesifik e yo dwe konpatib youn ak lòt; konnen fonksyon yo ede yon teknisyen dyagnostike pwoblèm ak konseye kliyan byen sou chwa materyèl."
           }
         },
         {
@@ -1031,7 +1083,16 @@
           "ready": true,
           "content": {
             "icon": "troubleshoot",
-            "intro": "Pifò pwoblèm aparèy enfòmatik yo gen solisyon senp. Konnen premye bagay pou tcheke ede w rezoud anpil ti pwoblèm san w pa oblije mennen machin lan kay yon teknisyen chak fwa.",
+            "intro": "Pifò pwoblèm aparèy enfòmatik yo gen solisyon senp. Konnen premye bagay pou tcheke ede w rezoud anpil ti pwoblèm san w pa oblije mennen machin lan kay yon teknisyen chak fwa — epi lè w se teknisyen an, konnen yon metòd sistematik fè w travay pi vit e pi efikas pase eseye bagay o aza.",
+            "theory": [
+              "Dyagnostik enfòmatik efikas swiv yon metòd lojik: kòmanse ak sa ki pi senp e pi rapid pou tcheke anvan w ale nan ipotèz ki pi konplèks. Si yon ekran rete nwa, premye bagay se tcheke kab yo, pa demonte machin nan. Prensip sa a rele \"Occam's razor\" nan dyagnostik teknik — eksplikasyon ki pi senp la souvan se li ki kòrèk.",
+              "Distenge ant \"siy\" (symptom) ak \"kòz\" (root cause) se yon konpetans kle. Yon siy se sa itilizatè a wè oswa santi (ekran nwa, machin lan cho, son etranj), pandan kòz la se rezon ki fè siy sa a parèt. Plizyè siy diferan ka gen menm kòz — pa egzanp, ni yon machin ki ralanti ni yon ekran ki vin nwa ka toulède soti nan yon pwoblèm sivòltaj oswa chofaj.",
+              "Mesaj erè (error messages) souvan bay enfòmasyon presye, men anpil moun inyore yo oswa fèmen yo twò vit san li yo. Yon kòd erè espesifik (tankou \"0x0000007B\" sou Windows) ka dirèkteman mennen nan solisyon konkrè lè w chèche l, pandan senpleman di \"li pa mache\" bay yon teknisyen prèske okenn enfòmasyon pou kòmanse dyagnostik li.",
+              "Izolasyon pwoblèm (isolation) se teknik ki konsiste retire oswa dezaktive eleman youn pa youn pou idantifye ki sa k ap lakòz pwoblèm nan. Si yon òdinatè pa limen ak plizyè peryferik konekte, deconekte yo tout epi rekonekte youn pa youn ede idantifye si se yon peryferik espesifik k ap lakòz konfli a, olye machin lan limenm.",
+              "Lè pwoblèm nan pèsiste malgre etap debaz yo, dokimante sa ou deja eseye (ak rezilta yo) anvan w kontakte sipò teknik oswa yon espesyalis pi avanse — sa evite repete menm etap yo, e sa ba espesyalis la enfòmasyon presye pou l konsantre sou sa ki pa deja teste.",
+              "Lè yon pwoblèm parèt apre yon chanjman resan (nouvo lojisyèl enstale, mizajou resan, nouvo peryferik konekte), premye ipotèz pou tcheke se chanjman sa a limenm — anile l tanporèman (dezenstale, retounen a yon vèsyon anvan) souvan konfime oswa elimine li kòm kòz la rapidman, san bezwen fè yon dyagnostik long.",
+              "Lè pwoblèm nan sanble soti nan materyèl (hardware) olye lojisyèl, teste pyès la sou yon lòt machin (si posib) oswa teste yon lòt pyès menm kalite sou machin nan ede konfime ipotèz la. Pa egzanp, si w sispèk yon RAM defektye, teste ak yon sèl baton RAM nan moman an, epi echanje youn pa youn, ka idantifye egzakteman ki baton ki gen pwoblèm nan."
+            ],
             "terms": [
               {
                 "term": "Dyagnostik",
@@ -1044,20 +1105,32 @@
               {
                 "term": "Redemare sanitè",
                 "def": "Etenn konplètman, tann 10 segonn, epi relimen — premye etap debaz pou anpil pwoblèm."
+              },
+              {
+                "term": "Mesaj erè (Error message)",
+                "def": "Tèks oswa kòd sistèm nan afiche pou dekri yon pwoblèm espesifik; itil anpil pou chèche solisyon."
+              },
+              {
+                "term": "Izolasyon pwoblèm",
+                "def": "Teknik ki konsiste retire eleman youn pa youn pou idantifye ki sa k ap lakòz yon pwoblèm."
+              },
+              {
+                "term": "Chanjman resan",
+                "def": "Dènye modifikasyon fèt sou yon sistèm; premye sispèk lè yon nouvo pwoblèm parèt sibitman."
+              },
+              {
+                "term": "Jounal sistèm (Event Viewer/Logs)",
+                "def": "Rejis ki anrejistre evènman ak erè sistèm nan; itil pou idantifye kòz yon pwoblèm ki pa klè."
               }
             ],
-            "example": "Si ekran yon òdinatè rete nwa menm lè l limen, premye bagay pou tcheke se si kab ekran an byen branche, anvan w sipoze gen yon gwo pwoblèm materyèl.",
-            "summary": "Dyagnostik debaz (tcheke kab, redemare, gade siy yo) rezoud anpil pwoblèm san w pa bezwen yon ekspè.",
-            "question": {
-              "q": "Ki premye bagay ki bon pou eseye lè yon aparèy ap aji dwòl?",
-              "options": [
-                "Yon redemare sanitè (etenn, tann, relimen)",
-                "Chanje carte mère a dirèkteman",
-                "Jete aparèy la",
-                "Achte yon nouvo aparèy san tcheke"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Si ekran yon òdinatè rete nwa menm lè l limen, premye bagay pou tcheke se si kab ekran an byen branche, anvan w sipoze gen yon gwo pwoblèm materyèl.\n\nEgzanp anplis: yon kliyan rapòte \"òdinatè m pa vle limen\" — olye konkli imedyatman se carte mère a ki domaje, yon teknisyen metodik tcheke pa lòd: èske kab kouran an byen branche, èske pran kouran la limen (LED), èske ventilatè yo vire, epi sèlman apre eliminasyon sa yo li konsidere yon pwoblèm pi grav.",
+            "pitfalls": [
+              "Sote dirèkteman nan konklizyon ki pi konplèks (tankou \"se carte mère a ki domaje\") san tcheke premye bagay senp yo anvan (kab, kouran, boutonn ON/OFF).",
+              "Inyore oswa fèmen rapid yon mesaj erè san li l — sa pèdi enfòmasyon presye ki ta ka mennen dirèkteman nan solisyon an.",
+              "Eseye plizyè solisyon an menm tan san dokimante sa w fè — si youn ladan yo mache, w pa ka konnen ki youn ki te rezoud pwoblèm nan vrèman.",
+              "Inyore yon chanjman resan (nouvo enstalasyon, mizajou) kòm posib kòz yon pwoblèm, pandan se souvan li menm ki responsab."
+            ],
+            "summary": "Dyagnostik debaz (tcheke kab, redemare, gade siy yo, li mesaj erè yo, izole pwoblèm nan metodikman) rezoud anpil pwoblèm san w pa bezwen yon ekspè, e li fè yon teknisyen travay pi vit lè pwoblèm nan vrèman konplèks."
           }
         },
         {
@@ -1066,7 +1139,16 @@
           "ready": true,
           "content": {
             "icon": "printer",
-            "intro": "Enprimant ak lòt periferik (kle USB, kamera, eskanè) bezwen yon ti antretyen pa yo tou — netwayaj, bon pozisyon, e konpatibilite ak òdinatè a — pou yo kontinye bay bon sèvis.",
+            "intro": "Enprimant ak lòt periferik (kle USB, kamera, eskanè) bezwen yon ti antretyen pa yo tou — netwayaj, bon pozisyon, e konpatibilite ak òdinatè a — pou yo kontinye bay bon sèvis. Yon gwo pati sèvis yon teknisyen Dam's Tech bay se jisteman antretyen ak depanaj peryferik sa yo pou biwo ak biznis lokal yo.",
+            "theory": [
+              "Enprimant yo divize an plizyè gwo kategori teknolojik: enprimant \"jet d'encre\" (inkjet) itilize lank likid e bon mache pou achte men katouch yo ka chè; enprimant \"lazè\" (laser) itilize poud (toner) e pi vit ak pi ekonomik sou gwo volim enpresyon men pi chè pou achte okòmansman. Yon teknisyen ki konnen diferans sa a ka konseye bon kalite enprimant selon bezwen reyèl yon kliyan — yon ti biwo ki enprime anpil chak jou benefisye plis ak yon lazè, pandan yon moun ki enprime ra benefisye plis ak yon jet d'encre.",
+              "Tèt enprimant (print head) se kote lank oswa poud la pase pou rive sou papye a. Sou enprimant jet d'encre, tèt sa a ka bouche (clog) si enprimant lan rete san sèvi pandan lontan, paske lank lan seche nan ti twou yo. Pifò enprimant gen yon fonksyon \"netwayaj tèt\" entegre nan lojisyèl yo ki ka rezoud pwoblèm sa a san bezwen demonte okenn pyès.",
+              "Lè yon kliyan di \"enprimant mwen pa parèt sou lis aparèy yo\", kòz la souvan se youn nan twa bagay: dirivè (driver) ki pa enstale oswa ki demode, koneksyon Wi-Fi/USB ki kase, oswa enprimant lan ki pa \"konfigire kòm default\". Tcheke chak posibilite sa yo nan lòd se pi efikas pase eseye reenstale tout sistèm nan san rezon.",
+              "Blokaj papye (jam) rive souvan akòz imidite (papye ki absòbe imidite nan lè a vin pliye fasil), move kalite papye, oswa twòp papye mete nan plato a an menm tan. Retire papye kwense a dwe toujou fèt dousman, nan menm direksyon ke papye a ta dwe sòti, pou evite kraze ti pyès plastik anndan enprimant lan.",
+              "Eskanè ak kamera dokiman mande tou yon antretyen vizyèl — vit yo (glass) dwe rete pwòp, paske nenpòt pousyè oswa tach sou sifas la ap parèt dirèkteman sou chak dokiman eskane. Yon ti twal mikwofib san pwodui chimik abrazif se sifizan pou netwaye yo san domaje yo.",
+              "Anpil enprimant modèn konekte dirèkteman sou rezo Wi-Fi a olye yon kab USB dirèk, sa ki pèmèt plizyè aparèy (telefòn, òdinatè) enprime san fil. Men sa ajoute yon lòt nivo konplèksite nan dyagnostik: yon pwoblèm ka vini soti nan rezo Wi-Fi a limenm, pa nan enprimant lan oswa aparèy k ap eseye enprime a — tcheke si lòt aparèy ka konekte ak menm Wi-Fi a se yon bon premye tès pou izole kòz la.",
+              "Kantite paj ki te deja enprime (compteur/odomèt enprimant) se yon enfòmasyon itil pou antretyen prevantif: anpil fabrikan rekòmande chanje sèten pyès (tankou \"fuser\" sou enprimant lazè) apre yon kantite paj espesifik, menm si enprimant lan sanble mache byen toujou — sa evite pàn sibit nan mitan yon gwo travay enpòtan."
+            ],
             "terms": [
               {
                 "term": "Katouch/toner",
@@ -1079,20 +1161,29 @@
               {
                 "term": "Dirivè enprimant",
                 "def": "Lojisyèl ki pèmèt òdinatè a kominike kòrèkteman ak yon modèl enprimant espesifik."
+              },
+              {
+                "term": "Tèt enprimant (Print head)",
+                "def": "Pati enprimant jet d'encre ki depoze lank sou papye a; ka bouche si l rete san sèvi lontan."
+              },
+              {
+                "term": "Enprimant default",
+                "def": "Enprimant sistèm operasyon an chwazi otomatikman lè w peze \"Print\" san w pa chwazi yon lòt."
+              },
+              {
+                "term": "Enprimant rezo (Network printer)",
+                "def": "Enprimant ki konekte via Wi-Fi/rezo, aksesib pa plizyè aparèy san kab dirèk."
               }
             ],
-            "example": "Lè yon enprimant enprime ak liy blan sou tèks la, souvan se katouch lank lan ki prèske vid, oswa tèt enprimant lan ki bezwen netwaye.",
-            "summary": "Chak periferik gen pwòp antretyen pa l; byen konnen li anpeche ti pwoblèm vin pwoblèm pi gwo.",
-            "question": {
-              "q": "Kisa ki souvan kòz lank/enkite ki parèt blan oswa pal sou yon enpresyon?",
-              "options": [
-                "Katouch lank/toner ki prèske vid",
-                "Yon pwoblèm sou carte mère a",
-                "Yon viris nan sistèm operasyon an",
-                "Yon pwoblèm nan Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon enprimant enprime ak liy blan sou tèks la, souvan se katouch lank lan ki prèske vid, oswa tèt enprimant lan ki bezwen netwaye.\n\nEgzanp anplis: yon biwo rapòte enprimant pa travay sou okenn òdinatè; yon teknisyen tcheke pa lòd — èske enprimant lan limen e konekte sou rezo a, èske l gen papye ak lank — anvan li touche okenn paramèt lojisyèl, e jwenn se senpleman yon kab Wi-Fi ki te dekonekte apre yon pàn kouran.",
+            "pitfalls": [
+              "Fòse retire papye kwense yon fason brital olye dousman nan direksyon kòrèk la — sa ka kraze woulèt entèn yo e transfòme yon ti blokaj an yon gwo reparasyon.",
+              "Chanje katouch lank/toner ak yon mak ki pa konpatib pou ekonomize lajan — kèk mak ka domaje tèt enprimant lan sou tan long.",
+              "Neglije netwaye vit eskanè a regilyèman — tach ki envizib a je toutouni ka parèt klèman sou chak dokiman eskane e redui kalite rezilta a.",
+              "Sipoze pwoblèm nan soti nan enprimant lan san tcheke si se Wi-Fi/rezo a ki gen pwoblèm — de bagay separe ki ka bay menm sentòm.",
+              "Pa mete ajou dirivè (driver) enprimant lan apre yon gwo mizajou sistèm operasyon — sa souvan kòz enprimant ki te mache byen vin pa rekonèt ankò."
+            ],
+            "summary": "Chak periferik gen pwòp antretyen pa l — katouch, tèt enprimant, dirivè, ak pwòpte jeneral; byen konnen yo ak dyagnostike pa etap anpeche ti pwoblèm vin pwoblèm pi gwo e pi chè pou repare."
           }
         },
         {
@@ -1101,7 +1192,16 @@
           "ready": true,
           "content": {
             "icon": "safety",
-            "intro": "Kèk bon pratik senp pwoteje aparèy enfòmatik ou yo kont domaj ki ka evite — chalè twò fò, likid, chòk, ak move mizajou.",
+            "intro": "Kèk bon pratik senp pwoteje aparèy enfòmatik ou yo kont domaj ki ka evite — chalè twò fò, likid, chòk, ak move mizajou. Pou yon teknisyen, konseye bon pratik sa yo bay kliyan se yon pati esansyèl travay la, paske li evite anpil pàn ki ta ka evite depi nan kòmansman.",
+            "theory": [
+              "Sivòltaj (power surge) se yon ogmantasyon sibit ak kout nan kouran elektrik, souvan lakòz loray, chanjman nan rezo elektrik la, oswa menm limen gwo aparèy (tankou yon klima) sou menm sikwi a. Yon sèl sivòltaj ka domaje definitivman yon carte mère oswa alimantasyon machin nan. Yon \"pwotèktè sivòltaj\" (surge protector) oswa yon UPS (Uninterruptible Power Supply) absòbe eksè sa a anvan li rive nan aparèy ou.",
+              "Tanperati ekstrèm, kit cho kit frèt, afekte pyès elektwonik yo sou tan. Chalè twò wo akselere \"vyeyisman\" pyès yo (pa egzanp, batri ki degrade pi vit), pandan frèt ekstrèm ka lakòz kondansasyon (ti gout dlo) anndan aparèy la lè l pase sibitman soti nan yon anviwònman frèt a yon anviwònman cho — se poutèt sa yo konseye tann yon aparèy adapte a tanperati anviwonnman an anvan w limen l apre yon chanjman brital.",
+              "Likid se youn nan pi gwo kòz domaj iregilye sou aparèy elektwonik — yon ti gout dlo ka kreye yon \"kout sikwi\" (short circuit) ki domaje pyès enteryè yo pou tout tan. Si yon likid vide sou yon aparèy, premye reflèks se etenn li e debranche l imedyatman (pa eseye limen l pou \"tcheke\"), epi tann li seche konplètman (plizyè jou pafwa) anvan eseye relimen l.",
+              "Transpò ak manipilasyon aparèy yo mande atansyon tou: yon laptop ki tonbe menm de yon ti wotè ka domaje disk entèn li (sitou si se yon HDD tradisyonèl ak pyès mekanik), e yon telefòn san pwotèksyon (koki, filè) ka kraze ekran li nan yon sèl tonbe. Akseswa pwoteksyon senp (sak rembouraj, koki, filè ekran) prevyen anpil frè reparasyon.",
+              "Enstalasyon lojisyèl san verifye sous li se yon lòt risk souvan inyore: telechaje yon aplikasyon oswa yon \"kraking\" lojisyèl soti sou yon sit ki pa ofisyèl ka enstale malveyan (malware) ansanm ak lojisyèl la. Yon prensip senp men efikas: pa janm enstale lojisyèl soti sou yon sous w pa konnen oswa pa fè konfyans, menm si l pwomèt yon vèsyon \"gratis\" yon pwodui peyan.",
+              "Anviwònman kote yon aparèy opere a enpòtan tou: pousyè, sab, ak imidite twò fò (komen nan kèk zòn twopikal) ka antre nan aparèy la pa twou ventilasyon e akimile sou kat elektwonik yo sou tan, kreye koneksyon ki pa dwe egziste e lakòz pàn entèmitan. Yon kabinèt oswa ka pwoteksyon senp pou aparèy fiks (tankou yon sèvè oswa yon routeur) ka alonje lavi yo anpil nan anviwònman difisil.",
+              "Fè yon plan pou aparèy k ap rete san sèvi pandan lontan (yon machin biwo pandan vakans, pa egzanp) — etenn li konplètman olye kite l nan mòd veyè (sleep), debranche l nan kouran pou evite risk sivòltaj pandan absans lan, e si posib kouvri l pou evite akimilasyon pousyè."
+            ],
             "terms": [
               {
                 "term": "Sivòltaj",
@@ -1114,20 +1214,29 @@
               {
                 "term": "Sovgad (backup)",
                 "def": "Yon dezyèm kopi done enpòtan yo, pou ou pa pèdi yo si aparèy la domaje."
+              },
+              {
+                "term": "UPS (Uninterruptible Power Supply)",
+                "def": "Aparèy ki bay kouran sekou tanporè e pwoteje kont sivòltaj lè gen pàn kouran."
+              },
+              {
+                "term": "Kout sikwi (Short circuit)",
+                "def": "Yon koneksyon elektrik iregilye, souvan lakòz likid, ki ka domaje pyès elektwonik yo."
+              },
+              {
+                "term": "Anviwònman operasyonèl",
+                "def": "Kondisyon fizik (pousyè, imidite, tanperati) kote yon aparèy opere; afekte dirèkteman lavi li."
               }
             ],
-            "example": "Lage yon laptop ouvri sou yon kabann oswa yon kousen ka bloke twou ventilasyon l, fè l chofe twòp e redui lavi pyès anndan l yo.",
-            "summary": "Pwoteksyon kont chalè, likid, chòk, ak sivòltaj — plis fè sovgad regilye — alonje lavi aparèy ou yo.",
-            "question": {
-              "q": "Poukisa fè sovgad (backup) enpòtan?",
-              "options": [
-                "Pou pa pèdi done enpòtan si aparèy la domaje",
-                "Pou fè òdinatè a limen pi vit",
-                "Pou chanje koulè ekran an",
-                "Pou ogmante vitès Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lage yon laptop ouvri sou yon kabann oswa yon kousen ka bloke twou ventilasyon l, fè l chofe twòp e redui lavi pyès anndan l yo.\n\nEgzanp anplis: yon biznis ki pa gen UPS pèdi tout travay yon jounen lè yon pàn kouran brital fèmen tout òdinatè yo san yo pa gen tan sove travay yo — yon senp UPS 15,000 goud ta ka evite pèt sa a nèt.",
+            "pitfalls": [
+              "Mete yon laptop sou yon sifas mou (kabann, kousen, kouvèti) ki bouche twou ventilasyon anba l — sa fè l chofe twòp e ka redui lavi batri ak lòt pyès li.",
+              "Relimen yon aparèy imedyatman apre li fin pran likid, panse se pi vit pou \"tcheke\" si l toujou mache — sa ogmante risk kout sikwi pandan sèl bagay ki te nesesè se tann li seche.",
+              "Pa gen okenn kalite pwoteksyon sivòltaj sou aparèy enpòtan (sèvè, òdinatè biwo) nan yon zòn kote pàn kouran ak varyasyon vòltaj fout.",
+              "Kite yon sèvè oswa routeur ekspoze nan yon anviwònman pousyè oswa imid san okenn pwoteksyon, panse se sèlman gwo aparèy ki bezwen pwoteksyon sa a.",
+              "Travay sou yon aparèy elektwonik ki toujou konekte nan kouran — toujou debranche anvan nenpòt manipilasyon fizik enteryè."
+            ],
+            "summary": "Pwoteksyon kont chalè, likid, chòk, ak sivòltaj — plis fè sovgad regilye ak evite lojisyèl ki soti nan sous ensèten — alonje lavi aparèy ou yo e evite pèt done ki ta ka trè chè."
           }
         }
       ]
@@ -1143,7 +1252,16 @@
           "ready": true,
           "content": {
             "icon": "network",
-            "intro": "Yon rezo enfòmatik se yon gwoup aparèy ki konekte ansanm pou pataje enfòmasyon — de telefòn ki konekte nan menm Wi-Fi a deja fòme yon ti rezo.",
+            "intro": "Yon rezo enfòmatik se yon gwoup aparèy ki konekte ansanm pou pataje enfòmasyon — de telefòn ki konekte nan menm Wi-Fi a deja fòme yon ti rezo. Konprann prensip debaz rezo yo se yon pati esansyèl travay yon teknisyen k ap enstale antèn Starlink, Canal+, oswa nenpòt sistèm ki konekte a entènèt.",
+            "theory": [
+              "Yon rezo fèt pou reponn a yon sèl bezwen fondamantal: pèmèt plizyè aparèy pataje resous — done, fichye, enprimant, oswa aksè entènèt — san chak aparèy pa bezwen yon koneksyon separe pou chak sèvis. San rezo, chak òdinatè ta dwe gen pwòp enprimant pa li, pwòp koneksyon entènèt pa li, san okenn fason pou pataje fichye ak lòt moun san yon kle USB.",
+              "Chak aparèy ki konekte sou yon rezo gen yon \"adrès\" ki pèmèt lòt aparèy jwenn li — sou yon rezo lokal, se adrès IP (Internet Protocol), yon seri nimewo tankou 192.168.1.15, ki idantifye chak aparèy de fason inik pandan l konekte. San adrès sa yo, enfòmasyon pa ta konnen ki aparèy pou voye bay — se tankou chak kay nan yon vil bezwen yon adrès pou lapòs ka jwenn li.",
+              "Pwotokòl yo se règ ki pèmèt aparèy diferan (yon telefòn Samsung ak yon laptop Windows, pa egzanp) kominike san pwoblèm malgre yo fèt pa diferan konpayi. Pwotokòl ki pi konni se TCP/IP, ki se baz tout entènèt modèn — li defini kijan done yo dwe divize an ti pake pou voye, ak kijan yo dwe ranbòte nan lòd kòrèk la lè yo rive.",
+              "Yon rezo ka òganize an plizyè \"topoloji\" — fason aparèy yo konekte youn ak lòt. Topoloji \"etwal\" (star), ki pi komen jodi a, gen tout aparèy konekte a yon sèl pwen santral (yon routeur oswa switch) — si yon kab kase, sèlman yon aparèy afekte, pa tout rezo a. Ansyen topoloji \"ane\" (bus), kote tout aparèy pataje yon sèl kab, fè tout rezo a tonbe si yon sèl pwen gen pwoblèm.",
+              "Byen pou separe ant yon rezo ak Entènèt limenm se enpòtan: yon rezo lokal (ki ka egziste san okenn koneksyon entènèt, tankou de òdinatè konekte dirèkteman ak yon kab pou pataje fichye) se diferan de Entènèt, ki se \"rezo tout rezo yo\" — yon gwo rezo mondyal ki konekte milyon de rezo lokal yo ansanm.",
+              "Yon lòt kategori rezo enpòtan se rezo \"client-sèvè\" (client-server) kont rezo \"paregal-a-paregal\" (peer-to-peer). Nan yon modèl client-sèvè, yon machin santral (sèvè) founi resous bay lòt machin yo (klian) — se konsa pifò sit entènèt fonksyone, kote sèvè a kenbe tout paj la ak ba chak vizitè kopi li lè yo mande l. Nan yon rezo peer-to-peer, chak aparèy ka toulède mande e bay resous, san yon sèl pwen santral obligatwa.",
+              "Firewall (miray dife) se yon eleman sekirite ki filtre trafik ant yon rezo entèn ak Entènèt, otorize sèlman koneksyon ki respekte règ definisyon. Pifò routeur gen yon firewall debaz entegre ki aktive pa default, men yon teknisyen ki konfigire yon rezo biznis ka bezwen ajiste règ sa yo pou otorize sèten sèvis espesifik (tankou yon kamera siveyans aksesib a distans) san ekspoze tout rezo a san nesesite."
+            ],
             "terms": [
               {
                 "term": "Rezo (network)",
@@ -1156,20 +1274,26 @@
               {
                 "term": "Pwotokòl",
                 "def": "Yon seri règ ki fè de aparèy konprann youn lòt sou yon rezo."
+              },
+              {
+                "term": "Adrès IP",
+                "def": "Yon seri nimewo (egzanp 192.168.1.15) ki idantifye yon aparèy de fason inik sou yon rezo."
+              },
+              {
+                "term": "TCP/IP",
+                "def": "Pwotokòl baz ki pèmèt tout entènèt modèn fonksyone, divize done an ti pake pou voye yo."
+              },
+              {
+                "term": "Client-sèvè",
+                "def": "Modèl rezo kote yon machin santral (sèvè) founi resous bay lòt machin yo (klian)."
               }
             ],
-            "example": "Lè plizyè moun nan yon biwo konekte sou menm enprimant lan atravè Wi-Fi, yo tout fè pati menm rezo lokal la, e yo ka tout voye dokiman pou enprime san kab.",
-            "summary": "Yon rezo konekte aparèy ansanm pou yo pataje enfòmasyon ak resous tankou yon enprimant oswa yon koneksyon entènèt.",
-            "question": {
-              "q": "Kisa yon \"nœud\" nan yon rezo?",
-              "options": [
-                "Chak aparèy ki konekte nan rezo a",
-                "Yon kalite kab elektrik",
-                "Yon viris enfòmatik",
-                "Yon lojisyèl tablo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè plizyè moun nan yon biwo konekte sou menm enprimant lan atravè Wi-Fi, yo tout fè pati menm rezo lokal la, e yo ka tout voye dokiman pou enprime san kab.\n\nEgzanp anplis: yon teknisyen k ap enstale Wi-Fi nan yon biwo tcheke adrès IP chak aparèy pou konfime yo tout sou menm rezo a lè yon enprimant pa vle parèt sou lis aparèy yon lòt òdinatè — souvan se paske de aparèy yo konekte sou de rezo Wi-Fi diferan san moun nan pa konnen sa.",
+            "pitfalls": [
+              "Konfonn \"rezo lokal\" ak \"Entènèt\" — yon rezo lokal ka fonksyone pafètman san okenn koneksyon entènèt, e konprann sa ede dyagnostike si pwoblèm nan se lokal oswa li soti nan founisè entènèt la.",
+              "Konfonn yon pwoblèm rezo lokal ak yon pwoblèm Entènèt — tcheke si de aparèy lokal ka kominike ant yo anvan sipoze se founisè entènèt la ki gen pwoblèm."
+            ],
+            "summary": "Yon rezo konekte aparèy ansanm pou yo pataje enfòmasyon ak resous tankou yon enprimant oswa yon koneksyon entènèt, gras a adrès IP ak pwotokòl tankou TCP/IP ki pèmèt yo kominike malgre diferans mak ak modèl."
           }
         },
         {
@@ -1178,7 +1302,16 @@
           "ready": true,
           "content": {
             "icon": "lanwifi",
-            "intro": "LAN ak WAN se de gwosè diferan rezo, e Wi-Fi se yon fason pou konekte san fil. Konnen diferans yo ede w konprann kijan enfòmasyon vwayaje soti lakay ou rive sou lòt bò mond lan.",
+            "intro": "LAN ak WAN se de gwosè diferan rezo, e Wi-Fi se yon fason pou konekte san fil. Konnen diferans yo ede w konprann kijan enfòmasyon vwayaje soti lakay ou rive sou lòt bò mond lan, e ede w dyagnostike pwoblèm koneksyon ak plis presizyon.",
+            "theory": [
+              "LAN (Local Area Network) kouvri yon zòn jeyografik limite — yon kay, yon biwo, oswa yon lekòl — e tipikman apatyen ak jere pa yon sèl òganizasyon oswa fanmi. Tout aparèy nan menm LAN ka kominike dirèkteman san pase pa Entènèt, se poutèt sa yon rezo lokal ka toujou travay (pataje fichye, enprime) menm si koneksyon entènèt la kase.",
+              "WAN (Wide Area Network) konekte plizyè LAN separe pa gwo distans jeyografik — Entènèt mondyal la se pi gwo egzanp WAN ki egziste. Yon antrepriz ak biwo nan Pòtoprens ak nan Okap, pa egzanp, ka konekte de LAN separe sa yo atravè yon WAN pou kreye yon sèl rezo vityèl ki pèmèt anplwaye nan toulède vil yo pataje done tankou si yo te nan menm biwo a.",
+              "Wi-Fi se yon teknoloji ki transfòme siyal rezo a an onn radyo pou pèmèt aparèy konekte san fil fizik. Chak estanda Wi-Fi (802.11ac, 802.11ax ke yo rele tou Wi-Fi 6) ofri vitès ak pòte diferan — estanda ki pi resan yo jeneralman pi vit men ka gen pòte pi kout nan kèk ka, selon konsepsyon antèn ak anviwònman fizik la (miray, materyo konstriksyon).",
+              "Fréquans Wi-Fi yo (2.4 GHz ak 5 GHz) gen karakteristik diferan: 2.4 GHz vwayaje pi lwen ak travèse miray pi byen, men li pi lan e pi souvan ankonbre (paske anpil aparèy itilize l); 5 GHz pi rapid men pòte l pi kout e li gen plis difikilte travèse miray epè. Yon teknisyen k ap enstale yon routeur modèn ki ofri toulède frekans yo konfigire chak aparèy selon bezwen li — yon kamera siveyans lwen ka benefisye de 2.4 GHz, pandan yon òdinatè toupre routeur a ka itilize 5 GHz pou maksimòm vitès.",
+              "Zòn mò Wi-Fi (dead zones) rive lè siyal la twò fèb pou rive nan sèten pati yon kay oswa biwo, souvan akòz distans ak miray épè oswa materyo metalik. Solisyon komen yo enkli repozisyone routeur a nan yon pozisyon santral, ajoute yon \"extender\" (ki repete siyal la), oswa enstale yon sistèm \"mesh\" ki itilize plizyè pwen aksè pou kouvri tout kay la.",
+              "Wi-Fi 6 (802.11ax) ak vèsyon pi resan yo pa sèlman ofri plis vitès — yo jere tou pi byen anpil aparèy konekte an menm tan san pèfòmans pa bese twòp. Sa patikilyèman itil nan biwo oswa kay kote anpil aparèy (telefòn, laptop, kamera siveyans, aparèy entelijan) konekte sou menm rezo a an menm tan, yon senaryo kote ansyen estanda yo te konn vin ralanti anpil.",
+              "Non rezo (SSID) ak modpas yon Wi-Fi dwe chwazi ak atansyon: yon SSID ki idantifye twò presizeman yon kliyan (non konplè, adrès) ka ekspoze enfòmasyon ki pa nesesè; e yon modpas fò (melanj lèt, chif, senbòl, omwen 12 karaktè) pwoteje kont moun ki eseye devine l oswa itilize zouti otomatik pou kraze l."
+            ],
             "terms": [
               {
                 "term": "LAN (Local Area Network)",
@@ -1191,20 +1324,26 @@
               {
                 "term": "Wi-Fi",
                 "def": "Teknoloji ki pèmèt konekte ak yon rezo san fil, lè yo itilize onn radyo."
+              },
+              {
+                "term": "Bande 2.4 GHz / 5 GHz",
+                "def": "De frekans Wi-Fi diferan; 2.4GHz pi lwen e pi lan, 5GHz pi vit men pòte l pi kout."
+              },
+              {
+                "term": "Zòn mò Wi-Fi (Dead zone)",
+                "def": "Pati yon espas kote siyal Wi-Fi a twò fèb pou konekte kòrèkteman."
+              },
+              {
+                "term": "Wi-Fi 6 (802.11ax)",
+                "def": "Dènye estanda Wi-Fi ki jere pi byen anpil aparèy konekte an menm tan san pèdi pèfòmans."
               }
             ],
-            "example": "Rezo Wi-Fi lakay ou se yon LAN; men lè w konekte sou yon sit entènèt ki host sou lòt bò mond lan, w ap pase atravè yon WAN pou rive la.",
-            "summary": "LAN se ti rezo lokal, WAN se gwo rezo long distans, e Wi-Fi se mwayen san fil pou konekte sou youn nan yo.",
-            "question": {
-              "q": "Kisa yon LAN (Local Area Network)?",
-              "options": [
-                "Yon rezo ki kouvri yon ti zòn tankou yon kay oswa biwo",
-                "Yon kalite viris enfòmatik",
-                "Yon rezo ki kouvri tout mond lan sèlman",
-                "Yon kalite enprimant"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Rezo Wi-Fi lakay ou se yon LAN; men lè w konekte sou yon sit entènèt ki host sou lòt bò mond lan, w ap pase atravè yon WAN pou rive la.\n\nEgzanp anplis: yon kliyan rapòte \"Wi-Fi a bon nan salon men pa mache nan chanm dèyè a\" — yon sentòm klasik zòn mò, ke yon teknisyen rezoud swa pa deplase routeur a pi santral, swa pa ajoute yon pwen aksè siplemantè nan zòn ki afekte a.",
+            "pitfalls": [
+              "Mete routeur a nan yon kwen oswa anndan yon gwo meb metalik, panse pozisyon pa fè diferans — pozisyon santral ak elve toujou bay pi bon kouvèti.",
+              "Chwazi yon routeur ki gen sèlman bande 2.4GHz pou yon kay ak anpil aparèy e gwo bezwen vitès — sa limite pèfòmans global rezo a san nesesite."
+            ],
+            "summary": "LAN se ti rezo lokal, WAN se gwo rezo long distans, e Wi-Fi se mwayen san fil pou konekte sou youn nan yo; chwa bande (2.4GHz/5GHz) ak pozisyon routeur a detèmine kalite kouvèti ak vitès yon kliyan jwenn."
           }
         },
         {
@@ -1213,7 +1352,16 @@
           "ready": true,
           "content": {
             "icon": "router",
-            "intro": "Routeur, modem, ak switch se twa aparèy kle ki fè yon rezo lakay oswa biwo fonksyone, men yo chak gen yon wòl diferan.",
+            "intro": "Routeur, modem, ak switch se twa aparèy kle ki fè yon rezo lakay oswa biwo fonksyone, men yo chak gen yon wòl diferan. Konfizyon ant twa aparèy sa yo trè komen pami kliyan, e eksplike yo byen fè pati travay pedagojik yon teknisyen.",
+            "theory": [
+              "Modem se pwen antre koneksyon entènèt lakay yon kliyan — li tradwi siyal ki soti nan founisè a (pa kab, fib, oswa satelit) nan yon fòma sistèm enfòmatik lakay la ka konprann. San modem, pa gen okenn fason pou kay la kominike ak rezo founisè entènèt la ditou — se li ki fè \"konvèsyon\" ant de mond teknik diferan.",
+              "Routeur a pran koneksyon entènèt sa a (ki soti nan modem lan) e li \"pataje\" li bay plizyè aparèy lakay la, swa pa kab Ethernet swa pa Wi-Fi. Yon routeur tou jere trafik entèn rezo lakay la — li asiyen adrès IP lokal yo bay chak aparèy e dirije enfòmasyon pou yo rive bon kote. Jodi a, pifò aparèy founisè entènèt yo bay se yon konbinezon \"modem-routeur\" nan yon sèl bwat, sa ki rann konfizyon ant de aparèy sa yo pi komen toujou.",
+              "Switch a ogmante kantite pò kab disponib lè yon routeur pa gen ase pò pou konekte tout aparèy ak kab (Ethernet) yon biwo bezwen. Yon switch senp pa pran okenn desizyon enteligan sou trafik — li jis relaye done ant aparèy ki konekte sou li; pandan yon routeur jwe yon wòl pi \"entèlijan\" ki enkli jesyon adrès ak sekirite debaz.",
+              "Pozisyon fizik chak aparèy enpòtan: modem lan dwe pre antre kab/fib founisè a rive a, pandan routeur a benefisye yon pozisyon santral ak elve pou optimize kouvèti Wi-Fi. Yon switch, li menm, ka plase prè de yon gwoup aparèy ki bezwen konekte pa kab (tankou plizyè òdinatè biwo nan yon menm sal), evite bezwen tire anpil long kab dirèkteman nan routeur a.",
+              "Lè yon kliyan di \"entènèt mwen pa mache\", premye bagay pou tcheke se kote pwoblèm nan ye nan chèn nan: èske limyè modem lan endike koneksyon ak founisè a bon (souvan yon LED espesifik); si wi, èske routeur a resevwa done nan men modem lan; si wi tou, èske pwoblèm nan sèlman sou yon aparèy espesifik (ki endike yon pwoblèm nan aparèy sa a, pa rezo a antye).",
+              "Anpil routeur modèn ofri yon fonksyon \"QoS\" (Quality of Service) ki pèmèt priyoritize sèten kalite trafik sou lòt — pa egzanp, bay priyorite a apèl videyo pandan yon telechajman gwo fichye ap fèt an background, pou evite apèl la koupi oswa vin mal pandan telechajman an kontinye. Konfigire QoS byen itil espesyalman nan yon biwo kote plizyè itilizasyon rezo konpetisyone pou menm bandwidth la.",
+              "Mete ajou \"firmware\" (lojisyèl entèn) yon routeur regilyèman enpòtan menm jan ak mizajou sou yon òdinatè — fabrikan yo pibliye mizajou pou korije vilnerabilite sekirite ak amelyore estabilite. Anpil moun pa janm mete ajou routeur yo apre premye enstalasyon an, kite yo ekspoze a vilnerabilite ki konnen e deja korije nan nouvo vèsyon yo."
+            ],
             "terms": [
               {
                 "term": "Modem",
@@ -1226,20 +1374,26 @@
               {
                 "term": "Switch",
                 "def": "Aparèy ki konekte plizyè aparèy ansanm pa kab, san li menm bay aksè entènèt dirèkteman."
+              },
+              {
+                "term": "Modem-routeur konbine",
+                "def": "Yon sèl aparèy ki fè toulède fonksyon modem ak routeur, komen jodi a nan pifò kay."
+              },
+              {
+                "term": "Pò Ethernet",
+                "def": "Koneksyon fizik pou kab rezo (RJ45) sou yon routeur, switch, oswa òdinatè."
+              },
+              {
+                "term": "QoS (Quality of Service)",
+                "def": "Fonksyon ki pèmèt priyoritize sèten kalite trafik rezo (egzanp apèl videyo) sou lòt."
               }
             ],
-            "example": "Modem lan resevwa entènèt la soti nan founisè a; routeur a konekte ak modem lan epi li pataje Wi-Fi a bay telefòn ak laptop ki nan kay la.",
-            "summary": "Modem konekte w ak founisè a, routeur pataje koneksyon an bay tout aparèy yo, switch ogmante kantite pò kab disponib.",
-            "question": {
-              "q": "Ki wòl yon routeur jwe nan yon rezo lakay?",
-              "options": [
-                "Li pataje koneksyon entènèt la bay plizyè aparèy",
-                "Li enprime dokiman",
-                "Li konsève foto telefòn ou",
-                "Li chanje vwa yon videyo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Modem lan resevwa entènèt la soti nan founisè a; routeur a konekte ak modem lan epi li pataje Wi-Fi a bay telefòn ak laptop ki nan kay la.\n\nEgzanp anplis: yon biwo ak 12 òdinatè men routeur ki gen sèlman 4 pò Ethernet ajoute yon switch 16 pò konekte sou youn nan pò routeur yo, pou l ka bay tout 12 òdinatè yo yon koneksyon kab estab san depann sou Wi-Fi.",
+            "pitfalls": [
+              "Eseye rezoud yon pwoblèm entènèt san tcheke pa lòd chèn aparèy yo (founisè → modem → routeur → switch → aparèy final) — sote dirèkteman nan konklizyon san izole kote vrè pwoblèm nan ye.",
+              "Pa chanje modpas default routeur a apre enstalasyon — sa kite rezo a vilnerab a moun ki konekte san otorizasyon."
+            ],
+            "summary": "Modem konekte w ak founisè a, routeur pataje koneksyon an bay tout aparèy yo, switch ogmante kantite pò kab disponib — konprann chèn sa a ede yon teknisyen izole rapidman kote yon pwoblèm koneksyon vrèman ye."
           }
         },
         {
@@ -1248,7 +1402,16 @@
           "ready": true,
           "content": {
             "icon": "fiber",
-            "intro": "Fib optik se youn nan teknoloji ki pi rapid pou transmèt enfòmasyon — li itilize limyè ki vwayaje nan ti fil vit kon yon lè, olye siyal elektrik nan kwiv klasik la.",
+            "intro": "Fib optik se youn nan teknoloji ki pi rapid pou transmèt enfòmasyon — li itilize limyè ki vwayaje nan ti fil vit kon yon lè, olye siyal elektrik nan kwiv klasik la. Pou yon teknisyen ki travay ak koneksyon entènèt divès kalite nan Ayiti, konprann avantaj ak limit fib optik ede konseye kliyan sou bon chwa teknoloji selon kote yo ye.",
+            "theory": [
+              "Fib optik transmèt done kòm enpilsyon limyè atravè yon fil fèt an vè oswa plastik trè fen, pwoteje pa plizyè kouch izolasyon. Paske limyè vwayaje pi vit e pèdi mwens enèji pase siyal elektrik sou long distans, fib optik ka transmèt plis done sou distans pi long san pèt kalite siyal, konpare ak kab kwiv tradisyonèl (tankou kab telefòn ansyen yo).",
+              "Bandwidth (lajè bann) mezire kantite enfòmasyon ki ka pase nan yon moman — yon fason senp pou vizyalize sa se konpare ak yon wout: plis liy wout genyen, plis machin ka pase an menm tan san anbouteyaj. Yon koneksyon fib optik ofri souvan dè santèn Mbps rive plizyè Gbps, konpare ak koneksyon DSL tradisyonèl ki limite a kèk Mbps sèlman.",
+              "Latans (latency) mezire tan li pran pou yon ti pake done fè ale-tounen ant de pwen — se pa menm bagay ak vitès/bandwidth. Yon koneksyon ka gen bon bandwidth (anpil done ka pase) men move latans (chak echanj pran tan), sa ki afekte espesyalman aktivite ki mande reyaksyon rapid tankou jwèt an liy oswa apèl videyo — yon latans wo fè moun yo \"pale youn sou lòt\" nan yon apèl videyo akòz delè a.",
+              "Enstalasyon fib optik mande ekipman espesyal diferan de kwiv: yon \"ONT\" (Optical Network Terminal) oswa \"ONU\" konvèti siyal limyè a an siyal elektrik sistèm kay la ka itilize, anvan li rive nan routeur a. Koub ak tòde yon kab fib twò red ka kraze fil vè fen anndan l, se poutèt sa enstalatè fib yo swiv règ presi sou rayon koubi minimòm pandan enstalasyon an.",
+              "An Ayiti, enstalasyon fib optik rete limite sitou nan gwo vil yo akòz kout enfrastrikti enpòtan ki nesesè pou tire kab sou long distans, patikilyèman nan zòn mòn oswa izole. Se egzakteman gap sa a ki fè teknoloji tankou entènèt satelit vin yon altènatif enpòtan pou zòn kote fib pa ko rive.",
+              "Gen de kategori prensipal fib optik: monomòd (single-mode), ki itilize pou long distans (dè kilomèt) ak gwo vitès, e miltimòd (multimode), ki pi bon mache men limite a distans pi kout (anviwon 2 km maksimòm), souvan itilize anndan yon sèl bilding oswa kanpis. Konnen diferans sa a enpòtan lè w ap planifye yon enstalasyon pou pa achte move kalite kab pou distans vize a.",
+              "Lè w ap mezire pèfòmans yon koneksyon fib, de direksyon yo konte: \"download\" (vitès resevwa done, pou gade videyo oswa telechaje fichye) ak \"upload\" (vitès voye done, pou anvoye fichye oswa fè yon apèl videyo). Anpil ofrisè entènèt ofri yon vitès download trè wo men yon vitès upload pi ba — sa enpòtan pou konnen si yon kliyan bezwen fè anpil vizyokonferans oswa anvoye gwo fichye souvan."
+            ],
             "terms": [
               {
                 "term": "Fib optik",
@@ -1261,20 +1424,22 @@
               {
                 "term": "Latans (latency)",
                 "def": "Tan li pran pou yon siyal fè ale-tounen ant de pwen — mwens latans, pi rapid reyaksyon an."
+              },
+              {
+                "term": "ONT/ONU",
+                "def": "Aparèy ki konvèti siyal limyè fib optik la an siyal elektrik pou sistèm kay la itilize."
+              },
+              {
+                "term": "Monomòd vs Miltimòd",
+                "def": "De kategori fib optik; monomòd pou long distans, miltimòd pou kout distans (anndan yon bilding)."
               }
             ],
-            "example": "Lè yon biznis ap fè gwo videokonferans san koupi, souvan se paske yo gen yon koneksyon fib optik ki ba yo plis bandwidth pase yon senp koneksyon kwiv klasik.",
-            "summary": "Fib optik transmèt done pi vit ak limyè, e li souvan ba moun pi bon vitès ak mwens latans pase ansyen teknoloji yo.",
-            "question": {
-              "q": "Kisa fib optik itilize pou transmèt done?",
-              "options": [
-                "Limyè",
-                "Dlo",
-                "Lè",
-                "Son"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon biznis ap fè gwo videokonferans san koupi, souvan se paske yo gen yon koneksyon fib optik ki ba yo plis bandwidth pase yon senp koneksyon kwiv klasik.\n\nEgzanp anplis: de kliyan Pòtoprens gen menm \"vitès afiche\" (100 Mbps) sou kontra yo, men youn ap jwe jwèt an liy san pwoblèm pandan lòt la gen delè pèsistan — diferans lan ka eksplike pa yon pwoblèm latans olye bandwidth, souvan lye ak kalite enfrastrikti ant kay la ak sèvè founisè a.",
+            "pitfalls": [
+              "Koube yon kab fib optik twò red pandan enstalasyon (pase l nan yon kwen trè file) — sa ka kraze fil vè fen anndan l san okenn dega vizib nan deyò kab la.",
+              "Melanje konektè/kab monomòd ak miltimòd san adaptatè kòrèk — yo pa fonksyone ansanm e ka lakòz pèt siyal total."
+            ],
+            "summary": "Fib optik transmèt done pi vit ak limyè, e li souvan ba moun pi bon vitès (bandwidth) ak mwens latans pase ansyen teknoloji yo, men enstalasyon li mande ekipman espesyal e li limite jan li disponib nan zòn izole."
           }
         },
         {
@@ -1283,11 +1448,20 @@
           "ready": true,
           "content": {
             "icon": "satnet",
-            "intro": "Entènèt satelit (tankou Starlink) voye siyal la soti nan yon satelit nan syèl la rive nan yon antèn lakay ou, olye pase pa gwo kab anba tè. Sa itil anpil kote kab fib pa ko rive.",
+            "intro": "Entènèt satelit (tankou Starlink) voye siyal la soti nan yon satelit nan syèl la rive nan yon antèn lakay ou, olye pase pa gwo kab anba tè. Sa itil anpil kote kab fib pa ko rive — e se egzakteman pou rezon sa a teknisyen Dam's Tech yo espesyalize nan enstalasyon ak aliyman antèn satelit pou kominote ayisyen yo.",
+            "theory": [
+              "Satelit jewostasyonè rete fiks sou menm pozisyon anwo tè a, trè lwen (~35,786 km) — se teknoloji ansyen fourniseur satelit yo itilize (tankou kèk sèvis televizyon). Avantaj li se yon antèn ka rete pwente nan menm direksyon san jan li bouje; dezavantaj prensipal li se yon gwo latans (delè) akòz distans ekstrèm siyal la dwe vwayaje — souvan 500-700 milisegond ale-tounen, ki fè l pa ideyal pou jwèt an liy oswa apèl videyo rapid.",
+              "Satelit ki pre tè a (LEO, Low Earth Orbit) vwayaje nan yon altitid trè pi ba (anviwon 550 km pou Starlink), e yo vwayaje trè vit — yo fè tou tè a an apeprè 90 minit. Paske yo pi pre, latans pi ba anpil (anviwon 20-40 milisegond), ki fè yo pi bon pou aktivite entèraktif. Men paske chak satelit LEO pa rete fiks anlè yon zòn, sistèm nan bezwen dè santèn satelit k ap travay ansanm pou kenbe yon kouvèti kontinyèl.",
+              "Antèn/teminal Starlink la swiv satelit yo otomatikman pandan yo vwayaje nan syèl la, chanje konstamman kiyès satelit li konekte avè l pou kenbe pi bon siyal la. Sa vle di antèn nan bezwen yon \"vi ouvè\" (clear view) sou yon gwo pòsyon syèl la — nenpòt obstak enpòtan (pyebwa, kay, mòn) ka entèwonp koneksyon an tanporèman lè satelit aktyèl la pase dèyè obstak sa a.",
+              "Aliyman antèn nan se youn nan etap ki pi kritik nan enstalasyon: menm si antèn modèn yo gen yon sistèm otomatik ki ede yo jwenn pi bon pozisyon, enstalatè a dwe toujou chwazi yon kote fizik ki ofri yon \"ouvèti syèl\" maksimòm (idealman san okenn obstak sou tout orizon an, oswa omwen nan direksyon kote satelit yo pase a). Yon aplikasyon konpayon (tankou app Starlink lan) souvan montre yon \"analiz obstak\" ki ede konfime si pozisyon chwazi a bon anvan enstalasyon final la.",
+              "Kondisyon metewolojik ekstrèm (gwo lapli, van fò) ka afekte kalite siyal entènèt satelit, patikilyèman ak frekans wo yo itilize. Men pou pifò sitiyasyon kotidyen, entènèt satelit modèn ofri yon fyab trè bon, e li rete youn nan sèl opsyon reyalis pou kominote ki lwen gwo vil kote ni kab kwiv ni fib optik pa janm rive.",
+              "Enstalasyon yon antèn satelit mande tou konsiderasyon sou estabilite estriktirèl kote l ap plase — yon tèt kay (twati) oswa yon poto solid ak baz byen fiksye evite antèn nan deplase ak van fò, sa ki ta ka entèwonp koneksyon an oswa menm domaje aparèy la sou tan long. Yon teknisyen Dam's Tech toujou verifye solidite baz enstalasyon an anvan l konsidere travay la fini.",
+              "Konsomasyon enèji yon antèn satelit se yon faktè pratik enpòtan an Ayiti kote kouran pa toujou konstan — konbine antèn nan ak yon sous enèji altènatif (batri, panno solè) ka asire kontinwite sèvis pandan koupi kouran, yon konsiderasyon teknisyen Dam's Tech yo souvan diskite ak kliyan yo pandan planifikasyon enstalasyon an."
+            ],
             "terms": [
               {
                 "term": "Satelit jewostasyonè",
-                "def": "Yon satelit ki rete fiks sou menm pozisyon anwo tè a, trè lwen (~35 786 km)."
+                "def": "Yon satelit ki rete fiks sou menm pozisyon anwo tè a, trè lwen (~35,786 km)."
               },
               {
                 "term": "Satelit ki pre tè a (LEO)",
@@ -1296,20 +1470,26 @@
               {
                 "term": "Antèn/teminal",
                 "def": "Aparèy lakay ou ki voye/resevwa siyal ak satelit la."
+              },
+              {
+                "term": "Vi ouvè (Clear view)",
+                "def": "Yon pòsyon syèl san obstak kote antèn nan ka wè satelit yo pou kenbe bon koneksyon."
+              },
+              {
+                "term": "Analiz obstak (Obstruction analysis)",
+                "def": "Fonksyon nan aplikasyon konpayon antèn satelit ki detekte obstak ki ka entèwonp siyal la."
+              },
+              {
+                "term": "Estabilite estriktirèl",
+                "def": "Solidite fizik yon baz enstalasyon antèn, enpòtan pou rezistans kont van ak move tan."
               }
             ],
-            "example": "Nan yon zòn mòn kote pa gen kab fib ki rive, yon antèn Starlink ka bay yon fanmi koneksyon entènèt san yo pa bezwen tann konpayi telefòn lokal la tire kab.",
-            "summary": "Entènèt satelit pèmèt zòn ki lwen gwo vil yo gen aksè entènèt, san bezwen gwo enfrastrikti kab anba tè.",
-            "question": {
-              "q": "Poukisa entènèt satelit itil nan zòn ki lwen oswa difisil pou rive ladan yo?",
-              "options": [
-                "Paske li pa bezwen gwo kab fib anba tè",
-                "Paske li pi bon mache pase tout lòt koneksyon",
-                "Paske li sèlman mache lannwit",
-                "Paske li mande yon kab Ethernet trè long"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Nan yon zòn mòn kote pa gen kab fib ki rive, yon antèn Starlink ka bay yon fanmi koneksyon entènèt san yo pa bezwen tann konpayi telefòn lokal la tire kab.\n\nEgzanp anplis: yon teknisyen k ap enstale yon antèn pou yon kliyan nan yon zòn ak anpil pye bwa itilize aplikasyon konpayon an pou idantifye yon kwen lakou a ak pi piti kantite obstak, menm si se pa kote kliyan an te panse ki pi pratik okòmansman.",
+            "pitfalls": [
+              "Enstale antèn nan toupre yon gwo pyebwa oswa miray ki pral grandi oswa chanje pozisyon nan lavni, san konsidere kijan sa ka afekte \"vi ouvè\" a sou tan long.",
+              "Enstale antèn nan sou yon baz ki pa estab (tankou yon sipò tanporè oswa fèb) — van fò ka deplase antèn nan e entèwonp koneksyon oswa domaje l."
+            ],
+            "summary": "Entènèt satelit pèmèt zòn ki lwen gwo vil yo gen aksè entènèt san bezwen gwo enfrastrikti kab anba tè; teknoloji LEO modèn (tankou Starlink) bay yon latans ba gras a distans kout ak yon rezo dè santèn satelit, men mande yon aliyman/vi syèl prekòz pou bon fonksyònman."
           }
         }
       ]
