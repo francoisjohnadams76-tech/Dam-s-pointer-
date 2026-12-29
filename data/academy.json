@@ -1505,33 +1505,51 @@
           "ready": true,
           "content": {
             "icon": "code",
-            "intro": "Pwogramasyon se fason moun yo bay yon òdinatè enstriksyon presi, etap pa etap, pou l fè yon travay — kreye yon sit entènèt, yon aplikasyon, oswa menm yon jwèt.",
+            "intro": "Pwogramasyon se ekri enstriksyon presi pou yon òdinatè egzekite, nan yon lang li ka konprann. Konprann prensip debaz pwogramasyon ouvri pòt pou kreye sit entènèt, aplikasyon, ak otomatize tach ki ta pran twòp tan si yo fèt manyèlman — yon konpetans ki vin pi presye chak jou nan ekonomi dijital la.",
+            "theory": [
+              "Yon lang pwogramasyon se yon seri règ ak senntaks ki pèmèt yon moun ekri enstriksyon yon òdinatè ka egzekite. Kontrèman ak lang moun pale yo (franse, kreyòl, anglè), yon lang pwogramasyon dwe trè presi — yon sèl ti erè ortograf oswa yon siy ki manke (tankou yon pwen-vigil oswa yon parantèz) ka anpeche tout pwogram nan fonksyone, pandan yon moun ka toujou konprann yon fraz menm si gen yon ti erè ladan.",
+              "Gen plizyè gwo kategori lang pwogramasyon selon sa yo itilize pou: lang pou paj entènèt (HTML, CSS, JavaScript), lang pou aplikasyon jeneral (Python, Java, C++), ak lang pou aplikasyon mobil (Swift pou iPhone, Kotlin pou Android). Chwa lang la depann de sa w vle kreye a — yon moun ki vle kreye yon sit entènèt kòmanse ak HTML/CSS/JavaScript, pandan yon moun ki vle analize gwo done kòmanse plis ak Python.",
+              "Lojik pwogramasyon baze sou kèk konsèp fondamantal ki rete menm nan prèske tout lang: varyab (yon \"bwat\" ki kenbe yon valè, tankou yon nimewo oswa yon tèks), kondisyon (\"si sa a vre, fè sa; sinon fè yon lòt bagay\"), ak boukle (\"repete yon aksyon plizyè fwa\"). Konprann twa konsèp sa yo byen se baz pou aprann nenpòt lang pwogramasyon, paske yo parèt nan tout.",
+              "Erè nan kòd (bugs) se yon pati nòmal ak inevitabl nan pwogramasyon — menm pwogramè ki pi eksperimante yo fè yo chak jou. Pwosesis pou jwenn ak korije erè yo rele \"debogaj\" (debugging), e li souvan reprezante pi gwo pati tan yon pwogramè pase, pi plis pase ekri nouvo kòd. Aprann li mesaj erè yo e konprann kisa yo vle di se yon konpetans esansyèl.",
+              "Pou kòmanse aprann pwogramasyon san okenn depans, gen anpil resous gratis an liy (tankou freeCodeCamp, W3Schools, ak Codecademy) ki ofri leson entèaktif. Pi bon fason pou aprann se pratike dirèkteman — li teyori san ekri okenn kòd pa konstwi kapasite reyèl la, menm jan li yon liv sou kuizin pa fè moun nan vin yon bon kwizinye san l pa janm antre nan kwizin nan.",
+              "Anviwònman devlopman (IDE, Integrated Development Environment) se lojisyèl espesyal pwogramè yo itilize pou ekri kòd — li ofri koloray sentaks (koulè diferan pou chak tip mo), deteksyon erè otomatik, ak zouti pou teste kòd rapidman. VS Code (Visual Studio Code), gratis e trè popilè, se youn nan IDE ki pi itilize jodi a pou prèske tout lang pwogramasyon."
+            ],
             "terms": [
               {
-                "term": "Kòd (code)",
-                "def": "Tèks ekri nan yon lang pwogramasyon ki bay òdinatè a enstriksyon."
-              },
-              {
                 "term": "Lang pwogramasyon",
-                "def": "Yon seri règ ak mo (tankou HTML, JavaScript, Python) pou kominike ak yon òdinatè."
+                "def": "Yon seri règ ak senntaks ki pèmèt yon moun ekri enstriksyon yon òdinatè ka egzekite."
               },
               {
-                "term": "Ba (bug)",
-                "def": "Yon erè nan kòd la ki fè pwogram nan pa fonksyone jan li dwe."
+                "term": "Varyab",
+                "def": "Yon \"bwat\" ki kenbe yon valè (nimewo, tèks, elatriye) ke pwogram nan ka itilize ak chanje."
+              },
+              {
+                "term": "Kondisyon (If/Else)",
+                "def": "Yon estrikti lojik ki egzekite kòd diferan selon si yon sitiyasyon vre oswa fo."
+              },
+              {
+                "term": "Boukle (Loop)",
+                "def": "Yon estrikti ki repete yon aksyon plizyè fwa san bezwen reekri menm kòd la."
+              },
+              {
+                "term": "Debogaj (Debugging)",
+                "def": "Pwosesis pou jwenn ak korije erè (bugs) nan yon pwogram."
+              },
+              {
+                "term": "IDE (Integrated Development Environment)",
+                "def": "Lojisyèl espesyal pou ekri, teste, ak debogaj kòd, tankou VS Code."
+              },
+              {
+                "term": "Algorithm",
+                "def": "Yon seri etap lojik ki rezoud yon pwoblèm espesifik, baz tout pwogram."
               }
             ],
-            "example": "Yon pwogramè ka ekri yon seri enstriksyon ki di: \"si itilizatè a klike bouton sa a, montre mesaj sa a\" — se sa ki fè yon bouton sou yon sit oswa yon app reyaji.",
-            "summary": "Pwogramasyon se bay òdinatè enstriksyon klè, etap pa etap, nan yon lang li ka konprann.",
-            "question": {
-              "q": "Kisa yo rele yon erè nan kòd yon pwogram?",
-              "options": [
-                "Yon bug",
-                "Yon dosye",
-                "Yon routeur",
-                "Yon selil"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti egzanp lojik pwogramasyon: \"si laj yon moun pi gran pase 18, afiche 'ou se yon granmoun'; sinon afiche 'ou se yon minè'\" — se yon kondisyon senp men li reprezante baz tout desizyon otomatik yon pwogram konplèks ka pran.\n\nEgzanp anplis: yon moun k ap aprann pwogramasyon pou premye fwa souvan kòmanse ak yon pwogram ki afiche \"Bonjou Mond\" sou ekran — yon tradisyon nan domèn nan ki pèmèt konfime anviwònman pwogramasyon an byen enstale anvan w ale pi lwen.",
+            "pitfalls": [
+              "Eseye aprann anpil lang pwogramasyon an menm tan olye konsantre sou youn jiskaske w konprann li byen — konsèp debaz yo (varyab, kondisyon, boukle) transfere ant lang yo, kidonk pwofondè nan youn pi itil pase sifas nan plizyè.",
+              "Eseye memorize sentaks chak lang pa kè san konprann lojik ki dèyè l — pi bon pwogramè yo konprann konsèp yo e chèche sentaks egzak lè yo bezwen l, olye memorize tout bagay."
+            ],
+            "summary": "Pwogramasyon se ekri enstriksyon presi pou òdinatè egzekite, baze sou konsèp fondamantal (varyab, kondisyon, boukle) ki rete menm atravè tout lang; pratike dirèkteman ak aprann debogaj se kle pou pwogrese."
           }
         },
         {
@@ -1540,33 +1558,58 @@
           "ready": true,
           "content": {
             "icon": "html",
-            "intro": "HTML se lang debaz ki bati estrikti yon paj entènèt — tankou chapant yon kay. Chak tit, paragraf, imaj, ak bouton sou yon sit kòmanse ak yon ti bout HTML.",
+            "intro": "HTML (HyperText Markup Language) se lang baz ki bati estrikti chak paj entènèt sou planèt la. Li pa yon \"vrè\" lang pwogramasyon nan sans teknik strik (li pa gen lojik tankou kondisyon oswa boukle), men se yon lang \"makaj\" ki defini kisa chak eleman yon paj ye — yon tit, yon paragraf, yon imaj.",
+            "theory": [
+              "Yon dokiman HTML òganize an \"balèz\" (tags) ki chak antoure yon moso kontni epi di navigatè a kijan pou trete l. Pa egzanp, `<h1>` di navigatè a \"sa se gwo tit prensipal la\", pandan `<p>` di \"sa se yon paragraf tèks nòmal\". Pifò balèz yo vini an pè — yon balèz louvèti (`<p>`) ak yon balèz fèmti (`</p>`) ki make kote kontni an kòmanse ak fini.",
+              "Estrikti yon paj HTML swiv yon chapant estanda: `<html>` antoure tout dokiman an, `<head>` kontni enfòmasyon ki pa afiche dirèkteman (tankou tit onglè a ak lyen a style), ak `<body>` kontni tout sa k ap afiche sou paj la vrèman — tèks, imaj, bouton, elatriye. Chak paj entènèt ou janm vizite swiv menm chapant debaz sa a, menm si rezilta final la parèt trè diferan.",
+              "Lyen ipètèks (hyperlinks), balèz `<a>`, se sa ki fè Entènèt \"konekte\" — yo pèmèt yon paj mennen dirèkteman nan yon lòt, kit se sou menm sit la oswa sou yon sit totalman diferan. Non \"HyperText\" nan HTML sòti jisteman nan kapasite sa a — tèks ki pa sèlman li men ki ka mennen aktivman nan lòt dokiman.",
+              "Eleman semantik (semantic elements) tankou `<header>`, `<nav>`, `<article>`, ak `<footer>` te ajoute nan vèsyon pi resan HTML pou bay plis sans ak estrikti a, pa sèlman pou aparans. Yon navigatè, yon motè rechèch (Google), oswa yon zouti aksesibilite pou moun ki pa wè byen ka tout konprann estrikti paj la pi byen lè w itilize eleman sa yo olye jis `<div>` jenerik pou tout bagay.",
+              "Fòmilè (forms), ak balèz `<form>` ak `<input>`, se mekanis ki pèmèt itilizatè yon sit antre enfòmasyon — yon non, yon imel, yon modpas — ke sit la ka trete. Chak fwa w ranpli yon fòm kontak oswa w konekte sou yon kont sou entènèt, se eleman HTML sa yo k ap travay dèyè sèn nan.",
+              "Validasyon HTML (verifye ke kòd la swiv règ estanda yo kòrèkteman) itil pou idantifye erè ki ka pa parèt imedyatman nan navigatè a men ki ka lakòz pwoblèm nan lòt navigatè oswa aparèy. Gen zouti gratis an liy (W3C Validator) ki tcheke yon paj HTML e siyale balèz ki manke fèmen oswa ki mal plase."
+            ],
             "terms": [
               {
-                "term": "HTML",
-                "def": "HyperText Markup Language — lang ki defini estrikti ak kontni yon paj entènèt."
+                "term": "Balèz (Tag)",
+                "def": "Mak ki antoure yon moso kontni HTML pou di navigatè a kijan pou trete l, egzanp <p> ak </p>."
               },
               {
-                "term": "Balèz (tag)",
-                "def": "Mo ant chevwon (< >) ki di nan ki kategori yon moso kontni ye — egzanp <h1> pou yon gwo tit."
+                "term": "HTML (HyperText Markup Language)",
+                "def": "Lang baz ki defini estrikti ak kontni chak paj entènèt."
               },
               {
-                "term": "Navigatè (browser)",
-                "def": "Pwogram ki li kòd HTML yon paj epi montre l jan li dwe parèt."
+                "term": "Lyen (Hyperlink)",
+                "def": "Balèz <a> ki pèmèt yon paj mennen dirèkteman nan yon lòt dokiman oswa sit."
+              },
+              {
+                "term": "Eleman semantik",
+                "def": "Balèz tankou <header>, <nav>, <footer> ki bay sans ak estrikti klè a yon paj, pa jis aparans."
+              },
+              {
+                "term": "Fòmilè (Form)",
+                "def": "Eleman HTML ki pèmèt itilizatè antre enfòmasyon pou yon sit trete."
+              },
+              {
+                "term": "Validasyon HTML",
+                "def": "Pwosesis verifye ke kòd HTML swiv règ estanda yo, pou evite pwoblèm afichaj enprevizib."
+              },
+              {
+                "term": "Atribi (Attribute)",
+                "def": "Enfòmasyon siplemantè yo ajoute anndan yon balèz HTML, egzanp href nan <a href=\"...\">."
               }
             ],
-            "example": "Yon balèz <h1>Byenveni</h1> di navigatè a: \"montre mo 'Byenveni' kòm yon gwo tit prensipal\" — se konsa chak paj entènèt òganize.",
-            "summary": "HTML bay estrikti ak kontni debaz yon paj entènèt; se premye etap pou aprann devlopman web.",
-            "question": {
-              "q": "Kisa HTML sèvi pou fè sou yon sit entènèt?",
-              "options": [
-                "Bay estrikti ak kontni paj la",
-                "Konekte Wi-Fi a",
-                "Kalkile bidjè yon biznis",
-                "Enprime dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti paj HTML senp ta gen ladan l `<h1>Byenveni</h1>` pou yon gwo tit, swiv pa `<p>Men premye paj mwen.</p>` pou yon paragraf — navigatè a konvèti otomatikman balèz sa yo an yon paj vizyèlman fòmate san w pa fè okenn lòt travay.\n\nEgzanp anplis: yon biznis lokal k ap kreye premye sit entènèt li kòmanse ak yon estrikti HTML senp — yon antèt ak non biznis la, yon seksyon \"Sèvis nou ofri\", ak yon seksyon \"Kontakte nou\" ak yon fòmilè senp — anvan menm panse a CSS oswa JavaScript.",
+            "steps": [
+              "Kreye yon fichye tèks senp epi sove l ak ekstansyon .html.",
+              "Ajoute chapant debaz la: <html>, <head> ak yon <title>, epi <body>.",
+              "Anndan <body>, ajoute yon <h1> pou tit prensipal la ak yon oswa de <p> pou tèks.",
+              "Ouvri fichye a dirèkteman nan yon navigatè entènèt (double-klike sou li) pou wè rezilta a.",
+              "Modifye kontni an epi rafrechi navigatè a pou wè chanjman yo an tan reyèl."
+            ],
+            "pitfalls": [
+              "Bliye fèmen yon balèz (egzanp ekri <p> san janm mete </p>) — sa ka lakòz tout rès paj la afiche yon fason enprevizib oswa kraze estrikti a.",
+              "Kopye-kole estrikti HTML soti sou lòt sit san konprann sa chak pati fè — sa anpeche aprantisaj reyèl e ka enpòte erè oswa move pratik san w pa konnen sa."
+            ],
+            "summary": "HTML bati estrikti chak paj entènèt atravè balèz ki defini tit, paragraf, lyen, ak fòmilè; konprann chapant debaz li (html/head/body) se premye etap pou kreye nenpòt sit entènèt."
           }
         },
         {
@@ -1575,33 +1618,52 @@
           "ready": true,
           "content": {
             "icon": "css",
-            "intro": "CSS se lang ki bay yon paj entènèt aparans vizyèl li — koulè, gwosè tèks, espasman, ak pozisyon eleman yo. Si HTML se chapant kay la, CSS se penti ak dekorasyon an.",
+            "intro": "CSS (Cascading Style Sheets) se lang ki responsab pou aparans vizyèl yon paj entènèt — koulè, gwosè, pozisyon, espasman. Si HTML bati \"eskèlèt\" yon paj, CSS se sa ki bay li \"po\" ak \"rad\" — san CSS, tout sit entènèt ta parèt tankou yon dokiman tèks senp san okenn estil.",
+            "theory": [
+              "CSS fonksyone pa \"seleksyonè\" (selectors) ki vize sèten eleman HTML epi aplike règ stil sou yo. Pa egzanp, yon règ `p { color: blue; }` di navigatè a \"tout paragraf yo dwe gen tèks ble\". Fòs CSS la se nan kapasite pou w aplike yon menm estil sou dè santèn eleman an menm kou, olye modifye chak youn manyèlman nan HTML la.",
+              "Modèl \"bwat\" (box model) se konsèp santral nan CSS: chak eleman HTML trete kòm yon rektang ki gen kontni, \"padding\" (espas anndan bòdi a), \"border\" (bòdi limenm), ak \"margin\" (espas deyò bòdi a ki separe l ak lòt eleman). Konprann modèl sa a esansyèl pou kontwole espasman ak pozisyon eleman yo sou yon paj san sipriz.",
+              "Mo \"Cascading\" nan non CSS la refere a fason règ yo aplike lè gen plizyè règ ki ka afekte menm eleman an — règ ki pi espesifik oswa ki vini pi ta nan kòd la jeneralman genyen. Konprann lòd priyorite sa a (ke yo rele \"spesifisite\") enpòtan pou konprann poukisa yon estil pa aplike jan w te espere, menm lè kòd la sanble kòrèk.",
+              "Flexbox ak CSS Grid se de sistèm layout modèn ki fasilite anpil kreye aranjman konplèks (plizyè kolòn, eleman santre, aranjman ki reponn a gwosè ekran an) san rekouri a teknik ansyen ki te konplike (tankou \"float\"). Pifò sit modèn jodi a itilize youn oswa toulède sistèm sa yo pou jere layout jeneral yo.",
+              "Responsive design (konsepsyon ki adapte) se pratik kreye yon sit ki parèt byen sou tout gwosè ekran — yon gwo ekran òdinatè, yon tablèt, ak yon ti ekran telefòn. CSS itilize \"media queries\" (`@media`) pou aplike règ diferan selon lajè ekran an, sa ki enpòtan anpil jodi a lè majorite trafik sit entènèt yo soti nan aparèy mobil.",
+              "Preprocesè CSS tankou Sass oswa Less ajoute fonksyonalite avanse (varyab, fonksyon, enbrikasyon règ) ke CSS debaz pa gen natirèlman, sa ki fasilite jesyon gwo pwojè ak anpil fichye stil. Men pou aprann premye baz yo, CSS senp san okenn preprocesè sifizan e rekòmande anvan ale nan zouti pi avanse sa yo.",
+              "Varyab CSS (CSS custom properties, ekri ak `--non-varyab`) pèmèt defini yon valè yon sèl fwa (tankou yon koulè mak) epi reyitilize l nan tout fèy stil la — si koulè a chanje pita, yon sèl modifikasyon aplike toupatou olye chèche-ranplase chak itilizasyon manyèlman."
+            ],
             "terms": [
               {
-                "term": "CSS",
-                "def": "Cascading Style Sheets — lang ki kontwole aparans (koulè, fòm, pozisyon) yon paj HTML."
+                "term": "CSS (Cascading Style Sheets)",
+                "def": "Lang ki defini aparans vizyèl (koulè, gwosè, pozisyon) yon paj HTML."
               },
               {
-                "term": "Sélekteur",
-                "def": "Fason CSS idantifye ki eleman HTML pou l aplike yon style."
+                "term": "Seleksyonè (Selector)",
+                "def": "Pati CSS ki vize ki eleman HTML pou aplike yon règ stil sou yo."
+              },
+              {
+                "term": "Modèl bwat (Box model)",
+                "def": "Konsèp ki trete chak eleman HTML kòm yon rektang ak kontni, padding, border, ak margin."
+              },
+              {
+                "term": "Flexbox / Grid",
+                "def": "De sistèm layout CSS modèn ki fasilite kreye aranjman konplèks san teknik ansyen."
               },
               {
                 "term": "Responsive design",
-                "def": "Yon sit ki ajiste byen aparans li selon gwosè ekran an (telefòn, tablèt, òdinatè)."
+                "def": "Pratik kreye yon sit ki adapte aparans li selon gwosè ekran aparèy la (telefòn, tablèt, òdinatè)."
+              },
+              {
+                "term": "Preprocesè CSS (Sass/Less)",
+                "def": "Zouti ki ajoute fonksyonalite avanse (varyab, fonksyon) sou CSS debaz, itil pou gwo pwojè."
+              },
+              {
+                "term": "Varyab CSS",
+                "def": "Valè reyitilizab defini yon sèl fwa (ak --non) e aplike toupatou nan yon fèy stil."
               }
             ],
-            "example": "Yon règ CSS senp tankou `h1 { color: blue; }` di: \"tout gwo tit yo (h1) dwe parèt an ble\" — san sa, tèks la ta rete nwa pa defo.",
-            "summary": "CSS tranfòme yon estrikti HTML senp an yon paj ki bèl, byen òganize e byen koulè.",
-            "question": {
-              "q": "Kisa CSS kontwole sou yon paj entènèt?",
-              "options": [
-                "Aparans vizyèl la (koulè, fòm, pozisyon)",
-                "Vitès Wi-Fi a",
-                "Kantite batri telefòn nan",
-                "Non fichye yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon règ CSS senp `.titre { font-size: 24px; color: #333; }` fè tout eleman ki gen klas \"titre\" parèt ak yon gwosè tèks 24 pixel ak yon koulè gri fonse, konsistan sou tout paj la san w pa bezwen repete menm estil la chak fwa.\n\nEgzanp anplis: menm estrikti HTML a ka parèt konplètman diferan selon CSS — se egzakteman menm fason yon moun ka abiye menm kò a ak diferan rad pou yon okazyon fòmèl oswa kazyèl.",
+            "pitfalls": [
+              "Itilize `!important` nan prèske chak règ CSS pou \"fòse\" yon estil aplike — sa kraze sistèm priyorite natirèl CSS la e fè kòd la trè difisil pou modifye pita paske tout bagay vin \"konpetisyone\" pou menm nivo priyorite a.",
+              "Kòmanse aprann yon preprocesè CSS (Sass) anvan menm konprann byen CSS debaz — sa ajoute konplèksite san rezon lè w poko menm mèt fondasyon an."
+            ],
+            "summary": "CSS kontwole tout aparans vizyèl yon paj atravè seleksyonè ki vize eleman HTML yo, modèl bwat la pou espasman, ak sistèm tankou Flexbox pou layout — ak responsive design ki asire bon aparans sou tout gwosè ekran."
           }
         },
         {
@@ -1610,33 +1672,52 @@
           "ready": true,
           "content": {
             "icon": "javascript",
-            "intro": "JavaScript se lang ki bay yon sit entènèt kapasite reyaji ak aksyon itilizatè a — klike yon bouton, ranpli yon fòm, oswa chanje kontni san rechaje tout paj la.",
+            "intro": "JavaScript se lang pwogramasyon ki bay yon paj entènèt \"lavi\" — li pèmèt eleman reyaji a aksyon itilizatè a (klik, tape, defile) san bezwen rechaje tout paj la chak fwa. Si HTML se eskèlèt la e CSS se po a, JavaScript se mouvman ak reyaksyon aparèy la.",
+            "theory": [
+              "JavaScript pèmèt yon paj reyaji an tan reyèl san rechaje — lè w klike yon bouton \"like\" sou rezo sosyal, konte a monte imedyatman san paj la rechaje, gras a JavaScript k ap modifye dirèkteman kontni an nan navigatè a. Kapasite sa a, ke yo rele manipilasyon DOM (Document Object Model), se youn nan rezon ki fè entènèt modèn vin entèaktif konpare ak premye paj estatik ane 1990 yo.",
+              "Evènman (events) se aksyon itilizatè a pran — klik sou yon bouton, tape sou yon tach, soumèt yon fòmilè — ke JavaScript ka \"koute\" epi reponn a yo. Yon \"event listener\" se kòd ki di \"lè evènman sa a rive, egzekite fonksyon sa a\" — se fondasyon tout entèaktivite nan yon sit entènèt modèn.",
+              "Fonksyon (functions) se blòk kòd reyitilizab ke w ka \"rele\" plizyè fwa san reekri menm lojik la chak fwa. Pa egzanp, yon fonksyon \"kalkileTotal()\" ka rele chak fwa yon itilizatè ajoute yon atik nan panye acha an liy, san bezwen ekri kalkil la nouvèl chak fwa.",
+              "JavaScript ka kominike ak sèvè yo san rechaje tout paj la, atravè yon teknik rele \"fetch\" oswa \"AJAX\" — se sa k ap pèmèt yon kat ki montre rezilta rechèch san rechaje tout paj la, oswa yon flux rezo sosyal ki chaje nouvo pòs pandan w ap defile san w pa janm \"klike sou paj swivan\".",
+              "API (Application Programming Interface) se yon fason pou yon pwogram kominike ak yon lòt — yon sit meteyo ka itilize API yon sèvis meteyolojik pou jwenn done aktyèl yo, olye kreye pwòp done yo. JavaScript souvan sèvi kòm \"pon\" ki konekte paj entènèt ou a ak API sa yo pou chèche done aktyèl san itilizatè a pa menm remake konplèksite dèyè sèn nan.",
+              "Konsòl navigatè a (Developer Console, aksesib ak F12 sou pifò navigatè) se zouti endispansab pou debogaj JavaScript — li montre erè ki rive pandan egzekisyon kòd la, ak li pèmèt teste ti bout kòd dirèkteman san modifye fichye prensipal la. Aprann itilize konsòl sa a byen aksilere anpil pwosesis aprantisaj ak depanaj.",
+              "Estokaj navigatè (localStorage) pèmèt yon aplikasyon JavaScript sovgade ti enfòmasyon dirèkteman sou aparèy itilizatè a — tankou prefrerans yon tèm koulè, oswa kontni yon lis tach — pou yo rete menm si itilizatè a fèmen navigatè a epi li retounen pita."
+            ],
             "terms": [
               {
                 "term": "JavaScript",
-                "def": "Lang pwogramasyon ki ajoute entèaktivite ak lojik nan yon paj entènèt."
+                "def": "Lang pwogramasyon ki bay paj entènèt kapasite reyaji ak chanje san rechaje tout paj la."
               },
               {
-                "term": "Evènman (event)",
-                "def": "Yon aksyon itilizatè a fè — klike, tape, deplase sourit la — ki ka deklanche yon reyaksyon nan kòd la."
+                "term": "DOM (Document Object Model)",
+                "def": "Reprezantasyon estrikti yon paj HTML ke JavaScript ka li ak modifye an tan reyèl."
               },
               {
-                "term": "Fonksyon",
-                "def": "Yon gwoup enstriksyon ki gen yon non, ki ka itilize plizyè fwa san reekri l."
+                "term": "Evènman (Event)",
+                "def": "Aksyon itilizatè a pran (klik, tape, defile) ke JavaScript ka koute e reponn a yo."
+              },
+              {
+                "term": "Fonksyon (Function)",
+                "def": "Blòk kòd reyitilizab ke w ka rele plizyè fwa san reekri menm lojik la."
+              },
+              {
+                "term": "API (Application Programming Interface)",
+                "def": "Fason estanda pou yon pwogram kominike ak yon lòt, pou chèche oswa voye done."
+              },
+              {
+                "term": "Konsòl Navigatè (Developer Console)",
+                "def": "Zouti entegre nan navigatè yo (F12) ki montre erè JavaScript ak pèmèt teste kòd dirèkteman."
+              },
+              {
+                "term": "localStorage",
+                "def": "Mekanis JavaScript ki sovgade ti done dirèkteman sou aparèy itilizatè a, ant sesyon navigasyon."
               }
             ],
-            "example": "Lè w ranpli yon fòm sou entènèt e li di w imedyatman \"modpas la twò kout\" san paj la pa rechaje, se JavaScript ki fè verifikasyon sa a an tan reyèl.",
-            "summary": "JavaScript bay yon sit \"lavi\" — kapasite reyaji, verifye, ak chanje bagay san rechaje tout paj la.",
-            "question": {
-              "q": "Kisa JavaScript ajoute nan yon paj entènèt ke HTML ak CSS pa fè?",
-              "options": [
-                "Entèaktivite ak reyaksyon ak aksyon itilizatè a",
-                "Koulè background la",
-                "Gwosè tèks la",
-                "Non domèn sit la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti egzanp JavaScript senp: lè yon itilizatè klike yon bouton \"Montre plis\", JavaScript detekte evènman klik la epi li chanje kèk tèks ki te kache pou l vin vizib, san okenn rechajman paj.\n\nEgzanp anplis: yon sit lokal k ap vann pwodui itilize JavaScript pou mete ajou kantite atik ak pri total yon panye acha imedyatman chak fwa kliyan an ajoute oswa retire yon pwodui, san rechaje tout paj la chak fwa.",
+            "pitfalls": [
+              "Ekri tout kòd JavaScript yon aplikasyon konplèks nan yon sèl gwo fichye san okenn òganizasyon an fonksyon separe — sa fè kòd la trè difisil pou li, teste, oswa modifye pita.",
+              "Inyore mesaj erè ki parèt nan konsòl navigatè a, panse yo pa enpòtan si paj la \"sanble\" mache — anpil erè ka pase inapèsi men toujou afekte fonksyonalite yon jan oswa yon lòt."
+            ],
+            "summary": "JavaScript bay yon paj kapasite reyaji an tan reyèl ak aksyon itilizatè a, atravè evènman, fonksyon reyitilizab, ak kapasite kominike ak sèvè/API san rechaje tout paj la."
           }
         },
         {
@@ -1644,34 +1725,41 @@
           "title": "Kreye yon ti aplikasyon.",
           "ready": true,
           "content": {
-            "icon": "appmake",
-            "intro": "Kreye yon ti aplikasyon konbine tout sa ou aprann nan modil sa a: estrikti (HTML), aparans (CSS), ak lojik/entèaktivite (JavaScript) — twa pati sa yo travay ansanm pou fè yon zouti ki itil.",
+            "icon": "app",
+            "intro": "Konbine HTML, CSS, ak JavaScript ansanm pèmèt kreye yon ti aplikasyon fonksyonèl — yon kalkilatris, yon lis tach (to-do list), oswa yon jwèt senp. Pase de konprann teyorik twa lang sa yo a konstwi yon bagay konkrè se etap ki pi satisfezan nan aprann pwogramasyon.",
+            "theory": [
+              "Kreye yon ti aplikasyon mande konbine wòl chak lang: HTML bay estrikti a (bouton, chan tèks, zòn afichaj), CSS bay aparans lan (koulè, aliyman, gwosè), ak JavaScript bay konpòtman an (sa k ap pase lè w klike yon bouton). Yon pwojè senp tankou yon kalkilatris, pa egzanp, bezwen bouton nimewo ak operasyon (HTML), aranjman an griy pwòp (CSS), ak lojik kalkil la (JavaScript).",
+              "Planifye anvan ekri kòd se yon pratik ki ekonomize anpil tan — defini klèman ki sa aplikasyon an dwe fè (yon sèl fonksyon byen fèt pi bon pase plizyè fonksyon mal fèt), kisa itilizatè a antre, ak kisa l dwe wè kòm rezilta, anvan menm louvri yon editè kòd. Pwogramè eksperimante yo souvan desine yon \"croquis\" senp sou papye anvan yo kòmanse ekri kòd.",
+              "Teste yon aplikasyon pandan w ap devlope l (olye tann li fini konplètman) pèmèt jwenn ak korije erè pi vit, lè kòd la toujou fre nan tèt ou. Teste chak ti fonksyonalite separeman (yon bouton, yon kalkil) anvan w ale nan pwochen an evite akimilasyon erè ki ta pi difisil pou izole si w teste sèlman nan fen.",
+              "Depi yon aplikasyon fèt ak HTML/CSS/JavaScript senp, li ka fonksyone dirèkteman nan nenpòt navigatè modèn san bezwen enstalasyon konplèks oswa yon sèvè — sa fè l yon fason ekselan pou kòmanse aprann konstwi bagay reyèl san depans finansye oswa teknik siplemantè.",
+              "Yon fwa yon premye ti aplikasyon fini e li fonksyone, pataje l ak lòt moun (fanmi, zanmi, oswa menm an liy) pou jwenn fidbak se yon pwochen etap enpòtan — sa ede idantifye bagay ki pa klè oswa ki ka amelyore, yon pratik ki rete valab menm nan pwojè pwofesyonèl pi gwo yo.",
+              "Sistèm kontwòl vèsyon (version control), ak Git kòm zouti pi popilè, pèmèt yon pwogramè sovgade istwa chanjman kòd li yo e retounen a yon vèsyon anvan si yon nouvo chanjman kraze yon bagay. Menm pou yon ti pwojè pèsonèl, aprann baz Git (kreye yon \"repository\", fè yon \"commit\") se yon abitid ki ka ekonomize anpil fristrasyon lè bagay mal pase."
+            ],
             "terms": [
               {
-                "term": "Pwojè pratik",
-                "def": "Yon ti aplikasyon konplè w kreye pou w pratike sa w aprann yo ansanm."
+                "term": "Entegrasyon (Integration)",
+                "def": "Pwosesis konbine HTML, CSS, ak JavaScript ansanm pou kreye yon aplikasyon fonksyonèl."
               },
               {
-                "term": "Debogaj (debugging)",
-                "def": "Pwosesis pou jwenn ak korije erè (bug) nan yon pwogram."
+                "term": "Planifikasyon pwojè",
+                "def": "Defini klèman sa yon aplikasyon dwe fè anvan kòmanse ekri kòd, pou ekonomize tan."
               },
               {
-                "term": "Tès (test)",
-                "def": "Verifye si chak fonksyon yon aplikasyon mache jan li dwe anvan ou konsidere l fini."
+                "term": "Tès inkremantal",
+                "def": "Teste chak ti fonksyonalite separeman pandan devlopman, olye tann tout bagay fini."
+              },
+              {
+                "term": "Git / Kontwòl vèsyon",
+                "def": "Sistèm ki sovgade istwa chanjman yon pwojè kòd, pèmèt retounen a yon vèsyon anvan si nesesè."
               }
             ],
-            "example": "Yon ti kalkilatris senp sou entènèt se yon bon premye pwojè: HTML bay bouton yo, CSS fè yo bèl, e JavaScript fè kalkil la lè itilizatè a klike.",
-            "summary": "Yon ti pwojè pratik se pi bon fason pou konsolide HTML, CSS ak JavaScript ansanm e vrèman konprann kijan yo travay ansanm.",
-            "question": {
-              "q": "Ki twa teknoloji ki travay ansanm pou fè yon ti aplikasyon entènèt entèraktif?",
-              "options": [
-                "HTML, CSS ak JavaScript",
-                "Word, Excel ak PowerPoint",
-                "Wi-Fi, Bluetooth ak USB",
-                "RAM, CPU ak GPU"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon egzanp konkrè pou kòmanse: yon \"lis tach\" (to-do list) senp kote itilizatè a ka tape yon tach nan yon chan tèks, peze yon bouton \"Ajoute\", epi wè tach la parèt nan yon lis anba — sa demontre toulède konsèp HTML (fòmilè), CSS (aparans lis la), ak JavaScript (ajoute eleman nan lis la dinamikman).\n\nEgzanp anplis: yon jèn devlopè Ayisyen k ap kòmanse pòtfolyo li kreye yon ti \"konvètisè goud-dola\" senp kòm premye pwojè — yon pwojè ki itil lokalman e ki demontre konpetans teknik debaz li bay yon anplwayè potansyèl.",
+            "pitfalls": [
+              "Eseye konstwi yon aplikasyon konplèks (ak anpil fonksyonalite) kòm premye pwojè, olye kòmanse ak yon bagay trè senp e konplete l nèt anvan ajoute konplèksite.",
+              "Pa gen okenn sovgad (backup) oswa istwa chanjman pou yon pwojè kòd — si yon chanjman kraze aplikasyon an e w pa gen kopi anvan, tout travay la ka pèdi.",
+              "Pa dokimante oswa kòmante kòd la ditou — kèk semèn pita, menm pwogramè ki te ekri l ka bliye poukisa yon pati espesifik te ekri konsa."
+            ],
+            "summary": "Konstwi yon ti aplikasyon konbine wòl chak lang (HTML pou estrikti, CSS pou aparans, JavaScript pou konpòtman); planifye anvan, teste pandan w ap devlope, e pataje rezilta a pou fidbak se yon bon woutin pou pwogrese kòm pwogramè."
           }
         }
       ]
@@ -1687,33 +1775,47 @@
           "ready": true,
           "content": {
             "icon": "firmware",
-            "intro": "Firmwèr se yon kalite espesyal lojisyèl ki enstale dirèkteman nan materyèl yon aparèy, pou l konn kijan pou l fonksyone depi premye segond li limen. Se yon pon ant materyèl la ak gwo sistèm operasyon an.",
+            "intro": "Firmwèr se yon kalite lojisyèl espesyal ki enstale dirèkteman sou pyès materyèl yon aparèy (enprimant, routeur, antèn satelit) pou kontwole fonksyònman debaz li. Konprann firmwèr se esansyèl pou nenpòt teknisyen k ap travay ak ekipman espesyalize tankou antèn Starlink oswa Canal+.",
+            "theory": [
+              "Firmwèr diferan de lojisyèl aplikasyon nòmal (tankou Word oswa yon jwèt) nan sans ke li entegre pi fon ak materyèl la — li souvan enstale sou yon chip memwa espesyal (ROM oswa flash memory) dirèkteman nan aparèy la, e li demare anvan menm sistèm operasyon prensipal la. Se firmwèr ki fè yon routeur \"konnen\" kijan pou l dirije trafik rezo, oswa yon antèn satelit \"konnen\" kijan pou l kominike ak satelit yo.",
+              "Prèske tout aparèy elektwonik modèn gen firmwèr — pa sèlman òdinatè ak telefòn, men tou routeur, enprimant, kamera siveyans, aparèy entelijan (smart TV, ampoul konekte), ak antèn satelit. Konplèksite firmwèr la varye anpil: yon ti aparèy senp ka gen kèk kilo-oktèt kòd, pandan yon antèn satelit modèn ka gen yon firmwèr osi konplèks ke yon sistèm operasyon konplè.",
+              "Kontrèman ak lojisyèl aplikasyon ke itilizatè final la ka chanje oswa dezenstale fasilman, firmwèr se pi \"fiks\" e li jeneralman mande yon pwosesis espesifik (souvan rele \"flash\" oswa \"mizajou firmwèr\") pou chanje l. Yon mizajou firmwèr ki echwe nan mitan pwosesis la ka \"brike\" (brick) yon aparèy — sa vle di rann li konplètman initilizab, san okenn fason senp pou reparel.",
+              "Firmwèr aparèy rezo yo (routeur, antèn satelit) resevwa mizajou regilyèman soti nan fabrikan an pou korije boug sekirite, amelyore pèfòmans, oswa ajoute fonksyonalite. Pou aparèy tankou antèn Starlink, mizajou firmwèr yo souvan aplike otomatikman nan background san itilizatè a pa menm remake sa — yon teknisyen k ap depane yon antèn ta dwe konnen verifye si yon mizajou resan ka lye ak yon pwoblèm resan.",
+              "Firmwèr opensource (kòd ouvè) egziste tou pou kèk kalite aparèy, kote kominote devlopè yo ka modifye ak amelyore firmwèr orijinal fabrikan an bay — pa egzanp, OpenWRT se yon firmwèr altènatif popilè pou routeur ki ofri plis kontwòl ak fonksyonalite pase firmwèr orijinal konstriktè a. Men enstale yon firmwèr altènatif konpòte risk si pwosesis la pa fèt kòrèkteman.",
+              "Pou antèn satelit espesyalman, firmwèr jere bagay ki espesifik a teknoloji sa a: kalkil pozisyon satelit yo, swiv otomatik yo pandan yo pase nan syèl la, ak jesyon pwisans siyal la. Konprann ke pwoblèm aliyman ka pafwa gen yon kòz firmwèr (olye yon pwoblèm fizik pozisyon) ede yon teknisyen pa pèdi tan reyajiste fizikman yon antèn ki ta ka jis bezwen yon redemare oswa yon mizajou."
+            ],
             "terms": [
               {
                 "term": "Firmwèr",
-                "def": "Lojisyèl debaz ki grave nan yon pyès materyèl, ki kontwole fonksyon fondamantal li yo."
-              },
-              {
-                "term": "BIOS/UEFI",
-                "def": "Yon kalite firmwèr nan òdinatè ki demare materyèl la anvan sistèm operasyon an menm kòmanse."
+                "def": "Lojisyèl espesyal ki enstale dirèkteman sou materyèl yon aparèy pou kontwole fonksyònman debaz li."
               },
               {
                 "term": "Flash (mizajou firmwèr)",
-                "def": "Pwosesis pou ranplase ansyen firmwèr yon aparèy ak yon nouvo vèsyon."
+                "def": "Pwosesis pou ranplase oswa mete ajou firmwèr yon aparèy."
+              },
+              {
+                "term": "Brike (Brick)",
+                "def": "Lè yon aparèy vin konplètman initilizab apre yon mizajou firmwèr ki echwe."
+              },
+              {
+                "term": "ROM / Flash memory",
+                "def": "Kalite memwa ki estoke firmwèr yon aparèy, souvan pèmanan oswa semi-pèmanan."
+              },
+              {
+                "term": "Firmwèr opensource (OpenWRT)",
+                "def": "Vèsyon altènatif firmwèr, souvan pou routeur, ki devlope pa yon kominote e ki ofri plis kontwòl."
+              },
+              {
+                "term": "Pwisans siyal (Signal strength)",
+                "def": "Mezi kalite koneksyon ant yon aparèy ak sous li (satelit, routeur); jere pa firmwèr."
               }
             ],
-            "example": "Yon routeur Wi-Fi gen firmwèr pa li ki kontwole kijan li jere koneksyon yo — lè konpayi a bay yon mizajou firmwèr, li ka amelyore sekirite oswa vitès routeur a san chanje materyèl la.",
-            "summary": "Firmwèr se premye kouch lojisyèl ki pèmèt yon pyès materyèl konn fonksyone; li diferan de aplikasyon nòmal yo.",
-            "question": {
-              "q": "Ki wòl prensipal firmwèr jwe nan yon aparèy?",
-              "options": [
-                "Kontwole fonksyon fondamantal materyèl la depi l limen",
-                "Montre imaj ak videyo sèlman",
-                "Ranplase Wi-Fi a",
-                "Sèvi kòm yon kalite enprimant"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antèn satelit ki \"pa reponn\" ta ka gen yon pwoblèm firmwèr, pa yon pwoblèm materyèl — yon redemare senp souvan rezoud sa, men si pwoblèm nan pèsiste, verifye si yon mizajou firmwèr resan ka lye avèk pwoblèm nan se yon bon pwochen etap.\n\nEgzanp anplis: yon teknisyen k ap jere plizyè routeur pou yon biznis kenbe yon registr ki endike vèsyon firmwèr chak aparèy e dat dènye mizajou, pou l ka rapidman idantifye si yon pwoblèm nouvo koresponn ak yon mizajou resan ki te aplike.",
+            "pitfalls": [
+              "Entèwonp (koupe kouran, fèmen navigatè a) pandan yon mizajou firmwèr ap fèt — sa se youn nan kòz prensipal aparèy ki vin \"brike\" san posibilite repare.",
+              "Reajiste fizikman yon antèn plizyè fwa san rezilta, san janm konsidere ke pwoblèm nan ka soti nan firmwèr olye pozisyon fizik la."
+            ],
+            "summary": "Firmwèr se lojisyèl ki entegre pwofondman ak materyèl yon aparèy pou kontwole fonksyònman debaz li; li diferan de lojisyèl aplikasyon nòmal paske li mande yon pwosesis espesifik pou mete ajou e li ka \"brike\" aparèy la si pwosesis sa a echwe."
           }
         },
         {
@@ -1721,34 +1823,44 @@
           "title": "Diferans ant lojisyèl ak firmwèr.",
           "ready": true,
           "content": {
-            "icon": "firmware",
-            "intro": "Lojisyèl (software) nòmal ak firmwèr se de bagay diferan menm si yo tou de se pwogram: firmwèr rete kole ak materyèl espesifik la, pandan lojisyèl nòmal ka enstale, efase, oswa chanje pi fasil.",
+            "icon": "compare",
+            "intro": "Konprann diferans ant lojisyèl ak firmwèr ede yon teknisyen chwazi bon apwòch pou rezoud yon pwoblèm — kèk pwoblèm mande yon senp dezenstalasyon/reenstalasyon lojisyèl, pandan lòt mande yon pwosesis mizajou firmwèr pi delika ak plis risk.",
+            "theory": [
+              "Lojisyèl (software) refere a pwogram ke itilizatè a enstale e dezenstale librman sou yon sistèm operasyon — aplikasyon tankou Word, yon navigatè entènèt, oswa yon jwèt. Li ka chanje fasilman, dezenstale san okenn konsekans dirab sou materyèl la, e li jeneralman egzekite \"anwo\" sistèm operasyon an, san aksè dirèk ak materyèl la.",
+              "Firmwèr, kontrèman, entegre fon ak materyèl la e li souvan nesesè pou aparèy la fonksyone ditou — li pa yon \"opsyon\" ke w ka chwazi enstale oswa pa. Pandan lojisyèl ka ekri pa milyon de devlopè diferan pou yon menm sistèm operasyon, firmwèr yon aparèy espesifik jeneralman ekri sèlman pa fabrikan aparèy sa a, ki konnen pi byen detay teknik materyèl entèn li.",
+              "Yon fason senp pou vizyalize diferans lan: sistèm operasyon (tankou Windows) se yon kouch lojisyèl, aplikasyon yo (tankou Word) se yon lòt kouch pi wo toujou, pandan firmwèr se kouch ki pi ba, ki fè pon dirèk ant materyèl la (pyès fizik yo) ak sistèm operasyon an. San firmwèr, menm sistèm operasyon an pa ta ka demare, paske li depann de firmwèr pou kominike ak materyèl debaz la.",
+              "Mizajou lojisyèl aplikasyon yo rive souvan (pafwa chak semèn pou kèk app) e yo pa prezante anpil risk — si yon mizajou mal pase, senpleman dezenstale epi reenstale ansyen vèsyon an. Mizajou firmwèr pi ra (pafwa kèk fwa pa ane) men pi riske, se poutèt sa yo mande plis prekosyon (pa koupe kouran pandan pwosesis la, swiv enstriksyon fabrikan an presizman).",
+              "Pou yon teknisyen k ap depane yon aparèy, premye kesyon pou poze se: èske pwoblèm nan sanble venir de yon aplikasyon espesifik (lojisyèl) oswa de fonksyònman debaz aparèy la limenm (firmwèr)? Si yon sèl aplikasyon gen pwoblèm pandan tout lòt bagay mache nòmalman, se pwobableman yon pwoblèm lojisyèl; si aparèy la antye gen konpòtman etranj menm anvan louvri okenn aplikasyon, firmwèr se premye sispèk la.",
+              "Yon fason konkrè pou teste ipotèz la: si redemare aparèy la (ki afekte lojisyèl/pwosesis an kou) rezoud pwoblèm nan, se pwobableman yon pwoblèm nivo lojisyèl/aplikasyon; si pwoblèm nan rete menm apre plizyè redemaraj e menm apre yon reyenstalasyon konplè sistèm operasyon an, posiblite yon pwoblèm firmwèr oswa materyèl vin pi fò."
+            ],
             "terms": [
               {
-                "term": "Lojisyèl aplikasyon",
-                "def": "Pwogram ou enstale e itilize dirèkteman — Word, WhatsApp, yon jwèt."
+                "term": "Lojisyèl (Software)",
+                "def": "Pwogram ke itilizatè a ka enstale/dezenstale librman sou yon sistèm operasyon."
               },
               {
-                "term": "Firmwèr",
-                "def": "Pwogram ki rete tache ak yon pyès materyèl espesifik, souvan envizib bay itilizatè a."
+                "term": "Kouch (Layer)",
+                "def": "Nivo ò (materyèl, firmwèr, sistèm operasyon, aplikasyon) nan chapant yon aparèy enfòmatik."
               },
               {
-                "term": "Nivo aksè",
-                "def": "Firmwèr travay pi pre materyèl la; lojisyèl aplikasyon travay pi pre itilizatè a."
+                "term": "Sistèm operasyon vs Firmwèr",
+                "def": "Sistèm operasyon jere resous jeneral aparèy la; firmwèr fè pon dirèk ant li ak materyèl fizik la."
+              },
+              {
+                "term": "Tès redemare",
+                "def": "Teknik senp pou distenge yon pwoblèm lojisyèl (ki rezoud ak redemare) de yon pwoblèm pi fondalnatal."
+              },
+              {
+                "term": "Bootloader",
+                "def": "Ti pwogram ki demare anvan sistèm operasyon an, souvan konsidere yon fòm firmwèr espesyal."
               }
             ],
-            "example": "Ou ka efase WhatsApp (yon aplikasyon) san pwoblèm, men ou pa ka \"efase\" firmwèr telefòn ou san li sispann fonksyone — se de nivo diferan.",
-            "summary": "Firmwèr ak lojisyèl aplikasyon se tou de pwogram, men yo opere nan de nivo diferan e yo pa jere menm jan.",
-            "question": {
-              "q": "Ki diferans prensipal ant firmwèr ak yon aplikasyon òdinè?",
-              "options": [
-                "Firmwèr rete kole ak materyèl la, aplikasyon an ka enstale/efase fasil",
-                "Firmwèr se sèlman pou telefòn Android",
-                "Aplikasyon yo pa janm bezwen mizajou",
-                "Firmwèr se yon kalite kab"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Si yon aplikasyon espesifik (tankou yon navigatè) plante souvan men tout lòt bagay sou machin nan mache nòmalman, se pwobableman yon pwoblèm lojisyèl ki ka rezoud ak yon senp reenstalasyon.\n\nEgzanp anplis: yon antèn satelit ki pa menm limen ditou (pa gen okenn limyè LED aktivite) gen plis chans gen yon pwoblèm firmwèr/materyèl pase yon pwoblèm nan aplikasyon konpayon telefòn nan — de nivo pwoblèm diferan ki mande apwòch diferan pou rezoud yo.",
+            "pitfalls": [
+              "Eseye rezoud yon pwoblèm firmwèr (tankou yon aparèy ki pa limen ditou) ak solisyon lojisyèl debaz (tankou senpleman reenstale yon app telefòn) — sa pèdi tan san rezoud vrè kòz la.",
+              "Panse yon mizajou sistèm operasyon konplè ap toujou rezoud yon pwoblèm firmwèr — de kouch sa yo endepandan, e yon pwoblèm nan youn pa nesesèman rezoud pa chanje lòt la."
+            ],
+            "summary": "Lojisyèl se pwogram aplikasyon ke itilizatè a ka chanje librman, pandan firmwèr entegre fon ak materyèl la e fè pon ak sistèm operasyon an; distenge de nivo sa yo ede chwazi bon apwòch pou dyagnostike yon pwoblèm."
           }
         },
         {
@@ -1757,33 +1869,43 @@
           "ready": true,
           "content": {
             "icon": "update",
-            "intro": "Mizajou (updates) korije pwoblèm, bouche twou sekirite, e pafwa ajoute nouvo fonksyon nan yon aparèy. Konprann prensip debaz yo ede w deside kilè e kijan pou enstale yo an sekirite.",
+            "intro": "Kèlkeswa kalite aparèy (telefòn, routeur, antèn satelit), gen prensip jeneral ki aplike lè w ap fè yon mizajou — swiv yo diminye risk konsiderableman e ogmante chans pou yon mizajou reyisi san pwoblèm.",
+            "theory": [
+              "Verifye kontinwite kouran se premye règ debaz anvan nenpòt mizajou, patikilyèman pou firmwèr: yon mizajou entèwonp pa yon pàn kouran se youn nan kòz prensipal ki brike yon aparèy. Pou aparèy ki fonksyone sou batri (telefòn, laptop), verifye ke batri a gen omwen 50% chaj anvan kòmanse yon mizajou enpòtan, oswa konekte aparèy la sou kouran pandan tout pwosesis la.",
+              "Li not vèsyon (release notes) yon mizajou anvan enstale l bay enfòmasyon enpòtan sou sa k ap chanje — pafwa yon mizajou ka retire yon fonksyonalite yon kliyan itilize souvan, oswa mande yon rekonfigirasyon apre. Yon teknisyen ki li not sa yo anvan ka avèti kliyan an sou chanjman atann, olye kliyan an sipriz pa yon chanjman initil.",
+              "Fè yon sovgad (backup) konfigirasyon ak done enpòtan anvan yon mizajou enpòtan se yon prekosyon ki ka sove anpil tan si mizajou a pa pase byen oswa si l chanje paramèt ki te konfigire espesyalman. Pou yon routeur, pa egzanp, kèk modèl pèmèt eksporte konfigirasyon aktyèl la nan yon fichye anvan mizajou, ki ka reenpòte apre si nesesè.",
+              "Pa janm fè yon mizajou nan dènye minit anvan yon aparèy nesesè pou yon itilizasyon kritik — pa egzanp, pa mete ajou yon antèn satelit biznis lan jis anvan yon gwo reyinyon vityèl enpòtan. Si mizajou a pran plis tan pase prevwa oswa li lakòz yon pwoblèm enprevi, gen tan pou rezoud li anvan li afekte yon aktivite kritik.",
+              "Apre yon mizajou, tès fonksyonalite debaz (koneksyon entènèt mache, paramèt enpòtan toujou la, aparèy konekte yo rekonèt) konfime mizajou a reyisi anvan konsidere travay la fini. Pa sipoze otomatikman ke paske mizajou a \"te enstale san erè\" tout bagay ap fonksyone pafètman kòm anvan.",
+              "Mizajou gwoup (batch updates) — mete ajou plizyè aparèy menm kalite an menm tan olye youn pa youn chak jou separe — ka ekonomize tan pou yon teknisyen k ap jere anpil ekipman, men sa mande planifikasyon pou pa afekte plizyè kliyan an menm tan si yon pwoblèm parèt ak mizajou a. Yon apwòch pridan se mete ajou yon sèl aparèy \"tès\" dabò, konfime l mache byen, epi kontinye ak rès yo."
+            ],
             "terms": [
               {
-                "term": "Mizajou sekirite",
-                "def": "Yon mizajou ki espesyalman korije yon feblès ki ka pèmèt pirat antre nan aparèy la."
+                "term": "Not vèsyon (Release notes)",
+                "def": "Dokiman ki dekri chanjman yon mizajou pote; itil pou prevwa enpak li anvan enstale."
               },
               {
-                "term": "Vèsyon (version number)",
-                "def": "Nimewo ki idantifye yon vèsyon espesifik yon lojisyèl, egzanp 14.2.1."
+                "term": "Sovgad konfigirasyon",
+                "def": "Kopi paramèt aktyèl yon aparèy anvan yon mizajou, pou pèmèt restore si nesesè."
               },
               {
-                "term": "Woulib tounen (rollback)",
-                "def": "Retounen sou yon ansyen vèsyon si yon nouvo mizajou kreye pwoblèm."
+                "term": "Tès post-mizajou",
+                "def": "Verifikasyon fonksyonalite debaz yon aparèy apre yon mizajou, pou konfime bon fonksyònman."
+              },
+              {
+                "term": "Mizajou gwoup (Batch update)",
+                "def": "Mete ajou plizyè aparèy menm kalite ansanm; mande yon tès prealab pou diminye risk."
+              },
+              {
+                "term": "Fenèt antretyen (Maintenance window)",
+                "def": "Peryòd planifye apwopriye pou fè mizajou, kote enpak sou itilizatè yo pi ba."
               }
             ],
-            "example": "Lè telefòn ou mande w \"enstale mizajou sekirite a\", li pi bon pou fè l pandan aparèy la konekte ak chaje, pou evite yon koupi kouran pandan pwosesis la ki ka domaje sistèm nan.",
-            "summary": "Enstale mizajou regilyèman, espesyalman sa ki gen rapò ak sekirite, men toujou nan bon kondisyon (batri, koneksyon estab).",
-            "question": {
-              "q": "Poukisa yon mizajou sekirite enpòtan pou enstale?",
-              "options": [
-                "Li bouche twou ki ka pèmèt pirat antre nan aparèy la",
-                "Li toujou chanje koulè ekran an",
-                "Li efase tout foto yo otomatikman",
-                "Li diminye vitès aparèy la pou tout tan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Anvan mete ajou firmwèr yon routeur biwo, yon teknisyen eksporte konfigirasyon aktyèl la, planifye mizajou a pou yon lè kote pa gen gwo aktivite (aswè oswa wikenn), epi fè mizajou a pandan aparèy la konekte sou yon kouran estab.\n\nEgzanp anplis: yon mizajou sistèm operasyon telefòn ki echwe nan mitan paske batri a te rive a 2% montre poukisa verifye nivo chaj la anvan se yon etap ki pa ta dwe inyore, menm si l sanble senp.",
+            "pitfalls": [
+              "Fè yon mizajou enpòtan san okenn sovgad konfigirasyon oswa vèsyon anvan — si mizajou a chanje oswa efase yon paramèt kritik, pa gen fason fasil pou retounen nan eta anvan an.",
+              "Mete ajou tout aparèy menm kalite yon kliyan gen an menm tan san tès prealab — si mizajou a gen yon pwoblèm, tout aparèy yo afekte an menm tan."
+            ],
+            "summary": "Mizajou enfòmatik reyisi mande prepare byen anvan (verifye kouran/batri, li not vèsyon, fè sovgad) ak konfime fonksyònman apre — swiv prensip sa yo diminye anpil risk yon mizajou kraze yon aparèy."
           }
         },
         {
@@ -1791,34 +1913,48 @@
           "title": "Konpatibilite sistèm ak aparèy.",
           "ready": true,
           "content": {
-            "icon": "compat",
-            "intro": "Konpatibilite vle di si yon pyès, yon lojisyèl, oswa yon akseswa ka travay kòrèkteman ak yon aparèy espesifik. Mete yon pyès ki pa konpatib ka domaje aparèy la oswa senpleman pa fonksyone.",
+            "icon": "compatibility",
+            "intro": "Konpatibilite se kapasite de sistèm oswa aparèy diferan pou travay ansanm san pwoblèm. Yon teknisyen k ap konseye kliyan sou chwa ekipman dwe toujou verifye konpatibilite anvan rekòmande yon achte, pou evite yon kliyan jete lajan sou yon pyès ki pa ka itilize ak sa li deja genyen.",
+            "theory": [
+              "Konpatibilite materyèl (hardware compatibility) refere a si de pyès fizik ka konekte ak fonksyone ansanm — pa egzanp, si yon kat memwa RAM nouvo antre fizikman e fonksyone kòrèkteman nan yon carte mère espesifik. Chak fabrikan pibliye souvan yon lis \"konpatibilite verifye\" (compatibility list) pou pyès majè yo tankou carte mère, ki endike egzakteman ki kalite RAM, pwosesè, ak lòt pyès ki fonksyone garanti ak modèl espesifik la.",
+              "Konpatibilite lojisyèl (software compatibility) refere a si yon pwogram ka fonksyone sou yon sistèm operasyon oswa yon vèsyon espesifik li. Yon aplikasyon ekri pou vèsyon pi resan yon sistèm operasyon ka pa fonksyone ditou sou yon vèsyon pi ansyen, e vis-vèsa yon vye aplikasyon ka pa konpatib ak dènye vèsyon sistèm operasyon an.",
+              "Pou aparèy rezo (routeur, antèn, switch), konpatibilite estanda (tankou vèsyon Wi-Fi oswa pwotokòl Ethernet) detèmine si de aparèy diferan ka kominike. Yon routeur Wi-Fi 6 (802.11ax) rete konpatib ak yon telefòn ki sèlman sipòte Wi-Fi 5 (802.11ac) — li ap fonksyone, men nan nivo estanda pi ansyen an, pa benefisye de nouvo fonksyonalite yo.",
+              "Konpatibilite ant platfòm (cross-platform) enpòtan jodi a lè anpil moun itilize plizyè kalite aparèy (Windows, macOS, Android, iPhone) san pwoblèm. Yon sèvis tankou Google Drive, pa egzanp, fèt pou fonksyone menm jan sou tout platfòm sa yo, pandan lòt lojisyèl ka limite a yon sèl sistèm operasyon sèlman.",
+              "Vèsyon \"legacy\" (eritaj) se tèm pou ansyen teknoloji oswa sistèm ki toujou itilize malgre yo pa pi resan — anpil biwo kontinye itilize ekipman oswa lojisyèl legacy paske chanjman an ta mande yon envestisman konsiderab, menm si sa limite konpatibilite yo ak nouvo teknoloji.",
+              "Yon zouti itil pou verifye konpatibilite anvan achte se chèche modèl espesifik aparèy la (nimewo modèl egzak, pa jis mak jeneral la) sou sit fabrikan an oswa forum teknik — menm mak ka pwodwi plizyè modèl ak kapasite trè diferan, e konfizyon ant de modèl ki sanble ka mennen nan yon achte ki pa konpatib."
+            ],
             "terms": [
               {
-                "term": "Konpatibilite",
-                "def": "Kapasite yon pyès/lojisyèl pou travay kòrèkteman ak yon sistèm oswa aparèy espesifik."
+                "term": "Konpatibilite materyèl",
+                "def": "Kapasite de pyès fizik diferan pou konekte e fonksyone ansanm kòrèkteman."
               },
               {
-                "term": "Spesifikasyon (specs)",
-                "def": "Lis detay teknik yon aparèy — vèsyon OS, kantite memwa, kalite pò, elatriye."
+                "term": "Konpatibilite lojisyèl",
+                "def": "Kapasite yon pwogram pou fonksyone sou yon sistèm operasyon oswa vèsyon espesifik."
               },
               {
-                "term": "Adaptatè",
-                "def": "Yon ti aparèy ki ede konekte de bagay ki pa t ap konpatib dirèkteman."
+                "term": "Cross-platform",
+                "def": "Kapasite yon lojisyèl/sèvis fonksyone menm jan sou plizyè sistèm operasyon diferan."
+              },
+              {
+                "term": "Legacy (eritaj)",
+                "def": "Ansyen teknoloji oswa sistèm ki toujou itilize malgre li pa pi resan ki disponib."
+              },
+              {
+                "term": "Nimewo modèl (Model number)",
+                "def": "Idantifyan presi yon aparèy ki distenge l de lòt modèl menm mak, kle pou verifye konpatibilite."
+              },
+              {
+                "term": "Spesifikasyon teknik (Specs)",
+                "def": "Detay teknik ofisyèl yon aparèy pibliye pa fabrikan an, itil pou verifye konpatibilite."
               }
             ],
-            "example": "Ou pa ka senpleman mete nenpòt kat memwa RAM nan nenpòt òdinatè — li fèt pou matche ak kalite ak vitès carte mère a sipòte, sinon li pa p fonksyone.",
-            "summary": "Toujou verifye konpatibilite (spesifikasyon) anvan w achte oswa chanje yon pyès nan yon aparèy.",
-            "question": {
-              "q": "Kisa ki rive si w mete yon pyès ki PA konpatib nan yon aparèy?",
-              "options": [
-                "Li ka pa fonksyone oswa domaje aparèy la",
-                "Aparèy la ap mache pi vit otomatikman",
-                "Pri aparèy la ap monte",
-                "Wi-Fi a ap vin pi fò"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki vle ajoute plis RAM nan yon vye laptop dwe tcheke dabò ki kalite RAM (DDR3, DDR4, elatriye) carte mère a aksepte — achte move kalite a pa fonksyone ditou, menm si li antre fizikman nan pòt la.\n\nEgzanp anplis: yon biznis ki itilize yon ansyen lojisyèl kontabilite ki fonksyone sèlman sou yon vèsyon Windows spesifik rete \"kole\" ak sistèm operasyon sa a, fòse yo achte nouvo òdinatè ak menm ansyen vèsyon Windows la enstale olye dènye vèsyon disponib la.",
+            "pitfalls": [
+              "Sipoze ke si yon pyès \"antre fizikman\" nan yon pò, li ap fonksyone otomatikman — konpatibilite fizik pa garanti konpatibilite fonksyonèl, espesyalman pou pyès konplèks tankou RAM oswa kat grafik.",
+              "Chèche konpatibilite ak non mak jeneral la sèlman (\"Dell\", \"HP\") olye nimewo modèl presi a — rezilta rechèch yo ka pa aplike pou modèl espesifik kliyan an genyen an."
+            ],
+            "summary": "Konpatibilite (materyèl, lojisyèl, ant platfòm) detèmine si de sistèm ka travay ansanm san pwoblèm; toujou verifye lis konpatibilite ofisyèl yon fabrikan anvan rekòmande yon achte pou evite yon kliyan depanse san rezilta."
           }
         },
         {
@@ -1826,34 +1962,48 @@
           "title": "Jesyon konfigirasyon ak dokiman teknik.",
           "ready": true,
           "content": {
-            "icon": "docs",
-            "intro": "Jesyon konfigirasyon se kenbe yon dosye klè sou kijan yon sistèm enfòmatik monte — ki aparèy, ki paramèt, ki mizajou — pou nenpòt teknisyen ka konprann li pita, menm si se pa menm moun ki te enstale l la.",
+            "icon": "document",
+            "intro": "Byen jere konfigirasyon ak dokimantasyon teknik se sa ki separe yon teknisyen amatè ak yon pwofesyonèl — kenbe rejis presi sa ki enstale, konfigire, ak chanje sou chak aparèy fè depanaj pi rapid e evite repete menm travay la plizyè fwa.",
+            "theory": [
+              "Dokimantasyon teknik se tout enfòmasyon ekri ki dekri konfigirasyon, enstalasyon, oswa pwosedi yon sistèm — dyagram rezo, lis modpas (estoke an sekirite), nòt sou chanjman fèt ak dat yo, ak manyèl itilizasyon pou ekipman espesyalize. San dokimantasyon, chak nouvo teknisyen ki travay sou yon sistèm dwe \"redekouvri\" konfigirasyon an soti nan zewo, yon gaspiyaj tan enpòtan.",
+              "Jesyon konfigirasyon (configuration management) refere a pwosesis swiv ak kontwole paramèt yon sistèm pandan tan — ki vèsyon firmwèr enstale, ki paramèt rezo konfigire, ki moun ki gen aksè. Pou yon biznis ak plizyè aparèy (plizyè routeur, plizyè antèn), yon fèy kalkil senp oswa yon zouti dedye ka sèvi kòm \"rejis santral\" ki endike eta chak aparèy.",
+              "Dyagram rezo (network diagram) se yon reprezantasyon vizyèl ki montre kijan chak aparèy konekte ansanm nan yon enstalasyon — ki modem konekte ak ki routeur, ki switch bay ki pati biwo a. Yon dyagram klè pèmèt yon teknisyen k ap entèvni pou premye fwa konprann rapidman estrikti antye a san bezwen swiv chak kab fizikman.",
+              "Nòmalizasyon non ak etikèt (naming convention ak labeling) senp men enpòtan: etikèt fizik sou chak kab ak aparèy (ki endike kote li mennen oswa ki wòl li jwe) fè depanaj pi rapid anpil, patikilyèman nan yon enstalasyon ak anpil kab ki sanble idantik men ki gen fonksyon trè diferan.",
+              "Istorik chanjman (change log) se yon rejis dat ak dekripsyon chak modifikasyon enpòtan fèt sou yon sistèm — lè yon mizajou fèt, ki paramèt chanje, ki pwoblèm sa a te gen entansyon rezoud. Lè yon pwoblèm nouvo parèt apre yon peryòd estab, konsilte istorik chanjman an ka rapidman revele si yon modifikasyon resan ta ka lye ak li.",
+              "Estoke modpas ak enfòmasyon sansib yo mande atansyon espesyal — yon fèy kalkil senp san pwoteksyon pa bon pratik pou enfòmasyon konfidansyèl tankou modpas administratè yon rezo biznis. Zouti jesyon modpas chifre (password managers) ofri yon fason pi sekirize pou estoke ak pataje enfòmasyon sa yo sèlman ak moun otorize yo."
+            ],
             "terms": [
               {
                 "term": "Dokimantasyon teknik",
-                "def": "Ekri ki eksplike kijan yon sistèm konfigire ak fonksyone."
+                "def": "Tout enfòmasyon ekri ki dekri konfigirasyon, enstalasyon, ak pwosedi yon sistèm."
               },
               {
-                "term": "Istorik chanjman",
-                "def": "Lis dat ak detay chak modifikasyon ki fèt sou yon sistèm."
+                "term": "Dyagram rezo (Network diagram)",
+                "def": "Reprezantasyon vizyèl ki montre kijan aparèy yo konekte ansanm nan yon enstalasyon."
               },
               {
-                "term": "Paramèt (configuration)",
-                "def": "Valè espesifik yo chwazi pou yon aparèy oswa lojisyèl fonksyone yon fason patikilye."
+                "term": "Istorik chanjman (Change log)",
+                "def": "Rejis dat ak dekripsyon chak modifikasyon enpòtan fèt sou yon sistèm."
+              },
+              {
+                "term": "Etikèt (Labeling)",
+                "def": "Mak fizik sou kab ak aparèy ki endike wòl oswa destinasyon yo, pou fasilite depanaj."
+              },
+              {
+                "term": "Jesyonè modpas (Password manager)",
+                "def": "Zouti ki estoke modpas ak enfòmasyon sansib yo yon fason chifre e sekirize."
+              },
+              {
+                "term": "Sovgad dokimantasyon",
+                "def": "Kopi siplemantè dokiman teknik, estoke separe, pou pa pèdi yo si yon sèl kopi domaje."
               }
             ],
-            "example": "Si yon teknisyen ki te enstale rezo yon biznis kite pou yon lòt djòb, yon bon dokimantasyon (ki modèm, ki modpas, ki paramèt) pèmèt pwochen teknisyen an repran travay la san l pa oblije rekòmanse tout bagay de zewo.",
-            "summary": "Byen dokimante konfigirasyon yon sistèm fè maintenance ak depanaj pi fasil pou tout moun k ap vini apre w.",
-            "question": {
-              "q": "Poukisa dokimante konfigirasyon yon sistèm enpòtan?",
-              "options": [
-                "Pou lòt teknisyen ka konprann ak repran travay la fasil",
-                "Pou ogmante pri sèvis la otomatikman",
-                "Pou kache enfòmasyon bay kliyan an",
-                "Paske lalwa mande sa pou tout aparèy"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap depane yon rezo biwo pou premye fwa jwenn yon dyagram rezo ak yon lis modpas byen òganize — travay ki ta pran plizyè è pou dekouvri soti nan zewo fèt an kèk minit gras a dokimantasyon ki egziste deja.\n\nEgzanp anplis: lè yon kliyan rapòte \"entènèt la kòmanse gen pwoblèm depi semèn pase\", yon teknisyen ki gen aksè ak istorik chanjman jwenn rapidman ke yon mizajou firmwèr te fèt egzakteman nan dat sa a, e li ka konsantre dyagnostik li la.",
+            "pitfalls": [
+              "Pa kenbe okenn dokimantasyon pou enstalasyon ak konfigirasyon ki fèt, konte sèlman sou memwa pèsonèl — enfòmasyon sa a pèdi si teknisyen an pa disponib oswa bliye detay yo apre kèk mwa.",
+              "Ekri modpas administratè enpòtan yo nan yon dokiman tèks senp san okenn pwoteksyon oswa chifreman, aksesib a nenpòt moun ki jwenn aksè ak dosye a."
+            ],
+            "summary": "Jesyon konfigirasyon ak dokimantasyon teknik (dyagram rezo, istorik chanjman, etikèt klè) transfòme depanaj yon travay rapid ak efikas olye yon ankèt long chak fwa, e yo pèmèt plizyè teknisyen travay ansanm san pèdi enfòmasyon kritik."
           }
         }
       ]
@@ -1869,33 +2019,46 @@
           "ready": true,
           "content": {
             "icon": "ai",
-            "intro": "Entèlijans atifisyèl (AI) se teknoloji ki pèmèt yon òdinatè fè travay ki konn mande entèlijans imèn — konprann lang, rekonèt imaj, oswa pran desizyon — an aprann apati gwo kantite egzanp.",
+            "intro": "Entèlijans atifisyèl (AI) se yon branch enfòmatik ki devlope sistèm ki ka egzekite tach ki te konn mande entèlijans imen — konprann lang, rekonèt imaj, oswa pran desizyon. AI pa yon \"robo ki panse\" tankou nan fim syans fiksyon; se yon pwogram enfòmatik ki trete gwo kantite done pou idantifye modèl ak fè prediksyon.",
+            "theory": [
+              "AI jeneral divize an plizyè sou-domèn: aprantisaj machin (machine learning), kote yon sistèm \"aprann\" modèl soti nan done san pwogramè a pwograme chak règ manyèlman; vizyon òdinatè (computer vision), ki pèmèt yon òdinatè \"wè\" ak entèprete imaj; ak trètman lang natirèl (NLP, Natural Language Processing), ki pèmèt yon òdinatè konprann ak jenere tèks ak lang moun pale.",
+              "Aprantisaj machin fonksyone pa antrene yon \"modèl\" sou gwo kantite egzanp done — pa egzanp, pou rekonèt chat nan foto, yon modèl antrene ak milyon foto ki make \"chat\" oswa \"pa chat\", jiskaske li aprann idantifye karakteristik vizyèl ki definis yon chat san okenn moun pa dwe ekri règ eksplisit (\"si gen zòrèy pwenti ak mwustach, se yon chat\").",
+              "Rezo nè atifisyèl (neural networks) se yon estrikti enspire pa fason sèvo imen fonksyone, konpoze de kouch \"nè\" vityèl konekte ki trete enfòmasyon pwogresivman. Modèl lang gwo echèl (Large Language Models, tankou sa k ap jenere tèks konvèsasyonèl) se yon tip rezo nè trè gwo antrene sou kantite tèks imans soti sou entènèt, liv, ak lòt sous.",
+              "AI jenere pa kreye konesans tèt li — li idantifye modèl ak estatistik nan done li te antrene ladan yo, epi li itilize modèl sa yo pou jenere nouvo kontni oswa fè prediksyon. Sa esplike poukisa yon AI ka fè erè faktik (yo rele \"halusinasyon\") — li pa \"konnen\" verite a, li jenere sa ki estatistikman plis pwobab selon done li te wè yo.",
+              "Devlopman AI akselere rapidman nan dènye ane yo gras a twa faktè prensipal: disponibilite gwo kantite done (grasa entènèt la), ogmantasyon kapasite kalkil (pwisans GPU/processè), ak amelyorasyon algoritm aprantisaj yo. Sa fè AI vin aksesib nan aplikasyon chak jou (telefòn, aplikasyon biwo) kote li te limite a laboratwa rechèch sèlman kèk deseni anvan.",
+              "Chatbot konvèsasyonèl (tankou sa k ap jenere repons tèks nan yon konvèsasyon) se youn nan aplikasyon AI ki pi vizib jodi a — yo konbine trètman lang natirèl ak gwo kantite konesans antrene pou pèmèt yon konvèsasyon ki sanble natirèl ak itil, menm si dèyè sèn se yon seri kalkil estatistik konplèks k ap jenere chak mo repons lan."
+            ],
             "terms": [
               {
                 "term": "Entèlijans atifisyèl (AI)",
-                "def": "Teknoloji ki pèmèt machin yo imite sèten kapasite entèlijans imèn."
+                "def": "Sistèm enfòmatik ki egzekite tach ki te konn mande entèlijans imen."
               },
               {
-                "term": "Aprantisaj otomatik",
-                "def": "Fason yon AI \"aprann\" apati egzanp done, olye yon moun pwograme chak règ yon pa yon."
+                "term": "Aprantisaj machin (Machine Learning)",
+                "def": "Sou-domèn AI kote yon sistèm aprann modèl soti nan done san règ pwograme manyèlman."
               },
               {
-                "term": "Modèl (model)",
-                "def": "Rezilta pwosesis antrennman an — yon sistèm ki ka fè prediksyon oswa jenere rezilta."
+                "term": "Rezo nè atifisyèl (Neural network)",
+                "def": "Estrikti AI enspire pa sèvo imen, konpoze de kouch nè vityèl konekte."
+              },
+              {
+                "term": "Trètman lang natirèl (NLP)",
+                "def": "Branch AI ki pèmèt yon òdinatè konprann ak jenere lang moun pale."
+              },
+              {
+                "term": "Halusinasyon AI",
+                "def": "Lè yon AI jenere enfòmasyon ki sanble plozib men ki fo, paske li jenere baze sou pwobabilite pa sou verite verifye."
+              },
+              {
+                "term": "Chatbot konvèsasyonèl",
+                "def": "Aplikasyon AI ki pèmèt yon echanj tèks natirèl ant moun ak machin."
               }
             ],
-            "example": "Lè yon telefòn rekonèt figi w pou dekadnase l, se yon AI ki antrene sou dè milye foto figi ki fè rekonesans sa a posib.",
-            "summary": "AI se teknoloji ki aprann apati done pou fè travay ki sanble mande entèlijans imèn.",
-            "question": {
-              "q": "Kisa \"aprantisaj otomatik\" vle di nan kontèks AI?",
-              "options": [
-                "Yon fason AI aprann apati egzanp done",
-                "Yon kalite kab rezo",
-                "Yon lojisyèl pou enprime dokiman",
-                "Yon kalite batri telefòn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon telefòn rekonèt vizaj ou pou deblòke l, oswa lè yon aplikasyon tradiksyon konvèti anglè an kreyòl, se AI k ap travay dèyè sèn — ni rekonesans fasyal ni tradiksyon otomatik se de aplikasyon konkrè AI itilize chak jou.\n\nEgzanp anplis: yon tradiktè otomatik ka pafwa tradwi yon ekspresyon idyomatik kreyòl yon fason ki sanble etranj an anglè — sa se yon limit nòmal AI ki pa gen \"konprann\" reyèl kontèks kiltirèl la, sèlman modèl estatistik tèks li te antrene ladan yo.",
+            "pitfalls": [
+              "Fè konfyans aveg nan tout sa yon AI jenere, san verifye fè yo, patikilyèman pou enfòmasyon faktik enpòtan — AI ka \"halisine\" enfòmasyon ki sanble kredib men ki konplètman fo."
+            ],
+            "summary": "AI se sistèm ki idantifye modèl nan gwo kantite done pou fè prediksyon oswa jenere kontni, atravè sou-domèn tankou aprantisaj machin ak trètman lang natirèl; li pa \"panse\" tankou yon moun, e li ka fè erè faktik malgre li sanble kredib."
           }
         },
         {
@@ -1903,34 +2066,39 @@
           "title": "Kijan AI ede nan travay chak jou.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "AI deja prezan nan anpil aspè lavi chak jou, souvan san nou pa remake sa — nan rechèch entènèt, nan rekòmandasyon videyo, oswa nan tradiksyon lang.",
+            "icon": "aiwork",
+            "intro": "AI vin yon zouti pratik ki ede nan anpil aktivite chak jou — ekri, planifye, analize, ak òganize. Konprann ki kalite tach AI ka ede ak efikasman pèmèt yon teknisyen oswa antreprenè gen yon avantaj konpetitif san bezwen konpetans teknik avanse.",
+            "theory": [
+              "Asistans ekriti se youn nan itilizasyon AI pi komen — jenere premye bouyon yon imel, rezime yon dokiman long, oswa amelyore gramè ak klète yon tèks deja ekri. Sa patikilyèman itil pou moun ki pa alèz ekri nan yon lang espesifik (anglè, pa egzanp) men ki bezwen kominike pwofesyonèlman nan lang sa a.",
+              "Analiz ak rezime done se yon lòt itilizasyon pwisan — AI ka li yon gwo dokiman oswa yon tablo konplèks epi ekstrè pwen prensipal yo oswa tandans enpòtan an kèk segonn, yon tach ki ta pran yon moun plizyè è pou fè manyèlman. Sa itil espesyalman pou pwopriyetè biznis ki bezwen konprann rapidman tandans nan done vant yo san fòmasyon estatistik avanse.",
+              "Planifikasyon ak òganizasyon benefisye tou de AI — kreye yon plan detaye pou yon pwojè, jenere yon lis tach, oswa estriktire yon orè konplèks selon plizyè kontrent. AI ka ede estriktire panse yo e idantifye etap yo ta ka bliye, menm si desizyon final la ak jijman imen rete nesesè.",
+              "Pwogramasyon asiste pa AI vin tou komen — AI ka ede ekri kòd, eksplike kòd konplèks ekri pa yon lòt moun, oswa idantifye ak korije erè. Sa pa ranplase konesans pwogramasyon, men li aksilere anpil pwosesis devlopman pou yon pwogramè ki deja konprann konsèp debaz yo.",
+              "Limit enpòtan pou rekonèt: AI pi efikas kòm \"asistan\" ki akselere travay, pa kòm ranplasman konplè pou jijman imen ekspètiz. Pou desizyon enpòtan (finansye, legal, medikal), AI ka ede jwenn enfòmasyon oswa estriktire panse, men verifikasyon final ak responsablite rete nan men moun nan, pa machin nan.",
+              "Entegrasyon AI nan zouti biwo deja egziste (Word, Excel, imel) fasilite adopsyon san mande yon aprantisaj separe konplèks — anpil lojisyèl pwodiktivite modèn ajoute fonksyon AI dirèkteman nan entèfas yo abitye itilize, olye mande yo aprann yon nouvo aplikasyon separe nèt."
+            ],
             "terms": [
               {
-                "term": "Asistan vokal",
-                "def": "Pwogram AI ki konprann e reponn kòmand vwa, tankou sou telefòn."
+                "term": "Asistans ekriti",
+                "def": "Itilizasyon AI pou jenere, amelyore, oswa korije tèks ekri."
               },
               {
-                "term": "Rekòmandasyon",
-                "def": "Sijesyon AI fè baze sou sa ou te gade/achte deja."
+                "term": "Rezime otomatik",
+                "def": "Kapasite AI pou ekstrè pwen prensipal yon dokiman long rapidman."
               },
               {
-                "term": "Otomatizasyon",
-                "def": "Fè AI fè yon travay repetitif otomatikman, pou sove tan moun."
+                "term": "Pwogramasyon asiste pa AI",
+                "def": "Itilizasyon AI pou ede ekri, eksplike, oswa korije kòd pwogramasyon."
+              },
+              {
+                "term": "Entegrasyon AI",
+                "def": "Fonksyon AI ajoute dirèkteman nan lojisyèl deja egziste, san bezwen nouvo aplikasyon separe."
               }
             ],
-            "example": "Lè yon aplikasyon videyo sijere pwochen videyo ou ta renmen gade, se yon AI ki analize istorik ou pou fè sijesyon sa a.",
-            "summary": "AI deja entegre nan anpil zouti chak jou nou itilize — rechèch, rekòmandasyon, tradiksyon — menm san nou pa toujou remake li.",
-            "question": {
-              "q": "Ki egzanp sa a montre yon itilizasyon AI nan lavi chak jou?",
-              "options": [
-                "Yon aplikasyon ki rekòmande videyo baze sou istorik ou",
-                "Yon kle USB ki konsève foto",
-                "Yon kab Ethernet ki konekte de òdinatè",
-                "Yon enprimant ki enprime nwa ak blan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antreprenè k ap ekri yon mesaj pwomosyonèl pou rezo sosyal yo ka itilize AI pou jenere plizyè vèsyon diferan nan kèk segonn, epi chwazi oswa konbine pi bon eleman yo, olye pase yon demi jounen ap eseye panse a bon fraz yo tèt li.\n\nEgzanp anplis: yon jesyonè biwo itilize AI pou analize yon gwo fichye Excel ak santèn liy done vant epi jenere yon rezime an kreyòl ki mete aksan sou twa pwodui ki pi vann yo, san li pa bezwen konpetans Excel avanse.",
+            "pitfalls": [
+              "Depann konplètman sou AI pou tach ki mande responsablite legal oswa finansye enpòtan san okenn verifikasyon imen — AI se yon zouti ki akselere travay, pa yon ranplasman pou jijman pwofesyonèl."
+            ],
+            "summary": "AI ede nan ekriti, analiz, planifikasyon, ak pwogramasyon pa akselere tach ki ta pran plis tan manyèlman; men li fonksyone pi byen kòm asistan ki ogmante efikasite imen, pa kòm ranplasman konplè pou jijman ak responsablite pwofesyonèl."
           }
         },
         {
@@ -1938,34 +2106,43 @@
           "title": "Kreye tèks ak imaj avèk AI.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Gen AI jeneratif ki ka kreye tèks oswa imaj nouvo baze sou yon demann (prompt) ou ekri — itil pou ekri yon bouyon lèt, jenere yon ide design, oswa kreye yon ti istwa.",
+            "icon": "aigen",
+            "intro": "Zouti AI jenere (generative AI) ka kreye tèks ak imaj orijinal apati yon senp deskripsyon tèks. Konprann kijan zouti sa yo fonksyone ak kijan pou itilize yo byen ouvè nouvo posiblite pou kreyasyon kontni, make, ak ekspresyon kreyatif san bezwen konpetans teknik espesyalize.",
+            "theory": [
+              "Jenerasyon tèks fonksyone lè yon AI resevwa yon \"prompt\" (enstriksyon tèks) epi li jenere yon repons baze sou modèl li te aprann yo. Kalite rezilta a depann anpil de kalite prompt la — yon prompt vag (\"ekri yon bagay sou biznis\") pwodwi rezilta jenerik, pandan yon prompt presi (\"ekri yon mesaj pwomosyonèl pou yon ti restoran lokal nan Pòtoprens k ap vann manje tradisyonèl, nan yon ton chalere\") pwodwi rezilta pi espesifik e itil.",
+              "Jenerasyon imaj fonksyone sou yon prensip similè men ak modèl diferan — yon modèl antrene sou pè imaj-dekripsyon (milyon foto, chak ak yon dekripsyon tèks) aprann asosye mo ak eleman vizyèl yo, ki pèmèt li apre jenere nouvo imaj orijinal apati yon senp dekripsyon tèks ke moun bay la.",
+              "Iterasyon se kle pou jwenn bon rezilta: premye rezilta yon AI jenere raman pafè — pi bon apwòch se egzamine premye rezilta a, idantifye sa ki manke oswa ki ta ka amelyore, epi ajiste prompt la pou pwochen tantativ la. Yon pwosesis senp ak de-twa iterasyon souvan bay rezilta pi bon pase premye eseye a.",
+              "Zouti jenerasyon imaj gen limit enpòtan pou rekonèt: yo ka gen difikilte ak detay presi (tankou dwèt men ki parèt dwòl), yo ka reprodwi biyè nan done antrènman yo (stereyotip), e yo pa ka reprodwi fidèlman yon lye oswa yon moun espesifik san yo pa gen foto refere presi. Konprann limit sa yo evite atant ki pa reyalis.",
+              "Konsiderasyon etik ak legal antoure jenerasyon kontni AI: dwa otè sou imaj ki jenere pa toujou klè legalman, e itilize AI pou kreye imaj ki enite oswa twonpe moun (tankou \"deepfakes\" ki fè sanble yon moun di oswa fè yon bagay li pa janm fè) se yon itilizasyon pwoblematik e souvan ilegal.",
+              "Rezolisyon ak fòma imaj jenere yo varye selon zouti itilize a — kèk zouti limite a rezolisyon ki ka pa sifi pou enprime an gwo fòma, pandan lòt ofri rezolisyon pi wo pou itilizasyon pwofesyonèl. Verifye spesifikasyon sa yo anvan chwazi yon zouti pou yon pwojè espesifik evite sipriz apre w fin jenere kontni an."
+            ],
             "terms": [
               {
-                "term": "AI jeneratif",
-                "def": "Yon kalite AI ki kreye nouvo kontni (tèks, imaj, son) olye jis analize done ki egziste deja."
-              },
-              {
                 "term": "Prompt",
-                "def": "Enstriksyon oswa demann ou ekri bay yon AI pou l jenere yon rezilta."
+                "def": "Enstriksyon tèks yon moun bay yon AI pou jenere yon repons oswa yon kontni espesifik."
               },
               {
-                "term": "Itération (refòmilasyon)",
-                "def": "Pwosesis pou ajiste prompt ou a plizyè fwa jiskaske rezilta a sanble sa w vle a."
+                "term": "AI jenere (Generative AI)",
+                "def": "Kalite AI ki kreye nouvo kontni orijinal (tèks, imaj) apati yon deskripsyon."
+              },
+              {
+                "term": "Iterasyon prompt",
+                "def": "Pwosesis ajiste yon prompt plizyè fwa pou amelyore kalite rezilta AI jenere a."
+              },
+              {
+                "term": "Deepfake",
+                "def": "Imaj/videyo AI jenere ki fè sanble yon moun di oswa fè yon bagay li pa janm fè; itilizasyon pwoblematik e souvan ilegal."
+              },
+              {
+                "term": "Rezolisyon imaj",
+                "def": "Kalite/presizyon yon imaj jenere; varye selon zouti AI itilize a."
               }
             ],
-            "example": "Yon moun ki bezwen yon lide pou yon logo ka dekri koulè ak estil li vle bay yon AI jeneratif imaj, epi jwenn plizyè pwopozisyon vizyèl an kèk segonn.",
-            "summary": "AI jeneratif ka kreye tèks oswa imaj nouvo apati yon demann ekri, men rezilta a souvan amelyore ak plizyè esè.",
-            "question": {
-              "q": "Kisa yo rele demann ou ekri bay yon AI jeneratif?",
-              "options": [
-                "Yon prompt",
-                "Yon selil",
-                "Yon routeur",
-                "Yon firmwèr"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Pou kreye yon afich pwomosyonèl, yon prompt tankou \"yon afich kolore ki montre yon antèn satelit sou yon tèt kay an Ayiti, ak tèks 'Dam's Tech — Koneksyon Pwofesyonèl', nan yon style modèn\" bay yon rezilta pi presi pase senpleman \"fè yon afich pou biznis entènèt mwen\".\n\nEgzanp anplis: yon moun k ap kreye kontni pou rezo sosyal jenere twa vèsyon diferan yon menm imaj, konpare yo, epi chwazi oswa kombine pi bon eleman nan chak vèsyon pou rive nan rezilta final la.",
+            "pitfalls": [
+              "Itilize kontni AI jenere (imaj oswa tèks) ki reprezante yon moun oswa yon marque reyèl san otorizasyon — sa ka kreye pwoblèm legal grav, patikilyèman si l itilize pou twonpe moun."
+            ],
+            "summary": "Zouti AI jenere kreye tèks ak imaj orijinal apati prompt tèks; kalite rezilta depann anpil de presizyon prompt la ak iterasyon, men limit teknik ak konsiderasyon etik (dwa otè, deepfakes) rete enpòtan pou konnen."
           }
         },
         {
@@ -1973,34 +2150,39 @@
           "title": "Kijan pou poze bon kesyon bay AI.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Kalite repons yon AI ba ou depann anpil de kijan ou poze kesyon an. Yon demann klè, presi, ak kontèks bay yon pi bon rezilta pase yon demann vag.",
+            "icon": "aiprompt",
+            "intro": "Konpetans pou poze bon kesyon (prompt) bay AI se sa ki fè diferans ant yon rezilta medyòk ak yon rezilta eksepsyonèl. Menm AI pi pwisan an pa ka bay yon rezilta itil si enstriksyon yo bay li yo twò vag oswa manke kontèks enpòtan.",
+            "theory": [
+              "Presizyon se prensip prensipal yon bon prompt: plis detay espesifik ou bay (kontèks, odyans vize, ton, longè atann, fòma), plis rezilta a chans rive pi pre sa w vrèman bezwen. Olye \"ekri yon imel\", yon prompt tankou \"ekri yon imel pwofesyonèl men chalere bay yon kliyan pou eksplike yon reta nan livrezon, ak yon ekskiz sensè ak yon nouvo dat prevwa\" bay plis gid pou AI jenere egzakteman sa w bezwen.",
+              "Bay egzanp (few-shot prompting) se yon teknik pwisan: olye sèlman dekri sa w vle, montre 1-2 egzanp konkrè nan style oswa fòma ou vle a. Pa egzanp, \"ekri yon deskripsyon pwodui nan menm style ak sa a: [egzanp]\" gide AI a pi presizeman pase yon dekripsyon jeneral style a.",
+              "Divize gwo tach konplèks an pi piti etap pi efikas pase mande yon sèl gwo rezilta konplèks nan yon sèl prompt. Pa egzanp, olye mande \"kreye yon plan biznis konplè\", pi efikas mande yon seksyon a lafwa (\"premye kreye yon rezime egzekitif\", epi \"kounye a kreye yon analiz mache\") pou gen plis kontwòl sou chak pati.",
+              "Verifikasyon ak koreksyon se yon etap ki pa dwe sote: menm ak yon bon prompt, toujou verifye enfòmasyon faktik ke AI bay yo, espesyalman pou chif, dat, oswa deklarasyon espesifik. Si yon rezilta sanble gen erè oswa enkoyerans, pa ezite mande AI a korije l espesifikman oswa eksplike kisa ki pa kòrèk.",
+              "Rafine pwogresivman atravè konvèsasyon (olye rekòmanse ak yon nouvo prompt chak fwa) pèmèt AI konstwi sou kontèks presedan an — si premye rezilta a prèske bon men manke yon bagay, senpleman di \"sa bon, men ajoute plis detay sou X\" olye reekri tout prompt la soti nan zewo.",
+              "Presize wòl (role prompting) se yon teknik itil kote w mande AI a \"aji kòm\" yon kalite ekspè espesifik — \"aji kòm yon teknisyen rezo eksperimante\" oswa \"aji kòm yon pwofesè k ap eksplike bay yon elèv debitan\" — sa gide ton ak nivo detay repons lan vè sa ki pi apwopriye pou sitiyasyon an."
+            ],
             "terms": [
               {
-                "term": "Kontèks",
-                "def": "Enfòmasyon background ou bay AI a pou ede l konprann sitiyasyon an byen."
+                "term": "Prompt engineering",
+                "def": "Konpetans fòmile kesyon/enstriksyon bay AI pou jwenn pi bon rezilta posib."
               },
               {
-                "term": "Presizyon demann",
-                "def": "Fè demann ou klè sou KI fòma, KI longè, KI odyans ou vize."
+                "term": "Few-shot prompting",
+                "def": "Teknik bay egzanp konkrè nan yon prompt pou gide style oswa fòma rezilta a."
               },
               {
-                "term": "Egzanp (few-shot)",
-                "def": "Bay AI a yon egzanp konkrè sou sa ou vle, pou gide repons li."
+                "term": "Rafinman pwogresif",
+                "def": "Amelyore yon rezilta AI atravè plizyè echanj konsekitif olye yon sèl gwo demann."
+              },
+              {
+                "term": "Role prompting",
+                "def": "Teknik mande AI a aji kòm yon kalite ekspè espesifik pou gide ton ak nivo repons lan."
               }
             ],
-            "example": "Olye mande \"ekri yon lèt\", pi bon pou di \"ekri yon lèt kout pou mande yon kongedyman nan travay, ton pwofesyonèl, 3 fraz\" — sa bay yon repons pi itil dirèkteman.",
-            "summary": "Yon demann klè ak kontèks presi bay pi bon repons pase yon kesyon vag ak kout.",
-            "question": {
-              "q": "Kisa ki fè yon demann (prompt) bay yon pi bon repons?",
-              "options": [
-                "Lè li klè, presi, e gen kontèks",
-                "Lè li gen sèlman yon sèl mo",
-                "Lè li ekri nan yon lòt lang san rezon",
-                "Lè li pa gen okenn detay"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Olye mande \"ede m ak biznis mwen\", yon prompt tankou \"mwen gen yon ti biznis ki enstale antèn Starlink an Ayiti; ede m ekri 3 mesaj kout pou Facebook ki eksplike avantaj antèn satelit pou zòn ki pa gen fib optik\" bay yon rezilta konkrè ak itilizab imedyatman.\n\nEgzanp anplis: yon moun ki mande yon rezime yon dokiman long jwenn yon pi bon rezilta lè yo presize \"rezime l an 5 pwen kle, chak mwens pase 2 fraz, nan kreyòl senp\" pase senpleman \"rezime sa a\".",
+            "pitfalls": [
+              "Mande AI a yon gwo tach konplèks nan yon sèl prompt vag epi dekouraje lè rezilta a pa satisfezan — divize an etap pi piti ak plis detay souvan bay pi bon rezilta."
+            ],
+            "summary": "Yon bon prompt AI se presizeman (kontèks, ton, fòma), itilize egzanp lè sa posib, divize gwo tach an pi piti etap, ak rafine pwogresivman atravè konvèsasyon — konpetans sa yo transfòme AI an yon zouti trè pwisan olye yon sous rezilta jenerik."
           }
         },
         {
@@ -2008,34 +2190,43 @@
           "title": "Limit ak itilizasyon responsab AI.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "AI gen limit enpòtan pou konnen: li ka fè erè, li ka bay enfòmasyon ki pa egzat (menm si li sanble sèten), e li pa ranplase jijman ak responsablite yon moun.",
+            "icon": "aiethics",
+            "intro": "Konprann limit ak itilizasyon responsab AI pwoteje ni teknisyen k ap itilize zouti sa yo ni kliyan oswa piblik ki benefisye de rezilta yo. Tankou nenpòt zouti pwisan, AI ka fè byen oswa fè mal selon jan li itilize.",
+            "theory": [
+              "Limit faktik se youn nan limit pi enpòtan pou konnen: AI ka \"halisine\" — jenere enfòmasyon ki son kredib men ki fo, patikilyèman pou dat, chif, oswa evènman espesifik. Plis prensizman yon domèn mande presizyon (medikal, legal, finansye), plis verifikasyon imen endepandan rete esansyèl anvan aji sou enfòmasyon AI bay.",
+              "Biyè (bias) nan AI reflete biyè ki prezan nan done li te antrene ladan yo — si done antrènman gen plis egzanp ki reprezante yon gwoup sou yon lòt, rezilta AI a ka reflete oswa menm anplifye diferans sa yo. Sa enpòtan patikilyèman pou aplikasyon ki afekte desizyon enpòtan (anbochaj, kredi, elatriye) kote biyè ka kreye enjistis reyèl.",
+              "Konfidansyalite done se yon lòt konsiderasyon kritik — enfòmasyon ou antre nan yon zouti AI an liy ka estoke oswa itilize pou antrene fiti modèl, selon politik sèvis espesifik la. Pou enfòmasyon sansib (done kliyan, enfòmasyon finansye, dosye medikal), verifye politik konfidansyalite zouti a anvan antre done sa yo, oswa evite l nèt pou enfòmasyon trè sansib.",
+              "Transparans ak kliyan sou itilizasyon AI se yon bon pratik etik: si yon biznis itilize AI pou jenere kontni (imaj, tèks) oswa pou reponn kliyan (chatbot), rete onèt sou sa ak kliyan yo olye prezante rezilta AI kòm si se te travay manyèl 100% imen, patikilyèman nan kontèks kote sa ta ka enpòtan pou kliyan an konnen.",
+              "Responsablite final rete toujou nan men moun nan, pa machin nan: si yon pwofesyonèl itilize AI pou ede l nan travay li e rezilta a gen yon erè ki lakòz domaj, responsablite a rete ak moun ki te itilize ak pibliye rezilta a, pa ak zouti AI a limenm. Prensip sa a aplike nenpòt domèn — jiridik, medikal, teknik, oswa biznis jeneral.",
+              "Depandans eksesif sou AI se yon risk pwogresif pou konsidere — itilize AI konstamman pou chak ti tach san janm devlope oswa mentni pwòp konpetans debaz ka redui kapasite yon moun pou travay efikasman nan moman AI pa disponib (pa egzanp, san koneksyon entènèt) oswa pou evalye kritikman kalite yon rezilta AI bay."
+            ],
             "terms": [
               {
-                "term": "Erè/ènflason (hallucination)",
-                "def": "Lè yon AI bay yon repons ki sanble konvenkan men ki pa egzat oswa ki envante."
+                "term": "Halusinasyon AI",
+                "def": "Enfòmasyon fo men ki sanble kredib yon AI ka jenere, patikilyèman sou fè espesifik."
               },
               {
-                "term": "Verifikasyon",
-                "def": "Pwosesis pou konfime yon enfòmasyon AI bay ak lòt sous serye anvan w itilize l."
+                "term": "Biyè (Bias)",
+                "def": "Enklinasyon oswa prejije ki reflete nan rezilta AI akòz don antrènman li te itilize."
               },
               {
-                "term": "Itilizasyon responsab",
-                "def": "Itilize AI kòm yon zouti ki ede, men toujou kenbe jijman ak kontwòl final moun nan."
+                "term": "Konfidansyalite done",
+                "def": "Pwoteksyon enfòmasyon sansib antre nan yon zouti AI, selon politik sèvis espesifik la."
+              },
+              {
+                "term": "Responsablite imen",
+                "def": "Prensip ke moun ki itilize rezilta AI a rete responsab pou konsekans li, pa zouti a limenm."
+              },
+              {
+                "term": "Depandans AI",
+                "def": "Risk pèdi konpetans pwòp oswa kapasite evalyasyon kritik lè yon moun depann twòp sou AI pou chak tach."
               }
             ],
-            "example": "Si yon AI bay yon dat oswa yon chif enpòtan (tankou nan yon dokiman legal oswa medikal), li toujou pi bon verifye enfòmasyon sa a nan yon sous ofisyèl anvan w fè desizyon baze sou li.",
-            "summary": "Itilize AI kòm yon zouti itil, men toujou verifye enfòmasyon enpòtan yo e kenbe desizyon final la nan men moun.",
-            "question": {
-              "q": "Poukisa li enpòtan pou verifye enfòmasyon enpòtan yon AI bay?",
-              "options": [
-                "Paske AI ka fè erè oswa bay enfòmasyon ki pa egzat",
-                "Paske AI toujou gen rezon san eksepsyon",
-                "Paske AI pa ka janm ekri tèks",
-                "Paske sa diminye vitès aparèy la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki itilize AI pou jenere yon rapò teknik pou yon kliyan dwe toujou verifye chif ak detay teknik yo anvan voye rapò a, menm si tèks la sanble byen ekri ak kredib.\n\nEgzanp anplis: yon ti biznis ki itilize yon chatbot AI pou reponn kesyon kliyan yo endike klèman kote posib ke se yon asistan otomatik, e ofri yon fason senp pou kliyan an pale ak yon moun reyèl si bezwen rive.",
+            "pitfalls": [
+              "Antre enfòmasyon trè sansib (done finansye kliyan, dosye medikal) nan yon zouti AI gratis an liy san verifye politik konfidansyalite li anvan."
+            ],
+            "summary": "Itilizasyon responsab AI mande konprann limit li yo (halusinasyon, biyè), pwoteje konfidansyalite done sansib, rete transparan ak kliyan sou itilizasyon l, e sonje ke responsablite final rezilta yo rete toujou ak moun ki itilize zouti a, jamè ak AI a limenm."
           }
         }
       ]
@@ -2051,33 +2242,39 @@
           "ready": true,
           "content": {
             "icon": "chatbot",
-            "intro": "Yon chatbot se yon pwogram ki kominike ak moun atravè mesaj tèks (oswa vwa), souvan pou reponn kesyon oswa ede ak yon travay espesifik, san bezwen yon moun reyèl reponn chak fwa.",
+            "intro": "Yon chatbot se yon pwogram ki simile konvèsasyon ak itilizatè yo, swa pa tèks swa pa vwa. Konprann kijan chatbot fonksyone ouvè pòt pou kreye zouti sèvis kliyan otomatik ki disponib 24tan/24 pou biznis lokal yo, san depans anplwaye adisyonèl.",
+            "theory": [
+              "Yon chatbot resevwa yon mesaj itilizatè a, analize l pou konprann entansyon dèyè l (eske li ap mande yon pri, yon orè, oswa èd), epi jenere oswa chwazi yon repons apwopriye. Nivo \"entelijans\" yon chatbot varye anpil, soti nan senp règ fiks jiska sistèm ki itilize AI avanse pou konprann nyans lang natirèl.",
+              "Entèfas chatbot yo parèt sou plizyè platfòm — sit entènèt (yon ti fenèt konvèsasyon nan kwen ekran an), aplikasyon mesaj (WhatsApp, Messenger), oswa menm pa vwa (asistan vokal tankou sa k ap jere kesyon sou yon telefòn). Chwa platfòm la depann de kote piblik vize a deja pase tan yo.",
+              "Avantaj prensipal yon chatbot se disponiblite san enteripsyon — li ka reponn kesyon kliyan nenpòt lè, menm lè biznis la fèmen fizikman, e li ka jere plizyè konvèsasyon an menm tan san okenn delè siplemantè, kontrèman ak yon moun ki ka sèlman jere yon konvèsasyon alafwa.",
+              "Limit yon chatbot enpòtan pou rekonèt tou: li ka frustre kliyan ki gen yon kesyon konplèks oswa inabityèl ki sòti andeyò kapasite l, patikilyèman si li pa ofri yon fason fasil pou transfere kliyan an bay yon moun reyèl lè sa nesesè. Yon bon konsepsyon chatbot toujou prevwa yon \"sòti\" vè yon moun lè chatbot la pa ka ede.",
+              "Mezi siksè yon chatbot pa jis \"èske li reponn\" men \"èske li rezoud pwoblèm kliyan an rapidman e byen\" — tras tankou kantite konvèsasyon ki transfere bay yon moun, satisfaksyon kliyan apre echanj lan, ak tan mwayèn pou jwenn yon repons itil ede evalye si yon chatbot vrèman efikas oswa si l bezwen amelyorasyon.",
+              "Tan reyaksyon yon chatbot se kèk segonn, konpare ak tan atant yon kliyan ka gen pou yon moun reyèl reponn (ki ka pran plizyè minit oswa menm è nan peryòd okipe) — vitès sa a se youn nan rezon prensipal ki fè chatbot yo vin popilè nan sèvis kliyan modèn, patikilyèman pou kesyon senp ki pa mande jijman imen konplèks."
+            ],
             "terms": [
               {
                 "term": "Chatbot",
-                "def": "Pwogram ki simile yon konvèsasyon ak yon itilizatè, atravè tèks oswa vwa."
+                "def": "Pwogram ki simile konvèsasyon ak itilizatè yo, swa pa tèks swa pa vwa."
               },
               {
-                "term": "Flux konvèsasyon",
-                "def": "Chemen posib yon konvèsasyon ka pran, selon sa itilizatè a reponn."
+                "term": "Entansyon (Intent)",
+                "def": "Objektif oswa bezwen dèyè yon mesaj itilizatè a bay chatbot la."
               },
               {
-                "term": "Entansyon (intent)",
-                "def": "Sa itilizatè a vrèman vle lè l ekri yon mesaj — chatbot la eseye idantifye sa."
+                "term": "Transfè a yon moun (Handoff)",
+                "def": "Mekanis ki pèmèt yon chatbot transfere konvèsasyon an bay yon moun reyèl lè li pa ka ede."
+              },
+              {
+                "term": "Tan reyaksyon",
+                "def": "Vitès yon chatbot reponn, jeneralman kèk segonn, pi rapid pase atant pou yon moun reyèl."
               }
             ],
-            "example": "Lè w ekri \"kesyon\" sou sit yon konpayi telefòn e yon ti fenèt reponn ou otomatikman san yon moun reyèl, se yon chatbot k ap travay.",
-            "summary": "Yon chatbot se yon pwogram ki pèmèt itilizatè yo jwenn repons oswa èd san bezwen yon moun reyèl prezan tout tan.",
-            "question": {
-              "q": "Kisa yon chatbot fè?",
-              "options": [
-                "Li kominike/reponn ak itilizatè yo otomatikman",
-                "Li enprime dokiman",
-                "Li konekte Wi-Fi a",
-                "Li chaje batri telefòn nan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis vann pwodui elektwonik ta ka itilize yon chatbot sou Facebook Messenger pou reponn kesyon komen ('ki pri yon tèl aparèy?', 'èske w gen livrezon?') san okenn moun bezwen tape repons sa yo chak fwa manyèlman.\n\nEgzanp anplis: yon chatbot ki jere orè randevou pou yon klinik lokal ka pèmèt pasyan yo verifye disponiblite ak konfime yon randevou lannwit, san bezwen tann biwo a louvri pou rele.",
+            "pitfalls": [
+              "Kreye yon chatbot san okenn fason fasil pou kliyan an kontakte yon moun reyèl lè bezwen rive — sa frustre kliyan yo e ka menm fè yo abandone biznis la nèt.",
+              "Panse yon chatbot ka konplètman ranplase sèvis kliyan imen pou tout kalite kesyon — kèk sitiyasyon (plent konplèks, negosyasyon) toujou benefisye de jijman ak anpati yon moun reyèl."
+            ],
+            "summary": "Yon chatbot simile konvèsasyon pou reponn kesyon kliyan otomatikman, disponib san enteripsyon; li itil anpil men dwe toujou gen yon fason transfere bay yon moun reyèl lè kesyon an sòti andeyò kapasite l."
           }
         },
         {
@@ -2085,34 +2282,40 @@
           "title": "Diferan kalite chatbot.",
           "ready": true,
           "content": {
-            "icon": "chatbot",
-            "intro": "Gen plizyè kalite chatbot: kèk senpleman swiv règ fiks (si-sa), e lòt yo pi avanse, ki itilize AI pou konprann e reponn plis kalite kesyon, menm sa yo pa t prevwa davans.",
+            "icon": "chatbottypes",
+            "intro": "Chatbot yo divize an plizyè gwo kategori selon jan yo fonksyone, soti nan pi senp jiska pi avanse. Konnen diferans sa yo ede chwazi bon kalite chatbot pou yon bezwen espesifik, san depanse twòp pou yon konplèksite ki pa nesesè.",
+            "theory": [
+              "Chatbot baze sou règ (rule-based) se kalite pi senp — yo swiv yon chemen fiks predefini, souvan ak bouton oswa chwa limite (\"tape 1 pou orè, tape 2 pou pri\"). Yo byen efikas pou bezwen senp e previzib, men yo pa ka reponn a kesyon ki sòti andeyò chemen fiks la te prevwa.",
+              "Chatbot baze sou \"mo kle\" (keyword-based) chèche mo espesifik nan mesaj itilizatè a pou detèmine ki repons bay — si yon mesaj gen mo \"pri\", chatbot la reponn ak enfòmasyon pri. Yo pi fleksib pase règ fiks pi ba yo, men yo ka konfonn fasil si yon mesaj itilize mo diferan pou menm bezwen an.",
+              "Chatbot baze sou AI/NLP avanse itilize trètman lang natirèl pou konprann entansyon dèyè yon mesaj menm si fòmilasyon egzak la varye anpil — yo ka jere kesyon ki pa te prevwa espesifikman, repons nan yon ton pi natirèl, e yo adapte pi byen ak fason diferan moun ekri menm bezwen an.",
+              "Chatbot ibrid konbine apwòch yo — yo ka itilize règ fiks pou aksyon kritik (konfime yon randevou, pran peman) pandan yo itilize AI pou konvèsasyon jeneral ak kesyon ki pa estanda. Apwòch sa a souvan pi pratik pou biznis, paske li konbine fyabilite règ fiks ak fleksibilite AI kote chak nesesè.",
+              "Chwa ant diferan kalite chatbot depann de bidjè, konplèksite bezwen, ak volim konvèsasyon atann. Yon ti biznis ak kèk kesyon repetitif senp ka satisfè byen ak yon chatbot règ fiks gratis oswa bon mache, pandan yon biznis pi gwo ak gwo volim kesyon varye benefisye plis de yon sistèm AI pi avanse malgre pri li pi wo.",
+              "Koute (voice assistants) tankou sa yo jwenn nan kèk aparèy mobil reprezante yon kategori adisyonèl: yo konbine rekonesans vokal (konvèti vwa an tèks) ak lojik chatbot (konprann ak reponn) ak sentèz vokal (konvèti repons tèks an vwa pale). Yo itil espesyalman lè men itilizatè a okipe (ap kondwi, ap kwit manje) oswa pou moun ki pi alèz pale pase ekri."
+            ],
             "terms": [
               {
-                "term": "Chatbot ki baze sou règ",
-                "def": "Reponn sèlman ak mesaj ki prevwa davans, selon mo kle espesifik."
+                "term": "Chatbot règ fiks (Rule-based)",
+                "def": "Chatbot ki swiv yon chemen fiks predefini, efikas pou bezwen senp e previzib."
               },
               {
-                "term": "Chatbot ki baze sou AI",
-                "def": "Ka konprann e jenere repons pou yon pi gran varyete kesyon, menm sa yo pa t antrene espesyalman pou yo."
+                "term": "Chatbot mo kle (Keyword-based)",
+                "def": "Chatbot ki chèche mo espesifik nan mesaj yo pou detèmine repons apwopriye."
               },
               {
                 "term": "Chatbot ibrid",
-                "def": "Konbine règ fiks (pou kesyon komen) ak AI (pou kesyon pi konplèks)."
+                "def": "Konbinezon règ fiks (pou aksyon kritik) ak AI (pou konvèsasyon jeneral)."
+              },
+              {
+                "term": "Asistan vokal",
+                "def": "Chatbot ki itilize vwa olye tèks, konbine rekonesans ak sentèz vokal."
               }
             ],
-            "example": "Yon chatbot ki baze sou règ ka reponn \"ki lè w ouvri\" si se egzakteman mo sa yo, men l ap pèdi si w mande \"m ka pase kounye a?\" — yon chatbot AI ta ka konprann toude kesyon yo vle di menm bagay la.",
-            "summary": "Chatbot ki baze sou règ yo senp men limite; sa yo ki baze sou AI pi fleksib men pi konplèks pou kreye.",
-            "question": {
-              "q": "Ki diferans ant yon chatbot ki baze sou règ ak yon chatbot AI?",
-              "options": [
-                "Chatbot AI ka konprann plis varyete kesyon, pa sèlman fraz egzak",
-                "Chatbot ki baze sou règ toujou pi entelijan",
-                "Pa gen okenn diferans ant yo",
-                "Chatbot AI pa ka janm reponn kesyon"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis ki vle sèlman bay orè louvèti ak adrès otomatikman benefisye yon chatbot règ fiks senp ak de-twa bouton, pandan yon gwo konpayi ki jere santèn kesyon kliyan varye chak jou benefisye plis de yon sistèm AI pi avanse.\n\nEgzanp anplis: yon chatbot kamyon livrezon itilize règ fiks pou konfime adrès ak peman (ki bezwen presizyon total), men AI pou reponn kesyon jeneral sou pwodui kliyan an ka poze pandan y ap konvèsasyon an.",
+            "pitfalls": [
+              "Envesti nan yon sistèm AI chatbot konplèks ak chè pou yon bezwen senp ki ta satisfè pafètman ak yon chatbot règ fiks gratis — sa gaspiye resous san rezon.",
+              "Chwazi yon chatbot AI avanse e chè pou yon bezwen ki ta satisfè byen ak yon chatbot règ fiks senp, san evalye vrèman konplèksite reyèl bezwen an anvan envestisman an."
+            ],
+            "summary": "Chatbot varye soti nan règ fiks senp jiska AI avanse, chak ak avantaj selon konplèksite bezwen; chatbot ibrid konbine fyabilite règ fiks ak fleksibilite AI, souvan yon chwa pratik pou pifò biznis."
           }
         },
         {
@@ -2120,34 +2323,39 @@
           "title": "Òganize kesyon ak repons.",
           "ready": true,
           "content": {
-            "icon": "chatbot",
-            "intro": "Byen òganize kesyon ak repons yon chatbot ka sipòte fè l pi efikas — grouple kesyon ki sanble ansanm, e prevwa plizyè fason moun ka poze menm kesyon an.",
+            "icon": "chatflow",
+            "intro": "Byen òganize kesyon ak repons yon chatbot se sa ki detèmine si itilizatè yo jwenn èd rapid oswa si yo frustre pa yon echanj konfizyon. Konsepsyon estriktire anvan menm kòmanse konstwi chatbot la ekonomize anpil tan ak evite yon pwodwi final difisil pou itilize.",
+            "theory": [
+              "Kòmanse pa idantifye kesyon ki pi frekan (FAQ) kliyan poze — analize mesaj resevwa deja (imel, rezo sosyal, apèl telefòn) revele ki kesyon repete pi souvan, e sa yo ta dwe premye priyorite pou enkli nan chatbot la. Yon chatbot ki reponn byen 80% kesyon ki pi frekan yo pi itil pase youn ki eseye kouvri tout ka posib men mal reponn chak youn.",
+              "Estriktire repons yo klèman ak kout se pi bon pratik — yon chatbot pa dwe voye gwo blòk tèks long, menm jan yon moun pa dwe li yon paragraf antye sou yon aplikasyon mesaj. Divize enfòmasyon konplèks an plizyè ti mesaj kout, oswa itilize bouton/chwa senp lè sa posib, amelyore eksperyans itilizatè a anpil.",
+              "Prevwa chemen altènatif pou lè itilizatè a pa jwenn sa li chèche imedyatman — ofri yon fason revini nan meni prensipal la, repoze yon kesyon, oswa mande èd adisyonèl, anpeche itilizatè a rete \"bloke\" san okenn opsyon klè pou kontinye oswa sòti nan yon chemen ki pa t ap mennen l nan rezilta li chèche a.",
+              "Tès ak itilizatè reyèl anvan deplwaman final la revele pwoblèm ke konsepsyon teyorik pa ta janm prevwa — moun poze kesyon nan fason inatandi, itilize mo ke konsepsyon an pa t prevwa. Fè tès ak 5-10 moun reyèl anvan deplwaman laj revele pifò pwoblèm majè yo.",
+              "Mete ajou kontinyèl chatbot la baze sou itilizasyon reyèl se esansyèl — gade kesyon ki pa jwenn bon repons, idantifye modèl nouvo kesyon ki parèt, e ajiste chatbot la regilyèman. Yon chatbot pa yon pwojè \"fini yon fwa pou tout\" — li bezwen antretyen kontinyèl tankou nenpòt lòt sèvis kliyan.",
+              "Lang ak lokalizasyon enpòtan pou piblik ayisyen — yon chatbot ki reponn sèlman an franse oswa anglè limite aksè pou anpil moun ki pi alèz an kreyòl. Konstwi repons an kreyòl klè e natirèl, ak konprann espresyon lokal yo, fè yon chatbot pi aksesib e pi efikas pou piblik lokal la."
+            ],
             "terms": [
               {
-                "term": "Baz kesyon-repons (FAQ)",
-                "def": "Yon lis kesyon moun poze souvan ansanm ak bon repons pou chak."
+                "term": "FAQ (Kesyon ki pi frekan)",
+                "def": "Lis kesyon ki poze pi souvan, premye priyorite pou enkli nan yon chatbot."
               },
               {
-                "term": "Varyant (paraphrase)",
-                "def": "Diferan fason moun ka ekri menm kesyon an — egzanp \"ki pri l\" vs \"konbyen li koute\"."
+                "term": "Chemen altènatif (Fallback)",
+                "def": "Opsyon ki ofri lè itilizatè a pa jwenn sa li chèche imedyatman, pou l pa rete bloke."
               },
               {
-                "term": "Chemen esansyèl",
-                "def": "Kesyon ki pi enpòtan/pi souvan pou prevwa an premye lè w ap bati yon chatbot."
+                "term": "Tès itilizatè (User testing)",
+                "def": "Pwosesis teste yon chatbot ak moun reyèl anvan deplwaman final la."
+              },
+              {
+                "term": "Lokalizasyon",
+                "def": "Adaptasyon yon chatbot a lang ak kontèks kiltirèl piblik vize a, egzanp kreyòl pou piblik Ayisyen."
               }
             ],
-            "example": "Yon chatbot pou yon biznis ta dwe prevwa plizyè fason moun ka mande pri a: \"konbyen l koute\", \"ki pri\", \"pri a se konbyen\" — tout dwe mennen nan menm repons lan.",
-            "summary": "Byen prevwa diferan fason yon kesyon ka poze fè yon chatbot sanble pi entelijan e pi itil.",
-            "question": {
-              "q": "Poukisa li enpòtan pou prevwa plizyè \"varyant\" yon menm kesyon lè w ap bati yon chatbot?",
-              "options": [
-                "Paske moun pa toujou poze menm kesyon an menm jan",
-                "Paske sa diminye kantite itilizatè yo",
-                "Paske sa ogmante pri entènèt la",
-                "Paske chatbot pa ka reponn plis pase yon fwa"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis k ap konstwi yon chatbot kòmanse pa analize 50 dènye mesaj kliyan yo resevwa e jwenn ke 70% ladan yo mande sou orè, pri, oswa livrezon — sa vin twa premye pwen chatbot la dwe kouvri byen anvan ajoute okenn lòt fonksyonalite.\n\nEgzanp anplis: yon chatbot ki pa konprann yon kesyon ofri otomatikman twa opsyon ('tape 1 pou pale ak yon moun', 'tape 2 pou repoze kesyon an diferamman', 'tape 3 pou retounen nan meni prensipal la') olye senpleman di 'mwen pa konprann' san okenn solisyon.",
+            "pitfalls": [
+              "Konstwi yon chatbot konplè san janm teste l ak moun reyèl anvan deplwaman — pwoblèm ki ta evidan nan yon tès senp ka rete envizib jiskaske anpil kliyan deja frustre pa yo."
+            ],
+            "summary": "Byen òganize yon chatbot mande idantifye kesyon ki pi frekan yo, estriktire repons kout e klè, prevwa chemen altènatif pou moman konfizyon, teste ak moun reyèl anvan deplwaman, ak kontinye mete ajou l baze sou itilizasyon reyèl."
           }
         },
         {
@@ -2155,34 +2363,39 @@
           "title": "Konsepsyon yon asistan pou yon aplikasyon.",
           "ready": true,
           "content": {
-            "icon": "chatbot",
-            "intro": "Lè w ap konsepsyon yon asistan pou yon aplikasyon espesifik, ou dwe panse ak sa itilizatè yo pral bezwen fè, ki ton (fòmèl/kazye) ki bon, e kisa pou fè lè asistan an pa konnen repons lan.",
+            "icon": "assistant",
+            "intro": "Konsevwa yon asistan vityèl pou yon aplikasyon espesifik mande panse ak bezwen itilizatè final yo anvan konsidere kapasite teknik. Yon bon asistan rezoud yon pwoblèm reyèl itilizatè yo genyen, pa jis demontre yon teknoloji enpresyonan.",
+            "theory": [
+              "Premye etap konsepsyon se defini klèman objektif prensipal asistan an — èske li la pou reponn kesyon enfòmasyon, ede ak yon tach espesifik (tankou pran yon randevou), oswa jere sèvis kliyan jeneral? Yon asistan ki eseye fè tout bagay souvan fè okenn ladan yo byen; youn ak yon objektif klè e limite souvan pi efikas.",
+              "Konnen pwofil itilizatè final yo gide anpil desizyon konsepsyon — yon asistan pou teknisyen eksperimante ka itilize vokabilè teknik dirèkteman, pandan yon asistan pou piblik jeneral dwe evite jagon e eksplike tèm teknik yo lè yo nesesè. Konprann odyans lan byen anvan konsevwa evite yon zouti ki frustre moun li fèt pou ede.",
+              "Pèsonalite ak ton asistan an enpòtan tou — yon asistan ka fòmèl ak pwofesyonèl, oswa kazyèl ak chalere, selon kalite biznis ak marke vize a. Koyerans ton sa a atravè tout echanj yo (pa chanje soudènman de fòmèl a trè kazyèl) fè eksperyans lan sanble plis \"planifye\" e mwens \"konstwi anba men\".",
+              "Jesyon erè ak limit se yon pati konsepsyon ki souvan neglije men trè enpòtan — kisa asistan an di lè l pa konprann, lè yon sèvis li depann sou li pa disponib, oswa lè yon itilizatè mande yon bagay konplètman andeyò kapasite li? Prepare repons apwopriye pou senaryo sa yo kreye yon eksperyans pi pwofesyonèl pase lè asistan an senpleman \"plante\" oswa repete menm bagay la.",
+              "Mezi siksè yo dwe defini anvan konstwi asistan an, pa apre — èske objektif la se redui tan repons, ogmante satisfaksyon kliyan, oswa redui chaj travay anplwaye yo? Konnen sa anvan gide desizyon konsepsyon pandan tout pwosesis la, e pèmèt evalye objektivman si asistan final la te vrèman reyisi.",
+              "Entegrasyon ak sistèm ki egziste deja (baz done kliyan, sistèm jesyon randevou, platfòm peman) detèmine souvan konplèksite teknik reyèl yon asistan — yon asistan ki sèlman reponn kesyon enfòmasyon senp pi senp pou konstwi pase youn ki bezwen aksede ak modifye done reyèl nan tan reyèl, konsiderasyon enpòtan pou planifye depi kòmansman."
+            ],
             "terms": [
               {
-                "term": "Pèsona",
-                "def": "Karaktè/ton yon asistan prezante — fòmèl, zanmitay, elatriye."
+                "term": "Objektif prensipal",
+                "def": "Rezon dèyè kreyasyon yon asistan vityèl, ki ta dwe rete klè e limite."
               },
               {
-                "term": "Chemen echèk (fallback)",
-                "def": "Sa asistan an fè lè l pa konprann oswa pa gen repons pou yon kesyon."
+                "term": "Pwofil itilizatè",
+                "def": "Deskripsyon kalite moun ki pral itilize asistan an, ki gide vokabilè ak estil repons."
               },
               {
-                "term": "Entèfas konvèsasyon",
-                "def": "Ekran/fòma kote itilizatè a ekri ak li repons asistan an."
+                "term": "Jesyon erè",
+                "def": "Prepare repons apwopriye pou moman kote asistan an pa konprann oswa pa ka ede."
+              },
+              {
+                "term": "Entegrasyon sistèm",
+                "def": "Koneksyon yon asistan ak baz done oswa sèvis ki egziste deja; detèmine konplèksite teknik reyèl."
               }
             ],
-            "example": "Yon bon asistan pou yon app sèvis kliyan ta dwe, lè l pa konn repons lan, di klèman \"mwen pa gen repons sa a, men m ap konekte w ak yon ajan reyèl\" olye l envante yon repons.",
-            "summary": "Byen konsevwa yon asistan mande panse ak ton, limit li, ak kisa pou fè lè l pa konn yon repons.",
-            "question": {
-              "q": "Kisa yon bon asistan dwe fè lè l PA konn repons yon kesyon?",
-              "options": [
-                "Di klèman li pa konnen, epi oryante itilizatè a vè èd reyèl",
-                "Envante yon repons menm si li pa sèten",
-                "Sispann fonksyone nèt",
-                "Chanje sijè a san eksplikasyon"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon asistan vityèl pou yon aplikasyon livrezon manje ta dwe konsantre sèlman sou kesyon livrezon (kote machin nan ye, konbyen tan rete) olye eseye reponn tou kesyon jeneral sou nitrisyon oswa lòt sijè ki pa lye ak objektif prensipal li a.\n\nEgzanp anplis: yon asistan pou yon biznis teknik (tankou Dam's Tech) ki sèvi ni teknisyen eksperimante ni kliyan debitan ta dwe kapab adapte nivo vokabilè li selon kiyès l ap pale avèk, senpleman detekte sa atravè fason moun nan poze kesyon an.",
+            "pitfalls": [
+              "Konsevwa yon asistan ak objektif twò laj (\"ede ak tout bagay\") olye yon objektif klè e limite — sa souvan rezilta nan yon zouti ki mal fè anpil bagay olye byen fè kèk bagay enpòtan."
+            ],
+            "summary": "Konsevwa yon asistan pou yon aplikasyon mande defini yon objektif klè, konnen pwofil itilizatè final yo, etabli yon ton koyeran, prepare jesyon erè apwopriye, ak defini mezi siksè anvan menm kòmanse konstwi l."
           }
         },
         {
@@ -2190,34 +2403,39 @@
           "title": "Kreye yon chatbot demonstrasyon.",
           "ready": true,
           "content": {
-            "icon": "chatbot",
-            "intro": "Kreye yon chatbot demonstrasyon senp ede w pratike tout sa w aprann nan modil sa a: defini kesyon komen yo, ekri bon repons, e teste si li reponn byen anvan l sèvi lòt moun.",
+            "icon": "demo",
+            "intro": "Kreye yon chatbot demonstrasyon se pi bon fason pou aprann pa pratike — konstwi yon vèsyon senp men fonksyonèl montre konpreyansyon reyèl konsèp yo pase sèlman li teyori sou chatbot san janm konstwi youn.",
+            "theory": [
+              "Zouti gratis oswa bon mache egziste pou kreye chatbot senp san okenn konesans pwogramasyon avanse — anpil platfòm ofri yon entèfas \"glise-poze\" oswa konfigirasyon senp kote w defini kesyon ak repons san ekri okenn liy kòd. Pou yon premye demonstrasyon, youn nan zouti sa yo pèmèt konsantre sou lojik konvèsasyon an olye detay teknik enplemantasyon.",
+              "Yon demonstrasyon reyisi pa bezwen kouvri tout ka posib — chwazi yon ka itilizasyon trè espesifik e limite (pa egzanp, sèlman reponn kesyon sou orè louvèti ak sèvis ofri pou yon biznis fiktif) pèmèt konsantre enèji sou fè sa byen, olye eseye kouvri twòp bagay e fini ak yon demonstrasyon medyòk sou tout aspè.",
+              "Dokimante desizyon konsepsyon pandan w ap konstwi demonstrasyon an (poukisa chwazi yon chemen konvèsasyon espesifik, ki alternatif ou te konsidere) kreye yon materyèl itil pou prezante travay ou bay yon anplwayè potansyèl oswa yon kliyan, e li demontre pa sèlman rezilta final la men pwosesis panse dèyè li.",
+              "Prezante demonstrasyon an bay lòt moun (zanmi, fanmi, kolèg) pou jwenn fidbak reyèl avan konsidere l 'fini' — menm yon demonstrasyon senp benefisye de yon tès ak omwen kèk moun ki pa t enplike nan konsepsyon li, paske yo wè pwoblèm ke konsepteur orijinal la pa t ka wè.",
+              "Itilize demonstrasyon sa a kòm baz pou pwochen pwojè yo — yon fwa konsèp debaz yo mèt byen nan yon ka senp, konplèksite ka ajoute pwogresivman (plis kesyon, entegrasyon ak yon vrè baz done, konneksyon ak yon platfòm rezo sosyal) olye eseye konstwi tout konplèksite a nan yon sèl kou depi kòmansman.",
+              "Platfòm san-kòd (no-code) tankou kèk zouti chatbot ki ofri entèfas glise-poze pèmèt kreye yon demonstrasyon fonksyonèl an kèk è, san okenn konesans pwogramasyon — yon fason ekselan pou teste yon ide rapidman anvan envesti nan yon devlopman pi teknik e pi chè ak yon pwogramè pwofesyonèl."
+            ],
             "terms": [
               {
-                "term": "Pwototip",
-                "def": "Yon premye vèsyon senp pou teste yon lide anvan l fini nèt."
+                "term": "Chatbot demonstrasyon",
+                "def": "Vèsyon senp e limite yon chatbot ki demontre konpreyansyon konsèp debaz san konplèksite konplè."
               },
               {
-                "term": "Tès itilizatè",
-                "def": "Fè lòt moun eseye chatbot la pou wè si li konprann kesyon yo byen."
+                "term": "Ka itilizasyon (Use case)",
+                "def": "Senaryo espesifik ke yon chatbot fèt pou jere, souvan limite pou yon demonstrasyon."
               },
               {
-                "term": "Amelyorasyon kontinyèl",
-                "def": "Ajoute/korije kesyon-repons lè w wè chatbot la rate kèk kesyon."
+                "term": "Fidbak itilizatè",
+                "def": "Reyaksyon moun ki teste yon demonstrasyon bay, itil pou idantifye pwoblèm envizib pou konsepteur a."
+              },
+              {
+                "term": "Platfòm san-kòd (No-code)",
+                "def": "Zouti ki pèmèt kreye chatbot ak glise-poze, san ekri okenn kòd pwogramasyon."
               }
             ],
-            "example": "Yon ti chatbot demo pou yon biznis lokal ta ka reponn sèlman 5 kesyon komen (orè, pri, adrès, kontak, sèvis) — se yon bon premye etap anvan ajoute plis.",
-            "summary": "Yon demonstrasyon senp, teste ak amelyore pitit pa pitit, se pi bon fason pou aprann bati yon chatbot itil.",
-            "question": {
-              "q": "Kisa yon \"pwototip\" ye?",
-              "options": [
-                "Yon premye vèsyon senp pou teste yon lide",
-                "Yon kalite kab rezo",
-                "Yon dosye ki kenbe foto",
-                "Yon kalite modèm"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon demonstrasyon senp men efikas ta ka yon chatbot pou yon ti restoran fiktif ki reponn sèlman kesyon sou meni, orè, ak kote l ye — twa bagay byen defini olye yon ap chatbot ki eseye jere tout bagay (rezèvasyon, plent, kesyon jeneral) san okenn ladan yo byen fèt.\n\nEgzanp anplis: yon jèn devlopè k ap kòmanse pòtfolyo li kreye yon demonstrasyon chatbot pou \"Dam's Tech fiktif\" ki reponn kesyon sou sèvis enstalasyon antèn, kòm yon fason konkrè pou montre konpetans li nan yon kontèks pwòch bezwen Ayiti yo.",
+            "pitfalls": [
+              "Eseye konstwi yon demonstrasyon ki kouvri tout ka posib imajinab olye yon ka itilizasyon trè espesifik e limite — sa souvan mennen nan yon pwojè ki pa janm fini oswa ki fonksyone mal nan tout aspè li."
+            ],
+            "summary": "Kreye yon chatbot demonstrasyon limite a yon ka itilizasyon espesifik, teste l ak moun reyèl, dokimante desizyon konsepsyon yo, epi itilize l kòm baz pou ajoute konplèksite pwogresivman nan pwochen pwojè — se pi bon fason pou aprann chatbot pa pratike reyèl."
           }
         }
       ]
@@ -2233,33 +2451,42 @@
           "ready": true,
           "content": {
             "icon": "career",
-            "intro": "Domèn enfòmatik ofri anpil kalite metye diferan — pa sèlman \"pwogramè\". Gen moun ki fè repare materyèl, lòt ki fè design, lòt ki jere rezo, e lòt ki fè sipò kliyan.",
+            "intro": "Domèn enfòmatik ofri yon seri metye diferan ak chemen karyè varye, soti nan reparasyon materyèl jiska devlopman lojisyèl. Konnen gwo kategori metye sa yo ede yon moun chwazi yon direksyon ki matche ak enterè ak kapasite pèsonèl li.",
+            "theory": [
+              "Teknisyen sipò/reparasyon (hardware technician) konsantre sou aspè fizik ekipman — enstalasyon, antretyen, ak reparasyon òdinatè, enprimant, antèn, ak lòt materyèl. Se metye ki mande konpetans pratik manyèl konbine ak konesans teknik, e li souvan premye pwen antre nan domèn enfòmatik pou anpil moun, paske li pa mande yon fòmasyon inivèsitè long.",
+              "Devlopè/pwogramè (developer) konstwi lojisyèl ak aplikasyon — sit entènèt, aplikasyon mobil, oswa sistèm biznis. Metye sa a mande aprann lang pwogramasyon espesifik e li souvan ofri posiblite travay a distans pou konpayi entènasyonal, yon avantaj patikilyèman enteresan pou moun k ap viv nan yon peyi kote salè lokal yo ka pi ba pase estanda entènasyonal yo.",
+              "Administratè rezo/sistèm (network/system administrator) jere enfrastrikti teknolojik yon òganizasyon — sèvè, rezo, sekirite. Metye sa a mande yon konpreyansyon pwofon sou kijan sistèm konplèks fonksyone ansanm, e li souvan vin ak plis eksperyans nan domèn teknik jeneral anvan.",
+              "Analis done/syantis done (data analyst/scientist) itilize zouti teknik pou ekstrè siyifikasyon nan gwo kantite done pou gide desizyon biznis. Metye sa a melanje konpetans teknik (pwogramasyon, estatistik) ak panse analitik, e li gen anpil demand nan dènye ane yo akòz kwasans gwo kantite done antrepriz yo kolekte.",
+              "Antreprenè teknoloji (tech entrepreneur) itilize konpetans teknik pou kreye pwòp biznis — swa yon sèvis sipò teknik, yon aplikasyon, oswa yon platfòm an liy. Pou kontèks Ayisyen an, se yon chemen ki pèmèt konbine konpetans teknik ak konesans bezwen lokal yo pou kreye solisyon ki adapte espesifikman ak reyalite peyi a.",
+              "Travay a distans (remote work) ouvri aksè ak mache entènasyonal pou anpil metye enfòmatik — yon devlopè, yon analis done, oswa yon moun ki fè sipò teknik an liy ka travay pou konpayi ki pa menm nan menm peyi a, lè yon koneksyon entènèt estab (gras a teknoloji tankou fib oswa satelit) disponib."
+            ],
             "terms": [
               {
-                "term": "Teknisyen",
-                "def": "Moun ki enstale, repare, ak antretyen aparèy enfòmatik yo."
+                "term": "Teknisyen sipò/reparasyon",
+                "def": "Pwofesyonèl ki enstale, antreteni, ak repare materyèl enfòmatik."
               },
               {
-                "term": "Devlopè",
-                "def": "Moun ki ekri kòd pou kreye sit entènèt oswa aplikasyon."
+                "term": "Devlopè/Pwogramè",
+                "def": "Pwofesyonèl ki konstwi lojisyèl ak aplikasyon nan lang pwogramasyon."
               },
               {
-                "term": "Administratè rezo",
-                "def": "Moun ki jere rezo ak sèvè yon òganizasyon."
+                "term": "Administratè rezo/sistèm",
+                "def": "Pwofesyonèl ki jere enfrastrikti teknolojik yon òganizasyon."
+              },
+              {
+                "term": "Analis/Syantis done",
+                "def": "Pwofesyonèl ki ekstrè siyifikasyon nan gwo kantite done pou gide desizyon."
+              },
+              {
+                "term": "Travay a distans (Remote work)",
+                "def": "Posiblite travay pou yon konpayi san bezwen prezans fizik nan menm peyi oswa vil la."
               }
             ],
-            "example": "Yon jèn ki renmen repare telefòn ak òdinatè ka vize yon metye teknisyen, pandan yon lòt ki renmen kreye sit entènèt ka vize devlopman web — tou de fè pati gwo domèn enfòmatik la.",
-            "summary": "Enfòmatik gen plizyè wout diferan: teknisyen, devlopè, administratè rezo, sipò kliyan, ak plis ankò.",
-            "question": {
-              "q": "Ki egzanp sa a se yon metye nan domèn enfòmatik?",
-              "options": [
-                "Administratè rezo",
-                "Chofè taksi",
-                "Kwizinye",
-                "Enfimyè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon jèn Ayisyen ki kòmanse kòm teknisyen reparasyon òdinatè lokal ka evantyèlman devlope konpetans nan rezo e antèn satelit, epi lanse pwòp biznis sèvis teknik tankou Dam's Tech, konbine toulède konpetans pratik ak konesans mache lokal la.\n\nEgzanp anplis: yon moun ki aprann pwogramasyon pa li menm atravè resous gratis an liy ka jwenn travay a distans pou yon konpayi entènasyonal, touche yon salè nan monnen etranje pandan l rete viv an Ayiti.",
+            "pitfalls": [
+              "Kwè ke yon sèl chemen (egzanp, sèlman pwogramasyon) se sèl fason valab pou antre nan domèn enfòmatik — gen anpil metye diferan ki chak ofri opòtinite reyèl selon enterè ak fòs chak moun."
+            ],
+            "summary": "Domèn enfòmatik ofri plizyè chemen metye diferan — teknisyen materyèl, devlopè, administratè rezo, analis done, ak antreprenè — chak ak pwòp konpetans ak opòtinite, ki pèmèt chwazi yon direksyon ki matche ak enterè pèsonèl."
           }
         },
         {
@@ -2267,34 +2494,39 @@
           "title": "Sèvis dijital pou antrepriz.",
           "ready": true,
           "content": {
-            "icon": "career",
-            "intro": "Anpil antrepriz bezwen èd ak teknoloji yo — konfigirasyon, antretyen, oswa fòmasyon anplwaye yo. Sa kreye opòtinite pou ofri sèvis dijital kòm yon ti biznis pa ou.",
+            "icon": "digitalservices",
+            "intro": "Antrepriz lokal yo bezwen anpil sèvis dijital pou reyisi nan ekonomi modèn nan — soti nan prezans an liy senp jiska sistèm jesyon konplèks. Yon moun ak konpetans enfòmatik ka ofri yon seri sèvis ki gen valè reyèl pou biznis lokal yo.",
+            "theory": [
+              "Kreyasyon ak jesyon prezans an liy (sit entènèt, paj rezo sosyal) se youn nan sèvis ki pi demande — anpil ti biznis lokal pa gen okenn prezans dijital, oswa gen youn ki pa mete ajou, sa ki limite kapasite yo atire nouvo kliyan, patikilyèman jèn jenerasyon ki chèche enfòmasyon sou entènèt anvan achte.",
+              "Jesyon rezo sosyal pwofesyonèl (kreye kontni, repons kòmantè, piblisite siple) se yon sèvis valab pou biznis ki pa gen tan oswa konpetans pou jere pwòp paj yo efikasman. Yon konsiltan ka jere plizyè paj biznis pou plizyè kliyan diferan, kreye yon sous revni rekiran.",
+              "Sipò teknik kontra (IT support) — kote yon teknisyen oswa konpayi ofri sèvis repete (antretyen, depanaj, mizajou) pou plizyè biznis an echanj yon frè mansyèl oswa pa apèl — ofri yon revni pi estab pase travay apèl pa apèl san okenn kontra, e li konstwi relasyon dirab ak kliyan.",
+              "Otomatizasyon pwosesis biznis (automatiser sa ki te fèt manyèlman, tankou jesyon envantè, repons kliyan otomatik, oswa kreyasyon faktirasyon) ekonomize anpil tan pou biznis ki fè menm tach repetitif chak jou. Yon konsiltan ki idantifye e rezoud bezwen otomatizasyon sa yo ofri yon valè konkrè mezirab (tan ekonomize, erè redui).",
+              "Fòmasyon dijital pou anplwaye biznis lokal yo — anpil pwopriyetè biznis ak anplwaye yo pa gen fòmasyon teknik debaz (itilizasyon Excel, jesyon imel, sekirite dijital debaz). Ofri fòmasyon pratik ak senp nan domèn sa yo reponn a yon bezwen reyèl e kreye yon sèvis adisyonèl valab pou ofri.",
+              "Sekirite dijital debaz (chanje modpas default, fè sovgad regilye, evite klike lyen sispèk) se yon sèvis ki souvan neglije men trè demande lè yon biznis sibi yon enpak (viris, pèt done) ki te ka evite ak prekosyon senp — ofri odit sekirite debaz kòm sèvis bay valè reyèl ak kliyan ki pa gen konesans teknik pou idantifye risk sa yo tèt yo."
+            ],
             "terms": [
               {
-                "term": "Sèvis dijital",
-                "def": "Yon sèvis ki ede yon biznis itilize teknoloji pi byen — enstalasyon rezo, fòmasyon, sipò teknik."
+                "term": "Prezans an liy",
+                "def": "Sit entènèt ak paj rezo sosyal yon biznis itilize pou atire ak kominike ak kliyan."
               },
               {
-                "term": "Kliyantèl",
-                "def": "Gwoup moun/biznis ki itilize sèvis ou ofri yo."
+                "term": "Sipò teknik kontra",
+                "def": "Sèvis repete (antretyen, depanaj) ofri an echanj yon frè mansyèl oswa pa apèl."
               },
               {
-                "term": "Kontra sèvis",
-                "def": "Yon antant ekri ki defini sa w ap ofri e pou konbyen lajan."
+                "term": "Otomatizasyon pwosesis",
+                "def": "Itilize teknoloji pou fè otomatikman tach ki te fèt manyèlman nan yon biznis."
+              },
+              {
+                "term": "Odit sekirite debaz",
+                "def": "Evalyasyon pratik sekirite dijital yon biznis pou idantifye ak korije vilnerabilite komen."
               }
             ],
-            "example": "Yon moun ki konn enfòmatik byen ka ofri sèvis mansyèl pou yon ti biznis lokal: verifye rezo a, enstale mizajou, e fòme anplwaye yo sou bon pratik — tout sa kont kòm yon sèvis dijital.",
-            "summary": "Konesans enfòmatik ka tounen yon sèvis ou vann bay lòt antrepriz ki bezwen èd ak teknoloji yo.",
-            "question": {
-              "q": "Ki egzanp sa a se yon sèvis dijital pou yon antrepriz?",
-              "options": [
-                "Konfigire ak antreteni rezo enfòmatik yo",
-                "Vann manje nan yon restoran",
-                "Transpòte machandiz",
-                "Konstwi yon kay"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon konsiltan dijital ka ofri yon pake konplè pou yon ti biznis lokal — kreye yon sit entènèt senp, jere paj Facebook li, e ofri sipò teknik mansyèl pou ekipman biwo a — tout nan yon sèl kontra mansyèl ki kreye yon revni estab pou konsiltan an.\n\nEgzanp anplis: yon moun ki idantifye ke yon restoran lokal pèdi tan ekri kòmand manyèlman ka pwopoze yon sistèm senp otomatize kòmand sou telefòn, yon solisyon ki ekonomize tan e redui erè pou pwopriyetè a.",
+            "pitfalls": [
+              "Ofri menm sèvis jenerik a tout biznis san evalye bezwen espesifik chak youn — yon ti restoran ak yon gwo biznis distribisyon gen bezwen dijital trè diferan."
+            ],
+            "summary": "Biznis lokal yo bezwen prezans an liy, jesyon rezo sosyal, sipò teknik kontra, otomatizasyon pwosesis, ak fòmasyon dijital — tout sa yo reprezante opòtinite konkrè pou ofri sèvis ak valè reyèl ak yon revni dirab."
           }
         },
         {
@@ -2302,34 +2534,39 @@
           "title": "Kreye yon sit entènèt pou yon biznis.",
           "ready": true,
           "content": {
-            "icon": "career",
-            "intro": "Kreye yon sit entènèt pou yon biznis bay li yon prezans an liy pou kliyan jwenn li pi fasil — enfòmasyon kontak, sèvis ofri, ak fason pou kontakte biznis la.",
+            "icon": "sitebiznis",
+            "intro": "Kreye yon sit entènèt pou yon biznis se youn nan sèvis dijital ki pi demande e ki pi aksesib pou aprann. Konprann etap ak eleman kle yon sit biznis efikas pèmèt ofri yon sèvis konkrè e valab pou biznis lokal yo.",
+            "theory": [
+              "Objektif yon sit biznis dwe klè anvan menm kòmanse konsepsyon — èske se pou enfòme sèlman (orè, adrès, sèvis), pou vann dirèkteman (e-commerce), oswa pou jenere kontak (fòmilè, nimewo telefòn)? Objektif sa a detèmine estrikti ak fonksyonalite sit la bezwen genyen.",
+              "Eleman esansyèl yon sit biznis senp enkli: yon paj akèy klè ki dekri sa biznis la fè, yon paj \"sèvis/pwodui\" ak detay, yon paj \"kontak\" ak enfòmasyon kijan pou jwenn biznis la (adrès, telefòn, orè), ak lyen rezo sosyal yo si yo genyen. Konplèksite ka ogmante selon bezwen, men eleman debaz sa yo kouvri majorite bezwen ti biznis lokal yo.",
+              "Optimizasyon pou telefòn (mobile-friendly) pa yon opsyon ankò — majorite vizitè sit entènèt yo sou aparèy mobil, patikilyèman an Ayiti kote telefòn se pi gwo mwayen aksè entènèt pou anpil moun. Yon sit ki pa parèt byen sou telefòn pèdi majorite kliyan potansyèl li yo imedyatman.",
+              "Vitès chajman sit la enpòtan anpil, patikilyèman nan zòn ak koneksyon entènèt pi lan — yon sit ki pran twòp tan pou chaje fè vizitè yo abandone anvan menm wè kontni an. Optimize imaj (redui gwosè fichye san pèdi twòp kalite) ak evite twòp eleman lou (videyo otomatik, anpil anniman) ede anpil.",
+              "Prezans an liy konplemante men pa ranplase bon rezo sosyal — pou majorite ti biznis lokal yo, yon sit entènèt senp konbine ak yon paj Facebook/WhatsApp Business aktif souvan bay yon rezilta pi efikas pase yon sit konplèks men ki pa gen okenn trafik sosyal k ap mennen vè li.",
+              "Entegrasyon ak WhatsApp Business oswa Facebook Messenger dirèkteman nan sit la (bouton kontak rapid) fasilite anpil kominikasyon pou kliyan Ayisyen yo, ki souvan pi alèz itilize aplikasyon mesaj yo abitye ak yo pase ranpli yon fòmilè tradisyonèl sou yon sit entènèt."
+            ],
             "terms": [
               {
-                "term": "Prezans an liy",
-                "def": "Fason yon biznis parèt sou entènèt — sit, rezo sosyal, elatriye."
+                "term": "E-commerce",
+                "def": "Vann pwodui dirèkteman sou yon sit entènèt, ak peman an liy."
               },
               {
-                "term": "Paj ateri (landing page)",
-                "def": "Premye paj yon vizitè wè, ki dwe klè sou sa biznis la ofri."
+                "term": "Mobile-friendly",
+                "def": "Yon sit ki parèt e fonksyone byen sou aparèy telefòn, pa sèlman sou gwo ekran."
               },
               {
-                "term": "Apèl a aksyon (call to action)",
-                "def": "Bouton/fraz ki envite vizitè a fè yon aksyon — rele, achte, kontakte."
+                "term": "Vitès chajman",
+                "def": "Tan li pran pou yon sit antye afiche; enpòtan patikilyèman nan zòn ak koneksyon pi lan."
+              },
+              {
+                "term": "Entegrasyon WhatsApp Business",
+                "def": "Lyen dirèk sou yon sit ki ouvri yon konvèsasyon WhatsApp, fasilite kontak rapid ak kliyan."
               }
             ],
-            "example": "Yon ti biznis ki vann rad ka kreye yon sit senp ak foto pwodwi, pri, ak yon bouton \"Kontakte nou sou WhatsApp\" pou fè kliyan kòmande fasil.",
-            "summary": "Yon sit entènèt senp ka ede yon ti biznis touche plis kliyan e parèt pi pwofesyonèl.",
-            "question": {
-              "q": "Kisa yon \"apèl a aksyon\" (call to action) fè sou yon sit?",
-              "options": [
-                "Li envite vizitè a fè yon aksyon espesifik (rele, achte, kontakte)",
-                "Li chanje koulè background la otomatikman",
-                "Li konekte sit la ak yon enprimant",
-                "Li efase done itilizatè yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon konsiltan k ap kreye yon sit pou yon biznis ki vann manje tradisyonèl kòmanse ak yon paj akèy senp ak foto apetisan pwodui yo, yon lis menu ak pri, ak yon bouton WhatsApp dirèk pou kòmande, olye konstwi yon sistèm e-commerce konplèks ak peman an liy ki ta ka pa nesesè pou volim vant aktyèl biznis la.\n\nEgzanp anplis: yon biznis sèvis (tankou yon elektrisyen oswa plonbe) benefisye anpil de yon sit senp ak foto travay deja fèt, temwayaj kliyan, ak yon fòmilè kontak senp, pi plis pase yon sit konplèks ak anpil fonksyonalite li pa bezwen.",
+            "pitfalls": [
+              "Konstwi yon sit ak twòp fonksyonalite konplèks (peman an liy, sistèm kont itilizatè) pou yon biznis ki bezwen sèlman enfòme kliyan yo sou sèvis ak kontak — konplèksite siplemantè a ogmante pri ak tan devlopman san benefis pwopòsyonèl."
+            ],
+            "summary": "Kreye yon sit biznis efikas kòmanse ak yon objektif klè, enkli eleman esansyèl yo (akèy, sèvis, kontak), optimize pou telefòn ak vitès chajman, e konplemante ak yon bon prezans rezo sosyal — tout san nesesèman ajoute konplèksite ki pa bezwen."
           }
         },
         {
@@ -2337,34 +2574,39 @@
           "title": "Òganize yon sèvis asistans teknik.",
           "ready": true,
           "content": {
-            "icon": "career",
-            "intro": "Òganize yon sèvis asistans teknik vle di mete yon sistèm an plas pou kliyan ka jwenn èd fasil lè yo gen yon pwoblèm — pa telefòn, WhatsApp, oswa an pèsòn.",
+            "icon": "itsupport",
+            "intro": "Òganize yon sèvis sipò teknik estriktire se sa ki pèmèt yon teknisyen jere plizyè kliyan efikasman olye reponn apèl pa apèl san okenn sistèm. Yon bon òganizasyon ogmante kapasite sèvi plis kliyan e amelyore kalite sèvis yo resevwa.",
+            "theory": [
+              "Kategorize kalite sèvis ofri yo (dyagnostik, reparasyon, enstalasyon, fòmasyon, sipò rezo) ak etabli pri klè pou chak kategori bay kliyan enfòmasyon klè e evite negosyasyon pri ka sanble enjis oswa enkoyeran ant diferan kliyan pou menm sèvis la.",
+              "Sistèm priyorizasyon rezon dèyè repons rapid pou pwoblèm ki kritik (yon biznis ki pa ka travay ditou) konpare ak pwoblèm ki mwens ijan (yon ti ralanti san enpak gwo). Yon teknisyen ki jere plizyè kliyan bezwen yon fason rapid pou evalye ki apèl mande repons imedya kont ki ka tann yon ti tan.",
+              "Dokimantasyon chak entèvansyon (ki pwoblèm, ki solisyon, konbyen tan pran) kreye yon istorik itil pou chak kliyan — si menm pwoblèm nan rekoman, teknisyen an gen deja enfòmasyon sou sa ki te eseye anvan, epi sa pèmèt tou kalkile tan mwayèn pou chak kalite sèvis, itil pou etabli pri ak planifikasyon.",
+              "Kominikasyon klè ak kliyan sou tan atant ak pwogrè travay la amelyore satisfaksyon menm lè solisyon final la pran plis tan pase prevwa — yon kliyan ki konnen \"m ap rive nan 2 è\" oswa \"pwoblèm sa a mande yon pyès ki ap pran 3 jou pou rive\" pi satisfè pase yon kliyan ki rete san okenn enfòmasyon.",
+              "Devlope yon rezo relasyon ak lòt teknisyen oswa founisè pyès ranplasman asire kapasite reponn rapidman menm pou bezwen ki sòti andeyò espesyalite dirèk yon sèl teknisyen — pa egzanp, konnen yon founisè fyab pou pyès enprimant espesifik, oswa yon lòt teknisyen ki espesyalize nan yon domèn diferan pou rekòmande lè bezwen sòti andeyò pwòp konpetans yon moun.",
+              "Kontra sèvis klè (Service Level Agreement, SLA) ki presize tan repons garanti (egzanp \"repons nan 24è pou pwoblèm non-ijan, 2è pou pwoblèm kritik\") etabli atant klè ant teknisyen an ak kliyan, e redui frustrasyon ki ka vini de atant ki pa klèman defini depi kòmansman relasyon an."
+            ],
             "terms": [
               {
-                "term": "Sipò teknik (support)",
-                "def": "Sèvis ki ede kliyan rezoud pwoblèm ak aparèy/lojisyèl yo."
+                "term": "Priyorizasyon (Triage)",
+                "def": "Pwosesis evalye ki pwoblèm bezwen repons imedya kont ki ka tann, selon ijans ak enpak."
               },
               {
-                "term": "Tikè (ticket)",
-                "def": "Yon demann/pwoblèm kliyan siyale, swiv jiskaske li rezoud."
+                "term": "Dokimantasyon entèvansyon",
+                "def": "Rejis chak pwoblèm rezoud, solisyon itilize, ak tan pran, pou chak kliyan."
               },
               {
-                "term": "Tan repons",
-                "def": "Konbyen tan li pran pou reponn/kòmanse travay sou yon demann kliyan."
+                "term": "Rezo founisè/kolèg",
+                "def": "Relasyon ak lòt teknisyen oswa founisè pyès, itil lè yon bezwen sòti andeyò pwòp espesyalite."
+              },
+              {
+                "term": "SLA (Service Level Agreement)",
+                "def": "Kontra ki presize tan repons garanti selon kalite pwoblèm, etabli atant klè ak kliyan."
               }
             ],
-            "example": "Yon teknisyen ki ofri sèvis Starlink ka mete yon nimewo WhatsApp apa sèlman pou sipò, e swiv chak demann kliyan nan yon kaye senp jiskaske pwoblèm lan rezoud.",
-            "summary": "Yon sèvis asistans teknik byen òganize fè kliyan santi yo an sekirite e ogmante konfyans yo nan sèvis ou ofri a.",
-            "question": {
-              "q": "Kisa yon \"tikè\" (ticket) reprezante nan yon sèvis sipò teknik?",
-              "options": [
-                "Yon demann/pwoblèm kliyan ap swiv jiskaske li rezoud",
-                "Yon kalite kab rezo",
-                "Yon pri pou yon sèvis",
-                "Yon kalite modèm"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen endepandan k ap jere plizyè kliyan biznis mete sou pye yon sistèm senp (menm yon fèy kalkil) ki endike pou chak kliyan: dat dènye entèvansyon, kalite pwoblèm, ak estati kontra sipò yo, pèmèt li swiv tout kliyan li yo san bliye okenn youn.\n\nEgzanp anplis: yon biznis sèvis teknik ki resevwa plizyè apèl an menm tan etabli yon règ senp pou priyorize — \"biznis ki pa ka travay ditou\" gen priyorite sou \"yon ti pwoblèm konfò\" — pou pa trete tout apèl yo menm jan san konsidere enpak reyèl yo.",
+            "pitfalls": [
+              "Trete tout apèl kliyan yo nan menm lòd san okenn priyorizasyon selon ijans — sa ka lakòz yon kliyan ak yon pwoblèm kritik tann twòp tan pandan yon lòt ak yon ti pwoblèm senp jwenn repons imedya san rezon."
+            ],
+            "summary": "Yon sèvis sipò teknik byen òganize kategorize sèvis ak pri klè, priyorize selon ijans, dokimante chak entèvansyon, kominike klèman sou tan atant, e konstwi yon rezo relasyon pwofesyonèl — ansanm sa yo ogmante kapasite ak kalite sèvis yon teknisyen ka ofri."
           }
         },
         {
@@ -2372,34 +2614,35 @@
           "title": "Kreye yon pwojè enfòmatik pèsonèl.",
           "ready": true,
           "content": {
-            "icon": "career",
-            "intro": "Kreye yon pwojè enfòmatik pèsonèl se pi bon fason pou mete tout sa w aprann ansanm — yon sit, yon ti app, oswa yon sèvis — e genyen yon bagay konkrè pou montre nan yon pòtfolyo.",
+            "icon": "personalproject",
+            "intro": "Kreye yon pwojè enfòmatik pèsonèl se youn nan pi bon fason pou aplike tout sa w aprann yo ansanm, bati yon pòtfolyo konkrè, e dekouvri ki pati domèn nan ou pi pasyone pou li. Yon pwojè final reyisi demontre konpetans pi efikasman pase nenpòt sètifika oswa deskripsyon teyorik.",
+            "theory": [
+              "Chwazi yon pwojè ki rezoud yon vrè pwoblèm ou menm oswa kominote w konnen genyen bay anpil plis motivasyon pase yon pwojè abstrè san okenn koneksyon ak reyalite pèsonèl — si w konnen yon biznis lokal ki bezwen yon sit entènèt, oswa yon pwosesis nan vi w ki ta ka otomatize, sa yo fè pi bon pwojè pase yon ide jenerik.",
+              "Limite anbisyon premye vèsyon an (ke yo rele souvan \"MVP\", Minimum Viable Product) se kle pou reyèlman fini yon pwojè — anpil moun kòmanse ak yon vizyon twò anbisye e pa janm fini anyen. Pi bon se defini yon vèsyon trè senp ki fonksyone byen, epi ajoute konplèksite pwogresivman apre, pase eseye konstwi tout vizyon final la nan yon sèl kou.",
+              "Pataje pwogrè pwojè a piblikman (rezo sosyal, forum teknik, ak moun w konnen) pandan w ap devlope l kreye yon kantite responsablite ki ede kontinye menm lè motivasyon bese, e li ka jenere fidbak itil ki ta ka amelyore pwojè a nan direksyon w pa t prevwa.",
+              "Dokimante pwojè a byen (ki pwoblèm li rezoud, ki teknoloji itilize, ki defi rankontre ak rezoud) transfòme l an yon zouti kominikasyon pwisan pou pòtfolyo pwofesyonèl — yon anplwayè oswa kliyan potansyèl konprann valè travay ou lè l gen kontèks, pa sèlman wè yon kòd oswa yon kapti ekran san eksplikasyon.",
+              "Itilize pwojè pèsonèl yo kòm tranpleng pou pwochen opòtinite — kit se montre yo bay yon anplwayè potansyèl, itilize yo kòm demonstrasyon konkrè pou atire premye kliyan konsiltasyon, oswa menm devlope pwojè a limenm an yon vrè biznis si li jwenn siksè ak itilizatè reyèl yo.",
+              "Patisipe nan kominote teknik an liy (forum, gwoup Facebook/WhatsApp pou devlopè oswa teknisyen) pandan w ap travay sou yon pwojè pèsonèl bay aksè ak konsèy, fidbak, e pafwa menm opòtinite kolaborasyon ak lòt moun ki gen konpetans konplemantè a pa w yo."
+            ],
             "terms": [
               {
-                "term": "Pwojè final",
-                "def": "Yon travay konplè ou kreye pou montre kapasite w, ki itilize plizyè konpetans ou aprann."
+                "term": "MVP (Minimum Viable Product)",
+                "def": "Premye vèsyon trè senp yon pwojè ki fonksyone byen, anvan ajoute konplèksite."
               },
               {
                 "term": "Pòtfolyo",
-                "def": "Yon koleksyon pwojè ou te fè, pou montre bay potansyèl kliyan/anplwayè."
+                "def": "Koleksyon pwojè reyalize yon moun itilize pou demontre konpetans li bay anplwayè/kliyan potansyèl."
               },
               {
-                "term": "Plan pwojè",
-                "def": "Yon lis etap ak objektif klè anvan w kòmanse bati yon bagay."
+                "term": "Kominote teknik",
+                "def": "Gwoup moun (forum, rezo sosyal) ki pataje konesans ak sipò nan domèn teknik espesifik."
               }
             ],
-            "example": "Yon moun k ap aprann enfòmatik ka chwazi kreye yon ti sit entènèt pou pwòp biznis li oswa pou yon zanmi, kòm pwojè final pou montre tout sa li aprann.",
-            "summary": "Yon pwojè pèsonèl konkrè se pi bon prèv konpetans — li montre sa w ka fè reyèlman, pa sèlman sa w konnen an teyori.",
-            "question": {
-              "q": "Poukisa yon pwojè pèsonèl itil lè w ap chèche travay nan enfòmatik?",
-              "options": [
-                "Li montre konkrètman sa w ka fè ak konpetans ou yo",
-                "Li ranplase bezwen aprann nenpòt bagay",
-                "Li garanti yon travay otomatikman",
-                "Li pa gen okenn valè pou yon anplwayè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ki pasyone ak teknoloji rezo ka kreye yon gid senp (sit entènèt oswa dokiman) ki eksplike pou moun lokal yo kijan pou chwazi ant diferan opsyon entènèt disponib nan zòn yo (fib, satelit, mobil) selon bezwen yo — yon pwojè ki itil kominote a e ki demontre konpreyansyon teknik.\n\nEgzanp anplis: yon jèn devlopè Ayisyen ki kreye yon ti aplikasyon konvèsyon lang (kreyòl-franse pou tèm teknik komen) kòm pwojè pèsonèl ka transfòme l pita an yon vrè sèvis si premye vèsyon an jwenn bon repons nan kominote a.",
+            "pitfalls": [
+              "Kòmanse plizyè pwojè ambisye an menm tan san janm fini okenn ladan yo nèt — yon sèl pwojè fini ak byen dokimante gen plis valè pou yon pòtfolyo pase plizyè pwojè enkonplè."
+            ],
+            "summary": "Yon pwojè pèsonèl ki rezoud yon vrè pwoblèm, limite a yon MVP senp dabò, byen dokimante, e pataje pou fidbak, se youn nan pi bon fason pou aplike konpetans aprann yo, bati yon pòtfolyo konkrè, e ouvri pòt vè nouvo opòtinite pwofesyonèl."
           }
         }
       ]

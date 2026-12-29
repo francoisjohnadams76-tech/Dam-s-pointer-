@@ -20,7 +20,17 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 >   a, ~4,700 karaktè an mwayèn pou chak leson.
 > - ✅ **Modil 5 — Rezo ak entènèt** (5 leson): deja nan nouvo fòma v2
 >   a, ~4,300 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 6-30** (275 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 6 — Pwogramasyon** (5 leson): deja nan nouvo fòma v2 a,
+>   ~4,000 karaktè an mwayèn pou chak leson.
+> - ✅ **Modil 7 — Repwogramasyon ak sistèm** (5 leson): deja nan nouvo
+>   fòma v2 a, ~3,800 karaktè an mwayèn pou chak leson.
+> - ✅ **Modil 8 — Entèlijans atifisyèl** (5 leson): deja nan nouvo
+>   fòma v2 a, ~3,500 karaktè an mwayèn pou chak leson.
+> - ✅ **Modil 9 — Chatbot** (5 leson): deja nan nouvo fòma v2 a,
+>   ~3,400 karaktè an mwayèn pou chak leson.
+> - ✅ **Modil 10 — Opòtinite ekonomik nan enfòmatik** (5 leson): deja
+>   nan nouvo fòma v2 a, ~3,300 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 11-30** (250 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >
