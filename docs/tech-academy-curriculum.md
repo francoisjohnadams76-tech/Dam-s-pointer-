@@ -11,8 +11,12 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 > sa ki te genyen anvan).
 >
 > - ✅ **Modil 1 — Baz enfòmatik** (5 leson): deja nan nouvo fòma v2 a,
->   ~4,900 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 2-30** (295 leson): toujou nan ansyen fòma kout (v1,
+>   ~5,300 karaktè an mwayèn pou chak leson.
+> - ✅ **Modil 2 — Sistèm operasyon** (5 leson): deja nan nouvo fòma v2 a,
+>   ~5,000 karaktè an mwayèn pou chak leson.
+> - ✅ **Modil 3 — Lojisyèl ak zouti biwo** (5 leson): deja nan nouvo
+>   fòma v2 a, ~4,900 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 4-30** (285 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >

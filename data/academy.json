@@ -321,33 +321,58 @@
           "ready": true,
           "content": {
             "icon": "os",
-            "intro": "Yon sistèm operasyon (OS) se gwo lojisyèl ki dirije tout machin lan: li fè materyèl la (CPU, memwa, ekran) ak lòt lojisyèl yo (aplikasyon yo) travay ansanm. San li, yon òdinatè oswa telefòn se jis yon bwat elektwonik ki pa konn kisa pou l fè.",
+            "intro": "Sistèm operasyon an (Operating System, oswa OS) se lojisyèl ki pi enpòtan nan tout òdinatè, telefòn, oswa tablèt — se li ki limen anvan tout lòt pwogram, e se li ki jere tout resous materyèl yo (pwosesè, RAM, disk, ekran) pou lòt aplikasyon yo ka fonksyone san yo pa antre an konfli youn ak lòt. San yon sistèm operasyon, yon aparèy se jis yon pyès materyèl mouri ki pa ka fè anyen.",
+            "theory": [
+              "Sistèm operasyon an jwe twa gwo wòl prensipal. Premyèman, li jere resous materyèl yo: li deside ki pwogram ka itilize pwosesè a pandan konbyen tan, ki pwogram ka itilize ki pati nan RAM, e li pataje yo ekitableman ant tout aplikasyon k ap mache anmenmtan. Dezyèmman, li ofri yon entèfas pou itilizatè a — se sistèm operasyon an ki afiche ikòn, meni, ak fenèt yo ou wè sou ekran an, pou ou pa gen pou w ekri kòd chak fwa ou vle fè yon bagay.",
+              "Twazyèmman, sistèm operasyon an jere fichye ak dosye — li òganize tout done ou nan yon estrikti lojik (dosye anndan dosye), e li kenbe tras kote chak fichye konsève fizikman sou disk la. Lè w \"ouvri yon dosye\" sou telefòn ou, se sistèm operasyon an ki chèche enfòmasyon sa a sou disk la epi afiche l pou ou yon fason ki fasil pou konprann.",
+              "Gen plizyè gwo fanmi sistèm operasyon jodi a: Windows ak macOS pou òdinatè biwo/laptop, Android ak iOS pou telefòn/tablèt, ak Linux ki itilize ni sou òdinatè ni sou sèvè (e se Linux ki anba Android tou, menm si pifò moun pa konnen sa). Chak fanmi gen pwòp fason li fè bagay yo, men tout yo swiv menm gwo prensip debaz yo nou sot dekri yo.",
+              "Yon fason senp pou konprann wòl sistèm operasyon an se konpare l ak yon jerant yon gwo bilding: li deside ki moun (pwogram) ki ka itilize ki sal (resous), li kenbe kat kote tout bagay ye (fichye), e li fè tout moun ka travay ansanm san yo pa mache sou pye youn lòt. Si jerant sa a pa travay byen, menm si bilding lan (materyèl) solid, anyen pap mache byen anndan l.",
+              "Sistèm operasyon an tou responsab pou sekirite debaz aparèy la: li kontwole ki aplikasyon ki gen aksè a ki enfòmasyon (egzanp, ki aplikasyon ka itilize kamera a oswa kontak yo), e li jere kont itilizatè yo pou pwoteje done chak moun sou yon aparèy ki pataje ant plizyè moun.",
+              "Finalman, sistèm operasyon an fè pon ant materyèl ak lojisyèl aplikasyon atravè sa yo rele \"API\" (Application Programming Interface) — yon seri fonksyon estanda pwogramè yo ka itilize san yo pa bezwen konnen detay teknik chak modèl materyèl diferan. Se poutèt sa yon menm aplikasyon (egzanp WhatsApp) ka fonksyone sou dè milye modèl telefòn diferan — chak sistèm operasyon (Android oswa iOS) ofri menm kalite API estanda pou aplikasyon yo itilize.",
+              "Yon lòt fonksyon kritik se jesyon pwosesis (process) — chak aplikasyon k ap mache se yon \"pwosesis\" separe sistèm operasyon an swiv endividyèlman. Si yon aplikasyon jele oswa plante, sistèm operasyon an ka fèmen pwosesis sa a san l pa afekte lòt aplikasyon k ap mache anmenmtan — se egzakteman sa k ap pase lè w \"fòse fèmen\" yon aplikasyon ki pa reponn sou telefòn ou."
+            ],
             "terms": [
               {
                 "term": "Sistèm operasyon (OS)",
-                "def": "Premye lojisyèl ki demare lè machin lan louvri, e ki jere tout lòt lojisyèl/materyèl yo."
+                "def": "Lojisyèl prensipal ki jere resous materyèl yo e ki pèmèt lòt pwogram fonksyone."
               },
               {
                 "term": "Entèfas itilizatè",
-                "def": "Fason OS la montre w enfòmasyon ak pèmèt ou klike, tape, deplase bagay — ekran ak icon yo."
+                "def": "Fason yon sistèm operasyon prezante enfòmasyon ak kontwòl bay itilizatè a (ikòn, meni, fenèt)."
               },
               {
-                "term": "Driver (pilòt)",
-                "def": "Ti pwogram ki pèmèt OS la pale ak yon pyès materyèl espesifik, tankou yon enprimant."
+                "term": "Jesyon fichye",
+                "def": "Fonksyon sistèm operasyon an ki òganize ak kenbe tras kote chak done konsève sou disk la."
+              },
+              {
+                "term": "API",
+                "def": "Yon seri fonksyon estanda ki pèmèt pwogram aplikasyon kominike ak sistèm operasyon an san yo pa konnen detay teknik materyèl la."
+              },
+              {
+                "term": "Kont itilizatè",
+                "def": "Yon idantite apa sou yon aparèy ki pèmèt sistèm operasyon an separe done ak paramèt chak moun."
+              },
+              {
+                "term": "Windows / macOS / Linux",
+                "def": "Twa gwo fanmi sistèm operasyon pou òdinatè biwo/laptop."
+              },
+              {
+                "term": "Pwosesis (Process)",
+                "def": "Yon aplikasyon k ap mache, swiv endividyèlman pa sistèm operasyon an."
+              },
+              {
+                "term": "Pilòt (Driver)",
+                "def": "Yon ti pwogram ki pèmèt sistèm operasyon an kominike korèkteman ak yon pyès ekipman espesifik (enprimant, kat videyo, elatriye)."
               }
             ],
-            "example": "Lè w limen yon telefòn Android, Android (ki se yon sistèm operasyon) chaje anvan ou wè okenn aplikasyon — se li ki pèmèt ou touche ekran an, resevwa apèl, e louvri WhatsApp.",
-            "summary": "Sistèm operasyon se baz tout machin enfòmatik — li fè pon ant materyèl la ak aplikasyon yo.",
-            "question": {
-              "q": "Kisa yon sistèm operasyon fè?",
-              "options": [
-                "Li dirije materyèl la e pèmèt lòt lojisyèl yo fonksyone",
-                "Li se yon kalite kab rezo",
-                "Li se yon aplikasyon pou tradui lang",
-                "Li se yon kalite enprimant"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè w ouvri WhatsApp pandan menm tan ou gen Spotify ap jwe mizik, sistèm operasyon an (Android oswa iOS) jere pataj pwosesè a ant de aplikasyon yo pou toulède ka mache anmenmtan san youn pa bloke lòt — mizik la kontinye jwe pandan w ap tape yon mesaj.\n\nYon lòt egzanp: lè yon antrepriz gen 5 anplwaye k ap pataje menm òdinatè biwo, chak moun ka gen pwòp kont itilizatè pa yo, ak pwòp papye, imaj, ak paramèt pa yo — menm si yo tout itilize menm materyèl la, sistèm operasyon an (egzanp Windows) separe done yo pou yo pa mele.",
+            "pitfalls": [
+              "Konfonn sistèm operasyon an ak aplikasyon yo — Windows pa menm bagay ak Word; Android pa menm bagay ak WhatsApp.",
+              "Panse yon aparèy mache dousman se toujou pwoblèm materyèl — souvan se sistèm operasyon an ki bezwen mete ajou oswa ki gen twòp pwogram k ap mache an background.",
+              "Pataje yon sèl kont itilizatè ant plizyè moun sou yon aparèy — sa ka mele dosye ak paramèt chak moun.",
+              "Kwè ke tout sistèm operasyon fonksyone menm jan — chak gen pwòp lojik, rakousi, ak fason pou jere fichye, kidonk yon teknisyen dwe aprann tout twa (Windows, macOS, Linux) pou l ka sèvi tout kalite kliyan."
+            ],
+            "summary": "Sistèm operasyon an se lojisyèl prensipal ki jere resous materyèl, bay yon entèfas pou itilizatè a, òganize fichye, ak kreye yon pon (API) ant materyèl la ak lòt aplikasyon yo. Windows, macOS, Linux, Android, ak iOS se pi gwo fanmi sistèm operasyon jodi a, chak ak pwòp fòs li."
           }
         },
         {
@@ -356,33 +381,62 @@
           "ready": true,
           "content": {
             "icon": "windows",
-            "intro": "Windows se youn nan sistèm operasyon ki pi itilize sou òdinatè biwo ak laptop atravè mond lan, kreye pa konpayi Microsoft. Li popilè nan biwo, lekòl ak kay poutèt li fasil pou itilize e anpil lojisyèl fèt pou li.",
+            "intro": "Windows se sistèm operasyon konpayi Microsoft fè, ki se youn nan pi popilè nan mond lan pou òdinatè biwo ak laptop. Konnen byen jan Windows òganize ak fonksyone enpòtan pou nenpòt teknisyen, paske anpil kliyan ak biznis itilize l pou travay chak jou yo.",
+            "theory": [
+              "Biwo Windows la (Desktop) se premye ekran ou wè lè Windows fin demare; li gen ikòn pou louvri pwogram, ak yon ba travay (taskbar) anba ki montre pwogram k ap mache kounye a ansanm ak yon ti bouton \"Start\" ki bay aksè a tout pwogram enstale yo ak paramèt sistèm nan.",
+              "File Explorer se zouti prensipal pou jere fichye nan Windows — li montre tout dosye ak fichye ou nan yon estrikti abè (tankou yon pyebwa) kote Documents, Downloads, Pictures, ak Desktop se dosye estanda ki deja la. Konnen kijan pou navige, kreye, deplase, ak efase fichye nan File Explorer se yon konpetans debaz tout teknisyen bezwen.",
+              "Paramèt Windows (Settings) pèmèt ou chanje tout konfigirasyon sistèm nan: koneksyon rezo (Wi-Fi, Ethernet), aparèy konekte (enprimant, Bluetooth), mizajou sistèm, ak kont itilizatè. Pifò dyagnostik debaz (egzanp, tcheke si Wi-Fi konekte, oswa si yon enprimant byen enstale) fèt nan seksyon Paramèt la.",
+              "Task Manager se yon zouti enpòtan pou wè ki pwogram k ap itilize pwosesè ak RAM kounye a, e pou \"fòse fèmen\" yon pwogram ki jele oswa ki pa reponn ankò. Ou louvri l ak rakousi Ctrl+Shift+Esc, oswa ak klik dwat sou ba travay la.",
+              "Windows gen plizyè vèsyon (Windows 10, Windows 11, elatriye), chak ak ti diferans nan aparans ak fonksyon, men gwo estrikti a (Desktop, File Explorer, Paramèt, Task Manager) rete menm jan nan tout vèsyon resan yo. Mizajou Windows regilye (Windows Update) enpòtan pou korije pwoblèm sekirite ak amelyore pèfòmans.",
+              "Yon konpetans enpòtan anplis se konnen rakousi klavye Windows yo: touch Windows (⊞) louvri meni Start, Windows+E louvri File Explorer, Windows+D montre Desktop a dirèkteman, ak Alt+Tab pèmèt ou navige vit ant pwogram ki ouvè yo — sa yo fè travay chak jou pi rapid anpil.",
+              "Control Panel ak Settings modèn Windows se de fason diferan pou aksede konfigirasyon sistèm nan — Settings se nouvo entèfas senplifye, pandan Control Panel kenbe aksè a kèk paramèt pi avanse ki poko tout tranfere nan nouvo entèfas la. Yon teknisyen ki konnen toulède gen plis fleksibilite pou rezoud pwoblèm espesifik.",
+              "Rechèch Windows (touch ⊞ + tape non an) se youn nan zouti ki pi itil men ki pi mwens itilize pa moun ki pa alèz ak teknoloji: olye chèche manyèlman nan plizyè meni pou jwenn yon aplikasyon oswa yon paramèt, w ka tape premye kèk lèt non li epi Windows ap montre w rezilta ki koresponn imedyatman, kit se yon aplikasyon enstale, yon fichye, oswa menm yon rezilta rechèch sou entènèt si òdinatè a konekte."
+            ],
             "terms": [
               {
-                "term": "Desktop (biwo vityèl)",
-                "def": "Premye ekran ou wè a, ak icon aplikasyon yo sou li."
-              },
-              {
-                "term": "Taskbar",
-                "def": "Ba anba ekran an kote ou wè aplikasyon ki louvri ak bouton Démarrer/Start la."
+                "term": "Biwo (Desktop)",
+                "def": "Premye ekran Windows montre apre demaraj, ak ikòn ak ba travay."
               },
               {
                 "term": "File Explorer",
-                "def": "Aplikasyon pou gade ak òganize fichye/dosye yo sou Windows."
+                "def": "Zouti Windows pou navige, jere, ak òganize fichye ak dosye."
+              },
+              {
+                "term": "Ba travay (Taskbar)",
+                "def": "Liy anba ekran Windows ki montre pwogram k ap mache ak bouton Start."
+              },
+              {
+                "term": "Task Manager",
+                "def": "Zouti ki montre itilizasyon pwosesè/RAM e ki pèmèt fòse fèmen yon pwogram."
+              },
+              {
+                "term": "Windows Update",
+                "def": "Sistèm ki mete ajou Windows otomatikman pou korije bug ak pwoblèm sekirite."
+              },
+              {
+                "term": "Rakousi touch Windows (⊞)",
+                "def": "Touch espesyal klavye ki louvri meni Start lè w peze l."
+              },
+              {
+                "term": "Jesyonè Aparèy (Device Manager)",
+                "def": "Zouti Windows ki montre tout ekipman konekte ak òdinatè a epi pèmèt detekte pwoblèm pilòt (driver) atravè yon pwen kesyon jòn oswa yon X wouj."
               }
             ],
-            "example": "Pou louvri Microsoft Word sou Windows, ou ka klike bouton Start la, tape \"Word\", epi apiye sou rezilta a — Windows demare aplikasyon an pou ou.",
-            "summary": "Windows se yon sistèm operasyon popilè pou òdinatè biwo, ak yon desktop, yon taskbar, ak zouti pou jere fichye.",
-            "question": {
-              "q": "Ki konpayi ki kreye Windows?",
-              "options": [
-                "Microsoft",
-                "Google",
-                "Apple",
-                "Samsung"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan rele yon teknisyen paske òdinatè Windows li a \"lan anpil\". Teknisyen an louvri Task Manager (Ctrl+Shift+Esc), li wè yon pwogram k ap itilize 90% pwosesè a san rezon, li fèmen pwogram sa a, e òdinatè a retounen nan vitès nòmal li — yon dyagnostik ki pran mwens de minit gras ak konesans zouti Windows debaz yo.",
+            "steps": [
+              "Peze touch Windows (⊞) oswa klike bouton Start pou louvri meni prensipal la.",
+              "Louvri File Explorer (Windows+E) pou navige ak jere fichye ou yo.",
+              "Ale nan Paramèt (Settings) pou verifye koneksyon rezo, aparèy konekte, ak mizajou sistèm.",
+              "Si yon pwogram jele oswa pa reponn, louvri Task Manager (Ctrl+Shift+Esc), chwazi pwogram nan, epi klike \"Fèmen Travay\" (End Task).",
+              "Tcheke Windows Update regilyèman pou asire sistèm nan gen dènye koreksyon sekirite yo."
+            ],
+            "pitfalls": [
+              "Ouvri twòp pwogram anmenmtan san fèmen sa ou pa itilize ankò — sa ka ralanti òdinatè a lè RAM lan plen.",
+              "Neglije mizajou Windows pandan lontan — sa ka kite aparèy la ekspoze a pwoblèm sekirite ki deja korije nan nouvo vèsyon yo.",
+              "Fòse etenn òdinatè a (debranche kouran) olye itilize meni Start pou etenn li kòrèkteman — sa ka domaje fichye sistèm yo.",
+              "Fèmen òdinatè a dirèkteman nan bouton kouran (power button) olye pase pa meni \"Shut down\" — sa ka kraze fichye sistèm si yon operasyon ekriti te an kou, e kreye erè ki pral parèt pwochen fwa òdinatè a limen."
+            ],
+            "summary": "Windows òganize travay itilizatè a atravè Desktop, File Explorer (fichye), Paramèt (konfigirasyon), ak Task Manager (jesyon pwogram). Konnen rakousi klavye debaz ak kijan pou dyagnostike yon pwogram ki jele se konpetans esansyèl pou nenpòt teknisyen k ap sipòte kliyan ki itilize Windows."
           }
         },
         {
@@ -391,33 +445,59 @@
           "ready": true,
           "content": {
             "icon": "linux",
-            "intro": "Linux se yon lòt gwo fanmi sistèm operasyon, men li gen yon pwen espesyal: li **gratis e louvri** (open-source), sa vle di nenpòt moun ka gade, chanje, oswa distribye kòd li. Li itilize anpil nan sèvè ak nan Android.",
+            "intro": "Linux se yon fanmi sistèm operasyon \"kòd ouvè\" (open source), sa vle di kòd sous li disponib piblikman e nenpòt moun ka egzamine l, modifye l, oswa distribye pwòp vèsyon pa l. Li itilize anpil sou sèvè Entènèt, e se baz Android tou — konsa menm si yon moun pa janm \"vizib\" itilize Linux dirèkteman, li itilize l chak jou san l pa konnen sa.",
+            "theory": [
+              "Kontrèman ak Windows (ki posede pa Microsoft) oswa macOS (ki posede pa Apple), Linux pa posede pa yon sèl konpayi — li devlope pa yon gwo kominote pwogramè atravè mond lan k ap kolabore sou menm kòd la. Sa mennen nan plizyè \"distribisyon\" Linux diferan (Ubuntu, Debian, Fedora, elatriye), chak ak pwòp aparans ak zouti, men tout yo bati sou menm nwayo (kernel) Linux la.",
+              "Yon gran diferans ak Windows se jan Linux jere pèmisyon ak sekirite: chak fichye ak dosye gen pèmisyon espesifik (ki moun ka li, ekri, oswa egzekite l), e aksyon ki ka domaje sistèm nan mande yon kòd pèmisyon espesyal (yo rele l \"sudo\" oswa \"root\"). Sa fè Linux pi rezistan kont erè itilizatè debaz ak kont pwogram malveyan konpare ak lòt sistèm operasyon.",
+              "Anpil tach nan Linux fèt atravè \"tèminal\" la — yon fenèt kote ou tape kòmand tèks olye klike sou ikòn. Menmsi sa ka parèt difisil pou yon debitan, li ofri yon kontwòl trè presi sou sistèm nan, e anpil teknisyen pwofesyonèl prefere l pou tach konplèks oswa repetitif.",
+              "Linux domine mond sèvè a: pifò gwo sit Entènèt (Google, Facebook, Amazon) fonksyone sou sèvè Linux, paske li estab, gratis (pa gen lisans peye), ak trè sekirize lè l byen konfigire. Yon teknisyen ki konprann Linux debaz ka travay sou enfrastrikti ki anba prèske tout sèvis Entènèt yo itilize chak jou.",
+              "Android, sistèm operasyon pi popilè pou telefòn nan mond lan, bati sou yon vèsyon modifye nwayo Linux la. Men Google ajoute anpil kouch lojisyèl apa pou l adapte l pou telefòn, konsa yon itilizatè Android òdinè pa janm wè oswa itilize tèminal Linux dirèkteman — tout sa rete \"anba kapo\" aparèy la.",
+              "Konnen Linux debaz se yon avantaj pou nenpòt teknisyen: li ouvri pòt pou travay sou sèvè, konprann pi byen fondasyon Android, e li montre yon pi gwo konpetans teknik ki apresye nan domèn enfòmatik pwofesyonèl.",
+              "Gen plizyè \"distribisyon\" Linux popilè, chak gen pwòp karaktè: Ubuntu konsidere kòm pi fasil pou moun k ap kòmanse, Debian konnen pou estabilite li sou sèvè, Fedora pou moun ki vle dènye teknoloji, ak CentOS/Rocky Linux pou antrepriz ki bezwen yon sistèm solid pou lontan san chanjman brital. Chak distribisyon itilize yon \"jesyonè pakè\" diferan (apt pou Debian/Ubuntu, dnf/yum pou Fedora/CentOS) pou enstale ak mete ajou lojisyèl — konnen kòmand debaz pou chak tip la itil pou nenpòt teknisyen k ap travay sou plizyè kalite sèvè.",
+              "Yon lòt avantaj Linux se posiblite pou w konfigire l tèt kale selon bezwen espesifik — yon sèvè wèb pa bezwen menm pakèt ke yon lòtbò itilize pou devlopman lojisyèl, kidonk anpil administratè sistèm chwazi enstale sèlman sa ki nesesè, sa ki fè sistèm nan pi rapid e pi sekirize paske gen mwens \"pòt\" ki ka ekspoze pou atak."
+            ],
             "terms": [
               {
-                "term": "Open-source (lojisyèl louvri)",
-                "def": "Yon lojisyèl kote kòd sous li disponib pou tout moun gade/modifye, pa jis konpayi ki fè l la."
+                "term": "Kòd ouvè (Open source)",
+                "def": "Lojisyèl kote kòd sous li disponib piblikman pou tout moun egzamine oswa modifye."
               },
               {
-                "term": "Distribisyon (distro)",
-                "def": "Yon vèsyon Linux konplè, pare pou enstale — egzanp: Ubuntu, Debian."
+                "term": "Distribisyon (Distro)",
+                "def": "Yon vèsyon espesifik Linux (egzanp Ubuntu, Debian) bati sou menm nwayo a."
+              },
+              {
+                "term": "Nwayo (Kernel)",
+                "def": "Pati santral yon sistèm operasyon ki jere kominikasyon dirèk ak materyèl la."
               },
               {
                 "term": "Tèminal",
-                "def": "Yon fenèt kote ou tape kòmand tèks pou w kontwole òdinatè a dirèkteman."
+                "def": "Fenèt kote itilizatè tape kòmand tèks pou kontwole sistèm nan dirèkteman."
+              },
+              {
+                "term": "Root / Sudo",
+                "def": "Nivo pèmisyon espesyal ki bay dwa fè chanjman ki ka afekte tout sistèm nan."
+              },
+              {
+                "term": "Sèvè",
+                "def": "Yon òdinatè (souvan Linux) ki fonksyone san rete pou bay sèvis bay lòt aparèy sou Entènèt."
+              },
+              {
+                "term": "Jesyonè pakè",
+                "def": "Zouti ki enstale, mete ajou, oswa retire lojisyèl sou Linux (egzanp: apt, dnf, yum)."
+              },
+              {
+                "term": "Permission (chmod/chown)",
+                "def": "Sistèm kontwòl aksè Linux itilize pou deside ki moun ka li, ekri, oswa egzekite yon fichye."
               }
             ],
-            "example": "Pifò gwo sèvè entènèt nan mond lan (Google, Facebook, elatriye) fè tounen sou Linux, paske li estab e gratis — menm si pifò moun pa janm wè sa dirèkteman.",
-            "summary": "Linux se yon sistèm operasyon gratis e louvri, trè itilize nan sèvè ak andedan Android, menm si mwens moun itilize l dirèkteman sou òdinatè biwo.",
-            "question": {
-              "q": "Kisa ki fè Linux espesyal konpare ak Windows?",
-              "options": [
-                "Li gratis e kòd li louvri pou tout moun",
-                "Li pa ka itilize sou okenn òdinatè",
-                "Li se yon kalite imprimant",
-                "Li mande yon abònman chak mwa"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antrepriz ki eksplwate yon sit entènèt itilize yon sèvè Linux pou ekonomize sou lisans lojisyèl (Linux gratis) e pou benefisye de estabilite l — sèvè Linux yo ka fonksyone pandan plizyè mwa san yo pa menm bezwen redemare, kontrèman ak kèk lòt sistèm ki mande redemaraj pi souvan.\n\nYon lòt egzanp: yon teknisyen ki jere yon sèvè wèb Linux itilize kòmand `sudo systemctl restart nginx` pou relanse sèvis wèb la san l pa bezwen redemare tout machin nan — sa evite koupi sèvis pou lòt itilizatè k ap itilize menm sèvè a pou lòt bagay.",
+            "pitfalls": [
+              "Panse Linux \"twò konplike\" pou nenpòt moun — anpil distribisyon modèn (Ubuntu, Linux Mint) gen entèfas grafik senp menm jan ak Windows pou itilizasyon debaz.",
+              "Egzekite kòmand tèminal san konprann sa yo fè, espesyalman ak dwa \"sudo/root\" — yon kòmand mal tape ka domaje sistèm nan pi fasil pase sou Windows.",
+              "Blye Android itilize Linux anba kapo — sa fè yon teknisyen rate okazyon konprann pi byen poukisa Android fonksyone jan l fonksyone.",
+              "Modifye fichye konfigirasyon kritik san fè yon kopi anvan (backup) — si modifikasyon an kraze sistèm nan, pa gen fason fasil pou retounen an aryè san kopi a."
+            ],
+            "summary": "Linux se yon fanmi sistèm operasyon kòd ouvè ki itilize anpil sou sèvè Entènèt e ki sèvi kòm baz Android. Li jere pèmisyon trè strikteman, souvan kontwole atravè yon tèminal, e konnen l se yon avantaj reyèl pou nenpòt teknisyen ki vle travay nan enfrastrikti teknolojik modèn."
           }
         },
         {
@@ -426,33 +506,59 @@
           "ready": true,
           "content": {
             "icon": "android",
-            "intro": "Android se sistèm operasyon ki pi itilize sou telefòn ak tablèt atravè mond lan, devlope pa Google e ki baze sou Linux. iOS se lòt gran sistèm nan, ki itilize sèlman sou aparèy Apple (iPhone, iPad).",
+            "intro": "Android se sistèm operasyon mobil Google devlope, ki pi itilize nan mond lan pou telefòn ak tablèt. Li bati sou Linux, men adapte espesyalman pou ekran tactile, batri limite, ak itilizasyon mobil. Konprann estrikti Android ede yon teknisyen konfigire, depane, ak optimize telefòn kliyan yo.",
+            "theory": [
+              "Ekran akèy Android la (home screen) montre ikòn aplikasyon yo, ak yon tiwa aplikasyon (app drawer) ki lis tout aplikasyon enstale yo. Ba notifikasyon anwo ekran an, lè w glise l desann, montre mesaj, alèt, ak rakousi rapid (Wi-Fi, Bluetooth, limenozite) san ou pa bezwen antre nan Paramèt chak fwa.",
+              "Paramèt Android (Settings) òganize an gwo kategori: Rezo ak Entènèt (Wi-Fi, done mobil), Aparèy konekte (Bluetooth, USB), Aplikasyon (jere ki aplikasyon enstale, pèmisyon yo genyen), Batri (swiv konsomasyon enèji), ak Sistèm (mizajou, lang, stokaj). Konnen kote chak paramèt enpòtan ye fè depanaj pi rapid.",
+              "Chak aplikasyon Android mande pèmisyon espesifik pou aksede fonksyon telefòn lan (kamera, mikwo, lokalizasyon, kontak). Depi vèsyon Android resan yo, itilizatè a ka bay oswa retire chak pèmisyon endividyèlman, nan nenpòt moman, pou pwoteje vi prive li.",
+              "Jesyon stokaj se yon pwoblèm komen sou telefòn Android: lè memwa entèn telefòn lan prèske plen, aplikasyon yo ka ralanti, pran plis tan pou louvri, oswa menm bloke enstalasyon nouvo mizajou. Netwaye cache aplikasyon (nan Paramèt > Aplikasyon) ak retire foto/videyo ki pa bezwen souvan rezoud pwoblèm sa a san achte plis estokaj.",
+              "Google Play Store se sous ofisyèl pou telechaje aplikasyon sou Android. Enstale aplikasyon soti nan lòt sous (yo rele sa \"sideloading\") posib men riske, paske aplikasyon sa yo pa verifye pa Google e ka kontni pwogram malveyan.",
+              "Android gen plizyè vèsyon ki soti chak ane (egzanp Android 13, 14, 15), chak ak nouvo fonksyon ak koreksyon sekirite. Men anpil telefòn bon mache oswa pi vye pa toujou resevwa dènye mizajou yo, ki ka lakòz vilnerabilite sekirite oswa enkonpatibilite ak nouvo aplikasyon.",
+              "Android itilize yon sistèm \"vèsyon\" (Android 10, 11, 12, 13, 14...) ki soti chak ane ak nouvo fonksyonalite ak amelyorasyon sekirite. Men, kontrèman ak iPhone kote tout aparèy resevwa menm mizajou an menm lè, sou Android se fabrikan telefòn nan (Samsung, Xiaomi, etc.) ki responsab pou l distribye mizajou a pou chak modèl — sa vle di de telefòn Android ka gen vèsyon konplètman diferan menm si yo te soti menm ane a. Yon teknisyen dwe toujou tcheke vèsyon Android aparèy la anvan l eseye enstale yon aplikasyon oswa rezoud yon pwoblèm, paske etap yo ka chanje de yon vèsyon a yon lòt.",
+              "Mòd san echèk (Safe Mode) se yon fonksyon itil pou depanaj: li pèmèt telefòn nan demare san okenn aplikasyon tyès pati (third-party) aktive, sèlman ak aplikasyon sistèm debaz yo. Si yon telefòn ki t ap plante oswa ralanti anpil vin fonksyone nòmalman an Safe Mode, sa endike pwoblèm nan soti nan youn nan aplikasyon yo te enstale yo, pa nan sistèm nan limenm — yon teknik senp men pwisan pou izole kòz yon pwoblèm."
+            ],
             "terms": [
               {
-                "term": "Android",
-                "def": "Sistèm operasyon mobil Google, itilize pa anpil mak telefòn (Samsung, Tecno, elatriye)."
+                "term": "Ekran akèy (Home screen)",
+                "def": "Premye ekran Android ki montre ikòn aplikasyon yo."
               },
               {
-                "term": "iOS",
-                "def": "Sistèm operasyon mobil Apple, itilize sèlman sou iPhone ak iPad."
+                "term": "Ba notifikasyon",
+                "def": "Zòn anwo ekran Android ki montre alèt ak rakousi rapid lè w glise l desann."
               },
               {
-                "term": "App Store / Play Store",
-                "def": "Magazen dijital kote ou telechaje aplikasyon pou telefòn ou."
+                "term": "Pèmisyon aplikasyon",
+                "def": "Dwa yon aplikasyon gen pou aksede fonksyon telefòn lan (kamera, lokalizasyon, elatriye)."
+              },
+              {
+                "term": "Cache",
+                "def": "Done tanporè yon aplikasyon konsève pou l louvri pi vit; ka netwaye san pèdi done enpòtan."
+              },
+              {
+                "term": "Sideloading",
+                "def": "Enstale yon aplikasyon soti nan yon sous ki pa Google Play Store — pi risk pou sekirite."
+              },
+              {
+                "term": "Google Play Store",
+                "def": "Platfòm ofisyèl Google pou telechaje aplikasyon verifye pou Android."
+              },
+              {
+                "term": "Safe Mode (Mòd san echèk)",
+                "def": "Yon mòd demaraj kote sèlman aplikasyon sistèm yo aktive, itil pou izole pwoblèm ki soti nan yon aplikasyon enstale."
+              },
+              {
+                "term": "APK",
+                "def": "Fòma fichye enstalasyon aplikasyon Android, ekivalan a yon .exe sou Windows."
               }
             ],
-            "example": "Lè w achte yon telefòn Samsung, Tecno, oswa Infinix, li fè tounen sou Android. Lè w achte yon iPhone, li fè tounen sou iOS — se poutèt sa yon aplikasyon ki fèt pou iPhone pa toujou mache dirèkteman sou yon telefòn Android.",
-            "summary": "Android (Google) ak iOS (Apple) se de gran sistèm operasyon mobil yo — chak gen pwòp magazen aplikasyon ak fason pa yo pou fonksyone.",
-            "question": {
-              "q": "Ki konpayi ki devlope Android?",
-              "options": [
-                "Google",
-                "Apple",
-                "Microsoft",
-                "Samsung"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan plenyen telefòn li \"lan anpil\" epi li pa gen plis espas pou foto. Teknisyen an ale nan Paramèt > Estokaj, li wè memwa a prèske plen, li netwaye cache plizyè gwo aplikasyon (Paramèt > Aplikasyon > chwazi aplikasyon > Netwaye Cache) epi li ede kliyan a transfere ansyen foto sou yon kat SD oswa cloud — telefòn lan retounen pi rapid san yo pa bezwen achte yon nouvo aparèy.\n\nLòt egzanp pratik: lè yon kliyan di telefòn li \"ralanti depi dènye mizajou a\", yon teknisyen ka tcheke \"Aplikasyon ki itilize batri/memwa\" nan Settings pou idantifye si gen yon aplikasyon espesifik k ap konsome twòp resous, epi dezenstale oswa limite l.",
+            "pitfalls": [
+              "Bay chak nouvo aplikasyon tout pèmisyon san reflechi — sa ka ekspoze done pèsonèl (kontak, lokalizasyon) san rezon valab.",
+              "Telechaje aplikasyon soti nan sit ki pa Google Play Store san verifye sous la — gwo risk pou enstale pwogram malveyan.",
+              "Kite telefòn lan ak estokaj prèske plen pandan lontan — sa ralanti aparèy la e ka anpeche mizajou enpòtan enstale kòrèkteman.",
+              "Enstale aplikasyon soti sou sit ki pa ofisyèl (APK pirat) san verifye sous la — sa ka enstale malveyan (malware) san itilizatè a pa menm remake l."
+            ],
+            "summary": "Android se sistèm operasyon mobil ki pi itilize nan mond lan, bati sou Linux men adapte pou itilizasyon tactile. Konnen jesyon paramèt, pèmisyon aplikasyon, ak estokaj se konpetans debaz pou depane ak optimize nenpòt telefòn Android."
           }
         },
         {
@@ -460,34 +566,59 @@
           "title": "Jesyon fichye, dosye ak dokiman.",
           "ready": true,
           "content": {
-            "icon": "files",
-            "intro": "Chak fwa ou sove yon foto, yon dokiman, oswa yon videyo, li depoze kòm yon **fichye** anndan yon **dosye** (folder). Byen konprann sa ede w jwenn bagay ou pi vit, e evite pèdi dokiman enpòtan.",
+            "icon": "docs",
+            "intro": "Kèlkeswa sistèm operasyon w ap itilize, konnen jere fichye ak dosye byen se yon konpetans fondamantal. Yon bon òganizasyon fè w jwenn dokiman rapid, evite pèdi travay enpòtan, e fè kolaborasyon ak lòt moun pi fasil.",
+            "theory": [
+              "Yon fichye se yon sèl eleman done (yon dokiman, yon foto, yon videyo), pandan yon dosye (folder) se yon \"kontenè\" ki ka kenbe plizyè fichye ansanm, e menm lòt dosye anndan l (yo rele sa \"sou-dosye\"). Estrikti sa a kreye yon \"pyebwa\" kote ou ka ranje enfòmasyon ou yo de yon fason lojik, menm jan ou ta ranje dosye papye nan yon klasè fizik.",
+              "Non yon fichye gen de pati: non an menm, ak yon \"ekstansyon\" (apre yon pwen) ki di sistèm operasyon an ki kalite fichye li ye e ki pwogram pou louvri l (egzanp .docx pou Word, .jpg pou yon foto, .pdf pou yon dokiman PDF). Chanje ekstansyon an pa chanje kalite fichye a reyèlman — li ka menm anpeche fichye a louvri kòrèkteman.",
+              "Yon bon pratik òganizasyon se kreye yon estrikti dosye klè depi kòmansman: egzanp, yon dosye prensipal pou chak kliyan oswa pwojè, ak sou-dosye pou \"Dokiman\", \"Foto\", ak \"Kontra\" anndan chak. Sa fè w jwenn nenpòt fichye nan kèk segonn, menm plizyè mwa apre w te kreye l.",
+              "Non fichye yo ta dwe klè ak konsistan — egzanp \"Rapò_Enstalasyon_KliyanX_2026-01-15\" pi itil pase \"Document1\" oswa \"nouvo(2)\", ki pa di anyen sou kontni fichye a lè w gade l sis mwa pita.",
+              "Sovgad (backup) fichye enpòtan yo se yon lòt aspè kritik: kenbe yon dezyèm kopi (sou yon kle USB, yon disk ekstèn, oswa nan cloud) evite pèdi travay si telefòn oswa laptop ou pèdi, kraze, oswa vòlè. Règ debaz la se \"si yon fichye enpòtan e li egziste sèlman yon sèl kote, li pa an sekirite\".",
+              "Rechèch fichye se yon lòt zouti pwisan: tout sistèm operasyon modèn ofri yon bwat rechèch kote ou ka tape yon mo kle (non fichye, oswa menm yon mo ki anndan yon dokiman tèks) pou jwenn fichye a rapid, san ou pa blije navige manyèlman nan tout dosye yo.",
+              "Yon lòt pratik enpòtan se itilizasyon lyen senbolik (shortcuts/aliases) pou aksede rapid a dosye ou itilize souvan, san w pa oblije dwipike oswa deplase vrè fichye yo. Sou Windows yo rele yo \"shortcuts\" (fichye .lnk), sou Mac \"aliases\", epi sou Linux \"symbolic links\" — tout twa fè menm travay la: yo kreye yon \"pwent\" ki pwente sou orijinal la san yo pa kopye l, kidonk si w efase yon lyen senbolik, vrè fichye a rete an sekirite.",
+              "Konvansyon pou nomen fichye yo (naming convention) se yon lòt aspè pwofesyonèl teknisyen yo dwe konnen: evite espas ak karaktè espesyal (aksan, °, %, &) nan non fichye, prefere tire pa anba (_) oswa tirè (-), epi ajoute dat nan fòma AAAA-MM-JJ (egzanp: 2026-03-15_rapò-klian.pdf) pou fasilite klase pa lòd kwonolojik otomatikman lè w triye alfabetikman."
+            ],
             "terms": [
               {
-                "term": "Fichye (file)",
-                "def": "Yon sèl eleman konsève — yon foto, yon dokiman Word, yon videyo."
+                "term": "Fichye",
+                "def": "Yon sèl eleman done — yon dokiman, foto, videyo, oswa lòt kalite enfòmasyon."
               },
               {
-                "term": "Dosye (folder)",
-                "def": "Yon \"kazye\" vityèl ki ka kenbe plizyè fichye, pou òganize yo."
+                "term": "Dosye (Folder)",
+                "def": "Yon kontenè ki ranje plizyè fichye ansanm, pou òganizasyon."
               },
               {
-                "term": "Chemen (path)",
-                "def": "Lis dosye ou dwe pase pou rive jwenn yon fichye, egzanp: Dokiman > Travay > Rapò.docx."
+                "term": "Ekstansyon fichye",
+                "def": "Pati apre pwen nan non yon fichye (egzanp .pdf, .jpg) ki di ki kalite fichye li ye."
+              },
+              {
+                "term": "Sou-dosye",
+                "def": "Yon dosye ki anndan yon lòt dosye, pou plis detay nan òganizasyon an."
+              },
+              {
+                "term": "Sovgad (Backup)",
+                "def": "Yon dezyèm kopi yon fichye, kenbe apa pou evite pèdi l si orijinal la pèdi oswa domaje."
+              },
+              {
+                "term": "Lyen senbolik (Shortcut/Alias)",
+                "def": "Yon \"pwent\" ki pwente sou yon vrè fichye san kopye l, pou aksè rapid san double done."
               }
             ],
-            "example": "Olye kite tout foto telefòn ou sèmen nan yon sèl gwo pil, ou ka kreye dosye tankou \"Fèt 2026\", \"Travay\", \"Fanmi\" — sa fè w jwenn yon foto an 2 segond olye 10 minit.",
-            "summary": "Yon òganizasyon fichye/dosye ki klè fè w jwenn enfòmasyon ou pi vit e evite pèdi travay ou.",
-            "question": {
-              "q": "Kisa yon \"dosye\" (folder) sèvi pou fè?",
-              "options": [
-                "Òganize plizyè fichye ansanm",
-                "Ogmante vitès entènèt la",
-                "Chaje batri telefòn nan",
-                "Enprime dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki fè rapò enstalasyon chak jou kreye yon dosye prensipal \"Rapò Enstalasyon 2026\", ak yon sou-dosye pou chak mwa (\"Janvye\", \"Fevriye\", elatriye); chak rapò gen non klè tankou \"Rapò_StarlinkX_KliyanDupont_28-12-2026.pdf\" — sa pèmèt li jwenn nenpòt rapò ansyen nan mwens pase 10 segonn, menm sis mwa pita, san l pa blije chèche nan santèn fichye mal nonmen.\n\nEgzanp final: yon teknisyen k ap jere dokiman plizyè kliyan kreye yon estrikti kote chak kliyan gen pwòp dosye prensipal, ak sou-dosye \"Kontra\", \"FaktI\", ak \"Fòto-avan-apre\" anndan chak, pou l ka jwenn nenpòt dokiman an mwens pase 10 segond.",
+            "steps": [
+              "Kreye yon dosye prensipal pou chak gwo kategori travay (egzanp pa kliyan, pa mwa, oswa pa kalite pwojè).",
+              "Itilize non fichye klè ak konsistan ki gen dat ak sijè ladan yo.",
+              "Pa kite fichye \"flote\" san dosye — klase chak fichye nouvo imedyatman pou w pa akimile dezòd.",
+              "Fè sovgad fichye enpòtan yo nan omwen de kote diferan (egzanp telefòn + cloud, oswa disk ekstèn + kle USB).",
+              "Itilize fonksyon rechèch sistèm operasyon an lè w pa sonje egzakteman kote yon fichye ye."
+            ],
+            "pitfalls": [
+              "Kite tout fichye sou \"Desktop\" oswa nan yon sèl gwo dosye san klasman — sa fè rechèch yon fichye espesifik vin yon chemen kwa pita.",
+              "Sonje gen yon sèl kopi yon fichye enpòtan san okenn sovgad — yon aparèy pèdi oswa kraze lakòz pèt total travay la.",
+              "Chanje ekstansyon yon fichye alamen pou \"fikse\" yon pwoblèm — sa souvan anpeche fichye a louvri ditou olye rezoud pwoblèm nan.",
+              "Sere tout fichye yo sou biwo (Desktop) san okenn klasman — sa fè Desktop la vin ankonbre e ralanti kèk sistèm, epi fè chèche yon fichye espesifik vin yon kochma."
+            ],
+            "summary": "Jesyon fichye efikas repoze sou yon estrikti dosye klè, non fichye ki gen sans, ak yon routin sovgad regilye. Yon moun ki òganize byen done li yo sove tan chak jou e evite pèt travay katastwofik lè yon aparèy pèdi oswa kraze."
           }
         }
       ]
@@ -502,34 +633,60 @@
           "title": "Entwodiksyon nan Microsoft Word.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Microsoft Word se yon lojisyèl pou ekri ak prepare dokiman — lèt, rapò, CV, elatriye. Li fè pati gwo pakèt lojisyèl Microsoft Office la, e se youn nan zouti biwo ki pi itilize nan mond lan.",
+            "icon": "docs",
+            "intro": "Microsoft Word se youn nan lojisyèl ekri dokiman ki pi itilize nan mond lan, itilize pou ekri lèt, rapò, CV, kontra, ak tout kalite dokiman tèks pwofesyonèl. Konnen l byen se yon konpetans debaz pou prèske nenpòt travay biwo oswa administratif.",
+            "theory": [
+              "Lè w louvri Word, ou wè yon paj blan ki reprezante egzakteman sa k ap enprime si w ta enprime dokiman an — se sa yo rele \"WYSIWYG\" (What You See Is What You Get, \"Sa ou wè se sa ou jwenn\"). Anwo paj la, yon \"riban\" (ribbon) ak plizyè onglè (Home, Insert, Layout, elatriye) ki gwoupe tout zouti Word yo pa kategori.",
+              "Onglè \"Home\" la gen zouti pi itilize souvan: chanje polis (font) ak gwosè tèks, mete tèks an gra oswa italik, chanje koulè, ak aliyman (goch, santre, dwat, jistifye). Onglè \"Insert\" pèmèt ajoute imaj, tablo, lyen, ak nimewo paj. Onglè \"Layout\" kontwole fòma paj la: gwosè papye, maj, ak oryantasyon (vètikal/orizontal).",
+              "Konprann diferans ant \"sove\" (Save, Ctrl+S) ak \"sove kòm\" (Save As) enpòtan: Save mete ajou menm fichye a ak dènye chanjman yo, pandan Save As kreye yon nouvo kopi apa (itil lè w vle fè yon vèsyon diferan san w pa pèdi orijinal la).",
+              "Word gen yon fonksyon \"korije otomatik\" (spell check) ki souliye mo ki ka gen fot òtograf ak yon liy wondile wouj — li itil men li pa toujou kòrèk pou lang kreyòl oswa mo teknik espesyalize, konsa li pa ranplase yon relekti atantif.",
+              "Pou dokiman long, itilize \"Styles\" (Tit 1, Tit 2, elatriye) olye jis chanje gwosè tèks alamen pèmèt Word kreye yon \"tab matyè\" (Table of Contents) otomatikman, e li fè dokiman an gen yon estrikti konsistan pi fasil pou lekti ak modifikasyon pita.",
+              "Fonksyon \"Track Changes\" (Swiv Chanjman) pèmèt plizyè moun revize yon dokiman ansanm: chak chanjman yon moun fè parèt an koulè ak non moun nan, e otè orijinal la ka aksepte oswa rejte chak chanjman apa. Sa itil anpil pou kontra ak dokiman ofisyèl kote plizyè moun bezwen revize anvan vèsyon final la.",
+              "Word ofri plizyè mòd afichaj (view) ki adapte diferan tip travay: \"Print Layout\" montre dokiman an jan l ap parèt lè w enprime l, ak maj, paj, ak tout; \"Web Layout\" itil pou dokiman ki pral vin yon paj entènèt; ak \"Outline View\" ki itil anpil pou òganize yon gwo dokiman ak anpil sou-tit, paske li pèmèt w wè sèlman estrikti tit yo san tout kò tèks la, epi reyòganize chapit yo senpleman nan glise-poze yo.",
+              "Youn nan konpetans ki fè diferans ant yon itilizatè debitan ak yon ekspè se itilizasyon Styles olye fòmate chak tit manyèlman (chanje gwosè, koulè, gra chak fwa). Lè w aplike yon \"Style\" prefabrike tankou \"Heading 1\" sou yon tit, Word rekonèt otomatikman ke se yon tit prensipal — sa pèmèt kreye yon tab de matyè (Table of Contents) otomatik ki jenere tèt li e ki mete ajou tèt li si w chanje nimewo paj yo, san okenn travay manyèl."
+            ],
             "terms": [
               {
-                "term": "Trètman tèks",
-                "def": "Kategori lojisyèl ki pèmèt ekri, modifye ak fòmate tèks — Word se egzanp prensipal li."
+                "term": "Riban (Ribbon)",
+                "def": "Ba zouti anwo Word ki gwoupe tout fonksyon yo pa onglè (Home, Insert, elatriye)."
               },
               {
-                "term": "Dokiman (.docx)",
-                "def": "Fichye Word kreye a, ki konsève tèks, imaj, ak fòmataj yo ansanm."
+                "term": "WYSIWYG",
+                "def": "Prensip kote sa ou wè sou ekran reprezante egzakteman sa ki pral enprime."
               },
               {
-                "term": "Riban (ribbon)",
-                "def": "Ba zouti anwo ekran Word la, ak tout bouton pou fòmate, ensere imaj, elatriye."
+                "term": "Styles",
+                "def": "Fòma predefini (Tit 1, Tit 2) ki fè estrikti dokiman an konsistan e pèmèt jenere tab matyè otomatik."
+              },
+              {
+                "term": "Track Changes",
+                "def": "Fonksyon ki swiv chak chanjman plizyè moun fè nan yon dokiman pataje."
+              },
+              {
+                "term": "Save / Save As",
+                "def": "Save mete ajou menm fichye a; Save As kreye yon nouvo kopi apa."
+              },
+              {
+                "term": "Outline View",
+                "def": "Yon mòd afichaj Word ki montre sèlman estrikti tit yon dokiman, itil pou reyòganize gwo dokiman rapidman."
+              },
+              {
+                "term": "Table of Contents (Tab de matyè)",
+                "def": "Yon lis otomatik ki jenere tèt li apati Styles tit yo, ak nimewo paj ki mete ajou tèt yo."
+              },
+              {
+                "term": "Section Break",
+                "def": "Yon kout pozisyon nan Word ki pèmèt gen fòmataj diferan (òrantasyon paj, antèt) nan menm dokiman an."
               }
             ],
-            "example": "Yon moun k ap chèche travay ka itilize Word pou ekri CV li ak lèt motivasyon li, avèk yon prezantasyon pwòp e pwofesyonèl.",
-            "summary": "Microsoft Word se zouti debaz pou ekri ak prepare nenpòt kalite dokiman tèks.",
-            "question": {
-              "q": "Microsoft Word sèvi pou fè kisa prensipalman?",
-              "options": [
-                "Ekri ak fòmate dokiman tèks",
-                "Fè kalkil nimerik konplèks",
-                "Kreye prezantasyon ak dyapo",
-                "Jere baz done"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap ekri yon rapò enstalasyon itilize Styles pou mete tit chak seksyon (\"Materyèl Itilize\", \"Etap Enstalasyon\", \"Rezilta Tès\"), sa ki pèmèt li jenere yon tab matyè otomatik si rapò a long, e ki fè dokiman an gen yon aparans pwofesyonèl konsistan san li pa pèdi tan ajiste chak tit alamen.\n\nYon egzanp konkrè: yon etidyan k ap ekri yon memwa 50 paj itilize Styles pou tout tit li yo depi kòmansman, konsa lè l fini li ka jenere yon tab de matyè konplè an 2 segond, olye l pase 30 minit ap tape chak tit ak nimewo paj manyèlman — e si l ajoute yon chapit nan mitan dokiman an pita, tout nimewo yo mete ajou otomatikman.",
+            "pitfalls": [
+              "Fè tout fòmataj manyèlman (chanje gwosè/koulè chak tit yon pa yon) olye itilize Styles — sa fè dokiman an enkonsistan e difisil pou modifye pita.",
+              "Depann sèlman sou korije otomatik Word san relekti dokiman an — li ka manke fot ki pa teknikman move ekri men ki pa gen sans nan kontèks la.",
+              "Sove yon sèl vèsyon dokiman an pandan plizyè moun ap modifye l — sa ka lakòz pèt enfòmasyon si de moun sove an menm tan san Track Changes aktive.",
+              "Itilize espas ak Tab manyèlman pou aliyen tèks olye itilize tablo oswa taquet — sa kreye dokiman ki \"kraze\" (dezaliye) lè yo ouvri sou yon lòt òdinatè ak yon lòt polis."
+            ],
+            "summary": "Microsoft Word òganize travay tèks atravè riban zouti, Styles pou estrikti konsistan, ak Track Changes pou kolaborasyon. Konnen fonksyon debaz sa yo transfòme Word nan yon zouti pwofesyonèl pwisan olye jis yon machin ekri senp."
           }
         },
         {
@@ -537,34 +694,67 @@
           "title": "Kreye ak fòmate dokiman.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Kreye yon dokiman nan Word se fasil, men byen fòmate l fè l pi klè e pi pwofesyonèl: chwazi bon polis, gwosè tèks, aliyman, ak fè mo enpòtan yo sòti ak gra (bold) oswa italik.",
+            "icon": "docs",
+            "intro": "Kreye ak fòmate yon dokiman byen prezante fè diferans ant yon rapò ki parèt amatè ak youn ki parèt pwofesyonèl. Fòmataj pa jis kesyon bote — li ede lektè a konprann enfòmasyon an pi rapid e pi klè.",
+            "theory": [
+              "Premye pa nan kreye yon dokiman se chwazi bon dimansyon paj (souvan \"Letter\" oswa \"A4\") ak bon maj (marges) — maj estanda (anviwon 2.5 cm chak kote) bay yon espas respirasyon san li pa gaspiye twòp papye si dokiman an pral enprime.",
+              "Chwa polis (font) enpòtan: yon polis klè tankou Calibri, Arial, oswa Times New Roman, nan yon gwosè 11-12 pwen pou kò tèks la, fasilite lekti. Evite melanje twòp polis diferan nan menm dokiman an — de polis (yon pou tit, yon pou kò tèks) souvan ase.",
+              "Lis ak ti pwen (bullet points) ak lis nimewote itil pou prezante enfòmasyon ki pa swiv yon fòm paragraf kontinyèl — egzanp, yon lis materyèl itilize, oswa yon seri etap pa etap. Yo fè dokiman an pi fasil pou \"eskane\" ak je pou yon lektè prese.",
+              "Tablo (tables) itil pou prezante done ki gen plizyè kategori youn parèt kole youn ak lòt — egzanp konpare pri plizyè sèvis, oswa lis non kliyan ak enfòmasyon kontak yo. Yon tablo byen fòmate (ak koulè altène pou chak liy, pa egzanp) pi fasil pou li pase menm enfòmasyon an ekri an paragraf.",
+              "An-tèt ak pye paj (Header ak Footer) pèmèt ajoute enfòmasyon ki repete sou chak paj — egzanp non konpayi a, dat, oswa nimewo paj — san ou pa bezwen tape yo chak fwa sou chak paj apa.",
+              "Finalman, anvan w enprime oswa pataje yon dokiman, itilize \"Print Preview\" (apèsi anvan enpresyon) pou verifye jan dokiman an pral parèt sou papye — sa evite sipriz tankou tèks ki koupe mal ant de paj, oswa yon tablo ki depase lajè paj la.",
+              "Fòma paragraf (Paragraph formatting) kouvri plis pase jis aliyman — li enkli espasman anvan/apre yon paragraf, espasman ant liy (line spacing, souvan 1.0, 1.15, oswa 1.5 pou dokiman akademik), ak \"indentation\" (dekalaj) ki make kòmansman yon nouvo seksyon san w pa bezwen apiye sou Tab chak fwa. Yon dokiman pwofesyonèl itilize menm règ fòmataj sou tout paj yo — enkoyerans (yon paragraf ak 1.0 espasman kole ak yon lòt ak 2.0) se youn nan siy ki fè yon dokiman parèt amatè pi vit.",
+              "Kolòn (Columns) se yon lòt zouti layout itil, patikilyèman pou bilten, flyer, oswa nouvèl ki enspire nan jounal. Olye w kreye plizyè tablo envizib pou separe tèks an kolòn, Word ofri yon fonksyon dirèk (Layout > Columns) ki divize paj la otomatikman e ki jere kontinwasyon tèks la de yon kolòn a yon lòt san okenn manipilasyon manyèl."
+            ],
             "terms": [
               {
-                "term": "Polis (font)",
-                "def": "Style lèt yo itilize pou ekri tèks la — egzanp: Arial, Times New Roman."
+                "term": "Maj (Marges)",
+                "def": "Espas vid ant bò paj la ak kote tèks la kòmanse."
               },
               {
-                "term": "Aliyman",
-                "def": "Fason tèks la pozisyone sou paj la — agoch, sant, adwat, oswa jistifye."
+                "term": "Polis (Font)",
+                "def": "Style karaktè ekriti a (Calibri, Arial, Times New Roman, elatriye)."
               },
               {
-                "term": "Paragraf",
-                "def": "Yon gwoup fraz ki fòme yon sèl ide, separe pa yon espas oswa tabilasyon."
+                "term": "Lis ak ti pwen (Bullet points)",
+                "def": "Fason prezante enfòmasyon kòm yon lis kout olye yon paragraf kontinyèl."
+              },
+              {
+                "term": "An-tèt / Pye paj (Header/Footer)",
+                "def": "Zòn anwo/anba chak paj ki repete menm enfòmasyon (non, dat, nimewo paj)."
+              },
+              {
+                "term": "Print Preview",
+                "def": "Apèsi jan dokiman an pral parèt sou papye anvan ou enprime l pou tout bon."
+              },
+              {
+                "term": "Espasman ant liy (Line spacing)",
+                "def": "Distans vètikal ant liy tèks yo nan yon paragraf; valè komen yo se 1.0, 1.15, ak 1.5 oswa 2.0 pou dokiman akademik."
+              },
+              {
+                "term": "Kolòn (Columns)",
+                "def": "Fonksyon ki divize yon paj an plizyè kolòn vètikal, itil pou bilten ak flyer."
+              },
+              {
+                "term": "Taquet (Tab stops)",
+                "def": "Pozisyon presi kote kurè a ale lè w apiye tèch Tab, itil pou aliyen tèks san itilize espas."
               }
             ],
-            "example": "Pou yon tit dokiman sòti pi byen, ou ka mete l an gwosè 18, an gra, e santre l anlè paj la — sa fè l pi fasil pou lektè a rekonèt kote dokiman an kòmanse.",
-            "summary": "Bon fòmataj (polis, aliyman, gra/italik) fè yon dokiman pi fasil pou li e pi pwofesyonèl.",
-            "question": {
-              "q": "Kisa \"aliyman\" vle di nan yon dokiman?",
-              "options": [
-                "Fason tèks la pozisyone sou paj la (agoch, sant, adwat)",
-                "Kantite paj dokiman an genyen",
-                "Koulè background paj la",
-                "Non fichye a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap prepare yon dokiman konparezon pri pou twa pakèt sèvis Starlink itilize yon tablo ak twa kolòn (pakèt, pri, vitès) olye ekri tout enfòmasyon an an paragraf — kliyan an ka konpare pakèt yo yon sèl kout je, olye li plizyè fraz pou jwenn menm enfòmasyon an.\n\nLòt egzanp: yon manadjè biwo k ap prepare yon bilten mansyèl pou anplwaye yo itilize 2 kolòn pou tèks la, ajoute yon antèt ak logo konpayi a, epi aplike menm espasman 1.15 sou tout dokiman an pou l rete koyeran e fasil pou li.",
+            "steps": [
+              "Chwazi dimansyon paj ak maj ki adapte ak kalite dokiman an (lèt ofisyèl, rapò long, elatriye).",
+              "Chwazi yon polis klè ak yon gwosè lizib (11-12 pwen) pou kò tèks la.",
+              "Itilize lis ti pwen pou enfòmasyon ki pa swiv yon fòm paragraf kontinyèl.",
+              "Ajoute tablo pou prezante done ki gen plizyè kategori kole youn ak lòt.",
+              "Verifye ak Print Preview anvan ou enprime oswa pataje dokiman final la."
+            ],
+            "pitfalls": [
+              "Melanje plis pase de-twa polis diferan nan menm dokiman — sa bay yon aparans dezòganize ak pa pwofesyonèl.",
+              "Ekri gwo blòk tèks san lis ni tablo lè enfòmasyon an ta pi klè prezante konsa — lektè a pèdi patyans pi vit.",
+              "Pataje yon dokiman san tcheke Print Preview — rezilta a ka gen eleman koupe oswa mal plase lè moun lan enprime l.",
+              "Sèvi ak liy vid plizyè fwa (apiye Enter plizyè fwa) pou kreye espas ant seksyon olye itilize paramèt \"Espasman apre paragraf\" — sa kreye yon dokiman ki difisil pou modifye pita e ki ka dekale lè w ajoute/retire tèks."
+            ],
+            "summary": "Yon dokiman byen fòmate itilize bon maj, polis klè, lis ak tablo pou prezante enfòmasyon klèman, ak an-tèt/pye paj pou konsistans. Verifye ak Print Preview evite sipriz dezagreyab anvan dokiman an rive bay kliyan oswa sipèvizè a."
           }
         },
         {
@@ -573,33 +763,63 @@
           "ready": true,
           "content": {
             "icon": "excel",
-            "intro": "Microsoft Excel se yon lojisyèl tablo (spreadsheet) ki òganize done an selil, liy ak kolòn. Li pèmèt ou fè kalkil otomatik, swiv bidjè, ak analize gwo kantite enfòmasyon.",
+            "intro": "Microsoft Excel se lojisyèl tablo kalkil (spreadsheet) ki pi itilize nan mond lan, pèmèt ou ranje, kalkile, ak analize done nimerik nan selil òganize an liy ak kolòn. Li itil pou tout bagay soti nan yon senp lis depans rive nan gwo analiz finansye konplèks.",
+            "theory": [
+              "Yon fèy kalkil Excel (spreadsheet) òganize an selil, chak idantifye pa yon lèt (kolòn, egzanp A, B, C) ak yon chif (liy, egzanp 1, 2, 3) — selil B3, pa egzanp, se kwazman kolòn B ak liy 3. Chak selil ka kenbe yon tèks, yon chif, oswa yon fòmil.",
+              "Yon fòmil Excel toujou kòmanse ak yon siy egal (=) — egzanp =A1+A2 adisyone valè ki nan selil A1 ak A2. Excel rekalkile otomatikman rezilta fòmil yo chak fwa yon valè nan yon selil ki konekte a chanje, sa ki fè Excel pwisan pou modèl ak bidjè ki chanje souvan.",
+              "Gen plizyè fonksyon (function) predefini ki ranplase ekri long fòmil manyèlman: SUM() adisyone yon seri selil, AVERAGE() kalkile mwayèn, MAX()/MIN() jwenn pi gwo/pi piti valè, ak COUNT() konte konbyen selil gen yon valè. Egzanp, =SUM(B2:B10) adisyone tout valè ant selil B2 ak B10.",
+              "Fonksyon IF() pèmèt Excel pran yon \"desizyon\" dapre yon kondisyon — egzanp =IF(A1>100,\"Wo\",\"Ba\") montre \"Wo\" si valè A1 pi gran pase 100, oswa \"Ba\" otreman. Sa itil pou kategorize done otomatikman san revize chak liy alamen.",
+              "Trye (Sort) ak Filtre (Filter) pèmèt ou òganize gwo kantite done rapid: Sort ranje liy yo an lòd (alfabetik oswa nimerik), pandan Filter kache tanporèman liy ki pa koresponn a yon kritè espesifik (egzanp, montre sèlman vant ki pi gran pase 500 goud).",
+              "Excel tou pèmèt kreye referans ant plizyè \"fèy\" (sheets) nan menm classeur a — egzanp, yon fèy \"Vant Janvye\" ka referanse yon chif nan fèy \"Rezime Anyèl\", pèmèt konstwi modèl konplèks ki konekte plizyè seksyon done ansanm.",
+              "Referans selil yo (cell references) ka \"relatif\" oswa \"absoli\" — distenksyon sa a kritik lè w kopye yon fòmil. Yon referans relatif (A1) ajiste otomatikman lè w kopye fòmil la nan yon lòt selil (li ta vin A2, A3, elatriye), pandan yon referans absoli (make ak siy dola: $A$1) rete fiks menm si w kopye fòmil la nenpòt kote. Yon teknisyen k ap bati yon fèy kalkil ak yon to fiks (egzanp yon to tax 10% ki aplike sou tout liy yo) dwe itilize referans absoli pou to a, san sa chak liy ta references yon selil diferan e vid.",
+              "Fòmatman kondisyonèl (Conditional Formatting) se yon fonksyon ki chanje otomatikman aparans yon selil (koulè fon, koulè tèks) selon valè li genyen — pa egzanp, make an wouj tout selil kote vant lan pi ba pase yon objektif, oswa an vèt tout sa ki depase l. Sa pèmèt yon je wè imedyatman ki done ki merite atansyon san li pa oblije li chak chif yonn pa yonn, sa itil anpil pou rapò gwo tablo ak dè santèn liy."
+            ],
             "terms": [
               {
-                "term": "Selil",
-                "def": "Yon ti bwat kote ou antre yon valè — nimewo, tèks, oswa fòmil."
+                "term": "Selil (Cell)",
+                "def": "Kwazman yon kolòn ak yon liy nan yon fèy Excel, idantifye pa egzanp B3."
               },
               {
-                "term": "Liy ak kolòn",
-                "def": "Liy yo orizontal (nimewote 1,2,3...), kolòn yo vètikal (lèt A,B,C...) — ansanm yo idantifye chak selil (egzanp B5)."
+                "term": "Fòmil",
+                "def": "Yon kalkil ki kòmanse ak siy egal (=) e ki rekalkile otomatikman si done yo chanje."
               },
               {
-                "term": "Fèy kalkil (worksheet)",
-                "def": "Yon sèl gwo tablo anndan yon fichye Excel; yon fichye ka genyen plizyè fèy."
+                "term": "Fonksyon (SUM, AVERAGE, IF)",
+                "def": "Zouti predefini ki fè kalkil espesifik san ekri fòmil long manyèlman."
+              },
+              {
+                "term": "Trye (Sort)",
+                "def": "Ranje liy yon tablo an lòd alfabetik oswa nimerik."
+              },
+              {
+                "term": "Filtre (Filter)",
+                "def": "Kache tanporèman liy ki pa koresponn a yon kritè espesifik."
+              },
+              {
+                "term": "Fèy / Classeur (Sheet/Workbook)",
+                "def": "Yon fèy se yon sèl tablo; yon classeur se yon fichye ki ka kenbe plizyè fèy ansanm."
+              },
+              {
+                "term": "Referans absoli ($A$1)",
+                "def": "Yon referans selil ki rete fiks lè w kopye fòmil la, kontrèman ak yon referans relatif ki ajiste otomatikman."
+              },
+              {
+                "term": "Fòmatman kondisyonèl (Conditional Formatting)",
+                "def": "Fonksyon ki chanje aparans yon selil otomatikman selon règ ou defini sou valè li."
+              },
+              {
+                "term": "VLOOKUP / XLOOKUP",
+                "def": "Fonksyon Excel ki chèche yon valè nan yon tablo e retounen enfòmasyon ki koresponn nan yon lòt kolòn."
               }
             ],
-            "example": "Yon ti biznis ka itilize yon tablo Excel pou swiv lavant chak jou: yon kolòn pou dat, yon lòt pou pwodwi a vann, yon lòt pou pri a — epi Excel kalkile total la otomatikman.",
-            "summary": "Excel òganize done an tablo e pèmèt kalkil otomatik — zouti enpòtan pou jesyon ak analiz.",
-            "question": {
-              "q": "Kisa yo rele yon ti bwat kote ou antre yon valè nan Excel?",
-              "options": [
-                "Yon selil",
-                "Yon dosye",
-                "Yon dyagram",
-                "Yon polis"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap swiv depans materyèl chak mwa kreye yon fèy Excel ak kolòn pou dat, atik, ak pri. Li itilize =SUM() pou jwenn total depans mwa a otomatikman, e lè l ajoute yon nouvo liy depans, total la mete ajou san li pa bezwen refè kalkil la alamen.\n\nEgzanp pratik anplis: yon teknisyen k ap jere envantè yon magazen itilize fòmatman kondisyonèl pou make an wouj tout pwodui ki gen mwens pase 5 inite rete nan stòk, sa pèmèt li wè yon sèl kout je kisa pou l rekòmande san l pa gen pou l tcheke chak liy manyèlman.",
+            "pitfalls": [
+              "Kalkile total yo alamen ak yon kalkilatris apa olye itilize fòmil Excel — sa pèdi tout avantaj rekalkil otomatik la e ogmante risk erè.",
+              "Mele tèks ak chif nan menm kolòn (egzanp \"100 goud\" olye jis \"100\") — sa anpeche fòmil fè kalkil kòrèkteman sou kolòn nan.",
+              "Pa sove fichye a regilyèman pandan yon gwo seyans travay sou yon modèl konplèks — yon ti erè oswa koupi kouran ka fè pèdi plizyè èdtan travay.",
+              "Antre done manyèlman nan plizyè selil olye itilize \"Fill Handle\" (ti kare nan kwen anba dwat yon selil) pou kontinye yon seri (dat, nimewo, mwa) otomatikman — sa pèdi anpil tan san rezon."
+            ],
+            "summary": "Excel òganize done an selil, kolòn, ak liy, e pèmèt kalkil otomatik atravè fòmil ak fonksyon tankou SUM, AVERAGE, ak IF. Trye ak filtre done pèmèt analize gwo kantite enfòmasyon rapid, fè Excel yon zouti endispansab pou jesyon bidjè, envantè, ak swivi aktivite biznis."
           }
         },
         {
@@ -608,33 +828,63 @@
           "ready": true,
           "content": {
             "icon": "chart",
-            "intro": "Yon grafik (dyagram) tranfòme yon seri nimewo an yon imaj ki fasil pou konprann yon kout je — sa itil anpil lè w ap prezante done bay lòt moun, tankou yon pwopriyetè biznis oswa yon pwofesè.",
+            "intro": "Chif brit nan yon tablo pa toujou fasil pou konprann yon sèl kout je — yon grafik transfòme done nimerik an yon imaj vizyèl ki rann tandans ak konparezon klè imedyatman, menm pou yon moun ki pa gen tan analize chak chif apa.",
+            "theory": [
+              "Excel ofri plizyè kalite grafik, chak adapte pou yon kalite done espesifik. Grafik ba (bar chart) ideyal pou konpare valè ant plizyè kategori (egzanp vant chak mwa, oswa pri plizyè pwodwi). Grafik sikilè (pie chart) montre ki pwopòsyon chak pati reprezante nan yon antye (egzanp pousantaj chak kalite sèvis nan total vant yo).",
+              "Grafik evolisyon (line chart) pi bon pou montre chanjman yon valè sou tan — egzanp evolisyon vant chak mwa pandan yon ane antye, kote ou ka wè klèman si tandans lan monte, desann, oswa estab. Chwazi bon kalite grafik pou bon kalite done a esansyèl pou lektè a konprann mesaj la rapid.",
+              "Pou kreye yon grafik nan Excel, ou chwazi done yo (selil ak etikèt yo) epi ou ale nan onglè \"Insert\" pou chwazi kalite grafik ou vle. Excel jenere grafik la otomatikman, e li rekalkile e redesine grafik la si done sous yo chanje — menm avantaj dinamik ak fòmil yo.",
+              "Yon bon grafik bezwen yon tit klè, etikèt sou chak aks (egzanp \"Mwa\" sou aks orizontal, \"Vant an Goud\" sou aks vètikal), ak yon lejand si gen plizyè seri done — san eleman sa yo, menm yon bon grafik ka vin konfizyon olye klè.",
+              "Pou prezantasyon oswa rapò pwofesyonèl, evite mete twòp enfòmasyon sou yon sèl grafik — yon grafik ki gen plis pase 5-6 kategori oswa seri done vin difisil pou li. Pi bon pratik se divize an plizyè ti grafik senp olye yon sèl gwo grafik konfizyon.",
+              "Dashboard estatistik se yon paj ki konbine plizyè grafik ak chif kle ansanm sou yon sèl vi, pou yon moun ka wè tout pèfòmans yon aktivite (vant, depans, pwogrè) nan yon sèl kout je, san li pa bezwen navige plizyè fèy apa.",
+              "Chwazi bon tip grafik se yon konpetans analitik enpòtan: yon grafik ba (bar chart) ideyal pou konpare kategori diferan (vant pa pwodui, pa rejyon); yon grafik evolisyon (line chart) pi bon pou montre tandans sou tan (vant chak mwa pandan ane a); ak yon grafik sikilè (pie chart) sèlman itil lè w ap montre pwopòsyon yon antye (kijan yon bidjè total divize an kategori), e li pa dwe itilize ak plis pase 5-6 kategori paske l vin difisil pou li. Chwazi move tip grafik ka fè menm bon done yo parèt konfizan oswa menm mal kominike mesaj la.",
+              "Youn nan erè ki pi komen nan kreye grafik se manipile echèl aks yo (axis scale) yon fason ki egzajere oswa minimize diferans ki genyen — pa egzanp, kòmanse aks vètikal la a 90 olye 0 ka fè yon diferans 2% parèt tankou yon gwo diferans dramatik. Yon teknisyen ki prezante done kòrèkteman toujou kòmanse echèl li nan 0 pou yon grafik ba, sof si gen yon rezon trè espesifik e li eksplike sa klèman."
+            ],
             "terms": [
               {
-                "term": "Grafik ba (bar chart)",
-                "def": "Montre valè yo kòm ba vètikal/orizontal — bon pou konpare kategori yo."
+                "term": "Grafik ba (Bar chart)",
+                "def": "Grafik ki konpare valè ant plizyè kategori ak ba vètikal oswa orizontal."
               },
               {
-                "term": "Grafik sikilè (pie chart)",
-                "def": "Montre kijan yon antye divize an pòsyon — bon pou montre pousantaj."
+                "term": "Grafik sikilè (Pie chart)",
+                "def": "Grafik won ki montre pwopòsyon chak pati nan yon antye."
               },
               {
-                "term": "Grafik evolisyon (line chart)",
-                "def": "Montre kijan yon valè chanje sou tan — bon pou swiv tandans."
+                "term": "Grafik evolisyon (Line chart)",
+                "def": "Grafik ki montre chanjman yon valè sou tan ak yon liy kontinyèl."
+              },
+              {
+                "term": "Aks (Axis)",
+                "def": "Liy referans orizontal oswa vètikal yon grafik ki montre echèl valè yo."
+              },
+              {
+                "term": "Lejand",
+                "def": "Ti kle ki eksplike ki koulè oswa senbòl reprezante ki seri done sou yon grafik."
+              },
+              {
+                "term": "Dashboard",
+                "def": "Yon paj ki konbine plizyè grafik ak chif kle pou yon vi rapid sou pèfòmans global."
+              },
+              {
+                "term": "Echèl aks (Axis scale)",
+                "def": "Entèval valè ki afiche sou yon aks grafik; manipile l mal ka fè done parèt twonpe."
+              },
+              {
+                "term": "Done sous (Data source)",
+                "def": "Seleksyon selil Excel ki sèvi kòm baz pou konstwi yon grafik; chanje l mete ajou grafik la otomatikman."
+              },
+              {
+                "term": "Sparkline",
+                "def": "Yon mini-grafik ki rantre nan yon sèl selil, itil pou montre yon tandans san pran plas yon gwo grafik."
               }
             ],
-            "example": "Si yon komèsan vle montre ki mwa li vann plis, yon grafik ba ak 12 kolòn (yon pou chak mwa) pi fasil pou konprann pase yon lis 12 nimewo apa.",
-            "summary": "Chwazi bon kalite grafik (ba, sikilè, oswa evolisyon) selon sa w vle montre fè done yo pale pou kont yo.",
-            "question": {
-              "q": "Ki kalite grafik pi bon pou montre kijan yon valè chanje sou tan?",
-              "options": [
-                "Grafik evolisyon (line chart)",
-                "Grafik sikilè sèlman",
-                "Yon tablo san koulè",
-                "Yon dokiman Word"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis k ap swiv vant li chak mwa kreye yon grafik evolisyon (line chart) pou wè si vant yo ap monte oswa desann pandan ane a, epi yon grafik sikilè pou wè ki kategori pwodwi (aksesw, enstalasyon, sèvis) kontribye plis nan total vant yo — de imaj senp ki ranplase plizyè paj chif pou eksplike direktè biznis la sitiyasyon an.\n\nEgzanp final: yon jesyonè vant itilize yon grafik evolisyon (line chart) pou montre direktè jeneral la kijan vant mansyèl yo ogmante pandan 12 dènye mwa yo, ak yon dezyèm liy sou menm grafik la ki montre objektif mansyèl la, pou konparezon vizyèl imedya.",
+            "pitfalls": [
+              "Chwazi yon grafik sikilè pou montre yon tandans sou tan (sa ta dwe yon grafik evolisyon) — chwa kalite grafik ki pa adapte konfonn lektè a olye klarifye.",
+              "Bliye mete tit ak etikèt sou aks yo — yon grafik san kontèks pa vle di anyen pou yon moun ki pa deja konnen sa done yo ye.",
+              "Antase twòp seri done sou yon sèl grafik — pito divize an plizyè grafik senp pase kreye yon sèl grafik konfizyon.",
+              "Mete twòp enfòmasyon sou yon sèl grafik (plis pase 6-7 kategori oswa plizyè seri done ki konfonn) — yon grafik ki twò chaje pèdi objektif prensipal li ki se fè konprann done yo rapid."
+            ],
+            "summary": "Grafik transfòme chif brit an imaj klè: ba pou konparezon, sikilè pou pwopòsyon, ak evolisyon pou tandans sou tan. Yon bon grafik gen tit, etikèt aks, ak lejand klè, e yon dashboard konbine plizyè grafik pou yon vi global rapid sou pèfòmans yon aktivite."
           }
         },
         {
@@ -643,33 +893,59 @@
           "ready": true,
           "content": {
             "icon": "powerpoint",
-            "intro": "Microsoft PowerPoint se lojisyèl pou kreye prezantasyon ak dyapo (slides) — itil pou prezante yon pwojè, yon rapò, oswa yon kou devan yon odyans.",
+            "intro": "Microsoft PowerPoint se lojisyèl ki pi itilize pou kreye prezantasyon ak slide, itilize pou fòmasyon, reyinyon biznis, pitch pou envestisè, ak nenpòt sitiyasyon kote yon moun bezwen prezante enfòmasyon devan yon oditwa.",
+            "theory": [
+              "Yon prezantasyon PowerPoint konpoze de plizyè \"slide\" (diyapozitiv), chak ki ka kenbe tèks, imaj, grafik, oswa videyo. Prensip debaz pou yon bon prezantasyon se chak slide dwe pote yon sèl lide prensipal, ak tèks minimòm — lektè yo pa dwe li yon paragraf antye pandan w ap pale.",
+              "PowerPoint ofri \"modèl\" (templates) ak \"tèm\" (themes) predefini ki ba prezantasyon an yon aparans koulè ak polis konsistan sou tout slide yo san ou pa bezwen fòmate chak slide apa. Chwazi yon tèm ki matche ak kontèks la (pwofesyonèl, kreyatif, elatriye) enpòtan pou kredibilite prezantasyon an.",
+              "Transisyon (jan yon slide chanje pou yon lòt) ak animasyon (jan eleman yo parèt sou yon slide) ka ajoute dinamism, men itilize yo twòp oswa mal distrè oditwa a olye ede l konsantre sou kontni an. Pi bon pratik se yon transisyon senp ak konsistan sou tout prezantasyon an.",
+              "Mòd \"Presenter View\" pèmèt moun k ap prezante a wè nòt pèsonèl li yo ak slide pwochen sou ekran laptop li, pandan oditwa a wè sèlman slide aktyèl la san nòt yo sou gwo ekran — yon zouti trè itil pou prezante ak konfyans san li pa bezwen memorize tout diskou a pa kè.",
+              "Pou prezantasyon teknik (egzanp eksplike yon enstalasyon antèn), itilize imaj, dyagram, oswa menm kout ekran olye blòk tèks long — oditwa a retni enfòmasyon vizyèl pi byen pase yon lis long detay ekri.",
+              "Finalman, egzèse (repete) yon prezantasyon anvan moman an diminye estrès ak amelyore flwidite diskou a — menm pi bon slide yo pa ranplase yon prezantatè ki konprann byen materyèl li epi ki ka eksplike l ak pwòp mo li, san jis li tèks sou ekran an mo pa mo.",
+              "Youn nan prensip ki pi enpòtan nan kreye yon bon prezantasyon se règ \"yon lide pa slide\": chak slide dwe pote yon sèl mesaj prensipal, pa yon pakèt enfòmasyon anpile. Prezantatè ki eseye mete tout sa yo gen pou di sou yon sèl slide ak anpil tèks ti karaktè fòse odyans lan chwazi ant koute moun k ap pale a oswa li slide a — de bagay sa yo pa posib an menm tan, e rezilta a se yon odyans ki pèdi nan toulède.",
+              "Master Slide (Slide Master) se yon zouti pwisan ki pèmèt modifye aparans tout slide yon prezantasyon yon sèl kou: si w chanje logo a, koulè fon an, oswa plasman tit la nan Slide Master, chanjman an aplike otomatikman sou tout slide prezantasyon an itilize. Sa gen de avantaj: li fè gen koyerans vizyèl pafè sou tout prezantasyon an, e li fè modifikasyon ale pi vit pase chanje chak slide youn pa youn."
+            ],
             "terms": [
               {
-                "term": "Dyapo (slide)",
-                "def": "Yon sèl paj nan yon prezantasyon, ki ka gen tèks, imaj, oswa videyo."
+                "term": "Slide (Diyapozitiv)",
+                "def": "Yon sèl paj nan yon prezantasyon PowerPoint."
               },
               {
-                "term": "Tranzisyon",
-                "def": "Efè animasyon ant de dyapo lè w ap prezante."
+                "term": "Tèm (Theme)",
+                "def": "Ansanm koulè, polis, ak style predefini ki aplike sou tout slide yon prezantasyon."
               },
               {
-                "term": "Mòd prezantatè",
-                "def": "Yon mòd ki montre w nòt ou yo pandan odyans lan wè sèlman dyapo a."
+                "term": "Transisyon",
+                "def": "Efè vizyèl ki fèt lè yon slide chanje pou yon lòt."
+              },
+              {
+                "term": "Animasyon",
+                "def": "Efè ki fè yon eleman (tèks, imaj) parèt oswa deplase sou yon sèl slide."
+              },
+              {
+                "term": "Presenter View",
+                "def": "Mòd ki montre nòt pèsonèl prezantatè a san oditwa a pa wè yo."
+              },
+              {
+                "term": "Yon lide pa slide (One idea per slide)",
+                "def": "Prensip jaden ki di chak slide dwe gen yon sèl mesaj prensipal pou yon prezantasyon efikas."
+              },
+              {
+                "term": "Slide Master",
+                "def": "Modèl mèt ki kontwole aparans tout slide yon prezantasyon yon sèl kou (logo, koulè, plasman tit)."
+              },
+              {
+                "term": "Notè prezantatè (Speaker notes)",
+                "def": "Tèks prive ki parèt sèlman pou prezantatè a nan Presenter View, pa pou odyans lan."
               }
             ],
-            "example": "Yon elèv ki dwe prezante yon pwojè lekòl ka kreye 8-10 dyapo nan PowerPoint, chak ak yon sèl ide prensipal ak yon imaj, pou l pa senpleman li yon gwo blòk tèks devan klas la.",
-            "summary": "PowerPoint ede w prezante lide yo yon fason vizyèl e òganize, dyapo pa dyapo.",
-            "question": {
-              "q": "Kisa yo rele yon sèl paj nan yon prezantasyon PowerPoint?",
-              "options": [
-                "Yon dyapo (slide)",
-                "Yon selil",
-                "Yon dosye",
-                "Yon fèy kalkil"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap prezante yon nouvo sèvis enstalasyon Starlink bay yon gwoup kliyan potansyèl itilize yon slide pou chak gwo pwen (Ki sa Starlink ye, Avantaj li, Pri, Pwosesis enstalasyon), ak imaj klè pou chak, olye yon sèl slide plen ak tout tèks la — oditwa a swiv pi fasil e retni plis enfòmasyon apre reyinyon an.\n\nEgzanp anplis: yon antreprenè k ap prepare yon prezantasyon pou envestisè itilize Slide Master pou mete logo konpayi l nan menm kwen sou tout 15 slide yo, epi li suiv règ \"yon lide pa slide\" strik — rezilta a se yon prezantasyon pwòp, pwofesyonèl, e fasil pou swiv pandan 10 minit li genyen pou prezante.",
+            "pitfalls": [
+              "Mete twòp tèks sou yon sèl slide — oditwa a ap li olye koute prezantatè a, sa redui enpak pawòl yo.",
+              "Melanje twòp tèm, koulè, ak polis diferan nan menm prezantasyon an — sa bay yon aparans dezòganize ki redui kredibilite.",
+              "Prezante san janm egzèse davans — sa ka lakòz ezitasyon, pèdi fil lide, ak yon prezantasyon ki mwens konvenkan.",
+              "Li slide yo mo pa mo pandan prezantasyon an olye itilize yo kòm gid vizyèl pandan w pale ak pwòp mo w — odyans lan ka li pi vit pase w pale, e sa fè prezantasyon an vin enteresan."
+            ],
+            "summary": "Yon bon prezantasyon PowerPoint itilize slide ak yon sèl lide prensipal chak, yon tèm konsistan, ak imaj klè olye blòk tèks long. Egzèse diskou a ak itilize Presenter View fè prezantasyon an pi fliyid ak pwofesyonèl, kit se pou yon fòmasyon, yon reyinyon biznis, oswa yon pitch kliyan."
           }
         }
       ]

@@ -149,7 +149,7 @@ ki pozisyon egzat pou itilize anvan enstalasyon reyèl, oswa itilize opsyon
   leson kounye a gen entwodiksyon, teyori (plizyè paragraf), mo kle,
   egzanp pratik detaye, etap pa etap (kote sa aplikab), pyèj pou
   evite, ak yon rezime, pou yon total **~5,000-7,000 karaktè pa
-  leson**. Modil 1 (5 leson) deja nan nouvo fòma a; Modil 2-30 (295
+  leson**. Modil 1-3 (15 leson) deja nan nouvo fòma a; Modil 4-30 (285
   leson) toujou nan ansyen fòma kout la, ap konvèti pa gwoup.
 - Seksyon "24 Bwat Kategori Leson" pa bati ditou pou kounye a — li rete
   nan plan pou yon pwochen faz (gade `docs/tech-academy-curriculum.md`).
