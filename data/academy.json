@@ -2657,34 +2657,38 @@
           "title": "Kijan yon smartphone fonksyone.",
           "ready": true,
           "content": {
-            "icon": "phone",
-            "intro": "Yon smartphone se an reyalite yon ti òdinatè konplè: li gen pwòp CPU, memwa, ak sistèm operasyon (Android oswa iOS) ki fè l kapab fè apèl, navige entènèt, e fè kalkil avanse.",
+            "icon": "smartphone",
+            "intro": "Yon smartphone se anrealite yon ti òdinatè konplè ak yon pwosesè, memwa, ak sistèm operasyon pwòp li — konprann sa ede yon teknisyen aplike menm lojik dyagnostik li itilize sou òdinatè desktop lè l ap travay ak telefòn.",
+            "theory": [
+              "Chak smartphone konstwi otou de yon \"System on a Chip\" (SoC) — yon sèl ti chip ki konbine pwosesè (CPU), kat grafik (GPU), ak kontwolè memwa ansanm, kontrèman ak yon òdinatè desktop kote chak pyès sa yo souvan separe fizikman. Konsepsyon konpak sa a esansyèl pou kenbe telefòn yo piti e ekonomize enèji batri.",
+              "Sistèm operasyon mobil (Android oswa iOS) jere tout resous telefòn nan menm jan Windows jere yon òdinatè, men ak kontrent espesyal — jesyon batri agresif, limitasyon sou aplikasyon k ap mache an background, ak yon aksan sou ekran tactile olye clavye/sourit.",
+              "Konèktivite se youn nan karakteristik distenktif smartphone yo konpare ak ansyen telefòn — yo konbine plizyè teknoloji radyo nan menm aparèy la: rezo selilè (4G/5G) pou apèl ak done, Wi-Fi pou koneksyon lokal, Bluetooth pou aparèy toupre, ak GPS pou lokalizasyon, tout jere pa yon sèl sistèm operasyon santral.",
+              "Kapte (sensors) entegre yo (akselewomèt, gyroskòp, kapte limyè, kapte pwoksimite) pèmèt telefòn nan \"konnen\" kijan li oryante, si l bouje, ak konbyen limyè anviwònman an genyen — enfòmasyon sa yo itilize pa anpil aplikasyon pou adapte konpòtman yo otomatikman (egzanp, ekran ki tounen oryantasyon, oswa ki vin pi fè lè l nan solèy).",
+              "Cycle de vie yon smartphone jeneralman pi kout pase yon òdinatè desktop — 2 a 4 an anvan pèfòmans degrade vizibleman, souvan akòz degradasyon batri ak mizajou lojisyèl ki mande plis resous pase ansyen aparèy la ka ofri konfòtableman."
+            ],
             "terms": [
               {
-                "term": "Processeur mobil",
-                "def": "Ti pwosesè espesyal fèt pou konsome mwens enèji pase yon processeur òdinatè."
+                "term": "System on a Chip (SoC)",
+                "def": "Yon sèl chip ki konbine pwosesè, kat grafik, ak kontwolè memwa ansanm nan yon smartphone."
               },
               {
-                "term": "Ekran tactile",
-                "def": "Ekran ki detekte touche dwèt ou pou w kontwole telefòn nan san klavye/sourit."
+                "term": "Rezo selilè (4G/5G)",
+                "def": "Teknoloji konèktivite ki pèmèt yon telefòn fè apèl ak itilize done san Wi-Fi."
               },
               {
-                "term": "Antèn",
-                "def": "Pati andedan telefòn nan ki resevwa/voye siyal (rezo mobil, Wi-Fi, GPS)."
+                "term": "Kapte (Sensor)",
+                "def": "Ti konpozan ki detekte mouvman, limyè, oswa pwoksimite, pèmèt telefòn reyaji otomatikman."
+              },
+              {
+                "term": "Akselewomèt",
+                "def": "Kapte ki detekte mouvman ak oryantasyon yon telefòn, itilize pou wotasyon ekran otomatik."
               }
             ],
-            "example": "Lè w touche yon icon sou telefòn ou, ekran tactile a voye enfòmasyon an bay processeur a, ki chaje aplikasyon an soti nan memwa a — tout sa fèt an yon fraksyon segond.",
-            "summary": "Yon smartphone se yon ti òdinatè konplè ak processeur, memwa, ekran tactile, ak plizyè antèn pou konekte.",
-            "question": {
-              "q": "Kisa yon smartphone genyen ki fè l tankou yon \"ti òdinatè\"?",
-              "options": [
-                "Yon processeur, memwa, ak yon sistèm operasyon",
-                "Sèlman yon ekran san okenn lòt pyès",
-                "Yon kab Ethernet entegre",
-                "Yon enprimant entegre"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon telefòn tounen ekran li otomatikman lè w vire l sou kote, se akselewomèt la k ap detekte chanjman pozisyon an epi voye enfòmasyon sa a bay sistèm operasyon an pou l ajiste afichaj la.\n\nEgzanp anplis: yon teknisyen k ap depane yon telefòn ki \"ralanti\" aplike menm apwòch ke sou yon òdinatè — tcheke espas depo disponib, aplikasyon k ap mache an background, ak si yon mizajou resan ka lye ak pwoblèm nan.",
+            "pitfalls": [
+              "Konpare direkteman spesifikasyon yon smartphone (gigahèrtz, gigaoktèt RAM) ak yon òdinatè desktop san konprann optimizasyon diferan — yon smartphone ak mwens RAM nimerik ka pèfòme menm jan oswa pi byen gras a optimizasyon lojisyèl espesifik pou mobil."
+            ],
+            "summary": "Yon smartphone se yon ti òdinatè konplè bati otou yon SoC konpak, ak konèktivite miltip (selilè, Wi-Fi, Bluetooth, GPS) ak kapte entegre ki pèmèt li reyaji otomatikman a anviwònman li; konprann sa a gide dyagnostik menm jan ak yon òdinatè desktop."
           }
         },
         {
@@ -2692,34 +2696,34 @@
           "title": "Diferans ant Android ak iOS.",
           "ready": true,
           "content": {
-            "icon": "android",
-            "intro": "Android ak iOS se de gran sistèm operasyon mobil ki gen diferans enpòtan nan fason yo fonksyone, ki magazen aplikasyon yo itilize, e ki telefòn yo enstale sou li.",
+            "icon": "androidios",
+            "intro": "Android ak iOS se de gwo sistèm operasyon mobil ki domine mache a, chak ak filozofi, avantaj, ak limit diferan. Konnen diferans sa yo ede yon teknisyen konseye kliyan byen selon bezwen yo, e adapte dyagnostik selon platfòm lan.",
+            "theory": [
+              "Android se yon sistèm \"louvri\" (open) devlope pa Google, e li itilize pa plizyè fabrikan diferan (Samsung, Xiaomi, Tecno, elatriye) — chak fabrikan ka modifye aparans ak fonksyonalite Android sou aparèy pa yo, sa ki eksplike poukisa de telefòn Android ka parèt trè diferan youn de lòt menm si yo baze sou menm sistèm operasyon fondamantal la.",
+              "iOS se sistèm \"fèmen\" (closed) Apple devlope sèlman pou pwòp aparèy li yo (iPhone) — kontwòl total sa a pèmèt Apple optimize entegrasyon ant materyèl ak lojisyèl pi fasil, men li limite chwa itilizatè yo nan tèm personalizasyon konpare ak Android.",
+              "Mizajou sistèm operasyon yo distribye diferaman: Apple kontwole tout pwosesis e ka pouse mizajou a tout iPhone konpatib an menm tan, pandan sou Android, se chak fabrikan telefòn ki responsab distribye mizajou Google pibliye yo, sa ki lakòz reta enpòtan e menm kèk telefòn ki pa janm resevwa dènye mizajou yo ditou.",
+              "Magazen aplikasyon yo (Google Play Store pou Android, App Store pou iOS) gen règ revizyon diferan — App Store gen règ pi strik ak revizyon manyèl pou chak aplikasyon, pandan Google Play gen yon pwosesis pi otomatize ki pèmèt plis aplikasyon antre pi vit men ak yon risk pi wo pou aplikasyon ki pa respekte estanda.",
+              "Pri ak aksè varye anpil tou: aparèy Android disponib nan yon gran varyete pri, soti nan modèl trè bon mache jiska modèl ekip o pwemyòm, pandan iPhone yo rete jeneralman nan yon gam pri pi wo. Pou mache Ayisyen an, varyete pri Android la fè l souvan pi aksesib pou majorite popilasyon an."
+            ],
             "terms": [
               {
-                "term": "Open-source vs fèmen",
-                "def": "Android pi louvri (plizyè mak ka modifye l); iOS fèmen, sèlman Apple kontwole l."
+                "term": "Android (sistèm louvri)",
+                "def": "Sistèm operasyon mobil Google devlope, itilize pa plizyè fabrikan diferan, personalizab."
               },
               {
-                "term": "Play Store / App Store",
-                "def": "Play Store se magazen Android; App Store se sèlman pou iPhone/iPad."
+                "term": "iOS (sistèm fèmen)",
+                "def": "Sistèm operasyon mobil Apple devlope sèlman pou iPhone, ak kontwòl entegral."
               },
               {
-                "term": "Pèsonalizasyon",
-                "def": "Android souvan ba ou plis libète pou chanje aparans/paramèt pase iOS."
+                "term": "Google Play Store / App Store",
+                "def": "Magazen aplikasyon ofisyèl pou Android ak iOS respektivman, ak règ revizyon diferan."
               }
             ],
-            "example": "Yon moun ki gen yon Samsung ap itilize Android e telechaje app nan Play Store; yon moun ki gen yon iPhone ap itilize iOS e telechaje nan App Store — de app menm non an ka pa egziste nan toude plasfòm.",
-            "summary": "Android ofri plis libète ak chwa mak; iOS ofri yon sistèm pi fèmen men souvan trè konsistan ant aparèy Apple yo.",
-            "question": {
-              "q": "Ki magazen aplikasyon ki asosye ak iOS?",
-              "options": [
-                "App Store",
-                "Play Store",
-                "Windows Store",
-                "GitHub"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki bezwen yon telefòn bon mache men fonksyonèl benefisye plis de yon modèl Android, pandan yon kliyan ki priyorize entegrasyon pwofon ak lòt aparèy Apple (Mac, iPad) ta jwenn plis valè nan yon iPhone.\n\nEgzanp anplis: yon teknisyen ki depane yon pwoblèm aplikasyon ki pa mete ajou dwe tcheke premye si se yon pwoblèm Google Play Store (Android) oswa App Store (iOS), paske etap rezolisyon yo diferan selon platfòm nan.",
+            "pitfalls": [
+              "Sipoze ke tout telefòn Android fonksyone egzakteman menm jan — diferans ant fabrikan yo (entèfas, politik mizajou) ka trè enpòtan menm si yo tout \"Android\"."
+            ],
+            "summary": "Android se yon sistèm louvri ak varyete fabrikan ak pri, pandan iOS se yon sistèm fèmen Apple kontwole entegralman; chwa ant yo depann de priyorite (pri/flexibilite kont entegrasyon/konsistans)."
           }
         },
         {
@@ -2727,34 +2731,38 @@
           "title": "Konprann ekran ak teknoloji tactile.",
           "ready": true,
           "content": {
-            "icon": "touch",
-            "intro": "Ekran tactile modèn yo detekte touche dwèt ou atravè yon ti kouch elektrik sou ekran an (capacitive), ki pèmèt jès tankou glise, peze, ak zoume ak de dwèt.",
+            "icon": "touchscreen",
+            "intro": "Ekran tactile se entèfas prensipal entèraksyon ak yon smartphone modèn — konprann teknoloji dèyè l ede dyagnostike pwoblèm tankou yon ekran ki pa reponn byen oswa ki gen \"zòn mò\".",
+            "theory": [
+              "Majorite smartphone modèn itilize teknoloji \"kapasitif\" (capacitive touch) — ekran an detekte ti chanjman nan chan elektrik lè yon dwèt (ki kondui elektrisite) touche sifas la. Se pou rezon sa a yon gan epè oswa yon objè ki pa kondui elektrisite (tankou yon kreyon bwa nòmal) pa fonksyone byen sou pifò ekran smartphone.",
+              "Rezolisyon ak dansite pixel (mezire an PPI, pixels per inch) detèmine klète imaj ak tèks sou ekran an — yon ekran ak wo dansite pixel montre tèks ak imaj pi lis, san \"pikse\" vizib, menm lè w gade ekran an de pre.",
+              "Teknoloji ekran (LCD vs OLED/AMOLED) afekte kalite koulè, kontras, ak konsomasyon enèji — ekran OLED/AMOLED ka etenn pikse endividyèl pou kreye yon nwa pafè ak konsome mwens enèji pou kontni fonse, pandan LCD toujou gen yon retwo-eklerajman konstan dèyè tout ekran an.",
+              "Pwotèksyon ekran (tankou vit Gorilla Glass) ak akseswa adisyonèl (pwotèktè ekran, koki) redui risk rayi oswa kraze, men yo ka tou afekte sansiblite tactile si yo mal chwazi oswa mal enstale — yon pwotèktè ekran twò epè ka fè ekran an reponn mwens byen a touch lejè.",
+              "Pwoblèm \"zòn mò\" (dead zones) sou yon ekran tactile — kote touch pa reponn nan yon zòn espesifik — souvan endike yon domaj fizik oswa elektrik lokalize, pandan yon ekran ki pa reponn ditou patou souvan endike yon pwoblèm pi jeneral (lojisyèl oswa konèksyon entèn)."
+            ],
             "terms": [
               {
-                "term": "Ekran capacitive",
-                "def": "Kalite ekran tactile ki reyaji ak elektrisite nan po dwèt moun — se sa ki fè l pa reyaji ak gan."
+                "term": "Ekran kapasitif",
+                "def": "Teknoloji ekran ki detekte touch via chan elektrik; mande yon objè kondiktè (dwèt san gan)."
               },
               {
-                "term": "Jès (gesture)",
-                "def": "Mouvman dwèt espesifik — glise, peze de fwa, zoume — ki deklanche yon aksyon."
+                "term": "PPI (Pixels Per Inch)",
+                "def": "Dansite pixel yon ekran; pi wo valè a, pi klè imaj ak tèks la parèt."
               },
               {
-                "term": "Rezolisyon ekran",
-                "def": "Kantite ti pwen (piksèl) ki fè imaj ekran an — plis piksèl, imaj pi klè."
+                "term": "OLED/AMOLED vs LCD",
+                "def": "De teknoloji ekran diferan; OLED ka etenn pikse endividyèl pou nwa pafè ak mwens enèji."
+              },
+              {
+                "term": "Zòn mò (Dead zone)",
+                "def": "Yon zòn espesifik sou ekran tactile kote touch pa reponn, souvan siy domaj lokalize."
               }
             ],
-            "example": "Lè w \"zoume\" yon foto ak de dwèt pou gwosi l, ekran tactile a detekte distans ant de dwèt yo ap chanje, e li di aplikasyon an pou gwosi imaj la an konsekans.",
-            "summary": "Ekran tactile modèn yo itilize elektrisite nan po ou pou detekte e entèprete jès ou yo an kòmand.",
-            "question": {
-              "q": "Poukisa ekran tactile capacitive pa reyaji byen ak gan nòmal?",
-              "options": [
-                "Paske li bezwen detekte elektrisite nan po dwèt la",
-                "Paske gan yo twò lou",
-                "Paske li sèlman mache ak dwèt gòch",
-                "Paske gan yo kraze ekran an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon ekran reponn byen nan tout zòn eksepte yon ti kwen espesifik, se pwobableman yon domaj fizik lokalize (chòk, fisi envizib) olye yon pwoblèm jeneral lojisyèl ki ta afekte tout ekran an menm jan.\n\nEgzanp anplis: yon kliyan ki plenyen ekran li \"pa reponn byen\" apre enstale yon nouvo pwotèktè ekran bon mache ka senpleman gen yon pwotèktè twò epè — retire l ak teste ankò konfime oswa elimine ipotèz sa a rapidman.",
+            "pitfalls": [
+              "Eseye itilize yon ekran tactile kapasitif ak gan nòmal (ki pa kondiktè) epi konkli ekran an domaje — pifò ekran senpleman pa ka detekte touch nan kondisyon sa a, se nòmal, pa yon pàn."
+            ],
+            "summary": "Ekran tactile modèn itilize teknoloji kapasitif ki detekte chanjman chan elektrik; konprann teknoloji sa a, diferans OLED/LCD, ak siyifikasyon \"zòn mò\" lokalize ede dyagnostike pwoblèm ekran byen."
           }
         },
         {
@@ -2763,33 +2771,37 @@
           "ready": true,
           "content": {
             "icon": "battery",
-            "intro": "Batri telefòn modèn yo se lityòm-ion, yon teknoloji ki ka kenbe anpil enèji nan yon ti espas, men ki bezwen bon pratik pou dire lontan san pèdi kapasite twò vit.",
+            "intro": "Batri ak sistèm chaj se youn nan aspè smartphone ki mande plis atansyon pandan itilizasyon chak jou — konprann prensip debaz yo ede alonje lavi yon batri ak evite domaj ki ka koute chè pou ranplase.",
+            "theory": [
+              "Pifò smartphone itilize batri lityòm-polymè (Li-Po) oswa lityòm-ion (Li-ion) — toulède gen yon kantite \"cycle chaj\" limite (souvan 500-1000 cycle) anvan kapasite yo degrade anba yon sèy itilizabl, apre sa batri a kenbe mwens chaj e telefòn nan bezwen chaje pi souvan.",
+              "Chaj rapid (fast charging) itilize yon vòltaj/koran pi wo pou ranpli batri a pi vit, men li jenere plis chalè — chalè se youn nan pi gwo ènmi longevite batri a sou tan, kidonk itilize chaj rapid chak fwa olye yon chajè estanda akselere degradasyon batri a pi vit pase itilizasyon oswa chaj estanda.",
+              "Kenbe nivo chaj batri a ant 20% ak 80% pandan itilizasyon chak jou (olye toujou tann li rive 0% oswa toujou kenbe l a 100%) se youn nan pratik ki pwouve alonje lavi yon batri lityòm sou tan — chaj konplè ak dechaj konplè regilye akselere degradasyon chimik anndan batri a.",
+              "Chalè ekstrèm (kite telefòn nan solèy dirèk, nan yon machin cho) domaje batri a pi vit pase prèske nenpòt lòt faktè itilizasyon — yon telefòn ki rete nan yon anviwònman cho pandan lontan ka pèdi kapasite batri l definitivman, menm si li pa janm chaje oswa dechaje pandan peryòd sa a.",
+              "Sistèm operasyon modèn (Android ak iOS) enkli zouti jesyon batri entegre ki montre ki aplikasyon konsome plis enèji ak ki ofri mòd \"ekonomi enèji\" ki limite fonksyonalite background pou pwolonje otonomi — konnen itilize zouti sa yo ede idantifye rapidman yon aplikasyon ki konsome anòmalman twòp batri."
+            ],
             "terms": [
               {
-                "term": "Batri lityòm-ion",
-                "def": "Kalite batri rechaje ki pi itilize nan telefòn ak laptop jodi a."
+                "term": "Batri Lityòm-ion / Lityòm-polymè",
+                "def": "Teknoloji batri ki pi komen nan smartphone, ak yon kantite cycle chaj limite."
               },
               {
-                "term": "Sik chaj",
-                "def": "Yon chaj konplè soti 0% rive 100% — chak batri gen yon limit sik anvan li pèdi kapasite."
+                "term": "Cycle chaj",
+                "def": "Yon sik konplè dechaj-chaj batri; kantite yo limite detèmine lavi itil yon batri."
               },
               {
-                "term": "Chaj rapid",
-                "def": "Teknoloji ki pèmèt chaje batri a pi vit pase yon chajè nòmal."
+                "term": "Chaj rapid (Fast charging)",
+                "def": "Teknoloji ki ranpli batri pi vit men ki jenere plis chalè, akselere degradasyon sou tan."
+              },
+              {
+                "term": "Zòn 20-80%",
+                "def": "Entèval chaj rekòmande pou alonje lavi yon batri lityòm, olye toujou 0% oswa 100%."
               }
             ],
-            "example": "Kite telefòn ou nan 100% tout tan branche, oswa kite l desann rive 0% souvan, ka fè batri a pèdi kapasite pi vit — rete ant 20% ak 80% souvan pi bon pou lavi batri a sou tan long.",
-            "summary": "Batri lityòm-ion dire pi lontan lè w evite ekstrèm yo (toujou 100% oswa toujou 0%) e w evite chalè twò fò.",
-            "question": {
-              "q": "Ki kalite batri ki pi itilize nan telefòn modèn yo?",
-              "options": [
-                "Lityòm-ion",
-                "Batri alkalin",
-                "Batri plon-asid",
-                "Batri solè sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon telefòn ki rete branche sou chajè l pandan tout nwit lan chak jou, kenbe l nan 100% pandan plizyè è adisyonèl inutil, akselere degradasyon batri a konpare ak yon abitid debranche l lè l rive 80-90%.\n\nEgzanp anplis: yon kliyan ki plenyen batri telefòn li 'pa kenbe chaj ankò' apre 2 an itilizasyon montre yon siy nòmal degradasyon batri lityòm — solisyon an se souvan senpleman ranplase batri a, pa achte yon nouvo telefòn konplè.",
+            "pitfalls": [
+              "Kite yon telefòn nan solèy dirèk oswa anndan yon machin cho pandan plizyè è — chalè ekstrèm sa a domaje batri a pi vit pase prèske nenpòt lòt abitid itilizasyon."
+            ],
+            "summary": "Batri lityòm gen yon kantite cycle chaj limite; evite chalè ekstrèm, kenbe chaj ant 20-80% pandan itilizasyon kotidyen, ak limite itilizasyon chaj rapid konstan ede alonje lavi yon batri smartphone sou tan."
           }
         },
         {
@@ -2798,33 +2810,33 @@
           "ready": true,
           "content": {
             "icon": "usb",
-            "intro": "Gen plizyè kalite pò USB ak kab, chak ak fòm ak vitès diferan — konnen yo ede w chwazi bon kab/chajè pou aparèy ou e evite achte sa ki pa konpatib.",
+            "intro": "Pò USB yo parèt senp men yo kache yon varyete fòma ak kapasite diferan — konnen yo byen ede yon teknisyen chwazi bon kab ak evite pwoblèm konpatibilite oswa vitès transfè ki pa optimal.",
+            "theory": [
+              "Fòma konektè USB yo varye: USB-A (gwo rektang tradisyonèl, souvan sou òdinatè ak chajè), Micro-USB (ti fòma trapez, komen sou ansyen aparèy Android), ak USB-C (fòma ovalè senetrik ki ka antre nan de sans), ki vin estanda pou pifò nouvo smartphone ak laptop jodi a.",
+              "Yon sèl fòma fizik (tankou USB-C) ka kache plizyè \"estanda\" diferan anba kapo — yon kab USB-C ka sèlman chaje aparèy la san transfere done rapid, pandan yon lòt kab USB-C ki sanble idantik ka sipòte transfè done trè rapid ak menm videyo (via DisplayPort sou USB-C). Aparans fizik la sèl pa garanti kapasite reyèl kab la.",
+              "Vitès transfè done yo deziyen pa non diferan (USB 2.0, USB 3.0/3.1/3.2) ki chak reprezante vitès maksimòm diferan — yon kab USB 2.0 limite anviwon 480 Mbps, pandan USB 3.2 ka rive plizyè Gbps. Itilize yon kab ansyen (USB 2.0) ak yon aparèy modèn (USB 3.2) limite transfè a a vitès pi ba a, menm si konektè a antre fizikman.",
+              "USB-C sipòte tou 'Power Delivery' (PD), yon estanda ki pèmèt pouvwa chaj trè wo pase ant aparèy — se sa k ap pèmèt chaje yon laptop konplè ak menm kab ki chaje yon telefòn, yon fonksyonalite ki pa t posib ak ansyen estanda USB yo.",
+              "Pou yon teknisyen, konnen distenge pwoblèm \"kab defektye\" de pwoblèm \"pò aparèy domaje\" enpòtan — tès senp se eseye menm kab/chajè a sou yon lòt aparèy, ak yon lòt kab/chajè sou aparèy orijinal la, pou izole si pwoblèm nan soti nan kab la, chajè a, oswa pò aparèy la limenm."
+            ],
             "terms": [
               {
-                "term": "USB-C",
-                "def": "Pò modèn, ki ka antre nan de sans, itilize sou pifò telefòn Android ak laptop resan."
+                "term": "USB-A / Micro-USB / USB-C",
+                "def": "Twa fòma konektè USB diferan, ak USB-C ki vin estanda modèn pou pifò nouvo aparèy."
               },
               {
-                "term": "USB Micro",
-                "def": "Ansyen pò, pi piti, ki te itilize anpil sou ansyen telefòn Android."
+                "term": "Vitès transfè (USB 2.0/3.0/3.2)",
+                "def": "Non ki endike vitès maksimòm transfè done posib ak yon kab/pò espesifik."
               },
               {
-                "term": "Lightning",
-                "def": "Pò ki apateni sèlman ak Apple, itilize sou kèk vèsyon iPhone."
+                "term": "USB Power Delivery (PD)",
+                "def": "Estanda ki pèmèt chaj pouvwa wo, ase pou chaje laptop, atravè kab USB-C."
               }
             ],
-            "example": "Yon telefòn Android resan ak yon iPhone pa itilize menm kab chaje a — Android modèn yo itilize USB-C, iPhone yo ka itilize Lightning oswa USB-C selon vèsyon an.",
-            "summary": "Chak kalite pò USB (C, Micro, Lightning) gen fòm diferan — verifye kalite pò telefòn ou anvan w achte yon kab.",
-            "question": {
-              "q": "Ki kalite pò ki ka antre nan de sans e ki pi itilize sou Android modèn yo?",
-              "options": [
-                "USB-C",
-                "Lightning",
-                "USB Micro",
-                "HDMI"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki plenyen transfè fichye \"trè lan\" ant telefòn li ak òdinatè ka senpleman itilize yon vye kab USB 2.0 pandan toulède aparèy yo sipòte vitès pi rapid — ranplase ak yon kab USB 3.0+ sètifye rezoud pwoblèm nan san okenn lòt chanjman.\n\nEgzanp anplis: yon teknisyen k ap depane yon telefòn ki 'pa chaje ditou' teste menm kab la sou yon lòt telefòn (ki chaje byen) ak yon lòt kab sou telefòn orijinal la (ki pa chaje nonplis) — sa idantifye rapidman si se kab la oswa pò telefòn nan ki gen pwoblèm nan.",
+            "pitfalls": [
+              "Sipoze tout kab USB-C idantik fonksyonèlman paske yo gen menm fòma fizik — kapasite reyèl (vitès, pouvwa chaj) varye anpil selon kab espesifik la, pa sèlman fòma konektè a."
+            ],
+            "summary": "Pò USB yo varye an fòma (USB-A, Micro-USB, USB-C) ak vitès/kapasite anba kapo; konprann sa evite pwoblèm konpatibilite ak gide dyagnostik senp pou izole si yon pwoblèm soti nan kab la, chajè a, oswa aparèy la limenm."
           }
         },
         {
@@ -2833,33 +2845,37 @@
           "ready": true,
           "content": {
             "icon": "storage",
-            "intro": "Chak telefòn gen yon kantite espas depo limite (32GB, 128GB, elatriye) — byen jere l evite mesaj \"memwa plen\" e kenbe telefòn nan ap mache byen.",
+            "intro": "Jesyon espas depo yon telefòn se youn nan pwoblèm pi komen kliyan rapòte bay teknisyen — konprann kisa k ap konsome espas ak kijan pou libere l san pèdi done enpòtan se yon konpetans pratik trè demande.",
+            "theory": [
+              "Depo entèn (internal storage) yon telefòn divize ant sistèm operasyon limenm (ki pran yon pòsyon fiks ki pa disponib pou itilizatè a), aplikasyon enstale yo, ak done itilizatè (foto, videyo, dokiman). Yon telefòn ak 64 Go depo pa gen vrèman 64 Go disponib pou itilizatè a apre sistèm operasyon an deja pran pòsyon pa li.",
+              "Foto ak videyo souvan reprezante pi gwo konsomatè espas sou yon telefòn mwayen — yon sèl videyo kout nan wo rezolisyon ka pran plizyè santèn mega-oktèt, e akimilasyon plizyè ane foto/videyo san jesyon ka ranpli yon depo rapidman san itilizatè a menm remake sa pwogresivman.",
+              "Cache aplikasyon yo (done tanporè aplikasyon yo kenbe pou akselere pèfòmans) ka akimile sou tan san itilizatè a pa janm netwaye yo manyèlman — aplikasyon rezo sosyal ak navigatè yo patikilyèman konni pou akimile anpil cache ak tan.",
+              "Kat memwa externe (microSD, pou aparèy ki sipòte l) ofri yon fason ekonomik pou ogmante depo disponib san chanje telefòn nan, menm si anpil fabrikan modèn (patikilyèman Apple ak kèk modèl Android premium) pa ofri okenn pò pou kat memwa externe, fòse itilizatè yo depann sèlman sou depo entèn oswa estokaj cloud.",
+              "Estokaj cloud (Google Photos, iCloud, elatriye) ofri yon altènatif pou libere espas lokal — foto ak videyo transfere ak sovgade sou sèvè distan epi efase (oswa konprese) lokalman, aksesib toujou atravè entènèt. Sa mande, sepandan, yon koneksyon entènèt fyab pou aksede yo lè bezwen."
+            ],
             "terms": [
               {
-                "term": "Depo entèn (storage)",
-                "def": "Espas anndan telefòn nan kote aplikasyon, foto, ak dokiman konsève."
+                "term": "Depo entèn (Internal storage)",
+                "def": "Espas estokaj fiziko disponib sou telefòn an, pataje ant sistèm, aplikasyon, ak done itilizatè."
               },
               {
-                "term": "Memwa vif (RAM)",
-                "def": "Diferan de depo — RAM se memwa tanporè ki itilize pandan telefòn nan ap mache."
+                "term": "Cache aplikasyon",
+                "def": "Done tanporè yon aplikasyon kenbe pou akselere pèfòmans; akimile sou tan san netwayaj."
               },
               {
-                "term": "Cache",
-                "def": "Ti fichye tanporè aplikasyon yo kreye — efase yo ka libere espas san pèdi done enpòtan."
+                "term": "Kat microSD",
+                "def": "Kat memwa externe amovib ki ogmante depo disponib sou aparèy ki sipòte l."
+              },
+              {
+                "term": "Estokaj cloud",
+                "def": "Sèvis ki sovgade done sou sèvè distan, libere espas lokal, aksesib via entènèt."
               }
             ],
-            "example": "Lè yon telefòn di \"espas depo prèske plen\", ou ka efase videyo ki deja sove yon lòt kote, oswa vide cache aplikasyon yo, olye efase foto enpòtan.",
-            "summary": "Konnen diferans ant depo ak RAM, e netwaye cache regilyèman, ede jere espas telefòn ou san pèdi done enpòtan.",
-            "question": {
-              "q": "Kisa \"cache\" yon aplikasyon ye?",
-              "options": [
-                "Ti fichye tanporè ou ka efase san pèdi done enpòtan",
-                "Batri telefòn nan",
-                "Non magazen aplikasyon an",
-                "Yon kalite viris"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki plenyen telefòn li di 'depo plen' depi plizyè mwa jwenn, apre verifikasyon, ke 40 Go nan 64 Go depo li a okipe pa videyo li pa menm sonje li te pran — transfere yo sou yon kat SD oswa cloud epi efase kopi lokal la rezoud pwoblèm nan imedyatman.\n\nEgzanp anplis: netwaye cache yon sèl aplikasyon rezo sosyal popilè ka libere plizyè gigaoktèt espas sou yon telefòn ki itilize l depi plizyè ane san janm netwaye cache manyèlman.",
+            "pitfalls": [
+              "Efase foto/videyo orijinal yo definitivman san sovgade yo yon kote (cloud, òdinatè, kat SD) anvan, panse se sèl fason pou libere espas — toujou sovgade anvan efase definitivman."
+            ],
+            "summary": "Depo telefòn okipe pa sistèm, aplikasyon, foto/videyo, ak cache aplikasyon ki akimile san netwayaj; solisyon pratik enkli netwaye cache, transfere medya sou kat SD oswa cloud, ak sovgade anvan efase definitivman."
           }
         },
         {
@@ -2868,33 +2884,37 @@
           "ready": true,
           "content": {
             "icon": "gps",
-            "intro": "GPS (Global Positioning System) itilize siyal ki soti nan plizyè satelit pou kalkile pozisyon egzak telefòn ou sou latè — se sa ki fè yon kat ka montre ou kote w ye.",
+            "intro": "GPS ak lokalizasyon se teknoloji ki pèmèt yon telefòn konnen kote li ye fizikman sou tè a — konesans sa a esansyèl pou nenpòt teknisyen k ap travay ak aplikasyon ki itilize pozisyon, tankou Dam's Tech limenm pou aliyman antèn.",
+            "theory": [
+              "GPS (Global Positioning System) se yon rezo satelit ki pèmèt yon aparèy kalkile pozisyon li egzat sou tè a — telefòn nan resevwa siyal soti nan omwen 4 satelit diferan e li kalkile pozisyon li pa triangilasyon tan li pran pou siyal yo rive soti nan chak satelit.",
+              "Pou presizyon ak vitès miyò, smartphone modèn konbine plizyè sous lokalizasyon ansanm (A-GPS, Wi-Fi positioning, ak selil rezo selilè) — Wi-Fi positioning itilize baz done pozisyon konni pwen aksè Wi-Fi yo pou estime pozisyon pi vit pase GPS pou kont li, patikilyèman anndan bilding kote siyal satelit yo fèb.",
+              "Presizyon GPS varye selon kondisyon — nan yon espas ouvè san obstak, presizyon ka rive 3-5 mèt, pandan anndan yon bilding oswa nan yon zòn ak gwo bilding toupre, presizyon degrade konsiderableman oswa menm pèdi konplètman, paske siyal satelit yo pa ka travèse mi epè efikasman.",
+              "Pèmisyon lokalizasyon aplikasyon yo jere pa sistèm operasyon an, ak diferan nivo aksè (toujou, sèlman pandan itilizasyon, janm) — konprann ak jere pèmisyon sa yo byen enpòtan pou balanse itilite fonksyonèl (yon app GPS ki bezwen lokalizasyon toujou pou navige) ak konfidansyalite (yon jwèt ki pa bezwen konnen pozisyon ou pou fonksyone).",
+              "Pou aplikasyon espesyalize tankou aliyman antèn satelit, GPS pa sèlman konfime pozisyon men li ka itilize tou pou kalkile ang ak direksyon presi vè satelit vize yo, konbine ak kapte bousòl (kompas magnetik) ak akselewomèt pou bay yon gid presi an tan reyèl pandan yon enstalasyon."
+            ],
             "terms": [
               {
-                "term": "GPS",
-                "def": "Sistèm satelit ki pèmèt yon aparèy kalkile pozisyon li (latitid/lonjitid) sou tè a."
+                "term": "GPS (Global Positioning System)",
+                "def": "Rezo satelit ki pèmèt yon aparèy kalkile pozisyon li egzat sou tè a."
               },
               {
-                "term": "Triangilasyon",
-                "def": "Metòd ki konbine siyal plizyè satelit pou kalkile yon sèl pozisyon egzak."
+                "term": "A-GPS (Assisted GPS)",
+                "def": "Vèsyon amelyore GPS ki itilize rezo selilè pou akselere ak amelyore presizyon kalkil pozisyon."
               },
               {
-                "term": "Jeolokalizasyon",
-                "def": "Itilizasyon pozisyon GPS la pou montre w sou yon kat oswa bay direksyon."
+                "term": "Wi-Fi positioning",
+                "def": "Metòd ki estime pozisyon yon aparèy baze sou pwen aksè Wi-Fi konni toupre, pi rapid pase GPS pou kont li."
+              },
+              {
+                "term": "Pèmisyon lokalizasyon",
+                "def": "Kontwòl sistèm operasyon bay sou ki aplikasyon ka aksede pozisyon aparèy la, ak ki nivo."
               }
             ],
-            "example": "Lè yon app tankou Google Maps montre w \"ou la a\" sou yon kat, telefòn ou te kalkile pozisyon li ak siyal li resevwa nan omwen 4 satelit diferan.",
-            "summary": "GPS kalkile pozisyon egzak ou atravè siyal satelit, e jeolokalizasyon itilize enfòmasyon sa a pou gide w sou yon kat.",
-            "question": {
-              "q": "Konbyen satelit yon telefòn bezwen siyal pou kalkile yon pozisyon egzak (triangilasyon)?",
-              "options": [
-                "Omwen 4",
-                "Toujou egzakteman 1",
-                "Okenn, li pa bezwen satelit",
-                "100"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aplikasyon navigasyon itilize konbinezon GPS ak Wi-Fi positioning pou idantifye pozisyon rapidman menm anvan siyal GPS pi presize yo rive, konsa itilizatè a pa gen pou tann plizyè segonn chak fwa li louvri app la.\n\nEgzanp anplis: yon teknisyen Dam's Tech k ap aliyen yon antèn satelit itilize GPS telefòn li konbine ak kompas entegre a pou konfime pozisyon egzat ak oryantasyon kòrèk anvan l finalize enstalasyon an.",
+            "pitfalls": [
+              "Mande presizyon GPS pafè anndan yon gwo bilding oswa yon zòn trè dans ak gwo estrikti — presizyon GPS natirèlman degrade nan kondisyon sa yo, kèlkeswa kalite telefòn oswa aplikasyon an."
+            ],
+            "summary": "GPS kalkile pozisyon pa triangilasyon siyal satelit, konbine ak Wi-Fi positioning pou presizyon ak vitès miyò; presizyon degrade anndan bilding, e pèmisyon aplikasyon yo kontwole ki app ka aksede done lokalizasyon sa a."
           }
         },
         {
@@ -2903,33 +2923,37 @@
           "ready": true,
           "content": {
             "icon": "bluetooth",
-            "intro": "Bluetooth se yon teknoloji san fil ki pèmèt de aparèy ki tou pre youn lòt (kèk mèt) konekte dirèkteman, san Wi-Fi — itil pou kazak san fil, wotpalè, oswa transfè fichye.",
+            "intro": "Bluetooth se teknoloji san fil pou koneksyon kout distans ant aparèy — ekoutè san fil, haut-parlè, ak lòt aksesyò konekte ak telefòn nan atravè teknoloji sa a. Konprann prensip li ede rezoud pwoblèm pèrman oswa pwoblèm konèksyon komen.",
+            "theory": [
+              "Bluetooth transmèt done atravè onn radyo sou yon kout distans (tipikman 10 mèt pou Bluetooth estanda, plis pou kèk vèsyon pi resan), konsome trè pwòp enèji konpare ak Wi-Fi, sa ki fè l ideyal pou aksesyò ki depann de batri (ekoutè, mont konekte).",
+              "Pèmen (pairing) se pwosesis kote de aparèy Bluetooth \"rekonèt\" youn lòt pou premye fwa e etabli yon koneksyon sekirize ant yo — yon fwa yon pèmen reyisi fèt, aparèy yo ka rekonekte otomatikman nan fiti san repete tout pwosesis la, osinon yo pèdi \"memwa\" pèmen an.",
+              "Vèsyon Bluetooth yo (4.0, 5.0, 5.2, elatriye) ofri amelyorasyon pwogresif nan vitès transfè, distans, ak konsomasyon enèji — yon aparèy Bluetooth 5.0 ka konekte ak yon aparèy Bluetooth 4.0 (konpatibilite retwo-aktif), men yo limite a kapasite vèsyon pi ansyen an pandan koneksyon sa a.",
+              "Entèferans ant plizyè aparèy Bluetooth konekte an menm tan, oswa ak lòt siyal radyo (Wi-Fi 2.4GHz, patikilyèman, itilize menm bande frekans) ka lakòz dekonèksyon entèmitan oswa kalite odyo degrade — sa eksplike poukisa yon ekoutè Bluetooth ka 'koupi' pandan w nan yon zòn ak anpil lòt aparèy san fil toupre.",
+              "Pwoblèm pèmen rezoud souvan pa 'bliye' aparèy la (forget device) nan paramèt Bluetooth telefòn nan, epi refè pwosesis pèmen an soti nan zewo — sa efase done koneksyon korwonpi ki te ka lakòz pwoblèm nan, e li jeneralman premye solisyon pou eseye lè yon aksesyò Bluetooth \"pa vle konekte\" ankò apre li te konn fonksyone byen anvan."
+            ],
             "terms": [
               {
                 "term": "Bluetooth",
-                "def": "Teknoloji san fil koup distans, pou konekte aparèy youn ak lòt dirèkteman."
+                "def": "Teknoloji san fil pou koneksyon kout distans ant aparèy, konsome pwòp enèji."
               },
               {
-                "term": "Pairing (koupaj)",
-                "def": "Pwosesis pou konekte de aparèy Bluetooth pou premye fwa."
+                "term": "Pèmen (Pairing)",
+                "def": "Pwosesis kote de aparèy Bluetooth rekonèt youn lòt pou premye fwa pou etabli koneksyon."
               },
               {
-                "term": "NFC",
-                "def": "Yon lòt teknoloji san fil, distans trè kout (kèk santimèt), itilize pou peman san kontak."
+                "term": "Konpatibilite retwo-aktif",
+                "def": "Kapasite yon nouvo vèsyon Bluetooth konekte ak yon ansyen vèsyon, limite a kapasite ansyen an."
+              },
+              {
+                "term": "Entèferans radyo",
+                "def": "Konfli ant siyal Bluetooth ak lòt siyal (Wi-Fi) ki pataje menm bande frekans, lakòz dekonèksyon."
               }
             ],
-            "example": "Pou konekte yon kazak Bluetooth ak telefòn ou pou premye fwa, ou dwe fè \"pairing\": mete kazak la an mòd koupaj, epi chwazi li nan lis aparèy Bluetooth telefòn ou.",
-            "summary": "Bluetooth konekte aparèy ki tou pre san fil e san bezwen yon rezo Wi-Fi; NFC se pou distans ki pi kout toujou.",
-            "question": {
-              "q": "Kisa \"pairing\" vle di ak yon aparèy Bluetooth?",
-              "options": [
-                "Pwosesis pou konekte de aparèy Bluetooth pou premye fwa",
-                "Chanje batri aparèy la",
-                "Efase tout done telefòn nan",
-                "Enprime yon dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ekoutè Bluetooth ki te konn konekte otomatikman men ki sibitman 'pa rekonèt' telefòn nan ankò ka rezoud byen vit si w 'bliye' aparèy la nan paramèt Bluetooth telefòn nan epi refè pèmen an soti nan zewo.\n\nEgzanp anplis: yon moun k ap itilize yon ekoutè Bluetooth nan yon biwo plen ak anpil lòt aparèy san fil (Wi-Fi, lòt Bluetooth) ka remake koupi entèmitan ki disparèt lè l deplase nan yon espas ak mwens aparèy san fil konkiran.",
+            "pitfalls": [
+              "Eseye pèmen yon nouvo aparèy san retire premye yon ansyen pèmen korwonpi ki egziste deja pou menm aksesyò a — konfli ant done pèmen ansyen ak nouvo ka anpeche koneksyon reyisi."
+            ],
+            "summary": "Bluetooth pèmèt koneksyon kout distans ak pwòp konsomasyon enèji; pèmen etabli koneksyon inisyal, e pwoblèm konèksyon rezoud souvan pa 'bliye' ak refè pèmen an soti nan zewo, olye chèche yon pwoblèm pi konplèks."
           }
         },
         {
@@ -2938,33 +2962,33 @@
           "ready": true,
           "content": {
             "icon": "camera",
-            "intro": "Kamera telefòn itilize yon kapteur (sensor) ki tranfòme limyè an yon imaj dijital, konbine ak lojisyèl ki amelyore koulè, netete, ak limyè otomatikman.",
+            "intro": "Kamera smartphone yo vin extrèmman sofistike, souvan konbine plizyè lantiy ak teknoloji trètman imaj avanse — konprann konsèp debaz yo ede konseye kliyan ak rezoud pwoblèm kalite foto komen.",
+            "theory": [
+              "Smartphone modèn souvan gen plizyè lantiy separe (gran-angle, telefoto, makro) ki chak optimize pou yon kalite foto espesifik — lantiy gran-angle kapte plis sèn nan yon sèl foto, pandan telefoto zoum san pèdi kalite, ak makro pèmèt foto trè pre objè ti detay.",
+              "Gwosè kapte imaj (ki souvan mezire an megapixel) pa sèl faktè ki detèmine kalite foto — gwosè fizik chak pixel sou kapte a, kalite lantiy la, ak algoritm trètman imaj lojisyèl la gen enpak osi enpòtan, sa k ap eksplike poukisa yon telefòn ak mwens megapixel ka pwodwi foto pi bèl pase youn ak plis megapixel men move optimizasyon.",
+              "Trètman imaj kalkilatwa (computational photography) itilize lojisyèl AI pou amelyore foto apre yo pran — konbine plizyè foto pran rapidman ansanm pou redui bri (noise) nan kondisyon fèb limyè, oswa ajiste otomatikman ekspozisyon ak koulè pou bay yon rezilta pi bèl pase sa kapte fizik la li menm ta pwodwi san asistans lojisyèl.",
+              "Estabilizasyon imaj (optical image stabilization, OIS) konpanse ti tranble men lè w pran foto, patikilyèman enpòtan nan kondisyon fèb limyè kote tan ekspozisyon pi long oswa pou videyo kote mouvman kontinyèl ka kreye yon rezilta tranble san estabilizasyon.",
+              "Flash LED entegre a itil men limite — li ofri yon limyè diri ak dirèk ki ka kreye lonbray dir ak sifas twò briyan toupre, kontrèman ak limyè natirèl oswa yon sous limyè pi gwo ak pi dous; itilize limyè natirèl lè posib jeneralman bay rezilta pi bèl pase konte sèlman sou flash LED la."
+            ],
             "terms": [
               {
-                "term": "Kapteur imaj",
-                "def": "Pyès ki detekte limyè e tranfòme l an done dijital pou fè yon foto."
+                "term": "Megapixel",
+                "def": "Mezi kantite pixel yon kapte imaj ka anrejistre; pa sèl faktè ki detèmine kalite foto final."
               },
               {
-                "term": "Mejapiksèl (MP)",
-                "def": "Inite ki mezire rezolisyon yon kamera — plis MP pa toujou vle di pi bon foto."
+                "term": "Trètman imaj kalkilatwa",
+                "def": "Itilizasyon lojisyèl AI pou amelyore foto apre yo pran, konbine plizyè imaj pou meyè rezilta."
               },
               {
-                "term": "Ouvèti (aperture)",
-                "def": "Gwosè twou ki kite limyè antre nan kamera a — pi gwo ouvèti, pi bon nan fènwa."
+                "term": "Estabilizasyon optik (OIS)",
+                "def": "Teknoloji ki konpanse ti tranble men lè w pran foto/videyo, amelyore netete."
               }
             ],
-            "example": "De telefòn ka gen menm kantite mejapiksèl, men youn ka pran pi bon foto nan fènwa paske lojisyèl li oswa ouvèti kamera li pi bon — kantite MP pa sèl bagay ki konte.",
-            "summary": "Yon bon kamera telefòn konbine yon bon kapteur, bon ouvèti, ak lojisyèl entelijan — pa sèlman kantite mejapiksèl.",
-            "question": {
-              "q": "Èske plis mejapiksèl (MP) toujou vle di pi bon foto?",
-              "options": [
-                "Non, lòt faktè tankou kapteur ak ouvèti konte tou",
-                "Wi, se sèl bagay ki konte",
-                "MP pa gen rapò ak foto ditou",
-                "MP se sèlman pou videyo, pa foto"
-              ],
-              "answerIndex": 0
-            }
+            "example": "De telefòn ka gen menm 'nimewo megapixel' afiche sou spesifikasyon yo, men youn pwodwi foto pi bèl akòz meyè lantiy ak algoritm trètman imaj — se poutèt sa kliyan pa ta dwe chwazi sèlman baze sou chif megapixel la pou jije kalite kamera yon telefòn.\n\nEgzanp anplis: yon moun k ap pran foto nan yon sal fèb eklere ka jwenn yon amelyorasyon vizib senpleman pa ouvri yon rido oswa limen yon lanp siplemantè, olye konte sèlman sou flash LED telefòn nan ki souvan kreye yon rezilta pi mwens flatè.",
+            "pitfalls": [
+              "Jije kalite kamera yon telefòn sèlman pa nimewo megapixel li, san konsidere lantiy, trètman imaj, ak estabilizasyon — de faktè ki souvan gen plis enpak sou kalite foto final la pase gwosè kapte a sèl."
+            ],
+            "summary": "Kamera smartphone konbine plizyè lantiy, trètman imaj kalkilatwa AI, ak estabilizasyon optik pou pwodwi foto; megapixel sèl pa detèmine kalite, e limyè natirèl souvan bay rezilta pi bèl pase flash LED entegre a."
           }
         },
         {
@@ -2973,33 +2997,33 @@
           "ready": true,
           "content": {
             "icon": "backup",
-            "intro": "Fè sovgad (backup) foto ak dokiman ou regilyèman pwoteje w kont pèt total si telefòn ou pèdi, vòlè, oswa domaje — kopi yo ka ale nan cloud oswa yon lòt aparèy.",
+            "intro": "Fè sovgad foto ak dokiman regilyèman pwoteje kont pèt done akòz domaj, pèt, oswa vòl yon telefòn. Konprann diferan metòd sovgad disponib ede yon teknisyen konseye kliyan sou pi bon apwòch selon bezwen ak resous yo.",
+            "theory": [
+              "Sovgad otomatik sou cloud (Google Photos pou Android, iCloud pou iOS) se metòd pi pratik pou majorite moun — yon fwa konfigire, foto ak videyo transfere otomatikman sou sèvè distan san okenn aksyon manyèl adisyonèl nesesè, e yo rete aksesib menm si telefòn nan pèdi oswa domaje.",
+              "Sovgad lokal (sou yon òdinatè oswa yon disk dur externe) ofri yon altènatif san depann de koneksyon entènèt oswa abònman peyan, men li mande yon aksyon manyèl regilye (konekte telefòn nan sou òdinatè a, transfere fichye yo) ki souvan bliye oswa neglije ak tan.",
+              "Yon estrateji sovgad solid souvan konbine plizyè metòd (règ '3-2-1': 3 kopi done yo, sou 2 kalite medya diferan, ak 1 kopi lwen sit prensipal la) — pou yon moun nòmal, sa ka tradwi an: foto sou telefòn, yon kopi otomatik cloud, ak yon kopi peryodik sou yon disk dur externe lakay.",
+              "Sovgad pa sèlman pou foto ak videyo — kontak, mesaj, ak paramèt aplikasyon yo tou benefisye de sovgad regilye; pèt yon telefòn san okenn sovgad kontak, pa egzanp, ka siyifi pèt total nimewo telefòn zanmi ak fanmi ki pran ane pou rekonstwi.",
+              "Pou biznis ki jere done kliyan sou telefòn (nimewo, kominikasyon), yon politik sovgad klè ak regilye pa yon opsyon — li yon nesesite pou kontinwite biznis, paske pèt done kliyan ka reprezante yon pèt finansye ak repitasyon konsiderab, pi lwen pase senpleman yon enkonvenyans pèsonèl."
+            ],
             "terms": [
               {
-                "term": "Sovgad cloud",
-                "def": "Kopi otomatik done ou sou entènèt (Google Photos, iCloud, elatriye), aksesib kote ou ye."
+                "term": "Sovgad cloud otomatik",
+                "def": "Transfè otomatik foto/videyo sou sèvè distan (Google Photos, iCloud), aksesib menm si telefòn pèdi."
               },
               {
                 "term": "Sovgad lokal",
-                "def": "Kopi done ou sou yon lòt aparèy fizik — yon òdinatè oswa yon kle USB."
+                "def": "Kopi done sou yon òdinatè oswa disk dur externe, san depann de entènèt oswa abònman."
               },
               {
-                "term": "Senkronizasyon",
-                "def": "Pwosesis ki kenbe menm done yo ajou ant telefòn ou ak cloud/lòt aparèy la."
+                "term": "Règ 3-2-1",
+                "def": "Estrateji sovgad: 3 kopi done, sou 2 kalite medya diferan, 1 kopi lwen sit prensipal la."
               }
             ],
-            "example": "Si telefòn yon moun tonbe nan dlo e domaje nèt, men li te gen Google Photos aktive pou sovgad otomatik, li pa pèdi okenn nan foto l yo — yo tout rete sou kont Google li.",
-            "summary": "Yon sovgad regilye (cloud oswa lokal) garanti ou pa pèdi foto ak dokiman enpòtan menm si telefòn ou domaje oswa pèdi.",
-            "question": {
-              "q": "Ki avantaj yon sovgad cloud genyen sou yon sovgad ki sèlman sou telefòn nan?",
-              "options": [
-                "Done yo rete aksesib menm si telefòn nan domaje oswa pèdi",
-                "Li fè telefòn nan chaje pi vit",
-                "Li ogmante vitès entènèt la",
-                "Li ranplase bezwen yon modpas"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ki pèdi telefòn li men ki te konfigire sovgad cloud otomatik rekipere tout foto ak kontak li yo rapidman sou yon nouvo telefòn, pandan yon moun san okenn sovgad pèdi tout done sa yo definitivman.\n\nEgzanp anplis: yon biznis ki jere lis kontak kliyan sou telefòn pwopriyetè a mete sou pye yon woutin mansyèl transfè sa a sou yon fèy kalkil sou òdinatè biwo a, kòm yon dezyèm kopi an plis de sovgad cloud otomatik la.",
+            "pitfalls": [
+              "Konte sèlman sou memwa telefòn nan san okenn sovgad, panse 'sa pa ka rive mwen' jiskaske yon pèt, vòl, oswa domaj aparèy la efase tout done yo definitivman san okenn fason pou rekipere yo."
+            ],
+            "summary": "Fè sovgad regilye foto, dokiman, ak kontak (via cloud otomatik ak/oswa lokal) pwoteje kont pèt done definitiv akòz domaj, pèt, oswa vòl yon telefòn; règ 3-2-1 ofri yon kad solid pou estrikti yon estrateji sovgad konplè."
           }
         }
       ]
