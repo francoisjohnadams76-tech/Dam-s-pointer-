@@ -38,7 +38,9 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 >   nouvo fòma v2 a, ~2,700 karaktè an mwayèn pou chak leson.
 > - ✅ **Modil 14 — Grafik ak konsepsyon dijital** (10 leson): deja
 >   nan nouvo fòma v2 a, ~2,600 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 15-30** (210 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 15 — Foto, son ak videyo** (10 leson): deja nan nouvo
+>   fòma v2 a, ~2,700 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 16-30** (200 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >

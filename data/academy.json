@@ -4089,34 +4089,34 @@
           "title": "Prensip fotografi dijital.",
           "ready": true,
           "content": {
-            "icon": "photo",
-            "intro": "Fotografi dijital se pwosesis pou kapte limyè atravè yon kapteur elektwonik e tranfòme l an yon imaj ou ka gade, modifye, oswa pataje dijitalman.",
+            "icon": "photography",
+            "intro": "Fotografi dijital konbine konesans teknik (kontwòl aparèy la) ak prensip konpozisyon atistik pou kreye imaj ki kominike yon mesaj efikasman. Konprann prensip debaz yo transfòme foto senp telefòn an kreyasyon pi entansyonèl e pwofesyonèl.",
+            "theory": [
+              "Triyang ekspozisyon (exposure triangle) se twa paramèt fondalnatal ki kontwole konbyen limyè yon foto kaptire: ouvèti (aperture, ki kontwole pwofondè chan ak kantite limyè antre), vitès obturatè (shutter speed, ki kontwole mouvman figè oswa flou), ak sansibilite (ISO, ki kontwole sansibilite kapte a limyè, men ak bri/grenn siplemantè si twò wo).",
+              "Règ tyè (rule of thirds) se yon gid konpozisyon senp e efikas: divize imaj la an yon griy 3x3 envizib, e plase eleman enpòtan yo sou liy oswa entèseksyon griy la olye dirèkteman nan sant la — sa kreye yon konpozisyon jeneralman pi dinamik e atiran pase senpleman santre tout bagay.",
+              "Pwofondè chan (depth of field) refere a konbyen nan imaj la rete net — yon pwofondè chan piti (sijè klè, fon flou, souvan itilize nan pòtre) izole sijè prensipal la, pandan yon pwofondè chan laj (tout bagay net, souvan itilize nan peyizaj) kaptire plis detay nan tout sèn nan.",
+              "Kadraj ak liy dirèksyonèl (leading lines) itilize eleman natirèl nan yon sèn (yon wout, yon miray, yon ranje objè) pou gide je espektatè a vè sijè prensipal la, kreye yon konpozisyon pi entansyonèl e enteresan pase senpleman kaptire sa ki devan ou san okenn panse a aranjman vizyèl.",
+              "Pou foto telefòn espesifikman, konprann limit ak fòs kamera telefòn ou (gade leson sou kamera telefòn) ede w kontoune limit yo — pa egzanp, evite zoum nimerik (ki degrade kalite siyifikativman) e pito deplase pi pre sijè a fizikman lè posib pou kenbe rezolisyon konplè."
+            ],
             "terms": [
               {
-                "term": "Ekspozisyon",
-                "def": "Kantite limyè ki rive sou kapteur la pou fòme yon imaj."
+                "term": "Triyang ekspozisyon",
+                "def": "Twa paramèt (ouvèti, vitès obturatè, ISO) ki kontwole konbyen limyè yon foto kaptire."
               },
               {
-                "term": "Kad (framing)",
-                "def": "Fason ou pozisyone sijè a andedan foto a."
+                "term": "Règ tyè (Rule of thirds)",
+                "def": "Gid konpozisyon ki plase eleman enpòtan sou liy griy 3x3 envizib olye nan sant la."
               },
               {
-                "term": "Fòma RAW",
-                "def": "Fòma foto ki konsève tout done orijinal yo, bon pou edisyon avanse."
+                "term": "Pwofondè chan (Depth of field)",
+                "def": "Konbyen nan yon imaj rete net; piti izole sijè, laj kaptire tout sèn nan nèt."
               }
             ],
-            "example": "Yon moun ki pran yon foto solèy kouche dwe fè atansyon ak ekspozisyon an, paske twòp limyè (solèy dirèk) ka \"brile\" foto a e fè l tout blan nan sant lan.",
-            "summary": "Bon fotografi konbine bon ekspozisyon, bon kad, ak chwa fòma ki adapte ak sa w ap fè ak foto a apre.",
-            "question": {
-              "q": "Kisa \"ekspozisyon\" vle di nan fotografi?",
-              "options": [
-                "Kantite limyè ki rive sou kapteur la",
-                "Non aparèy kamera a",
-                "Kantite mejapiksèl yon kamera",
-                "Gwosè kat memwa a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon foto biznis pou pwomosyon yon pwodui pran avèk sijè a pozisyone sou yon tyè kote olye dirèkteman nan sant la souvan parèt pi atiran e pwofesyonèl, menm san okenn chanjman nan pwodui a limenm.\n\nEgzanp anplis: yon moun k ap pran foto yon moun nan yon lari ak anpil bagay nan background ka itilize yon pwofondè chan piti (flou background) pou izole sijè a klèman, olye yon foto kote background konfizyon vin konpetisyone pou atansyon ak sijè prensipal la.",
+            "pitfalls": [
+              "Itilize zoum nimerik telefòn lan olye deplase fizikman pi pre sijè a — zoum nimerik degrade kalite imaj la siyifikativman, pandan deplase fizikman kenbe rezolisyon konplè kamera a."
+            ],
+            "summary": "Fotografi dijital efikas konbine kontwòl teknik (triyang ekspozisyon: ouvèti, vitès, ISO) ak prensip konpozisyon (règ tyè, pwofondè chan, liy dirèksyonèl) pou kreye imaj entansyonèl olye senpleman kaptire sa ki devan kamera a san panse."
           }
         },
         {
@@ -4125,33 +4125,33 @@
           "ready": true,
           "content": {
             "icon": "resolution",
-            "intro": "Rezolisyon yon imaj mezire kantite ti pwen (piksèl) ki konpoze l — plis piksèl, plis detay, men tou plis espas depo fichye a pran.",
+            "intro": "Rezolisyon imaj detèmine kantite detay yon foto kenbe, ak enplikasyon enpòtan pou kijan yon imaj ka itilize (sou entènèt, enprime, agrandi). Konprann konsèp sa a ede evite dezagreman tankou foto pikse oswa fichye twò gwo.",
+            "theory": [
+              "Rezolisyon mezire an pixel (egzanp 1920x1080) endike kantite ti pwen koulè endividyèl ki konpoze yon imaj — plis pixel yo, plis detay posib, men tou plis gwosè fichye (espas estokaj nesesè pou kenbe imaj la).",
+              "Rezolisyon nesesè depann de itilizasyon final la — yon imaj pou rezo sosyal (ki jeneralman wè sou yon ekran telefòn) bezwen mwens rezolisyon pase yon imaj ki pral enprime sou yon gwo panno piblisite, kote je imedyat pre fichye a montre chak defo nan yon rezolisyon ki pa sifi.",
+              "DPI (Dots Per Inch) se yon mezi diferan itilize espesifikman pou enpresyon — li endike konbyen pwen enk/toner mete nan chak pous papye lè w enprime; yon rezolisyon 72 DPI sifi pou ekran, pandan enpresyon pwofesyonèl souvan mande 300 DPI pou yon rezilta klè e pwofesyonèl.",
+              "Agrandi yon imaj pi lwen pase rezolisyon orijinal li (upscaling) pa ka 'kreye' nouvo detay ki pa t egziste deja — sa jis etann pixel ki egziste yo sou yon zòn pi gwo, ki fè imaj la parèt flou oswa pikse olye pi klè; se poutèt sa toujou pi bon kòmanse ak pi wo rezolisyon posib si gen plan agrandi oswa enprime an gwo fòma pita.",
+              "Konpresyon imaj (ki redui gwosè fichye, gade leson sou fòma PNG/JPG) ka afekte rezolisyon pèsepte menm san chanje rezolisyon nimerik egzat la — yon imaj trè konprese ka montre 'atifak' (distòsyon vizib) menm si li teknikman gen menm kantite pixel ak vèsyon orijinal la."
+            ],
             "terms": [
               {
-                "term": "Piksèl",
-                "def": "Pi piti eleman ki konpoze yon imaj dijital."
+                "term": "Rezolisyon (Pixel)",
+                "def": "Kantite ti pwen koulè endividyèl ki konpoze yon imaj; plis pixel, plis detay posib."
               },
               {
-                "term": "Rezolisyon (egzanp 1920x1080)",
-                "def": "Kantite piksèl an lajè x an wotè yon imaj genyen."
+                "term": "DPI (Dots Per Inch)",
+                "def": "Mezi dansite pwen enk/toner pou enpresyon; wo DPI nesesè pou kalite enpresyon pwofesyonèl."
               },
               {
-                "term": "Konpresyon",
-                "def": "Teknik pou redui gwosè fichye yon imaj, souvan ak yon ti pèt kalite."
+                "term": "Upscaling",
+                "def": "Agrandi yon imaj pi lwen pase rezolisyon orijinal li; pa ka kreye nouvo detay, kreye flou/pikselizasyon."
               }
             ],
-            "example": "Yon imaj 4K (3840x2160 piksèl) gen plis detay pase yon imaj HD (1280x720), men li pran plis espas depo e mande plis pwisans pou trete l.",
-            "summary": "Pi gwo rezolisyon bay plis detay, men tou pi gwo fichye — chwazi selon bezwen final la (enprime, telefòn, gwo ekran).",
-            "question": {
-              "q": "Kisa yon \"piksèl\" ye?",
-              "options": [
-                "Pi piti eleman ki konpoze yon imaj dijital",
-                "Yon kalite kamera",
-                "Yon kalite kab USB",
-                "Non yon lojisyèl edisyon foto"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon foto pran ak yon telefòn modèn an wo rezolisyon ka poste sou Instagram san okenn pwoblèm (rezolisyon ekran telefòn pa mande otan), men menm foto a ta ka pa sifi pou enprime sou yon gwo banyè devantu san montre pwoblèm kalite vizib.\n\nEgzanp anplis: yon biznis ki jwenn yon logo trè piti (pa egzanp, pran de yon sit entènèt) epi eseye agrandi l pou enprime sou yon t-shirt dekouvri logo a parèt trè pikse ak flou, paske rezolisyon orijinal la te twò ba pou gwosè final la.",
+            "pitfalls": [
+              "Agrandi yon imaj ki gen ba rezolisyon pou yon itilizasyon ki mande wo rezolisyon (enpresyon gwo fòma) — sa toujou pwodwi yon rezilta pikse/flou, kèlkeswa zouti lojisyèl itilize pou eseye 'amelyore' l."
+            ],
+            "summary": "Rezolisyon (mezire an pixel) detèmine detay ak gwosè fichye yon imaj; bezwen rezolisyon depann de itilizasyon final (ekran vs enpresyon, ki itilize DPI); toujou kòmanse ak wo rezolisyon posib si gen plan agrandi oswa enprime an gwo fòma pita."
           }
         },
         {
@@ -4160,33 +4160,33 @@
           "ready": true,
           "content": {
             "icon": "lighting",
-            "intro": "Ekleraj se youn nan faktè ki pi enpòtan nan yon bon foto — li ka chanje konplètman jan yon sijè parèt, menm san chanje kamera a.",
+            "intro": "Ekleraj se youn nan faktè ki pi enpòtan pou kalite yon foto, souvan pi enpòtan pase kalite kamera limenm. Konprann prensip ekleraj debaz transfòme foto pran ak menm telefòn senp an rezilta trè diferan.",
+            "theory": [
+              "Limyè natirèl (soti nan solèy, atravè yon fenèt) jeneralman bay rezilta pi flatè ak natirèl pase limyè atifisyèl dirèk (flash telefòn, anpoul dirèk) — limyè natirèl 'mou' (dispèse, pa dirèk) kreye lonbray pi dous ak koulè pi reyalis pase limyè dirèk ki kreye lonbray dir ak sifas twò briyan.",
+              "'Lè doré' (golden hour), peryòd kout anvan solèy kouche oswa apre solèy leve, bay yon limyè natirèl chalere ak dous ki souvan konsidere ideyal pou fotografi — kontrèman ak limyè dirèk gwo midi ki kreye lonbray dir ak kontras eksesif difisil pou jere.",
+              "Pozisyon sous limyè relatif ak sijè a afekte rezilta dramatikman — limyè ki soti devan sijè a eklere l inifòmeman (bon pou pòtre klè), pandan limyè ki soti dèyè (kont-jou) ka kreye yon siluèt oswa yon efè drammatik, men ka tou 'brile' detay sijè a si pa jere byen.",
+              "Diffizyon limyè (lè w mete yon materyèl translusid ant sous limyè a ak sijè a, tankou yon rido fen oswa yon fèy papye blan) redui entansite ak adousi limyè a, transfòme yon limyè dirèk twò dir an yon limyè pi flatè ak pwofesyonèl san bezwen ekipman espesyalize chè.",
+              "Pou foto pwodui oswa nan yon espas biznis, kontwole ekleraj entansyonèlman (olye konte sou limyè disponib o aza) fè gwo diferans — pozisyone pwodui yo pre yon fenèt gwo ak limyè natirèl dispèse, oswa itilize yon sous limyè senp ak diffizyon, ka transfòme konsiderableman kalite vizyèl rezilta final la."
+            ],
             "terms": [
               {
-                "term": "Limyè natirèl",
-                "def": "Limyè solèy la, souvan pi bèl nan premye ak dènye èdtan jounen an."
+                "term": "Limyè mou vs dirèk",
+                "def": "Limyè dispèse (natirèl, souvan plis flatè) kont limyè dirèk (dir, lonbray eksesif)."
               },
               {
-                "term": "Kontrejou",
-                "def": "Lè sous limyè a dèyè sijè a, ki ka fè sijè a parèt nwa san ajisteman."
+                "term": "Lè doré (Golden hour)",
+                "def": "Peryòd anvan solèy kouche/apre leve ak limyè chalere e dous, ideyal pou foto."
               },
               {
-                "term": "Limyè dous vs limyè di",
-                "def": "Limyè dous (jou nyajè) kreye ombraj dous; limyè di (solèy midi) kreye ombraj fò."
+                "term": "Diffizyon limyè",
+                "def": "Teknik adousi yon limyè dirèk ak materyèl translusid, san ekipman espesyalize."
               }
             ],
-            "example": "Pran yon foto pòtrè nan mitan jounen an, ak solèy dirèk anlè tèt moun nan, souvan kreye move ombraj sou figi a — pi bon pran l nan maten bonè oswa apre midi.",
-            "summary": "Konnen kijan limyè konpòte l (direksyon, entansite, kalite) ede w pran foto ki pi bèl san bezwen ekipman espesyal.",
-            "question": {
-              "q": "Kisa \"kontrejou\" vle di nan fotografi?",
-              "options": [
-                "Lè sous limyè a dèyè sijè a, ki ka fè l parèt nwa",
-                "Yon kalite flash espesyal",
-                "Yon lojisyèl edisyon",
-                "Yon kalite lantiy kamera"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap pran foto yon pwodui pou vann an liy nan yon limyè solèy dirèk gwo midi ka jwenn lonbray dir ak sifas briyan ki kache detay, pandan menm pwodui a toupre yon fenèt ak limyè dispèse (pa dirèk) montre koulè ak detay pi pwofesyonèlman.\n\nEgzanp anplis: yon moun k ap pran foto l menm ak kont-jou (limyè dèyè l) jwenn yon rezilta kote vizaj li parèt tou nwa/fonse san detay, pandan menm foto a pran ak limyè devan l (soti nan menm fenèt la, men moun nan ki chanje pozisyon) montre vizaj la klèman.",
+            "pitfalls": [
+              "Pran foto yon pwodui oswa yon moun ak sous limyè prensipal la dirèkteman dèyè sijè a (kont-jou) san konsidere enpak sa a gen sou kijan sijè prensipal la ap parèt (souvan tou nwa oswa san detay)."
+            ],
+            "summary": "Ekleraj afekte kalite foto plis pase kamera itilize a; prefere limyè natirèl mou (patikilyèman lè doré) sou limyè dirèk dir, konsidere pozisyon limyè relatif a sijè a, ak itilize diffizyon senp pou transfòme limyè dirèk twò fò an yon rezilta pi flatè."
           }
         },
         {
@@ -4194,34 +4194,34 @@
           "title": "Konprann mikwofòn.",
           "ready": true,
           "content": {
-            "icon": "mic",
-            "intro": "Mikwofòn tranfòme vag son an siyal elektrik ki ka anrejistre oswa transmèt dijitalman — kalite mikwofòn afekte anpil klète yon anrejistreman vwa.",
+            "icon": "microphone",
+            "intro": "Mikwofòn kaptire son pou anrejistreman — chwazi ak itilize bon kalite mikwofòn fè yon gwo diferans nan kalite odyo final yon pwojè, kit se yon videyo, yon podcast, oswa yon apèl videyo pwofesyonèl.",
+            "theory": [
+              "Mikwofòn entegre yon telefòn oswa laptop konsevwa pou kaptire son jeneral alantou aparèy la, san okenn direksyon espesifik — sa fonksyone byen pou apèl kazyèl men bay kalite ba pou anrejistreman pwofesyonèl, kaptire anpil bri anviwonnman ansanm ak vwa prensipal la.",
+              "Mikwofòn eksteral (ki konekte separeman a yon aparèy) ofri kalite siperyè gras a kapasite konsepsyon espesifik, souvan ak direksyonalite (kaptire sitou son ki soti nan yon direksyon espesifik, redui bri background) — menm yon mikwofòn eksteral bon mache souvan amelyore kalite odyo dramatikman konpare ak mikwofòn entegre.",
+              "Distans ant mikwofòn nan ak sous son an (vwa a moun k ap pale) afekte anpil kalite anrejistreman an — pi pre mikwofòn nan, pi fò siyal vwa a konpare ak bri anviwonnman, e se poutèt sa pwofesyonèl yo souvan itilize yon mikwofòn klip (lavalier) tache dirèkteman sou rad moun nan oswa yon mikwofòn tenu trè pre bouch la.",
+              "Anviwònman akistik (echo, reverberasyon nan yon sal vid ak mi di) afekte kalite anrejistreman menm ak yon bon mikwofòn — yon ti sal ak materyèl mou (rido, tapi, kousen) absòbe son pi byen e redui echo, pandan yon gwo sal vid ak mi di kreye echo ki ka fè menm bon anrejistreman an sanble amatè.",
+              "Pwoteksyon kont van (wind protection, yon kouvèti mous oswa fourrure sou mikwofòn nan) esansyèl pou anrejistreman deyò — van ki frape dirèkteman sou mikwofòn nan kreye yon bri gwo (rumble) ki ka domine anrejistreman an e difisil pou retire pita nan montaj."
+            ],
             "terms": [
               {
-                "term": "Mikwofòn entegre",
-                "def": "Mikwofòn ki deja nan telefòn/laptop, pratik men pa toujou pi bon kalite."
+                "term": "Mikwofòn direksyonèl",
+                "def": "Mikwofòn ki kaptire sitou son soti nan yon direksyon espesifik, redui bri background."
               },
               {
-                "term": "Bri anbyan",
-                "def": "Bri background ki pa vle (van, trafik) ki ka domaje yon anrejistreman."
+                "term": "Mikwofòn lavalier",
+                "def": "Ti mikwofòn klip tache sou rad moun nan, kenbe distans konstan ak bouch la."
               },
               {
-                "term": "Direksyonalite",
-                "def": "Fason yon mikwofòn kapte son sòti sèlman nan yon direksyon oswa tout kote."
+                "term": "Pwoteksyon kont van",
+                "def": "Kouvèti mous/fourrure sou mikwofòn ki redui bri van nan anrejistreman deyò."
               }
             ],
-            "example": "Pou anrejistre yon entèvyou deyò, yon mikwofòn ekstèn ak yon pwotèj-van anpeche bri van an domaje son final la, kontrèman ak mikwofòn entegre telefòn nan.",
-            "summary": "Yon bon mikwofòn ak jesyon bri anbyan fè yon gwo diferans nan kalite final yon anrejistreman son.",
-            "question": {
-              "q": "Kisa \"bri anbyan\" ka fè nan yon anrejistreman?",
-              "options": [
-                "Li ka domaje/deranje klète son prensipal la",
-                "Li ogmante kalite videyo a",
-                "Li chaje batri a pi vit",
-                "Li anpeche kamera a limen"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap kreye kontni videyo pou biznis li ak sèlman mikwofòn telefòn entegre jwenn yon amelyorasyon dramatik senpleman pa achte yon mikwofòn lavalier bon mache ki konekte dirèkteman ak telefòn nan.\n\nEgzanp anplis: yon anrejistreman fèt nan yon gwo sal konferans vid ak mi di gen pwobableman echo vizib menm ak yon bon mikwofòn, pandan menm anrejistreman nan yon ti biwo ak rido ak tapi sanble pi pwòp ak pwofesyonèl.",
+            "pitfalls": [
+              "Anrejistre kontni deyò san okenn pwoteksyon kont van sou mikwofòn nan — menm yon ti briz ka kreye bri gwo ki domine anrejistreman an e trè difisil pou retire nan montaj apre."
+            ],
+            "summary": "Mikwofòn eksteral (menm bon mache) amelyore kalite odyo konsiderableman konpare ak mikwofòn entegre telefòn; distans ak sous son, anviwònman akistik, ak pwoteksyon kont van (deyò) tout afekte kalite anrejistreman final la."
           }
         },
         {
@@ -4229,34 +4229,30 @@
           "title": "Anrejistreman son.",
           "ready": true,
           "content": {
-            "icon": "mic",
-            "intro": "Anrejistreman son bon kalite mande atansyon ak anviwònman an, pozisyon mikwofòn nan, ak nivo volim — twò fò ka \"sakaje\" son an, twò fèb ka difisil pou tande.",
+            "icon": "soundrecording",
+            "intro": "Anrejistreman son bon kalite mande plis pase jis gen yon bon mikwofòn — teknik ak preparasyon anvan anrejistre fè gwo diferans nan rezilta final, menm ak ekipman debaz.",
+            "theory": [
+              "Tès son anvan kòmanse anrejistreman final la (verifye nivo son, kalite kaptire, bri anviwonnman) evite dekouvri yon pwoblèm sèlman apre fin anrejistre tout kontni an — yon ti tès 30 segond ka sove plizyè è reanrejistreman si yon pwoblèm dekouvri davans.",
+              "Nivo son (volim) dwe kalibre pou evite de pwoblèm opoze: twò ba (son fèb, difisil pou tande, mande ogmante volim nan montaj ki ka ogmante bri tou) ak twò wo (son 'sature', ki kreye yon distòsyon dezagreyab ki pa ka korije apre, kontrèman ak son twò ba ki ka ogmante nan yon sèten limit).",
+              "Chwazi yon moman ak anviwonnman trankil pou anrejistre redui konsiderableman travay netwayaj odyo nesesè apre — anrejistre pandan yon moman kalm (pa gen klima k ap vire fò, pa gen trafik deyò, pa gen moun k ap pale toupre) elimine anpil pwoblèm ki ta pran plis tan korije nan montaj pase pou senpleman chwazi yon pi bon moman/espas pou anrejistre.",
+              "Anrejistre plizyè 'tak' (takes, tantativ) pou yon menm segman kritik bay opsyon pou chwazi pi bon vèsyon an nan montaj, olye konte sou yon sèl tantativ pafè — menm pwofesyonèl eksperimante yo anrejistre plizyè fwa pou garanti omwen yon vèsyon ki satisfezan.",
+              "Sovgad fichye odyo orijinal yo (san okenn konpresyon oswa modifikasyon) separe de vèsyon final la pwoteje kont bezwen reanrejistre si yon chanjman nesesè pita nan pwosesis edisyon an — travay sou yon kopi, jamè efase oswa modifye orijinal la dirèkteman."
+            ],
             "terms": [
               {
-                "term": "Nivo (gain)",
-                "def": "Fòs siyal odyo a anvan l anrejistre — twò wo ka kreye distòsyon."
+                "term": "Nivo son (Volim kalibre)",
+                "def": "Balans ant twò ba (difisil tande) ak twò wo (sature/distòsyon); dwe kalibre anvan anrejistreman final."
               },
               {
-                "term": "Distòsyon",
-                "def": "Yon son ki kraze/sakaje paske li te twò fò pou aparèy la jere."
-              },
-              {
-                "term": "Izolasyon akoustik",
-                "def": "Diminye eko ak bri nan yon espas pou amelyore kalite anrejistreman an."
+                "term": "Tak (Take)",
+                "def": "Yon sèl tantativ anrejistreman; plizyè tak bay opsyon pou chwazi pi bon vèsyon nan montaj."
               }
             ],
-            "example": "Anrejistre vwa nan yon chanm plen ak rido ak tapi souvan bay pi bon son pase nan yon chanm vid ak mi di, paske materyèl mou yo absòbe eko.",
-            "summary": "Bon anrejistreman son mande bon nivo, bon anviwònman, ak evite distòsyon.",
-            "question": {
-              "q": "Kisa \"distòsyon\" son vle di?",
-              "options": [
-                "Yon son ki kraze/sakaje paske li te twò fò",
-                "Yon kalite mizik popilè",
-                "Yon fòma videyo",
-                "Yon kalite kamera"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap anrejistre yon mesaj vokal pou yon videyo pwomosyonèl fè yon ti tès 30 segond anvan, remake son an 'sature' (twò fò), ajiste volim mikwofòn nan, epi fè anrejistreman final la san okenn pwoblèm distòsyon.\n\nEgzanp anplis: yon moun k ap anrejistre nan yon biwo ak klima ki fè bri konstan ka senpleman etenn klima a pandan dire anrejistreman kout la (kèk minit), redui dramatikman travay netwayaj son nesesè pita, olye eseye 'korije' bri klima a apre nan montaj.",
+            "pitfalls": [
+              "Kòmanse anrejistreman final san fè okenn tès son prealab — yon pwoblèm (nivo sature, bri fon) ka dekouvri sèlman apre tout kontni an deja anrejistre, mande reanrejistre konplètman."
+            ],
+            "summary": "Anrejistreman son bon kalite mande tès prealab, nivo volim byen kalibre, chwa yon moman/espas trankil, plizyè tak pou segman kritik, ak sovgad fichye orijinal separe — tout teknik senp ki amelyore rezilta final san depans adisyonèl."
           }
         },
         {
@@ -4264,34 +4260,34 @@
           "title": "Entwodiksyon nan montaj videyo.",
           "ready": true,
           "content": {
-            "icon": "video-edit",
-            "intro": "Montaj videyo se asanble ak ajiste plizyè moso videyo ansanm, ajoute son/efè, pou kreye yon pwodwi final koyeran — li ka fèt ak lojisyèl senp sou telefòn oswa avanse sou òdinatè.",
+            "icon": "videoediting",
+            "intro": "Montaj videyo se pwosesis asanble, koupe, ak amelyore materyèl videyo brit pou kreye yon pwodwi final koyeran ak pwofesyonèl. Konprann konsèp debaz yo ede kòmanse kreye kontni videyo menm ak zouti senp ak gratis.",
+            "theory": [
+              "Yon pwojè montaj kòmanse ak 'rasanblman' (import) tout fichye videyo/odyo brit yo nan yon lojisyèl montaj, ki pèmèt òganize yo kwonolojikman oswa pa kalite sou yon 'tenlin' (timeline) vizyèl kote w ka wè ak reyòganize segman yo.",
+              "Koupe (cutting/trimming) se operasyon pi debaz — retire pati initil (erè, silans long, repetisyon) pou gade sèlman pi bon segman yo, souvan youn nan etap ki pran plis tan men ki gen pi gwo enpak sou kalite final yon videyo.",
+              "Tranzisyon ant segman yo (transitions) ka varye soti nan yon senp 'koupe sèk' (hard cut, imedya san okenn efè) jiska fondi pwogresif (fade) oswa efè pi elabore — pou majorite kontni pwofesyonèl, tranzisyon senp e diskre pi efikas pase efè flashy ki ka distrè espektatè a de kontni an limenm.",
+              "Ajoute mizik ak efè son konplemante videyo a, men volim yo dwe balanse kòrèkteman ak vwa/dyalòg prensipal la — mizik twò fò ki domine vwa a se youn nan erè montaj pi komen, patikilyèman pou moun ki nouvo nan montaj videyo.",
+              "Egzòte (export) pwojè final la nan yon fòma apwopriye pou itilizasyon vize a (rezo sosyal, sit entènèt, prezantasyon) se dènye etap — paramèt egzòtasyon (rezolisyon, fòma fichye) ta dwe matche platfòm final kote videyo a pral pataje."
+            ],
             "terms": [
               {
-                "term": "Taye (cut)",
-                "def": "Retire yon pati videyo ou pa bezwen."
+                "term": "Tenlin (Timeline)",
+                "def": "Vi vizyèl kote eleman videyo/odyo yon pwojè òganize kwonolojikman pou montaj."
               },
               {
-                "term": "Tranzisyon",
-                "def": "Efè ki fè pasaj ant de klip videyo pi dous."
+                "term": "Koupe (Cutting/Trimming)",
+                "def": "Operasyon retire pati initil yon videyo pou gade sèlman pi bon segman yo."
               },
               {
-                "term": "Tan lign (timeline)",
-                "def": "Reprezantasyon vizyèl videyo a nan lòd, pandan w ap monte l."
+                "term": "Egzòtasyon (Export)",
+                "def": "Dènye etap kreye fichye final yon pwojè nan yon fòma apwopriye pou itilizasyon vize a."
               }
             ],
-            "example": "Yon moun k ap fè yon videyo pou rezo sosyal ka pran 5 minit metraj, taye pati ki pa itil, e gade videyo final la rive sèlman 30 segonn — sa se montaj.",
-            "summary": "Montaj transfòme metraj brit an yon istwa klè e enteresan pou gade.",
-            "question": {
-              "q": "Kisa yon \"tan lign\" (timeline) reprezante nan yon lojisyèl montaj?",
-              "options": [
-                "Òganizasyon videyo a nan lòd kwonolojik pandan w ap monte l",
-                "Lis kontak telefòn ou",
-                "Vitès entènèt ou",
-                "Kantite batri ki rete"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap kreye yon videyo pwomosyonèl pou biznis li rasanble plizyè kout kaptire, koupe pati ki pa itil (erè, silans), ajoute yon mizik background modere, epi egzòte rezilta final la nan yon fòma optimize pou Instagram.\n\nEgzanp anplis: yon videyo ak mizik background ki fò tèlman li konkiran ak vwa prezantatè a (olye konplemante l) fè espektatè yo gen difikilte konprann mesaj prensipal la, menm si kontni vizyèl la bon kalite.",
+            "pitfalls": [
+              "Mete mizik background twò fò ki domine oswa konkiran ak vwa/dyalòg prensipal la — se youn nan erè montaj videyo pi komen pou moun k ap kòmanse, ki fè menm bon kontni vin difisil pou konprann."
+            ],
+            "summary": "Montaj videyo konbine rasanblman materyèl brit, koupe segman initil, tranzisyon diskre ant segman, ekilib balanse ant mizik/dyalòg, ak egzòtasyon nan bon fòma pou itilizasyon final la — tout etap aksesib menm ak zouti gratis pou moun k ap kòmanse."
           }
         },
         {
@@ -4299,34 +4295,34 @@
           "title": "Konprann fòma videyo ak odyo.",
           "ready": true,
           "content": {
-            "icon": "fileformat",
-            "intro": "Gen plizyè fòma videyo (MP4, MOV) ak odyo (MP3, WAV), chak ak itilizasyon ideyal diferan selon konpatibilite ak kalite ou bezwen.",
+            "icon": "mediaformat",
+            "intro": "Konprann fòma videyo ak odyo diferan (MP4, MOV, MP3, WAV, elatriye) ede evite pwoblèm konpatibilite ak chwazi bon fòma selon itilizasyon final yon pwojè miltimedya.",
+            "theory": [
+              "MP4 se fòma videyo pi inivèsèlman konpatib ak itilize jodi a — li fonksyone sou prèske tout aparèy ak platfòm (telefòn, òdinatè, rezo sosyal), konbine bon kalite ak gwosè fichye rezonab gras a konpresyon efikas, fè l chwa pa default pou majorite itilizasyon.",
+              "MOV se yon fòma lye espesyalman ak aparèy Apple, souvan itilize pa default pou videyo kaptire ak iPhone — li fonksyone byen sou aparèy Apple men ka pa li fasil sou tout aparèy/lojisyèl, kidonk konvèti an MP4 souvan nesesè pou pataj inivèsèl.",
+              "Pou odyo, MP3 se fòma konprese pi komen (menm prensip konpresyon ak JPG pou imaj — gwosè fichye pi piti men ti pèt kalite), pandan WAV se yon fòma 'san konpresyon' ki kenbe tout kalite orijinal men ak yon gwosè fichye konsiderableman pi gwo.",
+              "Pou pwojè pwofesyonèl k ap travay ak montaj, travay ak fichye orijinal san konpresyon (oswa ak konpresyon minim) pandan pwosesis la, epi konprese sèlman nan egzòtasyon final la, evite akimilasyon pèt kalite ki ta rive si w konprese plizyè fwa pandan etap entèmedyè yo.",
+              "Chak konvèsyon ant fòma (espesyalman soti nan yon fòma konprese a yon lòt) ka pèdi yon ti kras kalite adisyonèl — minimize kantite konvèsyon yon fichye pase, e lè posib, toujou kòmanse ak fichye pi wo kalite posib pou konpanse pèt inevitab nan pwosesis konvèsyon ak konpresyon."
+            ],
             "terms": [
               {
                 "term": "MP4",
-                "def": "Fòma videyo trè komen, konpatib ak prèske tout aparèy."
+                "def": "Fòma videyo pi inivèsèlman konpatib, bon balans kalite/gwosè fichye."
               },
               {
-                "term": "MP3",
-                "def": "Fòma odyo konpresyon ki popilè, fichye pi piti."
+                "term": "MOV",
+                "def": "Fòma videyo lye ak aparèy Apple; konvèsyon an MP4 souvan nesesè pou pataj inivèsèl."
               },
               {
-                "term": "WAV",
-                "def": "Fòma odyo san konpresyon, pi gwo fichye men kalite maksimòm."
+                "term": "MP3 vs WAV",
+                "def": "MP3 konprese (ti pèt kalite, fichye piti); WAV san konpresyon (kalite konplè, fichye gwo)."
               }
             ],
-            "example": "Pou pataje yon videyo sou rezo sosyal, MP4 se chwa ki pi sèten paske prèske tout telefòn ak platfòm aksepte l san pwoblèm konpatibilite.",
-            "summary": "MP4/MP3 se bon chwa pou pataj jeneral; WAV bon pou travay pwofesyonèl ki mande kalite maksimòm.",
-            "question": {
-              "q": "Ki fòma videyo ki pi konpatib pou pataje sou pifò platfòm?",
-              "options": [
-                "MP4",
-                "WAV",
-                "RAW",
-                "PNG"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ki kaptire yon videyo ak iPhone li an fòma MOV men ki bezwen pataje l ak yon moun ki itilize Android ka bezwen konvèti l an MP4 pou garanti kalite lekti kòrèk sou toulède aparèy.\n\nEgzanp anplis: yon moun k ap anrejistre yon podcast pwofesyonèl travay ak fichye WAV san konpresyon pandan tout pwosesis montaj la, epi konvèti sèlman nan MP3 (fòma pi piti pou distribisyon fasil) nan dènye etap, lè tout chanjman montaj deja fini.",
+            "pitfalls": [
+              "Konvèti yon menm fichye plizyè fwa ant diferan fòma konprese pandan pwosesis travay la — chak konvèsyon ajoute yon ti pèt kalite adisyonèl ki akimile sou tan."
+            ],
+            "summary": "MP4 se fòma videyo inivèsèl pi konpatib pou pataj final, MOV lye ak aparèy Apple; MP3 konprese kont WAV san konpresyon pou odyo — travay ak kalite pi wo posib pandan montaj, konprese sèlman nan egzòtasyon final la."
           }
         },
         {
@@ -4334,34 +4330,30 @@
           "title": "Ajoute soutit nan videyo.",
           "ready": true,
           "content": {
-            "icon": "subtitle",
-            "intro": "Soutit ede moun konprann yon videyo menm san son, oswa nan yon lòt lang pase lang orijinal la — yo ka ajoute manyèlman oswa otomatikman ak lojisyèl.",
+            "icon": "subtitles",
+            "intro": "Ajoute soutit nan videyo ogmante konsiderableman aksesibilite ak angajman kontni an — anpil moun gade videyo san son (patikilyèman sou rezo sosyal) e soutit pèmèt yo swiv kontni an kanmenm.",
+            "theory": [
+              "Soutit ogmante kantite moun ki ka konsome kontni an konplètman — moun k ap gade san son (nan yon espas pibik, pandan yon reyinyon), moun ki soud oswa malantandan, ak moun k ap aprann lang videyo a pale tout benefisye de soutit disponib.",
+              "Soutit ka kreye manyèlman (tape chak mo kòrèkteman sinkwonize ak son an, pran plis tan men gen plis kontwòl ak presizyon) oswa jenere otomatikman atravè zouti rekonesans vokal (pi rapid men souvan mande yon revizyon/koreksyon manyèl apre, paske zouti otomatik yo fè erè, patikilyèman ak non pwòp oswa tèm teknik).",
+              "Sinkwonizasyon presi ant soutit la ak son/aksyon videyo a kritik — soutit ki parèt twò bonè oswa twò ta (menm pa yon segonn) kreye yon eksperyans konfizyon ak frustran pou espektatè a, menm si tèks soutit la limenm kòrèk.",
+              "Style ak lizibilite soutit yo (gwosè tèks, koulè, fon kontras) ta dwe asire li fasil sou divès background videyo yo pase — yon tèks blan senp san okenn kontou oswa fon ka vin ilizib lè l parèt sou yon background videyo klè, pandan yon tèks ak yon ti kontou nwa oswa yon fon semi-transparan rete lizib kèlkeswa koulè background videyo a.",
+              "Pou pataj sou rezo sosyal espesifikman (kote majorite moun gade san son), soutit ki \"brile\" dirèkteman nan videyo a (burned-in captions, pa jis yon fichye separe) asire tout espektatè yo wè yo, san depann de si platfòm oswa aparèy yo sipòte fichye soutit separe."
+            ],
             "terms": [
               {
-                "term": "Soutit",
-                "def": "Tèks ki parèt anba ekran an ki tradui oswa transkri sa k ap di nan videyo a."
+                "term": "Rekonesans vokal (Speech-to-text)",
+                "def": "Zouti ki jenere soutit otomatikman apati son, pi rapid men souvan mande revizyon."
               },
               {
-                "term": "Senkronizasyon",
-                "def": "Fè soutit yo parèt egzakteman nan menm moman ak son an."
-              },
-              {
-                "term": "Soutit otomatik",
-                "def": "Soutit ki jenere pa yon lojisyèl san moun pa ekri yo manyèlman."
+                "term": "Soutit brile (Burned-in captions)",
+                "def": "Soutit entegre pèmanamman nan imaj videyo a, vizib kèlkeswa aparèy/platfòm."
               }
             ],
-            "example": "Yon videyo edikatif ak soutit pèmèt yon moun ki pa byen tande, oswa ki gade l nan yon kote brwiyan san son, konprann kontni an menm jan an.",
-            "summary": "Soutit ogmante aksè yon videyo bay plis moun, kèlkeswa sitiyasyon oswa lang yo.",
-            "question": {
-              "q": "Poukisa soutit itil nan yon videyo?",
-              "options": [
-                "Yo pèmèt konprann videyo a san son oswa nan yon lòt lang",
-                "Yo ogmante rezolisyon videyo a",
-                "Yo ranplase bezwen mikwofòn nan",
-                "Yo diminye gwosè fichye a tout tan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon videyo pwomosyonèl pou rezo sosyal ak soutit brile klèman ka kominike mesaj li menm si yon espektatè defile atravè l san son aktive, pandan menm videyo a san soutit ta pèdi majorite odyans lan nan sitiyasyon sa a.\n\nEgzanp anplis: yon kreyatè kontni ki itilize yon zouti rekonesans vokal otomatik pou jenere soutit premye bouyon yo, men ki toujou revize yo manyèlman anvan pibliye, paske zouti yo souvan fè erè ak non biznis oswa tèm teknik espesyalize.",
+            "pitfalls": [
+              "Pibliye soutit jenere otomatikman san okenn revizyon manyèl — zouti rekonesans vokal yo fè erè regilyèman, patikilyèman ak non pwòp, tèm teknik, oswa aksan espesifik, ki ka kreye yon rezilta konfizyon oswa menm anbarasan."
+            ],
+            "summary": "Soutit ogmante aksesibilite ak angajman videyo, patikilyèman pou vizyonaj san son sou rezo sosyal; kreye yo manyèlman oswa ak zouti otomatik (toujou revize), asire bon sinkwonizasyon ak lizibilite, ak konsidere soutit brile pou pataj sosyal maksimòm."
           }
         },
         {
@@ -4369,34 +4361,30 @@
           "title": "Konsepsyon yon reklam videyo.",
           "ready": true,
           "content": {
-            "icon": "ad-video",
-            "intro": "Yon reklam videyo efikas dwe kapte atansyon rapid, transmèt yon sèl mesaj kle, e gen yon apèl a aksyon klè nan premye kèk segonn yo.",
+            "icon": "videoad",
+            "intro": "Konsevwa yon reklam videyo efikas konbine prensip konpozisyon vizyèl, naratif kout, ak zouti teknik (montaj, son) ki aprann nan leson anvan yo, tout mete ansanm pou konvenk ak kaptire atansyon rapidman.",
+            "theory": [
+              "Yon reklam videyo gen sèlman kèk segonn pou kaptire atansyon anvan yon espektatè pase pi lwen (patikilyèman sou rezo sosyal kote defile rapid se nòm) — premye 3 segond yo souvan detèmine si rès videyo a ap menm gade.",
+              "Estrikti naratif senp (yon pwoblèm odyans lan rekonèt, prezantasyon solisyon an, yon apèl a aksyon klè) souvan pi efikas pase jis montre yon pwodui ak dekri karakteristik li — moun konekte pi fasil ak yon istwa oswa yon pwoblèm rezoud pase ak yon lis fonksyonalite tèknik.",
+              "Dire ideyal yon reklam videyo depann de platfòm ak objektif — videyo kout (15-30 segond) pi efikas pou kaptire atansyon sou rezo sosyal, pandan videyo pi long ka apwopriye pou yon odyans ki deja angaje volontè pou aprann plis (egzanp sou yon sit entènèt biznis).",
+              "Mesaj klè olye pakèt enfòmasyon se youn nan prensip pi enpòtan — yon reklam ki eseye kominike 5 avantaj diferan an menm tan souvan mwens efikas pase youn ki konsantre sou yon sèl mesaj fò e memorizab.",
+              "Apèl a aksyon klè nan fen videyo a (vizite sit la, rele yon nimewo, mesaj WhatsApp) gide espektatè a vè pwochen etap konkrè, olye kite yo ak yon enpresyon jeneral san okenn chemen klè pou aji sou enterè yo ta devlope."
+            ],
             "terms": [
               {
-                "term": "Kwochè (hook)",
-                "def": "Premye segonn yo nan yon videyo ki dwe kenbe atansyon moun k ap gade a."
+                "term": "Estrikti naratif (Narrative)",
+                "def": "Estrikti istwa (pwoblèm, solisyon, apèl) souvan pi efikas pase jis lis karakteristik pwodui."
               },
               {
-                "term": "Mesaj kle",
-                "def": "Yon sèl ide prensipal reklam nan vle transmèt."
-              },
-              {
-                "term": "Apèl a aksyon",
-                "def": "Sa ou vle moun fè apre yo gade videyo a — achte, rele, vizite yon sit."
+                "term": "Dire ideyal (vs platfòm)",
+                "def": "Longè videyo rekòmande varye selon platfòm (kout pou rezo sosyal, plis long pou sit biznis)."
               }
             ],
-            "example": "Yon reklam pou yon sèvis enstalasyon antèn ka kòmanse ak yon imaj frapan (yon antèn byen enstale sou yon kay) anvan menm eksplike sèvis la an detay — sa se yon bon kwochè.",
-            "summary": "Yon bon reklam videyo gen yon kwochè fò, yon sèl mesaj kle, e yon apèl a aksyon klè.",
-            "question": {
-              "q": "Kisa yo rele premye segonn ki dwe kenbe atansyon moun k ap gade yon videyo?",
-              "options": [
-                "Kwochè (hook)",
-                "Soutit",
-                "Rezolisyon",
-                "Konpresyon"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon reklam videyo pou yon sèvis enstalasyon antèn ta kapab kòmanse ak yon pwoblèm rekonèt ('Entènèt ou toujou koupi?') olye dirèkteman ak detay teknik pwodui a, kreye konneksyon ak odyan an anvan prezante solisyon an.\n\nEgzanp anplis: yon biznis ki kreye yon reklam 60 segond pou Instagram (kote atansyon limite) ka wè pèfòmans pi ba pase yon vèsyon 15 segond konsantre sou yon sèl mesaj fò, menm si vèsyon pi long la gen plis enfòmasyon.",
+            "pitfalls": [
+              "Kreye yon reklam videyo ki eseye kominike tout karakteristik ak avantaj yon pwodui an yon sèl kou, san priyorize yon sèl mesaj prensipal — sa diminye enpak ak retansyon mesaj la pou espektatè a."
+            ],
+            "summary": "Yon reklam videyo efikas kaptire atansyon nan premye segond yo, swiv yon estrikti naratif senp (pwoblèm-solisyon), adapte dire a platfòm lan, konsantre sou yon sèl mesaj fò, e fini ak yon apèl a aksyon klè e konkrè."
           }
         },
         {
@@ -4404,34 +4392,30 @@
           "title": "Òganizasyon yon pwojè miltimedya.",
           "ready": true,
           "content": {
-            "icon": "project",
-            "intro": "Yon pwojè miltimedya konbine plizyè kalite kontni (foto, son, videyo) — byen òganize fichye yo soti nan kòmansman fè travay la pi fasil e evite pèdi eleman enpòtan.",
+            "icon": "mediaproject",
+            "intro": "Òganize yon pwojè miltimedya konplèks (ki konbine foto, son, ak videyo) mande yon apwòch metodik pou jere tout materyèl yo san pèdi tan nan konfizyon oswa pèdi fichye enpòtan pandan pwosesis la.",
+            "theory": [
+              "Estrikti dosye klè depi kòmansman yon pwojè (yon dosye prensipal ak sou-dosye pou videyo brit, odyo, imaj, ak fichye final) evite konfizyon pita, patikilyèman pou pwojè ak anpil fichye diferan rasanble sou plizyè jou oswa semèn.",
+              "Konvansyon non klè pou chak fichye (ki enkli dat, deskripsyon kout, ak nimewo vèsyon si aplikab) fasilite jwenn vèsyon kòrèk yon fichye rapidman, patikilyèman lè w gen plizyè vèsyon oswa tantativ diferan pou menm segman.",
+              "Sovgad regilye pandan pwosesis travay la (pa jis a lafen) pwoteje kont pèt travay si yon lojisyèl plante oswa yon erè teknik rive — pou pwojè miltimedya ki ka pran plizyè è travay, pèdi tout pwogrè akòz yon sèl erè san sovgad entèmedyè ta trè frustran.",
+              "Jesyon vèsyon (kenbe tras ki chanjman fèt nan chak vèsyon yon pwojè) itil patikilyèman lè w kolabore ak lòt moun oswa lè yon kliyan mande revizyon — konnen egzakteman ki vèsyon ki 'final' ak ki chanjman te fèt ant vèsyon yo evite konfizyon nan livrezon final la.",
+              "Planifikasyon depi kòmansman (ki materyèl ou bezwen rasanble, nan ki lòd, ak ki objektif final) redui travay gaspiye konsiderableman konpare ak kòmanse kreye kontni san okenn plan e dekouvri pita ke materyèl enpòtan manke oswa pa adapte ak vizyon final la."
+            ],
             "terms": [
               {
-                "term": "Dosye pwojè",
-                "def": "Yon estrikti dosye klè (egzanp: /Videyo, /Son, /Foto) pou òganize tout eleman yon pwojè."
+                "term": "Estrikti dosye",
+                "def": "Òganizasyon klè sou-dosye pou chak tip materyèl (videyo, odyo, imaj) nan yon pwojè."
               },
               {
-                "term": "Vèsyon (versioning)",
-                "def": "Kenbe diferan vèsyon yon travay pandan l ap evolye, pou ka tounen an aryè si nesesè."
-              },
-              {
-                "term": "Egzòtasyon final (export)",
-                "def": "Vèsyon final yon pwojè, pare pou pataje oswa pibliye."
+                "term": "Jesyon vèsyon",
+                "def": "Swiv chanjman fèt nan plizyè vèsyon yon pwojè pou evite konfizyon sou ki vèsyon ki final."
               }
             ],
-            "example": "Yon moun k ap kreye yon videyo pwomosyonèl pou yon biznis ta dwe gen yon sèl dosye ak tout foto, mizik, ak klip videyo yo byen klase, olye gaye yo nan plizyè kote diferan sou telefòn/òdinatè a.",
-            "summary": "Bon òganizasyon fichye nan yon pwojè miltimedya sove tan e evite konfizyon pandan travay la ap avanse.",
-            "question": {
-              "q": "Poukisa byen òganize fichye yon pwojè miltimedya enpòtan?",
-              "options": [
-                "Sa sove tan e evite pèdi/konfonn eleman pwojè a",
-                "Sa ogmante rezolisyon videyo a otomatikman",
-                "Sa ranplase bezwen yon kamera",
-                "Sa diminye batri telefòn nan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap kreye yon videyo pwomosyonèl konplèks ak plizyè segman kaptire sou plizyè jou òganize tout materyèl nan dosye klè (Videyo-Brit, Son, Imaj, Montaj-Final) depi premye jou, evite konfizyon lè l rive nan etap montaj final la plizyè semèn pita.\n\nEgzanp anplis: yon kliyan ki mande 3 revizyon diferan sou yon pwojè videyo benefisye de yon kreyatè ki kenbe chak vèsyon klèman nome ak date, pou pa konfonn 'vèsyon final 2' ak 'vèsyon final final dènye vèsyon'.",
+            "pitfalls": [
+              "Kòmanse kreye kontni miltimedya san okenn plan oswa estrikti dosye, konte sou memwa pou sonje ki fichye ye ki kote — sa mennen nan konfizyon ak tan pèdi konsiderab pandan pwojè a vin pi konplèks."
+            ],
+            "summary": "Yon pwojè miltimedya byen jere mande yon estrikti dosye klè depi kòmansman, konvansyon non kòrèk, sovgad regilye pandan travay la, jesyon vèsyon pou revizyon, ak planifikasyon alavans — tout sa redui konfizyon ak tan pèdi sou pwojè konplèks."
           }
         }
       ]
