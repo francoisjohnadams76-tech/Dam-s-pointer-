@@ -3396,33 +3396,33 @@
           "ready": true,
           "content": {
             "icon": "internet",
-            "intro": "Entènèt se yon gwo rezo mondyal ki konekte santèn milyon machin ansanm, pèmèt yo pataje enfòmasyon kèlkeswa kote yo ye sou planèt la.",
+            "intro": "Entènèt se yon rezo mondyal ki konekte milyon de rezo pi piti ansanm, pèmèt enfòmasyon vwayaje ant òdinatè ki ka lwen youn de lòt pa dè milye kilomèt. Konprann prensip debaz li ede konprann pifò lòt konsèp dijital yo.",
+            "theory": [
+              "Entènèt pa gen okenn \"sant\" santral — li se yon seri rezo entèkonekte ki jere pa plizyè milye konpayi ak òganizasyon diferan nan tout mond lan, chak responsab pou pati rezo pa yo e dakò pou pataje trafik atravè pwotokòl kominikasyon estandadize.",
+              "Lè w vizite yon sit entènèt, enfòmasyon an pa vwayaje nan yon sèl gwo \"blòk\" — li divize an ti \"pake\" (packets) done ki chak vwayaje separeman, posiblman pa chemen diferan atravè rezo a, pou yo rasanble ankò nan bon lòd lè yo rive nan destinasyon final la.",
+              "Routeur yo, ki egziste nan tout nivo rezo a (soti nan ti routeur lakay ou jiska gwo routeur founisè entènèt yo), fonksyone tankou \"kafou\" ki dirije chak pake done vè pwochen etap li nan chemen li vè destinasyon final la, baze sou adrès IP.",
+              "Founisè sèvis entènèt (ISP, Internet Service Provider) se konpayi ki konekte kay/biznis ou ak rezo mondyal entènèt la, swa pa kab, fib, oswa satelit — yo gen akò ak gwo konpayi \"backbone\" (gwo wout prensipal entènèt mondyal la) pou garanti aksè a tout rès entènèt la, pa sèlman rezo pwòp yo.",
+              "Vitès ak kalite yon koneksyon entènèt depann de plizyè faktè konbine: teknoloji baz la (fib, satelit, DSL), distans ant itilizatè a ak enfrastrikti prensipal ISP a, ak kantite lòt itilizatè k ap pataje menm resous nan menm moman an — sa eksplike poukisa menm kontra 'menm vitès' ka bay eksperyans trè diferan selon zòn ak lè jounen an."
+            ],
             "terms": [
               {
                 "term": "Entènèt",
-                "def": "Rezo mondyal ki konekte milyon de rezo ak aparèy ansanm."
+                "def": "Rezo mondyal ki konekte milyon de rezo pi piti, jere pa plizyè milye òganizasyon diferan."
               },
               {
-                "term": "IP (Internet Protocol)",
-                "def": "Seri règ ki pèmèt done vwayaje kòrèkteman ant aparèy sou entènèt."
+                "term": "Pake (Packet)",
+                "def": "Ti pòsyon done ki vwayaje separeman atravè rezo a, rasanble nan destinasyon final la."
               },
               {
-                "term": "Founisè entènèt (ISP)",
-                "def": "Konpayi ki ba w aksè antre nan gwo rezo entènèt la."
+                "term": "ISP (Internet Service Provider)",
+                "def": "Konpayi ki konekte kay/biznis ak rezo mondyal entènèt la."
               }
             ],
-            "example": "Lè w voye yon mesaj bay yon zanmi lòt bò peyi a, mesaj la vwayaje atravè plizyè rezo konekte ansanm — se tout sa ki fòme entènèt la.",
-            "summary": "Entènèt se yon rezo mondyal rezo ki konekte ansanm, e ISP a se pòt antre ou pou jwenn aksè ladan l.",
-            "question": {
-              "q": "Kisa yon ISP (founisè entènèt) fè?",
-              "options": [
-                "Li ba w aksè antre nan rezo entènèt la",
-                "Li kreye aplikasyon mobil",
-                "Li enprime dokiman",
-                "Li vann òdinatè sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon moun Ayiti vizite yon sit ki host Ozetazini, enfòmasyon an vwayaje atravè plizyè routeur diferan nan plizyè peyi/konpayi anvan l rive, tout sa an mwens pase yon segonn, san itilizatè a pa menm remake konplèksite dèyè sèn nan.\n\nEgzanp anplis: lè yon koneksyon entènèt 'ralanti' nan yon zòn espesifik oswa a yon lè espesifik jounen an, se souvan paske plis moun k ap pataje menm resous ISP a nan menm moman an, pa yon pwoblèm ak koneksyon pèsonèl kliyan an limenm.",
+            "pitfalls": [
+              "Konfonn 'entènèt' ak yon sèl konpayi oswa sèvis espesifik — entènèt se yon rezo mondyal dekantralize, pa yon pwodwi yon sèl antite posede oswa kontwole."
+            ],
+            "summary": "Entènèt se yon rezo mondyal dekantralize kote enfòmasyon vwayaje an ti pake atravè routeur ak ISP divès; vitès ak kalite depann de teknoloji, distans, ak kantite itilizatè k ap pataje menm resous nan yon moman."
           }
         },
         {
@@ -3431,33 +3431,33 @@
           "ready": true,
           "content": {
             "icon": "browser",
-            "intro": "Entènèt la se gwo rezo a; navigatè a (browser) se zouti ou itilize pou gade sit ki sou entènèt la — tankou Chrome, Firefox, oswa Safari.",
+            "intro": "Anpil moun konfonn 'Entènèt' ak 'navigatè' (browser), men se de bagay diferan — konprann distenksyon sa a fondalnatal pou dyagnostike kòrèkteman pwoblèm koneksyon konpare ak pwoblèm lojisyèl.",
+            "theory": [
+              "Entènèt se enfrastrikti rezo mondyal li menm — kab, satelit, routeur, sèvè — pandan navigatè (Chrome, Firefox, Safari) se yon lojisyèl enstale sou aparèy ou ki pèmèt ou aksede ak afiche kontni ki soti sou entènèt la, espesyalman sit entènèt yo.",
+              "Yon aparèy ka gen yon koneksyon entènèt pafèt (done k ap pase san pwoblèm) men toujou gen yon pwoblèm navigatè (yon vèsyon demode, yon ekstansyon ki konfli, done tanporè korwonpi) ki anpeche sit entènèt yo afiche kòrèkteman — distenge de kalite pwoblèm sa yo esansyèl pou dyagnostik efikas.",
+              "Lè yon kliyan di 'entènèt mwen pa mache' men l vle di 'sit sa a pa louvri', premye tès pou tcheke se eseye yon lòt sit (si lòt sit yo louvri byen, se pa yon pwoblèm entènèt jeneral men yon pwoblèm espesifik ak sit sa a oswa ak navigatè a) e eseye yon lòt navigatè si posib (si yon dezyèm navigatè rezoud pwoblèm nan, se te yon pwoblèm navigatè a, pa entènèt la).",
+              "Cache ak cookies navigatè a (done tanporè ak enfòmasyon sesyon li estoke pou akselere ak pèsonalize eksperyans navigasyon) ka akimile pwoblèm ak tan — efase cache/cookies souvan rezoud pwoblèm afichaj etranj oswa deplantasyon navigatè san okenn chanjman konèksyon entènèt.",
+              "Ekstansyon navigatè (ti pwogram adisyonèl enstale sou navigatè a) ka pafwa konfli youn ak lòt oswa ak sit espesifik yo, lakòz pwoblèm afichaj oswa fonksyonalite — dezaktive ekstansyon yo youn pa youn se yon teknik dyagnostik itil lè yon pwoblèm parèt sèlman nan navigatè a men pa nan yon lòt aparèy/navigatè."
+            ],
             "terms": [
               {
-                "term": "Navigatè (browser)",
-                "def": "Aplikasyon ki li kòd yon sit entènèt e montre l yon fason itilizatè a ka konprann."
+                "term": "Navigatè (Browser)",
+                "def": "Lojisyèl enstale sou aparèy ou ki pèmèt aksede ak afiche kontni soti sou entènèt."
               },
               {
-                "term": "URL",
-                "def": "Adrès espesifik yon paj entènèt — egzanp www.egzanp.com."
+                "term": "Cache/Cookies",
+                "def": "Done tanporè navigatè a estoke pou akselere ak pèsonalize navigasyon; ka akimile pwoblèm."
               },
               {
-                "term": "Onglè (tab)",
-                "def": "Yon fenèt vityèl anndan navigatè a pou gade plizyè sit an menm tan."
+                "term": "Ekstansyon navigatè",
+                "def": "Ti pwogram adisyonèl enstale sou yon navigatè, ka pafwa konfli ak sit espesifik."
               }
             ],
-            "example": "Ou ka itilize youn nan plizyè navigatè (Chrome, Firefox) pou wè menm sit la — se tankou plizyè machin diferan ki ka mennen w nan menm kote a.",
-            "summary": "Entènèt se rezo a; navigatè a se zouti ki pèmèt ou aksede ak afiche sit ki sou rezo sa a.",
-            "question": {
-              "q": "Kisa yon URL reprezante?",
-              "options": [
-                "Adrès espesifik yon paj entènèt",
-                "Vitès koneksyon entènèt la",
-                "Non kat grafik la",
-                "Kantite RAM yon telefòn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki di 'entènèt mwen pa mache' men ki ka toujou resevwa imel ak itilize WhatsApp gen pwobableman yon pwoblèm navigatè espesifik (oswa yon sit espesifik), pa yon pwoblèm koneksyon entènèt jeneral.\n\nEgzanp anplis: netwaye cache ak cookies yon navigatè rezoud souvan pwoblèm kote yon sit 'afiche yon vèsyon ansyen' kontni li menm apre li te mete ajou, paske navigatè a te toujou montre yon vèsyon estoke lokalman.",
+            "pitfalls": [
+              "Eseye rezoud yon pwoblèm navigatè (cache korwonpi, ekstansyon konfli) ak solisyon koneksyon entènèt (redemare routeur) — de kalite pwoblèm diferan mande apwòch diferan."
+            ],
+            "summary": "Entènèt se enfrastrikti rezo, pandan navigatè se lojisyèl ki aksede l; distenge de kalite pwoblèm sa yo (tcheke lòt sit, lòt navigatè, netwaye cache) gide dyagnostik efikas san gaspiye tan sou move apwòch."
           }
         },
         {
@@ -3466,33 +3466,37 @@
           "ready": true,
           "content": {
             "icon": "domain",
-            "intro": "Non domèn se non fasil-pou-sonje ou tape nan navigatè a (egzanp google.com) olye yon long seri chif (adrès IP) — sistèm DNS fè konvèsyon sa a otomatikman.",
+            "intro": "Non domèn (domain name) se adrès senp e memorizab ki ranplase seri chif konplike adrès IP yon sèvè. Konprann kijan yo fonksyone esansyèl pou nenpòt moun k ap kreye oswa jere prezans an liy yon biznis.",
+            "theory": [
+              "Chak sit entènèt rete fizikman sou yon sèvè ki gen yon adrès IP (seri chif tankou 192.0.2.1) — paske chif sa yo difisil pou moun sonje, non domèn (tankou 'damstech.com') sèvi kòm yon \"etikèt\" fasil pou sonje ki tradwi otomatikman nan adrès IP kòrèk la dèyè sèn nan.",
+              "Sistèm DNS (Domain Name System) fè travay tradiksyon sa a — lè w tape yon non domèn nan navigatè a, yon seri sèvè DNS 'chèche' adrès IP ki koresponn ak non sa a, yon pwosesis ki rive an yon fraksyon segonn san itilizatè a pa menm remake konplèksite dèyè sèn nan.",
+              "Ekstansyon domèn (TLD, Top-Level Domain) tankou .com, .org, .net, oswa kòd peyi (.ht pou Ayiti) bay yon ti kontèks sou kalite oswa orijin yon sit, menm si pa gen obligasyon strik ki lye yon ekstansyon ak yon kalite kontni espesifik — .com rete pi komen e pi rekonèt globalman.",
+              "Achte (anrejistre) yon non domèn fèt atravè yon 'registrar' (konpayi otorize vann non domèn) e li reprezante yon lwaye anyèl, pa yon posesyon pèmanan — si pa renouvle lwaye a chak ane, non domèn nan ka vin disponib pou lòt moun achte, menm si li te deja itilize pandan plizyè ane.",
+              "Chwazi yon bon non domèn pou yon biznis mande konsidere: kout e fasil pou sonje/eple, koresponn ak non biznis la lè posib, ak evite konfizyon ak lòt mak konni deja egziste — yon bon non domèn fasilite kliyan jwenn ak sonje sit la san konfizyon."
+            ],
             "terms": [
               {
-                "term": "Non domèn",
-                "def": "Non tèks fasil pou sonje ki reprezante yon sit entènèt."
+                "term": "Non domèn (Domain name)",
+                "def": "Adrès senp e memorizab ki ranplase seri chif adrès IP yon sèvè."
               },
               {
-                "term": "DNS",
-                "def": "Sistèm ki tradui yon non domèn an adrès IP yon machin."
+                "term": "DNS (Domain Name System)",
+                "def": "Sistèm ki tradwi non domèn an adrès IP kòrèk otomatikman."
               },
               {
-                "term": "Ekstansyon domèn",
-                "def": "Dènye pati yon non domèn — .com, .org, .ht, elatriye."
+                "term": "TLD (ekstansyon domèn)",
+                "def": "Pati final yon non domèn (.com, .org, .ht) ki bay yon ti kontèks sou sit la."
+              },
+              {
+                "term": "Registrar",
+                "def": "Konpayi otorize vann/anrejistre non domèn pou yon lwaye anyèl."
               }
             ],
-            "example": "Lè w tape \"google.com\", DNS la tradui sa an yon adrès IP (yon seri chif) pou navigatè a ka jwenn vrè machin Google a sou entènèt la.",
-            "summary": "Non domèn fè entènèt la fasil pou itilize pou moun; DNS fè travay tradiksyon teknik dèyè sèn nan.",
-            "question": {
-              "q": "Ki wòl DNS jwe sou entènèt?",
-              "options": [
-                "Li tradui yon non domèn an adrès IP",
-                "Li chaje batri telefòn nan",
-                "Li kreye logo pou biznis",
-                "Li enprime dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Olye memorize 'damstechpointer.github.io' oswa yon seri chif adrès IP, kliyan yo senpleman tape 'damstech.com' nan navigatè a, e DNS la fè tout travay konplèks tradiksyon dèyè sèn nan.\n\nEgzanp anplis: yon biznis ki bliye renouvle non domèn li chak ane riske pèdi l konplètman si yon lòt moun achte l apre li ekspire — yon erè ki ka koute anpil tan ak lajan pou rekipere oswa ranplase ak yon nouvo non domèn.",
+            "pitfalls": [
+              "Bliye renouvle lwaye anyèl yon non domèn enpòtan — sa ka lakòz pèt total non domèn nan a pwofi yon lòt moun, menm apre plizyè ane itilizasyon ak envestisman nan konstwi yon odyans otou li."
+            ],
+            "summary": "Non domèn senplifye aksè a sit entènèt yo atravè yon sistèm DNS ki tradwi non an adrès IP; li lwe anyèlman (pa posede pèmanamman) atravè yon registrar, e chwazi/renouvle l byen kritik pou idantite ak kontinwite an liy yon biznis."
           }
         },
         {
@@ -3501,33 +3505,33 @@
           "ready": true,
           "content": {
             "icon": "hosting",
-            "intro": "Hébergement web (hosting) se sèvis ki konsève fichye yon sit entènèt sou yon sèvè ki rete limen 24/24, pou nenpòt moun ka aksede sit la nenpòt lè.",
+            "intro": "Ebèjman web (web hosting) se sèvis ki fè fichye ak kontni yon sit entènèt disponib sou entènèt 24tan sou 24. Konprann diferan kalite ebèjman ede konseye biznis lokal yo chwazi bon solisyon selon bezwen ak bidjè yo.",
+            "theory": [
+              "Yon sit entènèt dwe rete sou yon sèvè — yon òdinatè pwisan k ap travay san rete, konekte a entènèt pèmanamman — pou l rete aksesib a nenpòt moman pou vizitè yo, kèlkeswa lè jounen an oswa kote vizitè a ye nan mond lan.",
+              "Ebèjman pataje (shared hosting) se opsyon pi bon mache, kote plizyè sit diferan pataje resous (pwisans, memwa) menm sèvè fizik la — sifizan pou ti sit ak trafik modere, men pèfòmans ka soufri si yon lòt sit sou menm sèvè a konsome anpil resous sibitman.",
+              "VPS (Virtual Private Server) ofri yon seksyon dedye resous sou yon sèvè pataje, bay plis kontwòl ak estabilite pase ebèjman pataje debaz pou yon pri entèmedyè — bon chwa pou sit ak plis trafik oswa bezwen teknik espesifik.",
+              "Sèvè dedye (dedicated server) bay yon machin fizik antye pou yon sèl kliyan sèlman, ofri maksimòm kontwòl ak pèfòmans men ak yon pri siyifikatif pi wo — jeneralman reserve pou gwo biznis ak trafik entans oswa bezwen sekirite espesifik.",
+              "Ebèjman ki baze sou cloud (cloud hosting) itilize plizyè sèvè entèkonekte olye yon sèl machin — si yon sèvè gen pwoblèm, lòt yo pran rèlè otomatikman, ofri yon fyabilite siperyè, e kapasite ajiste otomatikman selon pik trafik san bezwen entèvansyon manyèl."
+            ],
             "terms": [
               {
-                "term": "Hébergement (hosting)",
-                "def": "Sèvis ki konsève fichye yon sit sou yon sèvè toujou aktif."
+                "term": "Ebèjman pataje (Shared hosting)",
+                "def": "Plizyè sit pataje menm sèvè fizik; opsyon ebèjman pi bon mache."
               },
               {
-                "term": "Sèvè (server)",
-                "def": "Yon machin pwisan ki rete limen pou reponn demann (tankou afiche yon sit) pou lòt moun."
+                "term": "VPS (Virtual Private Server)",
+                "def": "Seksyon dedye resous sou yon sèvè pataje, plis kontwòl pase ebèjman pataje."
               },
               {
-                "term": "Tan disponiblite (uptime)",
-                "def": "Pousantaj tan yon sit rete aksesib san koupi."
+                "term": "Sèvè dedye",
+                "def": "Yon machin fizik antye pou yon sèl kliyan, maksimòm kontwòl ak pèfòmans."
               }
             ],
-            "example": "Pou yon sit biznis rete vizib 24/24, li dwe ebèje sou yon sèvè ki pa janm etenn — se sa konpayi hosting yo ofri kòm sèvis.",
-            "summary": "Hébergement se sa ki kenbe yon sit entènèt vivan e aksesib pou lemonn antye, tout tan.",
-            "question": {
-              "q": "Kisa yon sèvè fè pou yon sit entènèt?",
-              "options": [
-                "Li konsève fichye sit la e reponn demann moun k ap vizite l",
-                "Li chaje batri a",
-                "Li fè kalkil Excel yo",
-                "Li konekte Bluetooth la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis lokal ak yon sit senp (orè, sèvis, kontak) ak trafik modere satisfè byen ak ebèjman pataje bon mache, pandan yon biznis ak gwo volim vant an liy ak trafik enpòtan benefisye plis de yon solisyon cloud oswa VPS pou fyabilite ak pèfòmans.\n\nEgzanp anplis: yon sit ki sibi yon soudènman gwo trafik (viral sou rezo sosyal, pa egzanp) sou ebèjman pataje debaz ka vin trè lan oswa menm tonbe, pandan menm sitiyasyon sou ebèjman cloud ta jere pik trafik la pi byen gras a kapasite ajistab.",
+            "pitfalls": [
+              "Chwazi ebèjman pataje pi bon mache pou yon sit ki atann gwo volim trafik regilye oswa fonksyonalite konplèks — pèfòmans ka soufri siyifikativman, fè kliyan yo frustre ak paj ki lan oswa ki pa reponn."
+            ],
+            "summary": "Ebèjman web fè yon sit disponib sou entènèt 24tan; chwa ant ebèjman pataje (bon mache), VPS (balans), sèvè dedye (maksimòm kontwòl), ak cloud (fyabilite/ajistabilite) depann de bidjè ak bezwen trafik/pèfòmans espesifik."
           }
         },
         {
@@ -3535,34 +3539,34 @@
           "title": "Kijan yon sit entènèt òganize.",
           "ready": true,
           "content": {
-            "icon": "sitemap",
-            "intro": "Yon sit entènèt byen òganize gen plizyè paj ki konekte ansanm atravè yon meni navigasyon, pou vizitè yo ka jwenn enfòmasyon fasil san yo pa pèdi.",
+            "icon": "sitestructure",
+            "intro": "Konprann kijan yon sit entènèt òganize estrikti li ede ni teknisyen k ap kreye sit yo ni itilizatè k ap navige yo konprann kijan enfòmasyon konekte ansanm nan yon paj entènèt.",
+            "theory": [
+              "Paj akèy (homepage) se premye paj vizitè yo wè lè yo tape non domèn nan — li sèvi kòm 'pwen antre' prensipal ak dwe klèman kominike idantite ak objektif sit la nan premye kèk segonn, ak lyen klè pou mennen vizitè yo vè lòt pati enpòtan yo.",
+              "Navigasyon (menu prensipal) se seri lyen, souvan nan tèt chak paj, ki pèmèt vizitè yo deplase ant diferan seksyon sit la san bezwen chèche manyèlman — yon bon navigasyon rete koyeran sou tout paj yo e limite a yon kantite rezonab opsyon pou pa konfonn vizitè yo.",
+              "Chak paj endividyèl nan yon sit gen pwòp URL inik li (adrès konplè ki enkli non domèn nan plis chemen espesifik, egzanp 'damstech.com/sèvis') — estrikti URL klè ak lojik (ki reflete yerachi kontni an) ede ni itilizatè ni motè rechèch konprann òganizasyon sit la.",
+              "Pye paj (footer), ki parèt nan ba chak paj, souvan kenbe enfòmasyon itil ki pa bezwen premye plas (lyen legal, enfòmasyon kontak siplemantè, lyen rezo sosyal) — se yon kote estandadize kote vizitè yo konn ale chèche enfòmasyon konplemantè.",
+              "Yon plan sit (sitemap), ki ka egziste kòm yon fichye teknik pou motè rechèch oswa yon paj vizib pou itilizatè yo, bay yon vi jeneral konplè tout paj sit la genyen — itil patikilyèman pou gwo sit ak anpil paj kote navigasyon senp pa sifi pou kouvri tout kontni."
+            ],
             "terms": [
               {
-                "term": "Meni navigasyon",
-                "def": "Lis lyen prensipal yo ki pèmèt deplase ant diferan paj yon sit."
+                "term": "Paj akèy (Homepage)",
+                "def": "Premye paj vizitè yo wè, pwen antre prensipal sit la."
               },
               {
-                "term": "Paj ateri (homepage)",
-                "def": "Premye paj yon vizitè wè lè l rive sou yon sit."
+                "term": "URL",
+                "def": "Adrès konplè yon paj espesifik, enkli non domèn plis chemen vè paj la."
               },
               {
-                "term": "Lyen (link)",
-                "def": "Yon mo/bouton ki mennen w sou yon lòt paj lè w klike l."
+                "term": "Plan sit (Sitemap)",
+                "def": "Lis/estrikti ki bay yon vi jeneral tout paj yon sit genyen."
               }
             ],
-            "example": "Yon sit biznis byen òganize ta ka gen yon meni ak \"Akèy\", \"Sèvis\", \"Sou nou\", ak \"Kontak\" — chak mo mennen dirèkteman nan paj ki gen enfòmasyon sa a.",
-            "summary": "Yon bon estrikti sit (meni klè, paj byen separe) fè vizitè yo jwenn sa yo bezwen vit, san konfizyon.",
-            "question": {
-              "q": "Ki wòl yon meni navigasyon jwe sou yon sit entènèt?",
-              "options": [
-                "Li pèmèt vizitè yo deplase fasil ant diferan paj",
-                "Li chanje koulè background la otomatikman",
-                "Li konekte sit la ak yon enprimant",
-                "Li anpeche moun antre sou sit la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sit biznis byen òganize ta ka gen estrikti: akèy ('damstech.com'), sèvis ('damstech.com/sèvis'), ak kontak ('damstech.com/kontak') — chak paj ak yon URL klè ki reflete sa li kontni, ak menm menu navigasyon aksesib sou tout twa yo.\n\nEgzanp anplis: yon vizitè k ap chèche enfòmasyon legal oswa politik konfidansyalite yon sit konn ale dirèkteman nan pye paj la (footer), kote enfòmasyon sa yo estandadizeman plase sou pifò sit modèn.",
+            "pitfalls": [
+              "Kreye yon navigasyon ak twòp opsyon konfizyon oswa san lojik klè — vizitè yo ka pèdi ak frustre si yo pa ka rapidman konprann kijan pou jwenn enfòmasyon yo chèche."
+            ],
+            "summary": "Yon sit byen òganize gen yon paj akèy klè, yon navigasyon koyeran, URL lojik pou chak paj, yon pye paj ak enfòmasyon konplemantè, ak pafwa yon plan sit pou gwo sit — estrikti sa a ede vizitè yo jwenn sa yo chèche rapidman."
           }
         },
         {
@@ -3571,33 +3575,33 @@
           "ready": true,
           "content": {
             "icon": "email",
-            "intro": "Imel pwofesyonèl se yon fason enpòtan pou kominike nan mond travay — li gen règ pwòp pa li (sijè klè, ton pwofesyonèl, siyati) diferan de mesaj kazye.",
+            "intro": "Itilizasyon imel pwofesyonèl byen fèt se yon konpetans debaz ki fè yon gwo diferans nan kijan yon moun oswa biznis parèt nan je kliyan ak patnè. Konprann bon pratik yo amelyore kominikasyon ak kredibilite pwofesyonèl.",
+            "theory": [
+              "Yon adrès imel pwofesyonèl itilize non domèn pwòp biznis la (egzanp 'kontakt@damstech.com') olye yon sèvis gratis jenerik (gmail.com, yahoo.com) — sa pwojte yon imaj pi pwofesyonèl e bati konfyans ak kliyan ak patnè komèsyal yo pi vit.",
+              "Yon objè (subject line) imel klè e espesifik ede destinatè a konprann kontni mesaj la imedyatman san louvri l, ak fasilite chèche imel sa a pi ta — yon objè vag tankou 'Kesyon' pa itil pase 'Kesyon sou faktire #4521 Oktòb 2026'.",
+              "Estrikti yon imel pwofesyonèl byen fèt swiv yon fòma klè — yon salitasyon apwopriye, yon kò mesaj konsantre ak klè (evite paragraf trè long san estrikti), ak yon siyati konplè ak enfòmasyon kontak (non, pozisyon, telefòn si apwopriye).",
+              "Jesyon lis kontak ak dosye (folder/lib) òganize fasilite jwenn ansyen koresponndans rapidman — kreye dosye pa kliyan oswa pa pwojè, e itilize fonksyon rechèch imel la efikasman, ekonomize anpil tan konpare ak chèche manyèlman nan yon bwat resepsyon dezòganize.",
+              "Prekosyon sekirite debaz nesesè tou — pa janm klike lyen oswa telechaje atachman imel soti nan ekspeditè ou pa rekonèt oswa ki sanble sispèk, menm si imel la sanble vini de yon sous konni (yon teknik fo imèl popilè, rele 'phishing', imite mak ak biznis konni pou twonpe moun)."
+            ],
             "terms": [
               {
-                "term": "Sijè (subject)",
-                "def": "Ti liy ki rezime sou kisa imel la ye, anvan menm ou louvri l."
+                "term": "Imel pwofesyonèl",
+                "def": "Adrès imel ki itilize non domèn pwòp biznis la, olye yon sèvis gratis jenerik."
               },
               {
-                "term": "Siyati (signature)",
-                "def": "Yon ti blòk tèks ak non/kontak ou ki parèt otomatikman nan fen chak imel."
+                "term": "Objè imel (Subject line)",
+                "def": "Tit kout ki rezime kontni yon imel, kle pou klète ak rechèch rapid pita."
               },
               {
-                "term": "CC/CCI",
-                "def": "Fason pou mete lòt moun an kopi yon imel, ak oswa san lòt moun wè yo mete."
+                "term": "Phishing (fo imel)",
+                "def": "Teknik imite yon ekspeditè konni pou twonpe destinatè yo e vòlè enfòmasyon sansib."
               }
             ],
-            "example": "Yon imel pwofesyonèl pou mande yon randevou ta dwe gen yon sijè klè tankou \"Demann randevou — [non w]\", olye kite sijè a vid oswa vag.",
-            "summary": "Yon bon imel pwofesyonèl gen yon sijè klè, yon ton respektye, ak yon siyati ki idantifye w byen.",
-            "question": {
-              "q": "Poukisa yon sijè klè enpòtan nan yon imel pwofesyonèl?",
-              "options": [
-                "Li ede moun k ap resevwa a konprann rapid sou kisa imel la ye",
-                "Li ogmante vitès entènèt la",
-                "Li chanje adrès imel ou",
-                "Li pa gen okenn enpòtans"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis k ap voye yon pwopozisyon ofisyèl bay yon kliyan potansyèl itilize yon adrès imel tankou 'kontak@damstech.com' ak yon objè klè 'Pwopozisyon enstalasyon antèn - [Non kliyan]', olye yon adrès imel pèsonèl gratis ak yon objè vag.\n\nEgzanp anplis: yon moun ki resevwa yon imel sanble vini de yon bank mande 'konfime modpas ou klike isit' dwe souvan sispèk sa a kòm phishing, patikilyèman si imel la gen yon ijans etranj ak demand enfòmasyon sansib dirèkteman.",
+            "pitfalls": [
+              "Klike lyen oswa bay enfòmasyon sansib (modpas, nimewo kont) nan yon imel ki parèt ijan oswa ki mande aksyon imedya san verifye lejitimite ekspeditè a kòrèkteman anvan."
+            ],
+            "summary": "Imel pwofesyonèl efikas itilize yon adrès ak domèn pwòp biznis la, objè klè, estrikti byen fèt, ak bon jesyon dosye/rechèch, pandan prekosyon kont phishing pwoteje enfòmasyon sansib ak kredibilite biznis la."
           }
         },
         {
@@ -3605,34 +3609,34 @@
           "title": "Kreye ak òganize dokiman sou entènèt.",
           "ready": true,
           "content": {
-            "icon": "cloud-docs",
-            "intro": "Kreye ak òganize dokiman dirèkteman sou entènèt (Google Docs, elatriye) pèmèt plizyè moun travay sou menm dokiman an an menm tan, soti nenpòt kote.",
+            "icon": "clouddocs",
+            "intro": "Kreye ak òganize dokiman sou entènèt (via Google Docs, Microsoft 365, oswa sèvis similè) transfòme jan ekip ak moun travay ansanm, pèmèt kolaborasyon an tan reyèl ak aksè a dokiman kèlkeswa aparèy oswa kote itilizatè a ye.",
+            "theory": [
+              "Dokiman sou entènèt rete sou sèvè distan (cloud) olye yon disk lokal sèl — sa vle di yo aksesib soti nan nenpòt aparèy ak koneksyon entènèt (telefòn, òdinatè kay, òdinatè biwo) san bezwen transfere fichye manyèlman via kle USB oswa imel chak fwa.",
+              "Kolaborasyon an tan reyèl (real-time collaboration) pèmèt plizyè moun modifye menm dokiman an simultaneman, chak moun wè chanjman lòt yo parèt imedyatman — transfòme travay ekip konpare ak voye vèsyon dokiman pa imel youn pa youn ak risk konfizyon sou 'ki vèsyon ki final'.",
+              "Istorik vèsyon (version history) otomatik kenbe tras chak chanjman fèt nan yon dokiman, ak posiblite retounen a yon vèsyon anvan si yon erè oswa chanjman initil fèt — yon sekirite valab ki pa janm egziste nan menm nivo ak fichye tradisyonèl sou disk lokal.",
+              "Pèmisyon pataj yo (sharing permissions) kontwole presizeman ki moun ka wè sèlman, ki moun ka komante, ak ki moun ka modifye dirèkteman yon dokiman — jesyon pèmisyon sa a byen enpòtan pou pwoteje enfòmasyon sansib pandan w kolabore ak lòt moun.",
+              "Sinkronizasyon otomatik ant aparèy yo (chanjman fèt sou telefòn parèt imedyatman sou laptop, pa egzanp) elimine bezwen transfere fichye manyèlman ant aparèy diferan — yon avantaj patikilyèman apresye pou moun ki travay regilyèman sou plizyè aparèy diferan pandan jounen an."
+            ],
             "terms": [
               {
-                "term": "Dokiman sou cloud",
-                "def": "Yon dokiman ki konsève sou entènèt olye sèlman sou yon sèl machin."
-              },
-              {
                 "term": "Kolaborasyon an tan reyèl",
-                "def": "Plizyè moun ki modifye menm dokiman an an menm moman."
+                "def": "Kapasite plizyè moun modifye menm dokiman an simultaneman, wè chanjman youn lòt imedyatman."
               },
               {
-                "term": "Pataj aksè",
-                "def": "Kontwole ki moun ka wè oswa modifye yon dokiman pataje."
+                "term": "Istorik vèsyon (Version history)",
+                "def": "Tras otomatik chak chanjman fèt nan yon dokiman, ak posiblite retounen a yon vèsyon anvan."
+              },
+              {
+                "term": "Pèmisyon pataj (Sharing permissions)",
+                "def": "Kontwòl sou ki moun ka wè, komante, oswa modifye yon dokiman pataje."
               }
             ],
-            "example": "Yon ekip ki ap travay sou yon rapò ka tout modifye menm dokiman Google Docs la an menm tan, chak nan yon lòt kote nan peyi a, san yo pa voye fichye ale-vini pa imel.",
-            "summary": "Dokiman sou cloud fasilite travay ann ekip, kèlkeswa kote chak moun ye.",
-            "question": {
-              "q": "Ki avantaj yon dokiman sou cloud genyen pou travay ann ekip?",
-              "options": [
-                "Plizyè moun ka modifye l an menm tan, soti nenpòt kote",
-                "Li toujou mwens lou pou telechaje",
-                "Li ranplase bezwen yon konesyon entènèt",
-                "Li efase otomatikman apre yon jou"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ekip k ap prepare yon pwopozisyon biznis ansanm ka tout travay sou menm dokiman an tan reyèl, chak moun kontribye nan seksyon pa yo, san bezwen konbine plizyè vèsyon separe voye pa imel.\n\nEgzanp anplis: yon moun ki aksidantèlman efase yon seksyon enpòtan nan yon dokiman kolaboratif ka senpleman konsilte istorik vèsyon an pou wè kontni an jan l te ye anvan epi restore l, san okenn pèt definitiv.",
+            "pitfalls": [
+              "Bay aksè 'modifye' a tout moun ki ta dwe sèlman gen aksè 'wè sèlman' — sa ogmante risk chanjman aksidantèl oswa initil nan yon dokiman enpòtan pa moun ki pa ta dwe gen kapasite modifye l."
+            ],
+            "summary": "Dokiman sou entènèt ofri aksè kèlkeswa aparèy, kolaborasyon an tan reyèl, istorik vèsyon pou sekirite, ak pèmisyon pataj kontwolab — yon transfòmasyon konsiderab konpare ak jesyon dokiman tradisyonèl sou disk lokal sèlman."
           }
         },
         {
@@ -3641,33 +3645,33 @@
           "ready": true,
           "content": {
             "icon": "cloud",
-            "intro": "Cloud computing vle di itilize pwisans kalkil ak depo ki sou sèvè lwen (pa anndan pwòp machin ou), aksesib atravè entènèt — se sa ki fè Google Drive, Netflix, elatriye posib.",
+            "intro": "Cloud computing refere a itilizasyon resous enfòmatik (depo, pwisans kalkil, lojisyèl) ki rete sou sèvè distan olye sou yon machin lokal. Konprann konsèp sa a esansyèl pou konprann anpil sèvis dijital modèn yo depann sou li.",
+            "theory": [
+              "Olye achte ak jere pwòp sèvè fizik yo, cloud computing pèmèt biznis ak endividi 'lwe' resous enfòmatik (depo, pwisans kalkil) ki rete sou sèvè gwo konpayi (Amazon, Google, Microsoft) jere nan gwo sant done, aksesib via entènèt.",
+              "Twa gwo kategori sèvis cloud egziste: IaaS (Infrastructure as a Service, lwe sèvè vityèl debaz), PaaS (Platform as a Service, yon anviwònman devlopman konplè pou devlopè yo), ak SaaS (Software as a Service, aplikasyon konplè prè pou itilize, tankou Google Docs oswa Netflix).",
+              "Ajistabilite (scalability) se youn nan pi gwo avantaj cloud computing — yon biznis ka ogmante oswa diminye resous li itilize rapidman selon bezwen aktyèl yo (egzanp pandan yon pik trafik sezonye), san bezwen achte materyèl fizik siplemantè pou kapasite ki pap itilize pifò tan.",
+              "Avantaj ekonomik prensipal se transfòmasyon yon depans kapital gwo (achte sèvè fizik) an yon depans operasyonèl pwogresif (peye sèlman pou sa w itilize chak mwa) — sa redui baryè antre pou ti biznis ki pa t ka pèmèt tèt yo achte enfrastrikti enfòmatik enpòtan davans.",
+              "Konsiderasyon enpòtan ak cloud computing enkli depandans sou koneksyon entènèt (san entènèt, aksè ak sèvis cloud yo konplètman koupe) ak kesyon sou kote egzat done yo rete fizikman stoke (enpòtan pou konsiderasyon legal ak konfidansyalite nan kèk ka)."
+            ],
             "terms": [
               {
                 "term": "Cloud computing",
-                "def": "Itilizasyon resous enfòmatik (depo, kalkil) sou sèvè lwen atravè entènèt."
+                "def": "Itilizasyon resous enfòmatik (depo, kalkil, lojisyèl) ki rete sou sèvè distan via entènèt."
               },
               {
-                "term": "SaaS (Software as a Service)",
-                "def": "Lojisyèl ou itilize dirèkteman sou entènèt san enstale l sou machin ou."
+                "term": "SaaS/PaaS/IaaS",
+                "def": "Twa kategori sèvis cloud: aplikasyon konplè, platfòm devlopman, oswa enfrastrikti debaz."
               },
               {
-                "term": "Dapo done (data center)",
-                "def": "Gwo bilding plen sèvè ki fè cloud computing posib."
+                "term": "Ajistabilite (Scalability)",
+                "def": "Kapasite ogmante/diminye resous cloud rapidman selon bezwen, san materyèl fizik siplemantè."
               }
             ],
-            "example": "Lè w konsève foto sou Google Photos, foto yo pa rete sèlman sou telefòn ou — yo konsève tou sou sèvè Google, kote w ka aksede yo menm si w pèdi telefòn nan.",
-            "summary": "Cloud computing pèmèt itilize depo ak pwisans kalkil ki pa sou pwòp machin ou, atravè entènèt.",
-            "question": {
-              "q": "Kisa \"cloud computing\" pèmèt ou fè?",
-              "options": [
-                "Itilize depo/kalkil ki sou sèvè lwen atravè entènèt",
-                "Konekte Bluetooth san telefòn",
-                "Chanje koulè ekran an",
-                "Ranplase CPU a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis an liy ki itilize sèvis cloud pou host sit li ka otomatikman jere yon ogmantasyon trafik sibit (egzanp pandan yon pwomosyon espesyal) san tonbe, paske resous yo ajiste otomatikman selon demand aktyèl.\n\nEgzanp anplis: Netflix, Google Docs, ak majorite aplikasyon dijital modèn moun itilize chak jou fonksyone sou enfrastrikti cloud, menm si itilizatè a pa janm panse eksplisitman a 'cloud computing' pandan l ap gade yon fim oswa ekri yon dokiman.",
+            "pitfalls": [
+              "Depann konplètman de sèvis cloud pou tout bezwen biznis kritik san okenn plan altènatif pou moman koneksyon entènèt la ta koupe oswa gen pwoblèm — sa ka lakòz enteripsyon total aktivite si koneksyon an echwe san okenn solisyon lokal sekou."
+            ],
+            "summary": "Cloud computing pèmèt itilize resous enfòmatik sou sèvè distan olye machin lokal, ak ajistabilite ki pèmèt adapte kapasite rapid selon bezwen; sa transfòme depans kapital an depans operasyonèl pwogresif, men mande yon koneksyon entènèt fyab."
           }
         },
         {
@@ -3675,34 +3679,34 @@
           "title": "Kijan videokonferans fonksyone.",
           "ready": true,
           "content": {
-            "icon": "videocall",
-            "intro": "Videokonferans pèmèt plizyè moun wè e tande youn lòt an tan reyèl, menm si yo nan diferan kote nan mond lan — li itilize kamera, mikwofòn, ak yon koneksyon entènèt estab.",
+            "icon": "videoconf",
+            "intro": "Videokonferans vin yon zouti esansyèl pou kominikasyon pwofesyonèl, patikilyèman ak ogmantasyon travay a distans. Konprann teknoloji dèyè l ede dyagnostike pwoblèm komen tankou vwa oswa imaj ki koupi.",
+            "theory": [
+              "Yon apèl videyo mande kaptire son ak imaj an tan reyèl (kamera ak mikwofòn), konprese yo an yon fòma ki pran mwens bann pasant (bandwidth) pou transmisyon, voye yo atravè entènèt, epi dekonprese yo bò lòt kote a pou afichaj — tout sa fèt an mwens pase yon segonn pou kenbe konvèsasyon an fliyid.",
+              "Bann pasant (bandwidth) ak latans (latency) toulède enpòtan pou kalite yon apèl videyo — bandwidth ensifizan lakòz imaj pikse oswa rezolisyon ki bese otomatikman, pandan latans wo (delè) lakòz moun yo 'pale youn sou lòt' paske repons pa youn pa rive ase vit.",
+              "Pifò platfòm videokonferans ajiste otomatikman kalite videyo a selon bann pasant disponib nan moman an — sa eksplike poukisa kalite imaj yon apèl ka varye pandan menm konvèsasyon an si koneksyon entènèt yon patisipan vin pi fèb tanporèman (egzanp, yon lòt aparèy nan menm kay la kòmanse telechaje yon gwo fichye).",
+              "Pataje ekran (screen sharing), ki pèmèt montre kontni ekran ou bay lòt patisipan yo, ajoute demand bandwidth siplemantè sou koneksyon an — aktive pataje ekran pandan yon koneksyon deja fèb ka agrave pwoblèm kalite videyo/son ki te deja prezan.",
+              "Pou yon apèl pwofesyonèl enpòtan, prekosyon senp (teste koneksyon ak ekipman anvan, fèmen lòt aplikasyon k ap itilize bandwidth, itilize yon koneksyon kab Ethernet olye Wi-Fi lè posib) redui konsiderableman risk pwoblèm teknik pandan apèl la limenm."
+            ],
             "terms": [
               {
-                "term": "Videokonferans",
-                "def": "Yon rankont vityèl ak videyo/son an tan reyèl ant plizyè moun."
+                "term": "Bandwidth (Bann pasant)",
+                "def": "Kapasite done yon koneksyon ka transmèt; enpòtan pou kalite videyo/son nan yon apèl."
               },
               {
-                "term": "Bandwidth",
-                "def": "Kantite done ki ka transmèt chak segonn — enpòtan pou yon videyo klè san saka."
+                "term": "Latans (Latency)",
+                "def": "Delè ant voye ak resevwa yon siyal; wo latans lakòz moun 'pale youn sou lòt' nan yon apèl."
               },
               {
-                "term": "Pataj ekran",
-                "def": "Fonksyon ki pèmèt yon patisipan montre lòt yo sa k sou ekran li."
+                "term": "Pataje ekran (Screen sharing)",
+                "def": "Fonksyon ki montre kontni ekran ou bay lòt patisipan, ajoute demand bandwidth siplemantè."
               }
             ],
-            "example": "Yon fanmi ki separe ant Ayiti ak lòt peyi ka itilize videokonferans pou wè youn lòt pandan yon fèt, menm si yo pa nan menm kote fizikman.",
-            "summary": "Videokonferans konekte moun vizyèlman atravè distans, men li mande yon koneksyon entènèt ase estab.",
-            "question": {
-              "q": "Kisa yon videokonferans bezwen pou byen fonksyone?",
-              "options": [
-                "Yon koneksyon entènèt estab ak ase bandwidth",
-                "Yon enprimant",
-                "Yon kle USB",
-                "Yon kat grafik trè pwisan sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Pandan yon apèl videyo enpòtan, si kalite imaj la vin pikse sibitman pandan yon lòt moun nan kay la kòmanse gade yon videyo stриming, se akòz koneksyon Wi-Fi a k ap pataje bandwidth ki vin limite pou apèl la.\n\nEgzanp anplis: yon teknisyen k ap fè yon konsiltasyon videyo ak yon kliyan konekte via kab Ethernet olye Wi-Fi lè posib pou garanti pi bon estabilite ak kalite pandan echanj enpòtan an.",
+            "pitfalls": [
+              "Kòmanse yon pataj ekran gwo rezolisyon pandan yon koneksyon deja fèb, san konsidere enpak siplemantè sa a sou bandwidth disponib pou rès apèl la."
+            ],
+            "summary": "Videokonferans mande bandwidth ak latans adekwat pou kalite son/imaj fliyid; platfòm yo ajiste otomatikman selon koneksyon disponib, men prekosyon senp (kab Ethernet, fèmen lòt aplikasyon) redui risk pwoblèm pou apèl enpòtan."
           }
         },
         {
@@ -3711,33 +3715,33 @@
           "ready": true,
           "content": {
             "icon": "ecommerce",
-            "intro": "Komès elektwonik (e-commerce) se achte ak vann machandiz oswa sèvis atravè entènèt, san bezwen yon magazen fizik — Amazon se yon gwo egzanp mondyal.",
+            "intro": "Komès elektwonik (e-commerce) se vann ak achte pwodui/sèvis atravè entènèt. Konprann prensip debaz li ede konseye biznis lokal yo sou kijan pou antre nan vant an liy, yon mache ak gwo potansyèl kwasans.",
+            "theory": [
+              "Yon platfòm e-commerce konplè konbine plizyè eleman: yon katalòg pwodui ak deskripsyon/foto, yon sistèm panye acha (shopping cart), yon pwosesis peman sekirize, ak jesyon livrezon — chak eleman sa yo dwe fonksyone ansanm san fayl pou yon eksperyans acha fliyid.",
+              "Peman an liy sekirize mande chifreman (encryption) enfòmasyon finansye sansib — estanda tankou SSL/TLS (ki montre kòm yon ti kadna nan navigatè a) pwoteje enfòmasyon kat kredi pandan transmisyon an, e sèvis peman tyès pati (tankou pwosesè peman mobil lokal) jere souvan aspè sekirite teknik sa a pou biznis pi piti yo.",
+              "Konfyans se yon faktè kritik pou e-commerce reyisi, patikilyèman nan yon mache kote acha an liy poko totalman abityèl — temwayaj kliyan verifyab, politik livrezon/ranbousman klè, ak yon prezans an liy pwofesyonèl ede bati konfyans sa a ak nouvo kliyan ki poko janm acheté ak biznis la.",
+              "Pou mache lokal yo kote peman kat kredi pa toujou komen oswa aksesib, altènatif tankou peman alèvrezon (cash on delivery), transfè mobil, oswa plan abònman atravè platfòm mesaj yo (WhatsApp Business, pa egzanp) ofri yon fason adapte reyalite lokal yo olye depann sèlman sou sistèm peman an liy tradisyonèl.",
+              "Jesyon envantè (konnen egzakteman konbyen chak pwodui rete disponib an tan reyèl) kritik pou evite vann yon pwodui ki pa menm disponib ankò — yon sistèm e-commerce byen jere mete ajou envantè otomatikman ak chak vant, evitan desepsyon kliyan ak konfizyon jesyon."
+            ],
             "terms": [
               {
-                "term": "Komès elektwonik (e-commerce)",
-                "def": "Achte/vann pwodwi oswa sèvis atravè entènèt."
+                "term": "E-commerce (Komès elektwonik)",
+                "def": "Vann ak achte pwodui/sèvis atravè entènèt."
               },
               {
-                "term": "Panyen (cart)",
-                "def": "Lis pwodwi yon kliyan chwazi anvan l peye yo sou yon sit lavant."
+                "term": "Panye acha (Shopping cart)",
+                "def": "Zouti ki pèmèt yon kliyan rasanble plizyè pwodui anvan finalize yon sèl acha."
               },
               {
-                "term": "Peman an liy",
-                "def": "Fason pou peye yon achte dirèkteman sou entènèt, san lajan kach."
+                "term": "SSL/TLS",
+                "def": "Estanda chifreman ki pwoteje enfòmasyon sansib (kat kredi) pandan transmisyon an liy."
               }
             ],
-            "example": "Yon ti biznis ki vann pwodwi bote ka kreye yon paj entènèt ak katalòg pwodwi li yo, e aksepte kòmand atravè WhatsApp oswa yon sit ak peman an liy — se yon fòm komès elektwonik.",
-            "summary": "Komès elektwonik louvri yon biznis bay kliyan toupatou, san limit yon sèl magazen fizik.",
-            "question": {
-              "q": "Kisa komès elektwonik (e-commerce) pèmèt yon biznis fè?",
-              "options": [
-                "Vann pwodwi/sèvis atravè entènèt, san magazen fizik obligatwa",
-                "Enprime dokiman pi vit",
-                "Chanje kat grafik yon òdinatè",
-                "Konekte Bluetooth ak kazak"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis lokal ki pa gen aksè ak yon sistèm peman kat kredi tradisyonèl ka toujou ofri yon eksperyans e-commerce fonksyonèl via yon katalòg Facebook/WhatsApp Business ak peman alèvrezon oswa transfè mobil.\n\nEgzanp anplis: yon kliyan ki vizite yon sit e-commenerce san okenn temwayaj kliyan vizib, enfòmasyon kontak klè, oswa politik livrezon eksplike ka ezite fè premye acha a, menm si pwodui yo bon kalite, senpleman akòz mank konfyans ak sit la.",
+            "pitfalls": [
+              "Lanse yon sit e-commerce san okenn eleman konfyans (temwayaj, enfòmasyon kontak klè, politik livrezon) — kliyan potansyèl yo ka ezite acheté nan yon sit ki parèt san okenn garanti oswa transparans."
+            ],
+            "summary": "E-commerce konbine katalòg, panye acha, peman sekirize (SSL/TLS), ak jesyon livrezon/envantè; konfyans kliyan ak altènatif peman adapte a reyalite lokal (cash on delivery, transfè mobil) kritik pou siksè nan mache ki poko totalman abitye ak acha an liy."
           }
         }
       ]
