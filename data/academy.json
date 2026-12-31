@@ -3756,34 +3756,34 @@
           "title": "Prensip konsepsyon grafik.",
           "ready": true,
           "content": {
-            "icon": "design",
-            "intro": "Konsepsyon grafik se atizay ak syans pou konbine koulè, fòm, ak tèks pou kominike yon mesaj klè e atiran — li itilize nan tout bagay soti nan logo rive nan paj entènèt.",
+            "icon": "designprinciples",
+            "intro": "Prensip konsepsyon grafik se règ fondamantal ki fè yon kreyasyon vizyèl efikas e atiran, kèlkeswa si se yon logo, yon flyer, oswa yon post rezo sosyal. Konprann yo ede nenpòt moun kreye materyèl vizyèl pi pwofesyonèl, menm san fòmasyon atistik avanse.",
+            "theory": [
+              "Ekilib (balance) refere a kijan eleman vizyèl yo distribye sou yon espas — yon konsepsyon \"ekilibre\" senmetrik (menm pwa vizyèl chak kote) oswa asenmetrik (diferan eleman men ki balanse pwa vizyèl yo) toulède valab selon style vize a, pandan yon konsepsyon dezekilibre fè espektatè a santi yon enkonfò vizyèl san yo pa menm konprann poukisa.",
+              "Kontras (contrast) kreye enterè vizyèl ak gide je espektatè a vè sa ki pi enpòtan — kontras ka vini de koulè (fonse kont klè), gwosè (gwo tit kont ti tèks), oswa fòma, e li esansyèl pou asire enfòmasyon enpòtan yo (tankou yon nimewo telefòn oswa yon pri) pa pèdi nan mitan rès kontni an.",
+              "Alignman (alignment) refere a kijan eleman yo pozisyone youn ak lòt sou yon gid envizib — eleman ki aliye byen (menm si se pa nan yon liy dwat strik) kreye yon aspè òganize ak pwofesyonèl, pandan eleman ki pozisyone o aza san alignman kreye yon aspè brouyon ak amatè.",
+              "Repetisyon (repetition) nan koulè, fòm, oswa style tèks atravè yon seri materyèl (plizyè flyer pou menm biznis, pa egzanp) kreye kowerans ak rekonesans vizyèl — yon odyans rekonèt byen vit materyèl ki soti nan menm sous lè yo wè menm eleman vizyèl repete.",
+              "Espas blan (white space, oswa espas vid) se zòn san okenn kontni ant eleman yo — li pa 'gaspiye espas', men yon zouti enpòtan ki ede je a repoze, mete aksan sou eleman enpòtan yo, ak evite yon aspè 'chaje' oswa konfizyon ki rive lè w eseye mete twòp enfòmasyon nan yon ti espas."
+            ],
             "terms": [
               {
-                "term": "Konsepsyon grafik",
-                "def": "Konbine eleman vizyèl (koulè, fòm, tèks) pou kominike yon mesaj."
+                "term": "Ekilib (Balance)",
+                "def": "Distribisyon pwa vizyèl eleman yo sou yon espas, senmetrik oswa asenmetrik."
               },
               {
-                "term": "Ekilib vizyèl",
-                "def": "Fason eleman yo pozisyone pou okenn pati pa twò lou konpare ak lòt."
+                "term": "Kontras (Contrast)",
+                "def": "Diferans (koulè, gwosè, fòm) ki kreye enterè vizyèl ak gide je espektatè a."
               },
               {
-                "term": "Yerachi vizyèl",
-                "def": "Ki eleman ki dwe atire je a an premye (pi gwo/pi gra pou pi enpòtan)."
+                "term": "Espas blan (White space)",
+                "def": "Zòn vid ant eleman yo; ede je repoze ak mete aksan sou sa ki enpòtan."
               }
             ],
-            "example": "Sou yon afich, tit prensipal la dwe pi gwo e pi vizib pase ti detay yo, pou je moun k ap gade a konprann imedyatman ki enfòmasyon ki pi enpòtan.",
-            "summary": "Bon konsepsyon grafik gide je moun k ap gade a nan yon lòd klè, atravè ekilib ak yerachi vizyèl.",
-            "question": {
-              "q": "Kisa \"yerachi vizyèl\" ede fè sou yon design?",
-              "options": [
-                "Montre ki enfòmasyon ki pi enpòtan an premye",
-                "Fè tout tèks menm gwosè",
-                "Kache enfòmasyon enpòtan yo",
-                "Diminye kantite koulè yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon flyer ak twòp tèks, koulè, ak imaj anpile san okenn espas blan parèt chaje ak difisil pou li, pandan menm enfòmasyon an prezante ak bon espas ak alignman parèt pwofesyonèl e fasil pou konprann nan yon kout je.\n\nEgzanp anplis: yon biznis ki itilize menm koulè ak style tèks sou tout materyèl pwomosyonèl li (flyer, afich rezo sosyal, banyè) kreye yon idantite vizyèl rekonèt, menm lè kontni espesifik chak materyèl diferan.",
+            "pitfalls": [
+              "Eseye mete twòp enfòmasyon ak eleman vizyèl nan yon sèl espas san okenn espas blan — sa kreye konfizyon ak fè menm bon kontni parèt mwens pwofesyonèl ak difisil pou konprann."
+            ],
+            "summary": "Konsepsyon grafik efikas repoze sou ekilib, kontras, alignman, repetisyon, ak itilizasyon entelijan espas blan; prensip sa yo aplike menm nan konsepsyon senp e pa mande fòmasyon atistik avanse pou kòmanse itilize yo."
           }
         },
         {
@@ -3791,34 +3791,34 @@
           "title": "Kijan pou chwazi koulè.",
           "ready": true,
           "content": {
-            "icon": "color",
-            "intro": "Koulè pote emosyon ak siyifikasyon — chwazi bon koulè ede yon design kominike mesaj li byen e rete kowerran ak idantite yon mak.",
+            "icon": "colortheory",
+            "intro": "Chwazi koulè byen se youn nan desizyon konsepsyon ki pi enpòtan — koulè pote emosyon ak siyifikasyon ki afekte kijan moun pèsevwa yon mesaj, menm anvan yo li okenn tèks.",
+            "theory": [
+              "Wou koulè (color wheel) òganize koulè yo yon fason ki ede idantifye konbinezon ki travay byen ansanm — koulè konplemantè (opoze sou wou a, tankou ble ak oranj) kreye kontras fò ak enèji, pandan koulè analòg (vwazen sou wou a, tankou ble ak vèt) kreye yon aspè pi amoni e kalm.",
+              "Chak koulè pote asosyasyon kiltirèl ak emosyonèl — wouj souvan asosye ak enèji, ijans, oswa pasyon; ble ak konfyans, pwofesyonalism, ak kalm; vèt ak kwasans, lanati, oswa lajan; chwa koulè pou yon mak ta dwe konsidere emosyon ak mesaj biznis la vle kominike.",
+              "Palèt koulè limite (2-4 koulè prensipal) jeneralman pwodwi yon rezilta pi pwofesyonèl pase itilize anpil koulè diferan san okenn restriksyon — yon palèt koyeran fasilite rekonesans mak ak kreye yon aspè pi pwofesyonèl ak entansyonèl.",
+              "Kontras koulè pou lizibilite se yon konsiderasyon teknik enpòtan, pa sèlman estetik — tèks fonse sou fon klè (oswa vis-vèrsa) lizib fasilman, pandan koulè sanble (tankou tèks jòn sou fon blan) ka trè difisil pou li, menm si konbinezon an parèt \"bèl\" an prensip.",
+              "Sinifikasyon koulè ka varye selon kilti — pandan nan kèk kontèks blan asosye ak pwòpte ak senplisite, nan lòt kilti li ka asosye ak dèy; konnen odyans vize a ede evite chwa koulè ki ta pote yon mesaj kontrè a sa vle di a yon kontèks kiltirèl espesifik."
+            ],
             "terms": [
               {
-                "term": "Wou koulè",
-                "def": "Yon zouti ki montre relasyon ant diferan koulè, pou ede chwazi konbinezon ki ale byen ansanm."
+                "term": "Wou koulè (Color wheel)",
+                "def": "Dyagram ki òganize koulè yo e ede idantifye konbinezon ki travay byen ansanm."
               },
               {
                 "term": "Koulè konplemantè",
-                "def": "De koulè ki opoze sou wou koulè a, ki kreye yon gwo kontras lè yo ansanm."
+                "def": "Koulè opoze sou wou koulè a, kreye kontras fò ak enèji vizyèl."
               },
               {
                 "term": "Palèt koulè",
-                "def": "Yon seri koulè limite yon design itilize tout tan pou rete konsistan."
+                "def": "Seleksyon limite koulè (2-4) itilize konsistaman nan yon idantite vizyèl."
               }
             ],
-            "example": "Yon biznis ki vle parèt kalm e fyab ka chwazi ble ak vèt nan palèt li, pandan yon lòt ki vle parèt enèjik ka chwazi wouj ak oranj.",
-            "summary": "Chwazi koulè pa senpleman sou gou pèsonèl — li gen rapò ak emosyon ak mesaj yon mak vle voye.",
-            "question": {
-              "q": "Kisa yon \"palèt koulè\" ye?",
-              "options": [
-                "Yon seri koulè limite yon design itilize tout tan",
-                "Yon kalite ekran òdinatè",
-                "Yon kalite polis ekriti",
-                "Yon lojisyèl pou fè kalkil"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis sèvis teknik ta ka chwazi yon palèt ak ble (konfyans, pwofesyonalism) ak yon aksan oranj oswa jòn (enèji, aksyon) pou kominike toulède pwofesyonalism ak dinamism nan materyèl pwomosyonèl yo.\n\nEgzanp anplis: yon flyer ak tèks gri klè sou yon fon blan ka sanble 'elegan' sou ekran yon konsepteur men vin prèske enposib pou li lè enprime oswa gade sou yon telefòn ak limyè solèy dirèk sou li.",
+            "pitfalls": [
+              "Itilize koulè ki gen twò piti kontras ant tèks ak fon (egzanp gri klè sou blan) ki parèt estetik sou yon ekran byen kalibre men ki vin ilizib nan kondisyon reyèl (solèy, enprime, ekran move kalite)."
+            ],
+            "summary": "Chwa koulè itilize wou koulè pou idantifye bon konbinezon, konsidere asosyasyon emosyonèl/kiltirèl, limite a yon palèt koyeran, ak priyorize kontras sifizan pou lizibilite reyèl nan tout kondisyon vizyonaj."
           }
         },
         {
@@ -3827,33 +3827,33 @@
           "ready": true,
           "content": {
             "icon": "typography",
-            "intro": "Tipografi se chwa ak itilizasyon polis ekriti (font) — yon bon chwa tipografi fè tèks fasil pou li e ranfòse karaktè yon design.",
+            "intro": "Tipografi (chwa ak itilizasyon polis ekriti) afekte pwofondman kijan yon mesaj li ak resevwa — yon bon chwa tipografik ka transfòme yon dokiman senp an yon kreyasyon pwofesyonèl, pandan yon move chwa ka kraze menm pi bon kontni an.",
+            "theory": [
+              "De gwo kategori polis egziste: serif (ak ti \"pye\" oswa dekorasyon nan bout lèt yo, tankou Times New Roman) ak sans-serif (san dekorasyon, liy pwòp, tankou Arial oswa Helvetica) — sans-serif jeneralman pi lizib sou ekran dijital, pandan serif souvan prefere pou dokiman enprime fòmèl oswa long tèks.",
+              "Byen jwenn ant maksimòm de oswa twa polis diferan nan yon sèl kreyasyon — youn pou tit/antèt ak yon lòt pou kò tèks la, pa egzanp — kreye yon idantite vizyèl koyeran, pandan itilize twòp polis diferan (plis pase 3) kreye yon aspè brouyon ak enkoyeran.",
+              "Gwosè tèks ak yerachi vizyèl (tit pi gwo pase soutit, soutit pi gwo pase kò tèks) gide je lektè a atravè kontni an nan lòd enpòtans — yon yerachi klè pèmèt yon lektè rapidman idantifye enfòmasyon pi enpòtan yo san li menm bezwen li tout tèks la mo pa mo.",
+              "Espasman ant liy (line spacing/leading) ak ant lèt (letter spacing/kerning) afekte lizibilite konsiderableman — tèks trè sere (ti espasman) ka difisil pou li, pandan tèks trè laj (gwo espasman) ka sanble dekonekte oswa gaspiye espas; bon balans depann de gwosè tèks la ak kontèks itilizasyon an.",
+              "Pou tèks ki pral li sou telefòn (majorite kontni dijital jodi a), tès lizibilite sou yon ti ekran se esansyèl — yon polis ki sanble bèl sou yon gwo ekran òdinatè ka vin difisil pou li nan yon ti gwosè sou yon telefòn, patikilyèman si li gen anpil detay oswa dekorasyon fen."
+            ],
             "terms": [
               {
-                "term": "Polis ak serif",
-                "def": "Polis ak ti \"pye\" sou lèt yo — souvan parèt pi klasik/fòmèl."
+                "term": "Serif / Sans-serif",
+                "def": "De kategori polis prensipal; serif ak dekorasyon nan bout lèt, sans-serif san dekorasyon."
               },
               {
-                "term": "Polis san-serif",
-                "def": "Polis san ti pye — souvan parèt pi modèn, pi klè sou ekran."
+                "term": "Yerachi vizyèl",
+                "def": "Òganizasyon gwosè tèks ki gide je lektè a nan lòd enpòtans (tit, soutit, kò tèks)."
               },
               {
-                "term": "Entèliyay (line-height)",
-                "def": "Espas ant liy tèks yo — twò sere fè lekti difisil."
+                "term": "Espasman (Leading/Kerning)",
+                "def": "Distans ant liy ak ant lèt; afekte lizibilite si twò sere oswa twò laj."
               }
             ],
-            "example": "Pifò sit entènèt itilize polis san-serif (tankou Arial) pou kò tèks la, paske yo pi fasil pou li sou ekran, pandan yon envitasyon maryaj ka itilize yon polis ak serif pou yon ton pi elegant.",
-            "summary": "Chwazi bon polis ak bon espasman fè yon tèks fasil pou li e ranfòse ton jeneral yon design.",
-            "question": {
-              "q": "Ki diferans ant yon polis ak-serif ak yon polis san-serif?",
-              "options": [
-                "Polis ak-serif gen ti \"pye\" sou lèt yo, san-serif non",
-                "Polis san-serif pa gen okenn lèt",
-                "Polis ak-serif se sèlman pou chif",
-                "Pa gen okenn diferans"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon afich ki itilize yon sèl polis sans-serif klè pou tit la ak yon lòt polis konplemantè senp pou kò tèks la parèt pi pwofesyonèl pase youn ak 5 polis diferan ki chak eseye atire atansyon.\n\nEgzanp anplis: yon biznis ki konsevwa yon flyer ak yon polis dekoratif trè elegan pou tout tèks (ensi enfòmasyon kontak) ka dekouvri kliyan potansyèl yo gen difikilte li nimewo telefòn oswa adrès lè yo eseye kontakte yo.",
+            "pitfalls": [
+              "Itilize yon polis dekoratif ki difisil pou li pou enfòmasyon kritik (nimewo telefòn, adrès, pri) — enfòmasyon pratik sa yo ta dwe toujou nan yon polis trè klè e fasil pou li, menm si tit prensipal la itilize yon polis pi atistik."
+            ],
+            "summary": "Tipografi efikas limite a 2-3 polis konplemantè, etabli yon yerachi vizyèl klè pa gwosè, balanse espasman pou lizibilite, ak priyorize klète pou enfòmasyon kritik (kontak, pri) kèlkeswa style dekoratif rès dokiman an itilize."
           }
         },
         {
@@ -3862,33 +3862,29 @@
           "ready": true,
           "content": {
             "icon": "logo",
-            "intro": "Yon logo se senbòl vizyèl ki reprezante yon mak oswa biznis — li dwe senp, fasil pou rekonèt, e travay byen nan diferan gwosè (sou yon kat vizit kou sou yon banyè).",
+            "intro": "Yon logo se reprezantasyon vizyèl santral yon mak oswa biznis — li dwe rekonèt fasilman, memorizab, e aplikab sou plizyè kontèks diferan (sit entènèt, kat biznis, flyer, rezo sosyal) san pèdi klète oswa enpak.",
+            "theory": [
+              "Senplisite se youn nan prensip ki pi enpòtan pou yon logo efikas — yon logo trè senp (panse a sembòl mak gwo konpayi konni yo) jeneralman pi fasil pou rekonèt ak sonje pase youn ak detay konplèks, ki ka pèdi klète lè l rediwi a yon ti gwosè.",
+              "Yon bon logo dwe fonksyone an nwa-e-blan san pèdi idantite oswa klète prensipal li — si yon logo depann konplètman sou koulè espesifik pou w ka konprann sa li ye, li gen pwobableman yon pwoblèm konsepsyon fondalnatal ki ta parèt lè itilize nan yon kontèks ki pa sipòte koulè (tankou enpresyon nwa-e-blan).",
+              "Versatilite (kapasite adapte a diferan kontèks) kritik — yon logo dwe parèt klè kit li trè piti (yon ikòn app) oswa trè gwo (yon panno), sou fon klè oswa fonse, e sou materyèl enprime oswa dijital, kidonk konsepsyon an dwe teste nan plizyè kontèks sa yo anvan finalize.",
+              "Konsepsyon yon logo pa jis sou kreye yon bèl imaj — li dwe reflete pèsonalite ak valè biznis la: yon biznis teknik modèn benefisye plis de yon style klè ak jeyometrik, pandan yon biznis atizanal benefisye plis de yon style pi òganik oswa manyèl ki reflete nati travay la.",
+              "Evite tandans trò pase (trend fatige vit) nan konsepsyon logo pwoteje envestisman alontèm nan idantite mak la — yon logo baze sou prensip konsepsyon solid (senplisite, versatilite) rete pètinan pandan plizyè ane, pandan youn baze sèlman sou yon tandans popilè nan moman an ka parèt demode rapidman."
+            ],
             "terms": [
               {
-                "term": "Logo tèks (wordmark)",
-                "def": "Yon logo ki itilize sèlman non biznis la, byen fòmate."
+                "term": "Senplisite logo",
+                "def": "Prensip ki favorize yon logo trè senp, pi fasil pou rekonèt ak memorize."
               },
               {
-                "term": "Logo senbòl (icon)",
-                "def": "Yon logo ki itilize yon imaj/senbòl olye tèks."
-              },
-              {
-                "term": "Vèsyon monochrome",
-                "def": "Yon vèsyon logo an yon sèl koulè, pou lè l itilize sou background difisil."
+                "term": "Versatilite logo",
+                "def": "Kapasite yon logo rete klè nan plizyè gwosè, fon, ak kontèks diferan."
               }
             ],
-            "example": "Logo yon konpayi tankou Nike se yon senbòl senp (yon \"swoosh\") ki rekonèt menm san non konpayi a ekri — sa montre pisans yon design senp e efikas.",
-            "summary": "Yon bon logo rete senp, rekonèt fasil, e fonksyone byen nan tout gwosè ak kontèks.",
-            "question": {
-              "q": "Ki youn nan karakteristik yon bon logo?",
-              "options": [
-                "Li senp e fasil pou rekonèt nan diferan gwosè",
-                "Li dwe gen anpil ti detay konplike",
-                "Li dwe itilize omwen 10 koulè diferan",
-                "Li dwe chanje chak semèn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon logo konsepte sèlman ak detay fen ki parèt bèl sou yon gwo ekran ka vin yon ti tach konfizyon san fòm klè lè l rediwi a gwosè yon ikòn app sou telefòn — tès rediksyon sa a esansyèl anvan finalize nenpòt logo.\n\nEgzanp anplis: yon biznis Dam's Tech ta benefisye yon logo ki konbine yon fòm jeometrik senp (reprezante presizyon teknik) ak yon koulè ki evoke konfyans ak teknoloji, konsevwa pou l rete klè menm imprime an nwa-e-blan sou yon kat biznis.",
+            "pitfalls": [
+              "Kreye yon logo ak detay konplèks oswa plizyè koulè ki depann sou yo pou klète, san teste si li rete rekonèt e klè lè l rediwi piti oswa enprime an nwa-e-blan."
+            ],
+            "summary": "Yon logo efikas priyorize senplisite, fonksyone an nwa-e-blan, rete klè nan tout gwosè ak kontèks, reflete pèsonalite biznis la, e evite tandans tanporè pou garanti longevite idantite vizyèl mak la."
           }
         },
         {
@@ -3897,33 +3893,29 @@
           "ready": true,
           "content": {
             "icon": "flyer",
-            "intro": "Yon flyer se yon dokiman senp, souvan sou yon paj, ki anonse yon evènman oswa yon sèvis — li dwe transmèt enfòmasyon kle a yon kout je.",
+            "intro": "Yon flyer efikas kominike yon mesaj klè rapidman, konvenk odyans lan, e enkli yon apèl klè a aksyon — konprann estrikti ak prensip debaz yo transfòme yon flyer anba pwomès an yon zouti pwomosyon ki vrèman jenere rezilta.",
+            "theory": [
+              "Yon flyer gen sèlman kèk segonn pou kaptire atansyon yon moun k ap gade l — kidonk mesaj prensipal la (ki biznis la ye, ki ofi li fè) dwe parèt imedyatman klè nan premye kout je, san bezwen li tout tèks la pou konprann pwen esansyèl la.",
+              "Yerachi enfòmasyon klè gide je lektè a — tit gwo ak atiran pou kaptire atansyon, swiv pa yon sou-tit oswa ti deskripsyon ki eksplike ofi a, epi detay pratik (pri, kontak, adrès) nan yon fòma fasil pou jwenn rapidman san chèche.",
+              "Yon sèl apèl a aksyon klè (call-to-action) ta dwe domine yon flyer — di egzakteman sa w vle lektè a fè (\"Rele nou kounye a\", \"Vizite nou nan [adrès]\", \"Eskane kòd sa a pou plis enfòmasyon\") olye bay plizyè opsyon konfizyon ki ta ka diminye efikasite chak youn.",
+              "Imaj ak foto kalite siperyè (ni pwòp pwodui ou, ni foto estòk pwofesyonèl) ogmante konsiderableman kredibilite ak atraksyon yon flyer konpare ak tèks sèl oswa imaj move kalite/pikse — yon sèl bon foto souvan pi efikas pase plizyè foto move kalite ansanm.",
+              "Fòma ak gwosè yon flyer ta dwe apwopriye pou metòd distribisyon vize a — yon flyer pou enprime fizik gen konsiderasyon diferan (rezolisyon pou enpresyon, gwosè estanda papye) pase yon flyer dijital ki pral pataje sèlman sou rezo sosyal oswa WhatsApp."
+            ],
             "terms": [
               {
-                "term": "Flyer",
-                "def": "Yon dokiman pwomosyonèl sou yon paj, souvan enprime oswa pataje dijitalman."
+                "term": "Apèl a aksyon (Call-to-action)",
+                "def": "Enstriksyon klè ki di lektè a egzakteman ki aksyon pou pran (rele, vizite, eskane)."
               },
               {
-                "term": "Enfòmasyon kle",
-                "def": "Dat, kote, ak aksyon pou fè — eleman ki pa dwe janm manke sou yon flyer evènman."
-              },
-              {
-                "term": "Espas blan",
-                "def": "Zòn vid entansyonèl ki anpeche design lan vin twò chaje e difisil pou li."
+                "term": "Yerachi enfòmasyon",
+                "def": "Òganizasyon kontni pa nivo enpòtans, gide je lektè a soti nan tit vè detay."
               }
             ],
-            "example": "Yon flyer pou yon konsè dwe gen non atis la, dat, lè, kote, ak pri antre byen vizib — si moun dwe chèche enfòmasyon sa yo, flyer la echwe nan objektif li.",
-            "summary": "Yon bon flyer transmèt enfòmasyon esansyèl yo (ki, ki kote, ki lè) rapid e klèman.",
-            "question": {
-              "q": "Ki eleman ki pa dwe janm manke sou yon flyer pou yon evènman?",
-              "options": [
-                "Dat, kote, ak lè evènman an",
-                "Yon kantite logo diferan",
-                "Non tout moun ki envite yo",
-                "Istorik konplè biznis la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon flyer efikas pou yon sèvis enstalasyon antèn ta gen yon tit gwo ('Entènèt Satelit Fyab pou Kay Ou'), yon ti deskripsyon kout (sèvis enstalasyon pwofesyonèl), ak yon nimewo telefòn gwo ak klè ak yon apèl dirèk ('Rele Kounye a Pou Yon Devi Gratis').\n\nEgzanp anplis: yon flyer ak twòp enfòmasyon (lis konplè 20 sèvis diferan, plizyè nimewo telefòn, plizyè apèl a aksyon) konfonn lektè a, pandan youn ak yon sèl mesaj klè e yon sèl aksyon demande jenere plis repons.",
+            "pitfalls": [
+              "Mete twòp tèks ak enfòmasyon sou yon sèl flyer, eseye kominike tout sa yon biznis fè nan yon sèl espas — sa diminye enpak e fè lektè a pèdi enterè anvan yo jwenn enfòmasyon ki pi enpòtan pou yo."
+            ],
+            "summary": "Yon flyer efikas kominike yon mesaj klè imedyatman, swiv yon yerachi enfòmasyon lojik, enkli yon sèl apèl a aksyon klè, itilize imaj kalite, e adapte fòma li selon metòd distribisyon (enprime oswa dijital) vize a."
           }
         },
         {
@@ -3931,34 +3923,30 @@
           "title": "Konsepsyon afich pou rezo sosyal.",
           "ready": true,
           "content": {
-            "icon": "social",
-            "intro": "Afich pou rezo sosyal gen pwòp dimansyon ak estil pa yo — yo dwe atire je moun k ap defile vit sou telefòn yo, e rete klè menm sou yon ti ekran.",
+            "icon": "socialpost",
+            "intro": "Afich pou rezo sosyal gen kontrent ak opòtinite diferan pase materyèl enprime tradisyonèl — konprann espesifisite platfòm yo ak atansyon rapid itilizatè yo defile esansyèl pou kreye kontni ki reyèlman kaptire atansyon.",
+            "theory": [
+              "Chak platfòm rezo sosyal (Facebook, Instagram, WhatsApp Status) gen dimansyon ak fòma rekòmande diferan — yon imaj konsevwa pou Instagram (souvan kare) ka parèt mal kadre oswa koupe lè l poste dirèkteman sou yon lòt platfòm san ajisteman, kidonk adapte dimansyon pou chak platfòm vize a enpòtan.",
+              "Atansyon itilizatè rezo sosyal yo trè kout — moun defile rapidman atravè dè santèn pòs chak jou, kidonk yon afich dwe kominike mesaj prensipal li an mwens pase yon segonn pou menm jwenn yon chans kenbe atansyon ase pou lektè a rete gade l pi lontan.",
+              "Tèks sou imaj yo dwe rete minim e trè lizib — kontrèman ak yon flyer kote lektè a gen plis tan li, yon afich rezo sosyal benefisye de yon mesaj kout e enpaktan olye paragraf konplè, ak lejand/deskripsyon tèks konplemantè ki ka ale nan pòs la limenm (pa sou imaj la).",
+              "Koyerans vizyèl atravè plizyè pòs (menm palèt koulè, menm style polis) kreye yon prezans rekonèt sou rezo sosyal yon biznis — moun k ap defile rekonèt pòs yon mak espesifik menm san yo wè non li, senpleman pa estil vizyèl koyeran li itilize.",
+              "Enkli eleman entèaktif oswa ki envite angajman (yon kesyon, yon apèl pou kòmante oswa pataje) jeneralman pèfòme pi byen sou rezo sosyal pase senpleman afiche enfòmasyon san okenn envitasyon pou odyans lan reyaji oswa patisipe nan konvèsasyon an."
+            ],
             "terms": [
               {
-                "term": "Fòma kare/vètikal",
-                "def": "Dimansyon ki pi adapte pou rezo sosyal tankou Instagram/Facebook."
+                "term": "Fòma platfòm",
+                "def": "Dimansyon/rapò aspè rekòmande ki varye selon rezo sosyal (Facebook, Instagram, elatriye)."
               },
               {
-                "term": "Tèks kout",
-                "def": "Mesaj dwe kout e dirèk, paske moun defile vit sou rezo sosyal."
-              },
-              {
-                "term": "Kontras",
-                "def": "Diferans ant koulè tèks ak background, pou tèks la rete lizib sou telefòn."
+                "term": "Koyerans vizyèl",
+                "def": "Itilizasyon konsistan koulè/style atravè plizyè pòs pou kreye yon idantite rekonèt."
               }
             ],
-            "example": "Yon afich Instagram ak twòp tèks, an ti karaktè, pa gen chans fè moun rete gade l plis pase yon segonn — pi bon gen yon sèl mesaj kout ak yon imaj fò.",
-            "summary": "Afich rezo sosyal dwe senp, ak gwo kontras e tèks kout, paske yo gen sèlman yon segonn pou atire atansyon moun k ap defile.",
-            "question": {
-              "q": "Poukisa tèks sou yon afich rezo sosyal dwe rete kout?",
-              "options": [
-                "Paske moun defile vit e pa gen tan li anpil tèks",
-                "Paske rezo sosyal pa aksepte tèks ditou",
-                "Paske tèks long koute plis lajan",
-                "Paske sa ogmante vitès entènèt la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon menm mesaj pwomosyonèl ta dwe adapte diferaman pou Instagram (imaj kare ak tèks minim) konpare ak yon pòs Facebook pi long ak plis tèks deskriptif nan lejand lan, menm si fon mesaj la rete menm.\n\nEgzanp anplis: yon biznis ki poste regilyèman ak menm palèt koulè ak style logo nan kwen chak imaj kreye yon 'siyati vizyèl' ki fè moun rekonèt pòs li menm anvan yo li okenn tèks, senpleman pa estil jeneral la.",
+            "pitfalls": [
+              "Poste menm imaj egzat sou tout platfòm san ajisteman pou dimansyon espesifik chak youn — sa ka lakòz koupaj enpòtan nan imaj la oswa yon aparans mal fòma sou kèk platfòm."
+            ],
+            "summary": "Afich rezo sosyal efikas adapte dimansyon pou platfòm espesifik la, kominike yon mesaj kout ak enpaktan vit, kenbe tèks sou imaj minim, e maintni yon koyerans vizyèl atravè tout pòs pou bati rekonesans mak sou tan."
           }
         },
         {
@@ -3967,33 +3955,29 @@
           "ready": true,
           "content": {
             "icon": "presentation",
-            "intro": "Yon prezantasyon vizyèl byen prepare ede yon odyans konprann ak sonje mesaj ou pi byen — kle a se pa chaje chak dyapo ak twòp enfòmasyon.",
+            "intro": "Prepare yon prezantasyon vizyèl efikas mande plis pase jis mete enfòmasyon sou slide — li mande panse a kijan eleman vizyèl yo sipòte e amelyore mesaj prezantatè a ap kominike vèbalman.",
+            "theory": [
+              "Prensip 'yon lide pa slide' rete fondalnatal — chak slide dwe pote yon sèl mesaj oswa pwen prensipal, pa yon pakèt enfòmasyon dense; sa fòse prezantatè a estriktire panse li klèman ak evite submèje odyans lan ak twòp enfòmasyon an menm tan.",
+              "Minimize tèks sou slide yo ak maksimize eleman vizyèl (imaj, grafik, dyagram senp) transfòme yon slide anba yon 'dokiman li' an yon sipò vizyèl ki konplemante sa prezantatè a ap di vèbalman, olye repete egzakteman menm mo yo.",
+              "Koyerans vizyèl atravè tout prezantasyon an (menm palèt koulè, menm style polis, menm plasman eleman) kreye yon aspè pwofesyonèl ak polí, pandan slide ki chak gen yon style konplètman diferan parèt dezòganize ak amatè.",
+              "Itilizasyon done ak estatistik vizyèl (grafik olye tablo chif brit) rann enfòmasyon konplèks pi rapid pou konprann — yon je ka kaptire yon tandans nan yon grafik senp pi vit pase l ka analize yon tablo ak plizyè santèn chif.",
+              "Prepare pou prezantasyon ki pral bay san okenn kontwòl sou ekipman (yon pwojektè diferan, yon lòt òdinatè) mande teste konpatibilite fòma fichye, gwosè tèks ki rete lizib menm sou yon ekran pi piti, ak gen yon plan B si teknoloji a pa fonksyone jan prevwa."
+            ],
             "terms": [
               {
-                "term": "Yon ide pa dyapo",
-                "def": "Prensip pou mete yon sèl gwo ide sou chak dyapo, pou klète."
+                "term": "Yon lide pa slide",
+                "def": "Prensip ki di chak slide dwe pote yon sèl mesaj prensipal pou efikasite maksimòm."
               },
               {
-                "term": "Sipò vizyèl",
-                "def": "Imaj/grafik ki ranfòse mesaj ou, pa senpleman dekore dyapo a."
-              },
-              {
-                "term": "Repetisyon vizyèl",
-                "def": "Itilize menm estil (koulè, polis) sou tout dyapo pou rete konsistan."
+                "term": "Slide konplemantè (vs repetitif)",
+                "def": "Slide ki sipòte pawòl prezantatè a vizyèlman, olye repete egzakteman menm mo yo."
               }
             ],
-            "example": "Olye ekri yon paragraf konplè sou yon dyapo, pi efikas mete yon tit kout ak yon grafik ki montre done a, pandan moun k ap prezante a eksplike detay yo vèbalman.",
-            "summary": "Yon bon prezantasyon vizyèl sèvi kòm sipò pou moun k ap pale a, pa yon ranplasman pou diskou li.",
-            "question": {
-              "q": "Konbyen gwo ide ki ta dwe genyen sou chak dyapo yon prezantasyon?",
-              "options": [
-                "Youn sèl, pou rete klè",
-                "Omwen 10",
-                "Pa gen limit",
-                "Zewo, sèlman imaj san tèks"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon prezantasyon pou vann yon sèvis ak slide chaje ak paragraf konplè tèks fòse odyans lan chwazi ant li slide a oswa koute prezantatè a, pandan yon slide ak yon sèl imaj fò ak kèk mo kle pèmèt odyans lan konsantre sou sa prezantatè a ap esplike.\n\nEgzanp anplis: yon antreprenè k ap prezante rezilta vant li yo itilize yon sèl grafik evolisyon senp pou montre kwasans sou 12 mwa, olye yon tablo ak 12 ranje chif ki ta pran tan pou odyans lan analize pandan prezantatè a ap pale.",
+            "pitfalls": [
+              "Mete tout diskou prezantatè a mo pa mo sou slide yo, kreye yon sitiyasyon kote odyans lan li pandan prezantatè a pale, san youn ladan yo bay plis valè pase lòt la ta bay pou kont li."
+            ],
+            "summary": "Yon prezantasyon vizyèl efikas swiv 'yon lide pa slide', minimize tèks pou maksimize eleman vizyèl sipòtan, maintni koyerans estilistik, itilize grafik olye tablo chif, e prepare pou enprevi teknik posib pandan prezantasyon an."
           }
         },
         {
@@ -4001,34 +3985,34 @@
           "title": "Konprann fòma PNG, JPG ak SVG.",
           "ready": true,
           "content": {
-            "icon": "fileformat",
-            "intro": "PNG, JPG, ak SVG se twa fòma imaj komen, chak ak itilizasyon ideyal diferan — konnen yo ede w chwazi bon fòma selon sitiyasyon an.",
+            "icon": "imageformat",
+            "intro": "Konprann fòma imaj diferan (PNG, JPG, SVG) ede chwazi bon fòma selon itilizasyon espesifik — yon chwa ki ka afekte kalite vizyèl, gwosè fichye, ak fonksyonalite final yon kreyasyon grafik.",
+            "theory": [
+              "JPG (oswa JPEG) se yon fòma 'konprese' ki redui gwosè fichye konsiderableman men sakrifye yon ti kras kalite — ideyal pou foto reyalis ak anpil koulè ak gradyasyon, men pa sipòte transparans e li ka montre 'atifak' (distòsyon vizib) si konprese twòp.",
+              "PNG se yon fòma ki sipòte transparans (fon transparan, itil pou logo ki dwe plase sou diferan koulè fon) e li konsève kalite san pèt siyifikatif, men li pwodwi fichye pi gwo pase JPG pou menm imaj, patikilyèman pou foto konplèks ak anpil varyasyon koulè.",
+              "SVG (Scalable Vector Graphics) se yon fòma konplètman diferan — olye estoke imaj kòm yon griy pixel (tankou JPG/PNG), li estoke fòma kòm fòmil matematik ki defini fòm yo, sa ki pèmèt li 'ajisteman' a nenpòt gwosè san okenn pèt kalite oswa pikselizasyon, ideyal pou logo ak ikòn.",
+              "Chwazi ant fòma yo depann de kontèks itilizasyon: yon foto pou yon sit entènèt souvan JPG (bon balans kalite/gwosè fichye); yon logo ki bezwen fon transparan oswa k ap redimansyone souvan PNG oswa pi bon toujou SVG; e grafik/ikòn senp beneifisye konsistaman de SVG pou flexibilite gwosè.",
+              "Pou web ak app modèn, konsiderasyon vitès chajman trè enpòtan — fichye imaj twò gwo ralanti chajman yon paj oswa app konsiderableman, kidonk optimize (konprese san pèdi twòp kalite) imaj yo anvan itilize yo sou yon sit entènèt oswa aplikasyon se yon pratik esansyèl."
+            ],
             "terms": [
               {
-                "term": "JPG",
-                "def": "Bon pou foto; fichye pi piti men ka pèdi yon ti kalite (konpresyon)."
+                "term": "JPG/JPEG",
+                "def": "Fòma imaj konprese, bon pou foto reyalis, pa sipòte transparans."
               },
               {
                 "term": "PNG",
-                "def": "Bon pou logo/grafik ak background transparan; kenbe plis kalite."
+                "def": "Fòma imaj ak sipò transparans, kalite wo men fichye pi gwo pase JPG."
               },
               {
-                "term": "SVG",
-                "def": "Fòma vektè ki ka gwosi/redui san pèdi kalite ditou — bon pou logo ak icon."
+                "term": "SVG (Vector)",
+                "def": "Fòma imaj ki itilize fòmil matematik olye pixel; ajisteman a nenpòt gwosè san pèt kalite."
               }
             ],
-            "example": "Yon logo ki dwe parèt sou yon ti icon telefòn e sou yon gwo banyè, san l pèdi kalite, ta dwe konsève an SVG, paske li ka chanje gwosè san deformasyon.",
-            "summary": "Itilize JPG pou foto, PNG pou grafik ak transparans, e SVG pou logo/icon ki bezwen chanje gwosè san pèdi kalite.",
-            "question": {
-              "q": "Ki fòma imaj ki pi bon pou yon logo ki dwe chanje gwosè san pèdi kalite?",
-              "options": [
-                "SVG",
-                "JPG",
-                "MP3",
-                "DOCX"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon logo biznis konsevwa kòm SVG ka itilize nan yon ti ikòn app ak sou yon gwo panno piblisite san okenn pèt kalite, pandan menm logo a kòm JPG ta parèt pikse/flou lè l agrandi twòp.\n\nEgzanp anplis: yon sit entènèt ak foto pwodui kòm PNG san okenn konpresyon ka chaje trè lan pou vizitè yo, pandan konvèti menm foto yo an JPG byen optimize amelyore vitès chajman konsiderableman san pèt kalite vizib pou majorite itilizatè yo.",
+            "pitfalls": [
+              "Itilize PNG pou tout imaj san diskminasyon (ensi gwo foto reyalis) san konsidere gwosè fichye final la — sa ka ralanti konsiderableman yon sit entènèt oswa yon aplikasyon san okenn benefis kalite vizib pou kalite imaj sa a."
+            ],
+            "summary": "JPG konvyen pou foto ak bon konpresyon, PNG pou imaj ki bezwen transparans, ak SVG pou logo/ikòn ki dwe rete klè a nenpòt gwosè; chwazi bon fòma selon itilizasyon amelyore ni kalite vizyèl ni pèfòmans (vitès chajman) final la."
           }
         },
         {
@@ -4037,33 +4021,25 @@
           "ready": true,
           "content": {
             "icon": "banner",
-            "intro": "Yon banyè pwofesyonèl (pou yon sit entènèt oswa yon evènman fizik) dwe transmèt idantite yon mak klèman, ak bon dimansyon pou kote li pral parèt la.",
+            "intro": "Yon banyè pwofesyonèl (pou sit entènèt, evènman, oswa biznis fizik) mande konsiderasyon espesifik sou dimansyon, mesaj, ak kontèks vizyonaj — konprann yo asire yon banyè reyèlman jwe wòl pwomosyonèl li anvizaje a.",
+            "theory": [
+              "Dimansyon yon banyè dwe apwopriye pou kontèks espesifik li a — yon banyè web (souvan trè laj e kout an wotè) gen pwopòsyon konplètman diferan pase yon banyè fizik pou yon devantu biznis (souvan pi gwo ak pwopòsyon diferan), kidonk konnen kote banyè a pral itilize anvan konsevwa l esansyèl.",
+              "Mesaj yon banyè dwe li rapidman — menm plis pase yon flyer, yon banyè souvan wè nan pasaj (yon moun k ap kondwi, defile yon sit) ki bay sèlman yon kout je, kidonk tèks la dwe minim, gwo, e klè san okenn efò pou konprann.",
+              "Pou banyè web espesifikman, vitès chajman enpòtan — yon banyè ki pwodwi tankou yon gwo fichye imaj ralanti chajman paj la antye, kidonk optimizasyon fòma ak konpresyon (gade leson sou fòma PNG/JPG/SVG) patikilyèman kritik pou kontèks sa a.",
+              "Banyè fizik (pou devantu, evènman) mande konsidere kondisyon reyèl vizyonaj — distans tipik ant yon pasan ak banyè a, kondisyon limyè (solèy dirèk ka 'lave' koulè klè), ak dirabilite materyèl si banyè a pral rete ekspoze pandan plizyè semèn oswa mwa.",
+              "Branding koyeran ant yon banyè ak rès materyèl vizyèl biznis la (menm palèt koulè, menm logo, menm style tipografik) ranfòse rekonesans mak ak kredibilite, olye kreye yon pyès izole ki sanble pa gen okenn koneksyon ak idantite vizyèl jeneral biznis la."
+            ],
             "terms": [
               {
-                "term": "Banyè web",
-                "def": "Yon imaj pwomosyonèl ki parèt sou yon sit entènèt, souvan anlè yon paj."
-              },
-              {
-                "term": "Dimansyon estanda",
-                "def": "Gwosè rekòmande pou yon banyè selon kote l ap parèt (sit, rezo sosyal, enprime)."
-              },
-              {
-                "term": "Mak vizyèl",
-                "def": "Itilizasyon konsistan logo, koulè, ak polis yon biznis sou tout materyèl li."
+                "term": "Banyè web vs fizik",
+                "def": "De kontèks banyè trè diferan: web (dimansyon estanda, vitès chajman) vs fizik (distans vizyonaj, dirabilite)."
               }
             ],
-            "example": "Yon banyè web pou yon vant espesyal dwe gen dimansyon ki matche ak espas sit la prevwa pou li, sinon imaj la ka vin koupe oswa deforme.",
-            "summary": "Yon banyè pwofesyonèl respekte dimansyon kote li pral itilize a e rete fidèl ak idantite vizyèl mak la.",
-            "question": {
-              "q": "Poukisa respekte dimansyon estanda yon banyè enpòtan?",
-              "options": [
-                "Pou evite l parèt koupe oswa deforme",
-                "Pou ogmante vitès sit la",
-                "Pou chanje non domèn sit la",
-                "Pou efase lòt imaj sou sit la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis k ap kreye yon banyè pou mete devan biwo li dwe konsidere ke pasan yo ap gade l de yon sèten distans e souvan brèvman — tèks gwo e minim ak kontras fò pi efikas pase yon deskripsyon detaye ki mande rete pre e li pandan plizyè segonn.\n\nEgzanp anplis: yon banyè web pou yon sit vann pwodui ak yon fichye imaj trè gwo ak move optimizasyon ka ajoute plizyè segonn nan tan chajman total paj la, yon pèt potansyèl itilizatè ki ta ka abandone anvan paj la menm fini chaje.",
+            "pitfalls": [
+              "Konsevwa yon banyè ak twòp tèks detaye, panse moun yo gen tan li tout sa li di — kontèks tipik vizyonaj yon banyè (pasaj, kout je rapid) mande yon mesaj trè minim e imedya."
+            ],
+            "summary": "Yon banyè efikas adapte dimansyon ak style a kontèks espesifik li (web oswa fizik), kominike yon mesaj minim e klè pou vizyonaj rapid, optimize pou vitès chajman si se pou web, e rete koyeran ak idantite vizyèl jeneral biznis la."
           }
         },
         {
@@ -4072,33 +4048,33 @@
           "ready": true,
           "content": {
             "icon": "uiux",
-            "intro": "UI (entèfas itilizatè) se jan yon aplikasyon PARÈT; UX (eksperyans itilizatè) se jan li SANTI pou itilize l — toude travay ansanm pou fè yon app fasil e plezan pou itilize.",
+            "intro": "UI (User Interface) ak UX (User Experience) se de konsèp konplemantè men diferan ki gide konsepsyon aplikasyon ak sit entènèt modèn — konprann distenksyon ak koneksyon ant yo esansyèl pou nenpòt moun k ap kreye pwodui dijital itilizab.",
+            "theory": [
+              "UI (Entèfas itilizatè) refere a eleman vizyèl ak entèaktif konkrè yon aplikasyon oswa sit — bouton, koulè, polis, ikòn, aranjman eleman sou ekran an; se 'aparans' pwodui dijital la, sa itilizatè a wè ak touch dirèkteman.",
+              "UX (Eksperyans itilizatè) refere a eksperyans global itilizatè a genyen lè l itilize yon pwodui — eske li fasil pou konprann, eske li akonpli objektif li efikasman, eske li santi satisfezan oswa frustran; se yon konsèp pi laj ki enkli UI men ki ale pi lwen toujou.",
+              "Yon UI trè bèl pa garanti yon bon UX — yon aplikasyon ak bouton elegan men ki pozisyone konfizyon, oswa yon pwosesis ki mande twòp etap pou akonpli yon tach senp, ka gen yon aparans atiran men yon eksperyans itilizasyon frustran e inefikas.",
+              "Tès ak itilizatè reyèl (user testing) se metòd pi efikas pou idantifye pwoblèm UX ki pa t evidan pandan konsepsyon — moun k ap teste yon aplikasyon pou premye fwa souvan dekouvri konfizyon oswa obstak ke konsepteur orijinal la (ki konnen aplikasyon an tankou kò li) pa t ka menm imajine.",
+              "Prensip debaz UX enkli: klète (itilizatè a toujou konnen ki kote li ye ak kisa l ka fè apre), konsistans (menm aksyon toujou pwodwi menm rezilta a, menm eleman gade menm jan atravè aplikasyon an), ak fidbak (sistèm nan konfime imedyatman lè yon aksyon itilizatè a reyisi oswa echwe)."
+            ],
             "terms": [
               {
                 "term": "UI (User Interface)",
-                "def": "Aparans vizyèl yon aplikasyon — bouton, koulè, icon."
+                "def": "Eleman vizyèl ak entèaktif konkrè yon aplikasyon/sit — aparans la."
               },
               {
                 "term": "UX (User Experience)",
-                "def": "Fason jeneral yon itilizatè santi l lè l ap itilize yon aplikasyon — fasil, konfizyon, agreyab."
+                "def": "Eksperyans global itilizatè a genyen — fasilite, satisfaksyon, efikasite itilizasyon."
               },
               {
-                "term": "Flux itilizatè (user flow)",
-                "def": "Chemen yon itilizatè swiv pou akonpli yon travay nan yon app."
+                "term": "Tès itilizatè (User testing)",
+                "def": "Metòd obsève moun reyèl itilize yon pwodui pou idantifye pwoblèm UX envizib pou konsepteur a."
               }
             ],
-            "example": "Yon app ka gen bouton ki trè bèl (bon UI), men si itilizatè a pèdi e pa konn kijan pou l fè yon aksyon senp, UX la pa bon — toude eleman yo enpòtan ansanm.",
-            "summary": "UI se aparans lan, UX se eksperyans jeneral la — yon bon aplikasyon bezwen toude byen fèt.",
-            "question": {
-              "q": "Ki diferans ant UI ak UX?",
-              "options": [
-                "UI se aparans lan, UX se eksperyans jeneral itilizatè a",
-                "Yo se egzakteman menm bagay la",
-                "UI se sèlman pou telefòn, UX sèlman pou òdinatè",
-                "UX se yon kalite kab rezo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aplikasyon bankè ak yon desen trè elegan (bon UI) men kote fè yon senp transfè mande 8 etap konfizyon (move UX) frustre itilizatè yo menm si yo admire aparans vizyèl la okòmansman.\n\nEgzanp anplis: yon biznis k ap kreye yon sit entènèt senp pou kliyan yo pran randevou ta benefisye plis de teste pwosesis la ak 3-4 moun ki pa t enplike nan konsepsyon li, pou idantifye si chak etap klè oswa si gen pwen konfizyon yo pa t prevwa.",
+            "pitfalls": [
+              "Konsantre tout atansyon sou aparans vizyèl (UI) san janm teste oswa panse a eksperyans global itilizasyon (UX) — yon aplikasyon ka bèl men frustran e difisil pou itilize si flux ak lojik dèyè l pa konsevwa ak itilizatè a nan tèt."
+            ],
+            "summary": "UI se aparans vizyèl yon pwodui dijital, UX se eksperyans global itilizasyon li; yon bon UI san bon UX pa sifi, ak tès ak itilizatè reyèl se metòd pi fyab pou idantifye ak korije pwoblèm eksperyans ki pa evidan pou konsepteur orijinal la."
           }
         }
       ]
