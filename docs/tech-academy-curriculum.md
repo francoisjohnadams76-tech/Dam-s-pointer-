@@ -32,7 +32,9 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 >   nan nouvo fòma v2 a, ~3,300 karaktè an mwayèn pou chak leson.
 > - ✅ **Modil 11 — Telefòn ak aparèy mobil** (10 leson): deja nan
 >   nouvo fòma v2 a, ~2,800 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 12-30** (240 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 12 — Materyèl enfòmatik** (10 leson): deja nan nouvo
+>   fòma v2 a, ~2,700 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 13-30** (230 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >

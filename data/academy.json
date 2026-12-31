@@ -3039,33 +3039,37 @@
           "ready": true,
           "content": {
             "icon": "cpu",
-            "intro": "CPU a (processeur) se \"sèvo\" òdinatè a — li egzekite tout kalkil ak enstriksyon pwogram yo mande. Vitès li (gigahertz) ak kantite \"cœur\" li genyen enfliyanse pèfòmans jeneral machin nan.",
+            "intro": "Pwosesè (CPU, Central Processing Unit) se \"sèvo\" yon òdinatè — li egzekite tout enstriksyon ak kalkil ki fè pwogram yo fonksyone. Konprann karakteristik kle li ede chwazi bon òdinatè selon bezwen ak dyagnostike pwoblèm pèfòmans.",
+            "theory": [
+              "Frekans yon pwosesè (mezire an GHz, Gigahertz) endike konbyen \"sik\" kalkil li ka fè pa segonn — pi wo frekans la, pi vit pwosesè a ka teyorikman egzekite enstriksyon, men frekans sèl pa rakonte tout istwa a, paske arkitekti entèn (jenerasyon chip la) afekte efikasite reyèl chak sik.",
+              "Nwayo (cores) yo reprezante kantite \"inite kalkil\" endepandan yon pwosesè genyen — yon pwosesè ak 4 nwayo ka teyorikman egzekite 4 tach separe simultaneman, pandan yon pwosesè ak yon sèl nwayo dwe altène ant tach yo pi vit pou kreye yon ilizyon simultaneyite. Plis nwayo yo itil anpil pou miltitàch ak aplikasyon modèn ki konsevwa pou itilize plizyè nwayo.",
+              "Memwa cache entegre nan pwosesè a (L1, L2, L3) estoke tanporèman done itilize souvan pou akselere aksè yo, byen pi vit pase aksede RAM prensipal la chak fwa — yon pwosesè ak plis cache souvan montre meyè pèfòmans nan tach repetitif menm ak menm frekans ak kantite nwayo.",
+              "Fabrikan prensipal yo (Intel ak AMD pou òdinatè, Qualcomm ak Apple pou mobil) chak gen pwòp achitekti ak fòs — konpare pwosesè diferan fabrikan dwe baze sou tès pèfòmans reyèl (benchmarks) olye sèlman konpare chif frekans oswa kantite nwayo brit, paske efikasite chak achitekti diferan.",
+              "Chofaj (thermal throttling) se yon mekanis pwoteksyon kote yon pwosesè redui otomatikman frekans li lè tanperati a monte twò wo, pou evite domaj — sa eksplike poukisa yon machin ki chofe twòp (akòz move refwadisman) ka vin pèfòme pi ba pase kapasite teyorik li, menm san okenn pwoblèm materyèl pèmanan."
+            ],
             "terms": [
               {
-                "term": "Cœur (core)",
-                "def": "Yon CPU modèn gen plizyè \"cœur\", chak ka trete travay separeman an menm tan."
+                "term": "Frekans (GHz)",
+                "def": "Mezi vitès kalkil yon pwosesè; pi wo a, pi vit teyorikman men pa sèl faktè."
               },
               {
-                "term": "Gigahertz (GHz)",
-                "def": "Inite ki mezire vitès yon processeur — plis GHz, plis enstriksyon pa segond."
+                "term": "Nwayo (Core)",
+                "def": "Inite kalkil endepandan nan yon pwosesè; plis nwayo ede ak miltitàch."
               },
               {
-                "term": "Multitasking",
-                "def": "Kapasite fè plizyè travay an menm tan — amelyore ak plis cœur."
+                "term": "Memwa cache (L1/L2/L3)",
+                "def": "Memwa entegre nan pwosesè a ki akselere aksè done itilize souvan."
+              },
+              {
+                "term": "Thermal throttling",
+                "def": "Redui otomatik frekans pwosesè lè tanperati twò wo, mekanis pwoteksyon kont domaj."
               }
             ],
-            "example": "Yon processeur 4 cœur ka travay sou 4 travay diferan an menm tan (egzanp: jwe mizik, chaje yon paj entènèt, ak kopye yon fichye) pi fasil pase yon processeur 1 sèl cœur.",
-            "summary": "CPU a fè tout kalkil yon òdinatè; plis cœur ak plis GHz li genyen, plis li ka trete anpil travay vit an menm tan.",
-            "question": {
-              "q": "Ki wòl prensipal CPU a jwe nan yon òdinatè?",
-              "options": [
-                "Egzekite kalkil ak enstriksyon pwogram yo",
-                "Konsève foto ak videyo sèlman",
-                "Montre imaj sou ekran an sèlman",
-                "Konekte Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "De pwosesè ak menm frekans (egzanp 3.0 GHz) ka pèfòme trè diferan si youn gen 8 nwayo ak lòt la sèlman 2, patikilyèman pou tach ki itilize plizyè pwogram an menm tan.\n\nEgzanp anplis: yon laptop ki 'ralanti' sèlman apre itilizasyon pwolonje (men rapid okòmansman) montre souvan yon siy thermal throttling akòz move sistèm refwadisman, pa yon pwoblèm pwosesè limenm.",
+            "pitfalls": [
+              "Chwazi yon pwosesè sèlman baze sou frekans (GHz) san konsidere kantite nwayo ak jenerasyon achitekti a — de pwosesè ak menm frekans ka gen pèfòmans reyèl trè diferan."
+            ],
+            "summary": "Pwosesè a mezire pa frekans, kantite nwayo, ak cache entegre, men efikasite reyèl depann de achitekti fabrikan an; chofaj eksesif ka redui pèfòmans otomatikman atravè thermal throttling, menm san pwoblèm materyèl pèmanan."
           }
         },
         {
@@ -3074,33 +3078,33 @@
           "ready": true,
           "content": {
             "icon": "ram",
-            "intro": "RAM (memwa vif) se yon kalite memwa rapid men tanporè — li konsève done pwogram yo bezwen pandan y ap mache, men tout bagay efase lè w etenn aparèy la.",
+            "intro": "RAM (Random Access Memory) se memwa tanporè kote òdinatè a estoke done aplikasyon k ap mache aktyèlman. Konprann wòl ak limit RAM esansyèl pou dyagnostike ralantisman ak konseye bon kantite pou yon itilizasyon espesifik.",
+            "theory": [
+              "RAM diferan de depo pèmanan (disk/SSD) nan sans ke kontni li efase konplètman lè òdinatè a etenn — se poutèt sa travay ki pa sove sou disk pèdi si yon aplikasyon plante oswa kouran koupe sibitman, menm si l te 'ouvri' nan RAM pandan plizyè è.",
+              "Kantite RAM disponib detèmine konbyen aplikasyon ka rete ouvri simultaneman san sistèm nan bezwen 'echanje' (swap) done ak disk la, yon operasyon pi lan ki lakòz ralantisman vizib — lè RAM plen, sistèm nan itilize yon pòsyon disk kòm 'RAM vityèl', men disk la pi lan pase RAM reyèl.",
+              "Vitès RAM (mezire an MHz, egzanp DDR4-3200) afekte tou pèfòmans, menm si enpak li jeneralman mwens dramatik pase kantite total RAM disponib — ogmante kantite RAM souvan ede pi plis pase chanje pou yon RAM pi rapid men menm kantite.",
+              "Jenerasyon RAM yo (DDR3, DDR4, DDR5) pa konpatib fizikman youn ak lòt — yon carte mère ki aksepte DDR4 pa ka itilize baton DDR3 oswa DDR5, menm si yo gen menm fòm jeneral; verifye jenerasyon egzak carte mère a sipòte anvan achte RAM ranplasman oswa siplemantè.",
+              "Pou itilizasyon chak jou nòmal (navigasyon web, dokiman, rezo sosyal), 8 Go RAM souvan sifi; pou miltitàch pi lou (anpil onglè navigatè, editasyon foto/videyo lejè), 16 Go rekòmande; pou travay pwofesyonèl lou (editasyon videyo 4K, devlopman lojisyèl konplèks), 32 Go oswa plis ka nesesè."
+            ],
             "terms": [
               {
-                "term": "RAM",
-                "def": "Memwa tanporè ki kenbe done pwogram aktif yo bezwen rapid."
+                "term": "RAM (Memwa vif)",
+                "def": "Memwa tanporè ki estoke done aplikasyon aktif; efase lè òdinatè etenn."
               },
               {
-                "term": "Gigaoktèt (GB)",
-                "def": "Inite ki mezire kantite RAM yon aparèy genyen."
+                "term": "Swap / Memwa vityèl",
+                "def": "Itilizasyon yon pòsyon disk kòm RAM siplemantè lè RAM reyèl la plen; pi lan pase RAM."
               },
               {
-                "term": "Vole (swap/lag)",
-                "def": "Lè pa gen ase RAM, machin nan ka vin lan oswa aplikasyon fèmen tousèl."
+                "term": "DDR3/DDR4/DDR5",
+                "def": "Jenerasyon RAM diferan, pa konpatib fizikman youn ak lòt."
               }
             ],
-            "example": "Si yon telefòn gen sèlman 2GB RAM, li ka fèmen WhatsApp otomatikman lè w louvri yon lòt gwo aplikasyon, paske pa gen ase espas memwa pou kenbe toude an menm tan.",
-            "summary": "Plis RAM yon aparèy genyen, plis li ka kenbe plizyè aplikasyon aktif an menm tan san vin lan.",
-            "question": {
-              "q": "Kisa ki rive done ki nan RAM lè w etenn yon aparèy?",
-              "options": [
-                "Yo efase, paske RAM se memwa tanporè",
-                "Yo rete pou tout tan menm san kouran",
-                "Yo vin tounen foto",
-                "Yo deplase sou Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon òdinatè ak 4 Go RAM sèlman ap vin trè lan lè w ouvri plis pase 5-6 onglè navigatè an menm tan ak yon dokiman Word, pandan menm machin nan ak 16 Go RAM ta jere menm sitiyasyon san okenn ralantisman pèseptib.\n\nEgzanp anplis: yon kliyan ki vle ajoute RAM nan yon vye laptop dwe tcheke dabò ki jenerasyon (DDR3 oswa DDR4) carte mère a sipòte anvan achte — yon erè komen se achte RAM ki pa konpatib paske li 'sanble menm jan'.",
+            "pitfalls": [
+              "Achte RAM san verifye jenerasyon egzak (DDR3, DDR4, DDR5) carte mère a aksepte — pyès yo ka sanble menm men yo pa fonksyonèlman konpatib ant jenerasyon."
+            ],
+            "summary": "RAM estoke done tanporè aplikasyon aktif; manke RAM lakòz ralantisman akòz swap sou disk pi lan; chwazi kantite RAM selon itilizasyon (8 Go debaz, 16 Go miltitàch, 32+ Go travay lou) ak verifye konpatibilite jenerasyon ak carte mère a."
           }
         },
         {
@@ -3108,34 +3112,34 @@
           "title": "Diferans ant SSD ak HDD.",
           "ready": true,
           "content": {
-            "icon": "storage",
-            "intro": "SSD ak HDD se de kalite depo pèmanan (kenbe done menm lè machin nan etenn), men yo fonksyone diferan: SSD pi rapid e san pati k ap deplase; HDD pi ansyen teknoloji ak pati mekanik anndan l.",
+            "icon": "ssdhdd",
+            "intro": "SSD (Solid State Drive) ak HDD (Hard Disk Drive) se de teknoloji depo diferan ak avantaj ak limit pa yo. Konprann diferans yo ede chwazi bon òdinatè oswa pyès ranplasman selon priyorite (vitès, pri, kapasite).",
+            "theory": [
+              "HDD estoke done sou plak metalik k ap vire (platters) ak yon tèt lekti/ekriti k ap bouje mekanikman pou jwenn done yo — mekanis mekanik sa a limite vitès li konpare ak teknoloji ki pa gen pyès k ap bouje, e li fè HDD pi sansib a chòk fizik (yon tonbe pandan li ap vire ka domaje l pèmanamman).",
+              "SSD estoke done nan chip memwa flash san okenn pyès mekanik k ap bouje — sa fè yo konsiderableman pi rapid (tan demaraj ak chajman aplikasyon redui dramatikman), pi silansye (pa gen bwi mekanik), ak pi rezistan a chòk fizik konpare ak HDD.",
+              "Pri pa gigaoktèt rete lavantaj prensipal HDD sou SSD — pou gwo kantite depo (plizyè teraoktèt) kote vitès pa priyorite absoli (tankou sovgad achiv), yon HDD ofri plis kapasite pou menm pri, pandan SSD rete pi chè pa gigaoktèt men ofri pèfòmans siperyè.",
+              "Yon konfigirasyon ibrid (SSD pou sistèm operasyon ak aplikasyon, HDD pou estokaj gwo fichye ki pa mande vitès) konbine avantaj toulède teknoloji — anpil òdinatè biwo pèmèt enstale toulède kalite disk ansanm, yon aranjman popilè pou balanse vitès ak kapasite san depanse twòp.",
+              "Pou yon vye machin ki ralanti, ranplase yon HDD ak yon SSD se youn nan amelyorasyon ki bay pi gwo rezilta pou pri a — souvan transfòme konplètman eksperyans itilizasyon machin nan san chanje okenn lòt pyès, paske HDD souvan se 'goulo etwat' (bottleneck) prensipal nan pèfòmans jeneral yon sistèm ansyen."
+            ],
             "terms": [
               {
-                "term": "SSD (Solid State Drive)",
-                "def": "Depo ki itilize memwa elektwonik san pati k ap deplase — pi rapid e pi solid."
-              },
-              {
                 "term": "HDD (Hard Disk Drive)",
-                "def": "Depo ansyen teknoloji ak yon disk ki vire ak yon tèt ki li/ekri sou li."
+                "def": "Disk depo tradisyonèl ak plak metalik k ap vire mekanikman; pi bon mache pa gigaoktèt."
               },
               {
-                "term": "Tan demaraj (boot time)",
-                "def": "Konbyen tan yon machin pran pou l demare konplètman."
+                "term": "SSD (Solid State Drive)",
+                "def": "Disk depo san pyès mekanik, plis rapid ak rezistan pase HDD."
+              },
+              {
+                "term": "Konfigirasyon ibrid",
+                "def": "Itilizasyon toulède SSD (sistèm/aplikasyon) ak HDD (estokaj) nan menm machin."
               }
             ],
-            "example": "Yon òdinatè ak SSD ka demare konplètman an 10-15 segonn, pandan yon menm machin ak yon HDD ka pran 1-2 minit, paske SSD li li done yo pi vit.",
-            "summary": "SSD pi rapid, pi solid (san pati mekanik), men souvan pi chè pou menm kapasite pase yon HDD.",
-            "question": {
-              "q": "Ki avantaj prensipal yon SSD genyen sou yon HDD?",
-              "options": [
-                "Li pi rapid e san pati k ap deplase",
-                "Li toujou mwens chè",
-                "Li pa ka kenbe okenn done",
-                "Li mande plis kouran elektrik"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon machin ki pran 3 minit pou l limen ak yon HDD ka vin limen an mwens pase 30 segond apre yon senp chanjman pou yon SSD, san okenn lòt modifikasyon materyèl.\n\nEgzanp anplis: yon biznis k ap achiv santèn videyo sivèyans benefisye plis de yon gwo HDD (2-4 teraoktèt) pou pri rezonab, pandan machin biwo yo k ap egzekite aplikasyon chak jou benefisye plis de yon SSD pou vitès reyaksyon.",
+            "pitfalls": [
+              "Fè defragmantasyon sou yon SSD, panse l ap amelyore pèfòmans tankou sou HDD — operasyon sa a initil sou SSD e ka menm redui lavi l sou tan."
+            ],
+            "summary": "HDD ofri plis kapasite pou pri, pandan SSD ofri vitès ak rezistans siperyè san pyès mekanik; yon konfigirasyon ibrid konbine avantaj toulède, e ranplase yon HDD ak SSD se youn nan amelyorasyon ki bay pi gwo rezilta sou yon vye machin."
           }
         },
         {
@@ -3144,33 +3148,33 @@
           "ready": true,
           "content": {
             "icon": "motherboard",
-            "intro": "Carte mère a se gwo plak santral ki konekte CPU a, RAM la, depo a, ak tout lòt pyès yo ansanm — san li, okenn pyès pa ka kominike ak lòt yo.",
+            "intro": "Carte mère (motherboard) se gwo plak elektwonik santral ki konekte tout lòt pyès yon òdinatè ansanm. Konprann wòl ak limit li esansyèl pou chwazi ak ranplase pyès konpatib, ak pou dyagnostike pwoblèm materyèl fondalnatal.",
+            "theory": [
+              "Chak carte mère gen yon \"soket\" espesifik pou pwosesè a — soket la detèmine ki kalite pwosesè (ki fabrikan, ki jenerasyon) ka konekte fizikman; yon pwosesè Intel pa antre nan yon soket fèt pou AMD, e menm ant jenerasyon menm fabrikan an, soket yo chanje ak tan e pa toujou konpatib.",
+              "Chipset la (yon chip entegre sou carte mère a) kontwole koòdinasyon ant pwosesè, memwa, ak peryferik — li detèmine ki fonksyonalite avanse disponib (kantite pò USB, sipò pou plizyè kat grafik, vitès maksimòm RAM sipòte), menm pou menm soket pwosesè a.",
+              "Fòma carte mère yo (ATX, Micro-ATX, Mini-ITX) detèmine gwosè fizik ak kantite pò/slot disponib — yon fòma pi gwo (ATX) ofri jeneralman plis slot pou ekspansyon (plis RAM, plis kat grafik), pandan yon fòma pi piti (Mini-ITX) ekonomize espas men limite kapasite ekspansyon.",
+              "Pò ak konektè sou carte mère a (SATA pou disk, PCIe pou kat grafik, slot RAM) chak gen limit kantite ak vèsyon — yon carte mère ak sèlman 2 slot RAM limite kapasite memwa maksimòm posib, menm si pwosesè a teyorikman sipòte plis.",
+              "BIOS/UEFI se lojisyèl debaz entegre nan carte mère a ki demare anvan sistèm operasyon an, jere konfigirasyon materyèl debaz (lòd demaraj, paramèt pwosesè/memwa avanse) — aksè a paramèt sa yo (souvan pa yon tèch espesifik pandan demaraj) itil pou dyagnostik avanse oswa konfigirasyon materyèl espesyalize."
+            ],
             "terms": [
               {
-                "term": "Soket (socket)",
-                "def": "Kote presi sou carte mère a kote CPU a enstale."
-              },
-              {
-                "term": "Slot RAM",
-                "def": "Ti pòch sou carte mère a kote baton RAM yo enstale."
+                "term": "Soket pwosesè",
+                "def": "Pwen koneksyon fizik sou carte mère a ki detèmine ki pwosesè konpatib."
               },
               {
                 "term": "Chipset",
-                "def": "Ti sikwi sou carte mère a ki jere kominikasyon ant diferan pyès yo."
+                "def": "Chip entegre ki kontwole koòdinasyon ant pwosesè, memwa, ak peryferik."
+              },
+              {
+                "term": "BIOS/UEFI",
+                "def": "Lojisyèl debaz carte mère a ki demare anvan sistèm operasyon an, jere konfigirasyon materyèl."
               }
             ],
-            "example": "Lè w ap chwazi yon nouvo carte mère, ou dwe verifye li konpatib ak kalite CPU ak RAM ou gen entansyon itilize, paske chak carte mère sipòte sèlman sèten kalite pyès.",
-            "summary": "Carte mère a se pon santral ki konekte tout pyès materyèl yon òdinatè ansanm.",
-            "question": {
-              "q": "Ki wòl carte mère a jwe nan yon òdinatè?",
-              "options": [
-                "Li konekte tout lòt pyès materyèl yo ansanm",
-                "Li konsève foto sèlman",
-                "Li se yon kalite ekran",
-                "Li ranplase Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki vle amelyore yon pwosesè dwe verifye dabò si nouvo pwosesè a konpatib ak soket carte mère aktyèl la — si pa konpatib, ranplase carte mère a limenm nesesè, yon chanjman pi gwo ak pi chè pase sèlman chanje pwosesè a.\n\nEgzanp anplis: yon òdinatè ki pa 'wè' tout 32 Go RAM enstale men sèlman montre 16 Go ka endike yon limit chipset carte mère a, pa yon pwoblèm ak baton RAM yo limenm.",
+            "pitfalls": [
+              "Achte yon nouvo pwosesè san verifye konpatibilite soket ak carte mère aktyèl la anvan — se youn nan erè achte materyèl ki pi komen, souvan dekouvri sèlman lè pwosesè a pa antre fizikman."
+            ],
+            "summary": "Carte mère a konekte tout pyès yon òdinatè atravè soket, chipset, ak pò espesifik ki chak limite konpatibilite ak kapasite; verifye spesifikasyon carte mère a anvan achte oswa ranplase nenpòt lòt pyès enpòtan."
           }
         },
         {
@@ -3179,33 +3183,33 @@
           "ready": true,
           "content": {
             "icon": "gpu",
-            "intro": "Kat grafik (GPU) se yon pyès espesyalize nan trete imaj, videyo, ak animasyon — enpòtan anpil pou jwèt videyo, konsepsyon grafik, ak montaj videyo.",
+            "intro": "Kat grafik (GPU, Graphics Processing Unit) jere tout afichaj vizyèl yon òdinatè. Konprann diferans ant kat entegre ak dedye ede konseye kliyan byen selon bezwen reyèl yo, san fè yo depanse plis pase nesesè.",
+            "theory": [
+              "GPU entegre (integrated) fè pati menm chip ak pwosesè a, pataje memwa ak RAM sistèm nan — yo konsome mwens enèji ak koute mwens, e yo sifi pou itilizasyon debaz (navigasyon, dokiman, videyo estanda), men yo limite pou jwèt modèn oswa editasyon 3D/videyo avanse.",
+              "GPU dedye (dedicated/discrete) se yon kat separe ak pwòp memwa vityèl pa l (VRAM), pwisan anpil pase yon GPU entegre — nesesè pou jwèt modèn, editasyon videyo/foto pwofesyonèl, modelaj 3D, ak aplikasyon AI ki mande kalkil grafik entansif.",
+              "Memwa VRAM (memwa dedye GPU a) detèmine konbyen done vizyèl (teksti, modèl 3D) kat la ka kenbe aksesib rapidman — plis VRAM enpòtan patikilyèman pou rezolisyon ekran wo (4K) ak jwèt/aplikasyon modèn ak gwo done vizyèl.",
+              "Konsomasyon enèji ak chalè yon GPU dedye souvan siyifikatif pi wo pase yon GPU entegre — sa mande yon alimantasyon (PSU) ak kapasite sifizan ak yon sistèm refwadisman adapte, de konsiderasyon ki ogmante konplèksite ak pri total yon machin ak GPU dedye pwisan.",
+              "Pou majorite itilizasyon biwo ak pèsonèl nòmal (navigasyon, Word/Excel, videyo estanda), yon GPU entegre modèn sifi lajman — achte yon GPU dedye chè pou itilizasyon sa yo se yon depans san benefis pratik reyèl, reserve kat dedye yo pou bezwen espesifik ki vrèman mande yo."
+            ],
             "terms": [
               {
-                "term": "GPU (Graphics Processing Unit)",
-                "def": "Pwosesè espesyalize pou kalkil imaj/grafik, separe de CPU a."
-              },
-              {
                 "term": "GPU entegre",
-                "def": "Yon GPU ki fè pati menm chip ak CPU a — bon pou travay debaz, limite pou jwèt lou."
+                "def": "Kat grafik ki fè pati chip pwosesè a, pataje memwa sistèm; sifi pou itilizasyon debaz."
               },
               {
-                "term": "GPU dedye",
-                "def": "Yon kat grafik apa, pi pwisan, pou jwèt/design ki mande plis resous."
+                "term": "GPU dedye (Discrete)",
+                "def": "Kat grafik separe ak pwòp memwa (VRAM), nesesè pou jwèt/travay grafik entansif."
+              },
+              {
+                "term": "VRAM",
+                "def": "Memwa dedye yon GPU itilize pou kenbe done vizyèl aksesib rapidman."
               }
             ],
-            "example": "Yon moun ki fè jwèt videyo modèn oswa montaj videyo pwofesyonèl ap bezwen yon GPU dedye, pandan yon moun ki sèlman navige entènèt ak ekri dokiman ka kontante l ak yon GPU entegre.",
-            "summary": "GPU a trete imaj ak animasyon; GPU dedye pi pwisan pase GPU entegre pou travay grafik lou.",
-            "question": {
-              "q": "Ki travay GPU a espesyalize ladan?",
-              "options": [
-                "Trete imaj, videyo, ak animasyon",
-                "Konsève dokiman tèks sèlman",
-                "Jere konvèsasyon vwa",
-                "Chaje batri a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ki sèlman bezwen òdinatè pou travay biwo ak rezo sosyal pa bezwen depanse plis pou yon GPU dedye — yon GPU entegre modèn jere sa aisèman, pandan lajan an ekonomize a ta pi byen envesti nan plis RAM oswa yon SSD.\n\nEgzanp anplis: yon jèn k ap kòmanse nan editasyon videyo oswa jwèt rekonèt rapidman limit yon GPU entegre lè pwogram yo kòmanse ralanti oswa plante pandan tach grafik entansif, siyal li lè pou konsidere yon mizè GPU dedye.",
+            "pitfalls": [
+              "Achte yon machin ak GPU dedye chè pou yon itilizasyon ki pa mande l (navigasyon, Word, Excel senp) — depans siplemantè sa a pa bay okenn benefis pratik pou kalite tach sa yo."
+            ],
+            "summary": "GPU entegre sifi pou itilizasyon debaz (navigasyon, biwo), pandan GPU dedye ak VRAM pwòp li nesesè pou jwèt modèn, editasyon avanse, ak kalkil grafik entansif; chwazi selon bezwen reyèl evite depans initil."
           }
         },
         {
@@ -3213,34 +3217,34 @@
           "title": "Konprann alimantasyon òdinatè.",
           "ready": true,
           "content": {
-            "icon": "power",
-            "intro": "Alimantasyon an (power supply) konvèti kouran elektrik kay la (AC) an kouran ki konvenab pou pyès anndan òdinatè a (DC) — san li byen chwazi, lòt pyès yo ka domaje.",
+            "icon": "psu",
+            "intro": "Alimantasyon (Power Supply Unit, PSU) konvèti kouran elektrik kay la an kouran pyès enteryè yon òdinatè ka itilize. Konprann wòl ak chwa bon PSU evite pwoblèm enstabilite ak domaj materyèl ki ka koute chè.",
+            "theory": [
+              "PSU a konvèti kouran altène (AC, 110V/220V selon peyi) ki soti nan pri kouran kay la an kouran kontinyèl (DC, divès vòltaj ba tankou 12V, 5V, 3.3V) ke pyès enteryè yo (carte mère, disk, kat grafik) itilize pou fonksyone.",
+              "Kapasite PSU a (mezire an watt) dwe sifizan pou tout pyès machin nan reyini, patikilyèman pou yon kat grafik dedye pwisan ki ka konsome plis pase tout rès sistèm nan ansanm — yon PSU ensifizan ka lakòz redemare san ekspli, enstabilite, oswa menm machin ki pa limen ditou lè chaj la twò wo.",
+              "Sètifikasyon efikasite (80 Plus, ak nivo Bronze, Silver, Gold, Platinum) endike ki pousantaj enèji konsome a PSU a konvèti vrèman an pouvwa itil (olye pèdi an chalè initil) — yon PSU ak pi wo sètifikasyon konsome mwens enèji total pou menm pèfòmans, redui bòdwo elektrisite sou tan long.",
+              "PSU modilè (modular) pèmèt debranche kab ou pa itilize, redui ankonbreman anndan boîtye a ak amelyore sikilasyon lè — konpare ak PSU non-modilè kote tout kab yo tache pèmanamman, menm sa w pa itilize, ki ka jennen sikilasyon lè ak ogmante tanperati jeneral sistèm nan.",
+              "Yon PSU ki defayan oswa k ap chwe se youn nan kòz pi danjere pou lòt pyès materyèl — yon PSU ki bay yon vòltaj iregilye ka domaje carte mère, pwosesè, oswa kat grafik pèmanamman; se poutèt sa envesti nan yon PSU kalite (mak etabli, sètifye) souvan pi enpòtan pase ekonomize sou pri a."
+            ],
             "terms": [
               {
-                "term": "Wat (W)",
-                "def": "Inite ki mezire pwisans yon alimantasyon ka bay."
+                "term": "PSU (Power Supply Unit)",
+                "def": "Konvèti kouran AC kay la an kouran DC pyès enteryè òdinatè a itilize."
               },
               {
-                "term": "AC/DC",
-                "def": "AC se kouran kay la (altène); DC se kouran kontinyèl pyès elektwonik yo bezwen."
+                "term": "Watt (Kapasite PSU)",
+                "def": "Mezi kapasite maksimòm enèji yon PSU ka founi; dwe sifizan pou tout pyès machin nan."
               },
               {
-                "term": "Sètifikasyon (80 Plus)",
-                "def": "Yon sètifika ki montre efikasite yon alimantasyon — mwens gaspiyaj enèji."
+                "term": "Sètifikasyon 80 Plus",
+                "def": "Nivo (Bronze a Platinum) ki endike efikasite konvèsyon enèji yon PSU."
               }
             ],
-            "example": "Yon òdinatè ak yon gwo kat grafik pwisan bezwen yon alimantasyon ak plis wat pase yon senp òdinatè biwo, sinon li ka pa gen ase kouran pou fè tout pyès yo fonksyone ansanm.",
-            "summary": "Alimantasyon an founi kouran kòrèk bay chak pyès; chwazi youn ak ase wat pou bezwen machin nan.",
-            "question": {
-              "q": "Kisa alimantasyon (power supply) yon òdinatè fè?",
-              "options": [
-                "Konvèti kouran kay la an kouran pyès yo ka itilize",
-                "Li konekte Bluetooth la",
-                "Li konsève foto telefòn ou",
-                "Li ranplase RAM"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki ajoute yon kat grafik pwisan sou yon machin ak yon PSU 300W ki te sifizan anvan ka remake redemare san ekspli oswa enstabilite, paske nouvo kat la mande plis pwisans pase PSU a ka founi an sekirite.\n\nEgzanp anplis: yon moun ki achte yon PSU bon mache san sètifikasyon pou yon biznis ki depann de disponibilite kontinyèl machin li yo pran yon risk — yon PSU ki defaye brital ka domaje tout lòt pyès nan machin nan.",
+            "pitfalls": [
+              "Ajoute yon kat grafik pwisan oswa lòt pyès ki konsome anpil enèji san verifye si PSU aktyèl la gen kapasite watt sifizan pou founi li an sekirite."
+            ],
+            "summary": "PSU a konvèti kouran kay la pou pyès enteryè yo itilize; kapasite (watt) dwe sifizan pou tout sistèm nan, sètifikasyon 80 Plus endike efikasite, e yon PSU kalite pwoteje lòt pyès kont domaj ki ta ka koute pi chè pou ranplase."
           }
         },
         {
@@ -3249,33 +3253,33 @@
           "ready": true,
           "content": {
             "icon": "cooling",
-            "intro": "Pyès elektwonik yo chofe lè yo travay; yon sistèm refwadisman (ventilatè, radyatè, elatriye) anpeche yo vin twò cho e domaje tèt yo oswa redui pèfòmans machin nan.",
+            "intro": "Sistèm refwadisman yon òdinatè anpeche pyès enteryè yo chofe twò wo pandan operasyon. Konprann prensip li ede dyagnostike machin ki chofe twòp ak evite domaj pèmanan ki ka vini de yon refwadisman ensifizan.",
+            "theory": [
+              "Chalè se yon pwodwi segondè inevitab tout aktivite elektwonik, e pwosesè ak kat grafik yo se pyès ki jenere plis chalè nan yon sistèm tipik — san yon metòd efikas pou evakye chalè sa a, pyès sa yo ta rive nan tanperati ki fè yo plante oswa menm domaje pèmanamman trè rapid.",
+              "Refwadisman pa lè (air cooling), ki itilize ventilatè ak dissipatè metalik (heatsinks), se metòd pi komen ak pi senp — chalè pwosesè a transfere nan metal la (souvan kwiv oswa aliminyòm, bon kondiktè chalè), epi ventilatè yo evakye chalè sa a andeyò boîtye a.",
+              "Refwadisman pa likid (liquid cooling), ki itilize yon likid k ap sikile nan tib pou transpòte chalè pi efikasman pase lè sèl, ofri meyè pèfòmans pou sistèm ki jenere anpil chalè (pwosesè/GPU pwisan, overclocking) men li pi konplèks e pi chè pou enstale ak antreteni.",
+              "Pat tèmik (thermal paste) aplike ant pwosesè a ak dissipatè a amelyore transfè chalè konsiderableman, ranpli ti espas iregilye ant de sifas metalik yo — ak tan, pat tèmik yo ka seche ak pèdi efikasite, se poutèt sa ranplase l pandan antretyen peryodik sou yon machin ki gen plizyè ane ka amelyore tanperati operasyon konsiderableman.",
+              "Akimilasyon pousyè sou ventilatè ak dissipatè yo se youn nan kòz pi komen degradasyon pèfòmans refwadisman sou tan — pousyè aji tankou yon izolan ki anpeche transfè chalè efikas e ki ka menm bloke wotasyon ventilatè yo, fè netwayaj regilye (chak 6-12 mwa selon anviwònman) yon pati antretyen prevantif esansyèl."
+            ],
             "terms": [
               {
-                "term": "Ventilatè (fan)",
-                "def": "Pyès ki fè lè sikile pou soti chalè anndan machin nan."
+                "term": "Dissipatè (Heatsink)",
+                "def": "Pyès metalik ki absòbe ak gaye chalè pwosesè/GPU a pou ventilatè evakye l."
               },
               {
-                "term": "Pat tèmik",
-                "def": "Yon matyè espesyal ant CPU a ak refwadisè a pou transfere chalè pi byen."
+                "term": "Pat tèmik (Thermal paste)",
+                "def": "Sibstans aplike ant pwosesè a ak dissipatè a pou amelyore transfè chalè."
               },
               {
-                "term": "Throttling",
-                "def": "Lè machin nan diminye vitès li tèt li pou evite twò cho."
+                "term": "Refwadisman likid (Liquid cooling)",
+                "def": "Sistèm ki itilize yon likid k ap sikile pou transpòte chalè pi efikasman pase lè."
               }
             ],
-            "example": "Si yon laptop jwe yon jwèt lou pandan lontan e li kòmanse vin trè cho anba l, li ka otomatikman diminye pèfòmans li (throttling) pou pwoteje pyès anndan l yo.",
-            "summary": "Yon bon sistèm refwadisman pwoteje pyès elektwonik yo e kenbe pèfòmans machin nan estab.",
-            "question": {
-              "q": "Kisa \"throttling\" vle di pou yon òdinatè?",
-              "options": [
-                "Li diminye vitès li tèt li pou evite twò cho",
-                "Li ogmante vitès li san limit",
-                "Li efase tout done yo",
-                "Li chanje koulè ekran an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon laptop ki te mache byen men ki kòmanse plante oswa ralanti anpil apre plizyè ane itilizasyon san janm netwaye, souvan benefisye anpil senpleman pa netwaye pousyè akimile nan ventilatè ak dissipatè a ak ranplase pat tèmik la.\n\nEgzanp anplis: yon moun k ap fè jwèt entansif pandan plizyè è san rete remake tanperati machin nan monte pwogresivman, jiskaske thermal throttling fè pèfòmans jwèt la bese vizibleman — netwayaj ak verifikasyon pat tèmik souvan rezoud pwoblèm sa a.",
+            "pitfalls": [
+              "Neglije netwaye pousyè nan sistèm refwadisman an pandan plizyè ane — akimilasyon pwogresif sa a ka evantyèlman lakòz chofaj eksesif ki redui lavi pyès yo oswa lakòz pàn sibit."
+            ],
+            "summary": "Sistèm refwadisman (pa lè oswa pa likid) evakye chalè pwosesè ak GPU jenere pandan operasyon; pat tèmik amelyore transfè chalè, e netwayaj regilye pousyè se yon pati esansyèl antretyen prevantif pou evite domaj ak chofaj eksesif."
           }
         },
         {
@@ -3284,33 +3288,33 @@
           "ready": true,
           "content": {
             "icon": "display",
-            "intro": "Gen plizyè kalite teknoloji ekran (LCD, LED, OLED) ki chak gen avantaj diferan nan koulè, konsomasyon enèji, ak kalite imaj.",
+            "intro": "Diferan kalite ekran ofri karakteristik vizyèl ak itilizasyon diferan — konprann yo ede konseye kliyan chwazi bon ekran selon bezwen (jwèt, travay grafik, itilizasyon jeneral) ak bidjè.",
+            "theory": [
+              "Teknoloji panno ekran (IPS, VA, TN) chak gen pwòp fòs ak feblès — IPS ofri meyè koulè ak ang vizyon laj, VA ofri pi bon kontras ak nwa pwofon, pandan TN ofri tan reyaksyon pi rapid men koulè ak ang vizyon mwens bon; chwa depann de priyorite itilizasyon an (konsepsyon grafik vs jwèt vitès vs itilizasyon jeneral).",
+              "Rezolisyon ekran (Full HD 1920x1080, Quad HD 2560x1440, 4K 3840x2160) detèmine klète ak kantite detay afiche — pi wo rezolisyon an, pi klè imaj la, men li mande tou pi plis pwisans grafik (GPU) pou afiche kontni fliyid, patikilyèman pou jwèt.",
+              "To rafrechisman (refresh rate, mezire an Hz) endike konbyen fwa ekran an mete ajou imaj la pa segonn — yon ekran estanda 60Hz sifi pou itilizasyon jeneral, pandan ekran 120Hz-144Hz+ ofri mouvman pi fliyid, patikilyèman apresye pou jwèt vitès ak aplikasyon ak mouvman rapid.",
+              "Gwosè ekran (mezire an pous, dyagonal) dwe balanse ak rezolisyon pou yon dansite pixel (PPI) konfòtab — yon gwo ekran ak ba rezolisyon ka montre pikse vizib, pandan yon ti ekran ak trè wo rezolisyon ka fè tèks twò piti pou li konfòtableman san zoum.",
+              "Pou chwa yon ekran, konsidere itilizasyon prensipal: travay biwo ak dokiman benefisye plis de yon gwo ekran ak bon rezolisyon men pa nesesèman wo to rafrechisman, pandan jwèt benefisye plis de to rafrechisman wo e editasyon foto/videyo pwofesyonèl benefisye plis de presizyon koulè (souvan IPS kalite)."
+            ],
             "terms": [
               {
-                "term": "LCD/LED",
-                "def": "Teknoloji ekran komen ki itilize yon limyè dèyè pou klere imaj la."
+                "term": "Panno IPS/VA/TN",
+                "def": "Twa teknoloji panno ekran ak fòs diferan nan koulè, kontras, ak vitès reyaksyon."
               },
               {
-                "term": "OLED/AMOLED",
-                "def": "Teknoloji kote chak piksèl pwodui pwòp limyè l — koulè nwa pi fon, pi bon kontras."
+                "term": "To rafrechisman (Refresh rate)",
+                "def": "Konbyen fwa ekran an mete ajou imaj pa segonn, mezire an Hz; pi wo a pi fliyid mouvman an."
               },
               {
-                "term": "Rezolisyon (HD, Full HD, 4K)",
-                "def": "Kantite piksèl ekran an genyen — plis piksèl, imaj pi netè."
+                "term": "Dansite pixel (PPI)",
+                "def": "Balans ant gwosè ekran ak rezolisyon; detèmine si tèks/imaj parèt klè oswa pikse."
               }
             ],
-            "example": "Yon ekran OLED ka montre yon nwa trè fon (paske piksèl nwa yo senpleman etenn), pandan yon ekran LCD montre yon nwa ki pi gri paske limyè dèyè a toujou limen.",
-            "summary": "Chwazi yon ekran selon bezwen ou: OLED bay pi bon kontras/koulè, LCD/LED souvan mwens chè.",
-            "question": {
-              "q": "Poukisa yon ekran OLED ka montre yon koulè nwa pi fon pase yon LCD?",
-              "options": [
-                "Paske chak piksèl ka etenn konplètman",
-                "Paske li pa gen koulè menm",
-                "Paske li pi gwo toujou",
-                "Paske li mande plis kouran"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon konsepteur grafik benefisye plis de yon ekran IPS ak bon presizyon koulè, pandan yon jwè jwèt konpetitif benefisye plis de yon ekran TN oswa IPS rapid ak to rafrechisman 144Hz+ pou reyaksyon pi vit.\n\nEgzanp anplis: yon kliyan ki achte yon gwo ekran 32 pous ak rezolisyon Full HD sèlman ka remake tèks ak imaj parèt mwens klè pase atant li, konpare ak yon ekran pi piti ak menm rezolisyon, akòz ba dansite pixel la.",
+            "pitfalls": [
+              "Chwazi yon ekran sèlman baze sou gwosè (pous) san konsidere rezolisyon ak dansite pixel — yon gwo ekran ak ba rezolisyon ka bay yon rezilta vizyèl mwens satisfezan pase yon ekran pi piti ak pi wo rezolisyon."
+            ],
+            "summary": "Chwa yon ekran depann de teknoloji panno (IPS/VA/TN), rezolisyon, to rafrechisman, ak balans dansite pixel selon itilizasyon prensipal — travay grafik, jwèt, ak itilizasyon jeneral chak benefisye de priyorite diferan nan karakteristik sa yo."
           }
         },
         {
@@ -3319,33 +3323,33 @@
           "ready": true,
           "content": {
             "icon": "adapter",
-            "intro": "Adaptè ak konektè pèmèt ou konekte aparèy ki pa gen menm kalite pò — egzanp konekte yon laptop modèn (USB-C) ak yon ansyen ekran (HDMI).",
+            "intro": "Adaptè ak konektè yo pèmèt diferan pyès ak aparèy konekte menm lè yo pa gen menm fòma fizik nativman. Konprann yo ede yon teknisyen rezoud pwoblèm konpatibilite san bezwen ranplase tout yon pyès.",
+            "theory": [
+              "Konektè videyo yo (HDMI, DisplayPort, VGA, DVI) chak gen karakteristik diferan — HDMI ak DisplayPort transmèt siyal dijital (imaj ak souvan son ansanm) ak sipò pou rezolisyon/to rafrechisman wo modèn, pandan VGA se yon estanda analog pi ansyen ki limite nan kalite ak rezolisyon.",
+              "Adaptè konvèsyon (egzanp HDMI a VGA, USB-C a HDMI) pèmèt konekte aparèy ak fòma konektè diferan, men konvèsyon ant siyal dijital ak analog (tankou HDMI a VGA) mande yon chip konvèsyon aktif anndan adaptè a, pa senpleman yon chanjman fòm fizik — sa eksplike poukisa kèk adaptè pi chè oswa ka pa fonksyone pou tout konbinezon.",
+              "Dock/hub USB-C ofri yon fason pou ogmante kantite ak varyete pò disponib sou yon laptop modèn ki souvan vin ak trè kèk pò — yon sèl koneksyon USB-C ka bay aksè ak plizyè pò USB-A, HDMI, Ethernet, ak chaj menm tan, itil anpil pou laptop fen modèn ak limite pò natif yo.",
+              "Adaptè alimantasyon (chajè) yo dwe konpatib an tèm vòltaj ak koran, pa sèlman fòma konektè fizik la — itilize yon chajè ak move spesifikasyon elektrik (menm si konektè a antre fizikman) ka domaje aparèy la oswa chaje l trè lan san bay ase pwisans.",
+              "Konèksyon rezo (Ethernet RJ45, konektè fib optik) tou gen varyete fòma ak estanda — konprann diferans ant yo (egzanp kategori kab Ethernet Cat5e, Cat6, Cat6a, ki chak sipòte vitès/distans maksimòm diferan) itil pou chwazi bon kab pou yon enstalasyon espesifik."
+            ],
             "terms": [
               {
-                "term": "Adaptè",
-                "def": "Ti aparèy ki konvèti yon kalite koneksyon an yon lòt."
+                "term": "HDMI / DisplayPort / VGA",
+                "def": "Twa estanda konektè videyo diferan; HDMI/DisplayPort dijital modèn, VGA analog ansyen."
               },
               {
-                "term": "HDMI",
-                "def": "Konektè komen pou konekte yon aparèy ak yon ekran/televizyon pou imaj ak son."
+                "term": "Dock/Hub USB-C",
+                "def": "Aparèy ki ogmante kantite ak varyete pò disponib sou yon laptop ak sèl koneksyon USB-C."
               },
               {
-                "term": "Hub USB",
-                "def": "Yon aparèy ki ogmante kantite pò USB disponib sou yon machin."
+                "term": "Kategori kab Ethernet (Cat5e/6/6a)",
+                "def": "Nivo diferan kab rezo ak vitès/distans maksimòm diferan."
               }
             ],
-            "example": "Yon laptop modèn ki gen sèlman pò USB-C ka bezwen yon adaptè USB-C vè HDMI pou l konekte ak yon pwojektè ki sèlman gen antre HDMI.",
-            "summary": "Adaptè ak hub pèmèt konekte aparèy ki pa gen menm kalite pò/konektè natirèlman.",
-            "question": {
-              "q": "Poukisa yon moun ta bezwen yon adaptè USB-C vè HDMI?",
-              "options": [
-                "Pou konekte yon laptop ak sèlman USB-C ak yon ekran ki gen antre HDMI",
-                "Pou chaje batri telefòn pi vit",
-                "Pou ogmante kantite RAM",
-                "Pou netwaye disk la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki vle konekte yon laptop modèn (sèlman pò USB-C) ak yon ansyen ekran ki gen sèlman pò VGA bezwen yon adaptè USB-C a VGA ak chip konvèsyon aktif, pa senpleman yon adaptè fòm fizik senp.\n\nEgzanp anplis: yon teknisyen k ap enstale rezo pou yon biwo ki bezwen vitès trè wo chwazi kab Cat6a olye Cat5e, menm si pri a pi wo, paske bezwen vitès/distans biwo a depase kapasite kab pi ansyen an.",
+            "pitfalls": [
+              "Itilize yon chajè ki pa gen bon spesifikasyon elektrik (vòltaj/koran) ak yon aparèy, menm lè konektè a sanble antre fizikman — sa ka domaje aparèy la oswa pa chaje l byen."
+            ],
+            "summary": "Adaptè ak konektè pèmèt koneksyon ant aparèy ak fòma diferan (videyo, alimantasyon, rezo); konprann estanda yo (HDMI/VGA, kategori Ethernet) ede chwazi bon solisyon pou yon bezwen espesifik san ranplase tout yon pyès."
           }
         },
         {
@@ -3354,33 +3358,29 @@
           "ready": true,
           "content": {
             "icon": "choose",
-            "intro": "Chwazi yon òdinatè pa senpleman chwazi \"pi chè a\" — li pou matche ak bezwen reyèl ou: travay biwo senp, jwèt, konsepsyon grafik, oswa pwogramasyon chak mande diferan nivo pèfòmans.",
+            "intro": "Chwazi yon òdinatè bon kalite pou yon bezwen espesifik mande balanse plizyè faktè (pèfòmans, pri, pòtabilite, longevite). Konprann apwòch sistematik pou chwa sa a ede konseye kliyan byen selon itilizasyon reyèl yo.",
+            "theory": [
+              "Premye etap se idantifye itilizasyon prensipal la klèman — travay biwo/dokiman senp, konsepsyon grafik/videyo, jwèt, oswa pwogramasyon chak gen bezwen materyèl trè diferan; chwazi baze sou itilizasyon reyèl olye sèlman 'pi bon' spesifikasyon jeneral evite depans initil oswa, okontrè, yon machin ensifizan.",
+              "Bidjè disponib detèmine konpwomi nesesè — pou yon bidjè limite, priyorize pyès ki gen pi gwo enpak sou eksperyans kotidyen (SSD olye HDD, RAM sifizan) souvan pi efikas pase envesti nan pwosesè pi pwisan oswa GPU dedye si itilizasyon an pa mande yo vrèman.",
+              "Pòtabilite kont pèfòmans se yon konpwomi enpòtan — yon laptop fen ak lejè souvan sakrifye yon ti pèfòmans ak posiblite ekspansyon pou mobilite, pandan yon òdinatè desktop ofri plis pèfòmans ak posiblite chanjman pyès pou menm pri, men san mobilite.",
+              "Longevite ak posiblite amelyore pita (upgradability) varye anpil ant modèl — kèk laptop modèn soude RAM ak disk dirèkteman sou carte mère a (enposib chanje pita), pandan lòt ofri slot aksesib pou ajoute RAM oswa chanje disk nan lavni; sa enpòtan pou konsidere si bidjè inisyal limite men bezwen ka grandi.",
+              "Garanti ak sèvis apre vant yo tou yon konsiderasyon pratik, patikilyèman nan yon kontèks kote reparasyon oswa pyès ranplasman an ka difisil jwenn lokalman — yon machin ak yon garanti solid ak sèvis lokal disponib ka vo plis pase yon machin ak spesifikasyon ki pi enpresyonan sou papye men san sipò apre vant fyab."
+            ],
             "terms": [
               {
-                "term": "Bezwen (use case)",
-                "def": "Sa ou vrèman pral fè ak machin nan chak jou."
+                "term": "Upgradability",
+                "def": "Posiblite chanje oswa ajoute pyès (RAM, disk) nan yon machin apre premye achte."
               },
               {
-                "term": "Rapò pri-pèfòmans",
-                "def": "Konbyen pèfòmans ou jwenn pou pri ou peye a."
-              },
-              {
-                "term": "Evolutivite (upgradability)",
-                "def": "Kapasite pou chanje/ajoute pyès (RAM, depo) pita san chanje tout machin nan."
+                "term": "Konpwomi pòtabilite/pèfòmans",
+                "def": "Balans ant mobilite (laptop fen) ak pèfòmans brit (desktop), ki afekte chwa materyèl."
               }
             ],
-            "example": "Yon moun ki fè sèlman trètman tèks ak navigasyon entènèt pa bezwen yon òdinatè ak gwo GPU pou jwèt — li ta pi byen envesti nan plis RAM/SSD pou vitès jeneral olye peye pou pisans li pa pral itilize.",
-            "summary": "Toujou chwazi yon òdinatè selon bezwen reyèl ou, pa sèlman selon pri oswa mak — sa evite gaspiye lajan oswa manke pèfòmans.",
-            "question": {
-              "q": "Ki premye bagay yon moun ta dwe konsidere anvan l achte yon òdinatè?",
-              "options": [
-                "Bezwen reyèl li (ki travay l ap fè ak li)",
-                "Sèlman koulè machin nan",
-                "Si l gen yon enprimant ladan l",
-                "Si l ka vann li apre yon jou"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon etidyan ki bezwen yon machin sèlman pou dokiman, rechèch, ak rezo sosyal pa bezwen menm envestisman ke yon moun k ap fè editasyon videyo pwofesyonèl — konseye yon machin ki koresponn ak bezwen reyèl la ekonomize lajan san sakrifye eksperyans itilizasyon.\n\nEgzanp anplis: yon teknisyen k ap konseye yon biznis ki gen bidjè limite ka rekòmande yon machin ak SSD ak RAM sifizan (pou reyaksyon rapid chak jou) olye yon machin ak pwosesè pi pwisan men HDD ak RAM limite, paske premye konbinezon an ta santi pi rapid nan itilizasyon kotidyen.",
+            "pitfalls": [
+              "Chwazi yon machin baze sèlman sou 'pi wo chif spesifikasyon' san konsidere itilizasyon reyèl la — sa ka lakòz depans initil sou kapasite ki pap janm itilize, pandan negliye aspè pi enpòtan pou bezwen reyèl la (tankou upgradability oswa sèvis apre vant)."
+            ],
+            "summary": "Chwazi yon òdinatè byen mande idantifye itilizasyon reyèl, balanse bidjè ak priyorite (SSD/RAM souvan pi enpòtan pase pwosesè pou itilizasyon jeneral), konsidere konpwomi pòtabilite/pèfòmans ak posiblite amelyore pita, ak evalye sèvis apre vant disponib."
           }
         }
       ]
