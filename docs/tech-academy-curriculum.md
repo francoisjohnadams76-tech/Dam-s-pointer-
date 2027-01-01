@@ -53,7 +53,9 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 >   tout Modil 11-20 (gwoup 10-leson yo).
 > - ✅ **Modil 21 — Word ak dokiman pwofesyonèl** (15 leson): deja nan
 >   nouvo fòma v2 a, ~2,250 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 22-30** (135 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 22 — Excel ak analiz estatistik** (15 leson): deja nan
+>   nouvo fòma v2 a, ~2,170 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 23-30** (120 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >

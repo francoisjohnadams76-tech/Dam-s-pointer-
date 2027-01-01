@@ -6495,30 +6495,30 @@
           "title": "Konprann selil, liy ak kolòn.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Chak selil nan Excel gen yon adrès inik ki konbine lèt kolòn lan ak nimewo liy lan (egzanp C5) — konprann sa se baz pou fè nenpòt kalkil oswa referans nan Excel.",
+            "icon": "cell",
+            "intro": "Selil, liy, ak kolòn se eleman debaz ki konpoze yon fèy kalkil (spreadsheet) tankou Excel — konprann konsèp fondalnatal sa yo se premye etap esansyèl pou itilize efikasman nenpòt zouti fèy kalkil.",
+            "theory": [
+              "Yon fèy kalkil òganize an yon griy — liy (rows, nimewote 1, 2, 3...) vètikal e kolòn (columns, etikèt ak lèt A, B, C...) orizontal, ki kreye yon sistèm referans pou chak pozisyon nan griy la.",
+              "Yon selil (cell) se entèseksyon yon liy ak yon kolòn espesifik — chak selil idantifye pa yon referans inik ki konbine lèt kolòn ak nimewo liy (egzanp A1, B5, C12), pèmèt referans presi a nenpòt pwen nan fèy la.",
+              "Yon selil ka kenbe plizyè tip kontni: tèks (etikèt oswa deskripsyon), nimewo (pou kalkil), oswa fòmil (ekspresyon ki kalkile yon valè baze sou lòt selil yo, gade leson annapre).",
+              "Seleksyon plizyè selil (yon ranje, egzanp A1:A10 pou tout selil ant A1 ak A10) pèmèt aplike aksyon (fòmataj, fòmil) a anpil selil an menm tan, olye chak selil separeman youn pa youn.",
+              "Navigasyon efikas (itilize tach flèch, oswa tape yon referans selil dirèkteman pou ale la) amelyore vitès travay konsiderableman konpare ak klike manyèlman chak fwa pou jwenn yon selil espesifik nan yon gwo fèy ak anpil done."
+            ],
             "terms": [
               {
-                "term": "Adrès selil",
-                "def": "Idantifyan inik yon selil, konbinezon lèt kolòn + nimewo liy (egzanp B3)."
+                "term": "Selil (Cell)",
+                "def": "Entèseksyon yon liy ak yon kolòn, idantifye pa yon referans inik (egzanp A1)."
               },
               {
-                "term": "Plaj (range)",
-                "def": "Yon gwoup selil ansanm, egzanp A1:A10."
+                "term": "Ranje selil (Range)",
+                "def": "Seleksyon plizyè selil ansanm, referanse ak de pwen ekstrèm (egzanp A1:A10)."
               }
             ],
-            "example": "Lè w ekri yon fòmil ki itilize \"=B3\", Excel pran valè ki nan selil B3 egzakteman, kèlkeswa sa li ye — se konsa referans selil mache.",
-            "summary": "Konprann adrès selil ak plaj se premye etap pou fè nenpòt kalkil Excel kòrèkteman.",
-            "question": {
-              "q": "Kisa adrès \"B3\" idantifye nan Excel?",
-              "options": [
-                "Yon selil espesifik, kwazman kolòn B ak liy 3",
-                "Yon nimewo pajinasyon",
-                "Yon kalite grafik",
-                "Yon fonksyon matematik"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon fèy kalkil pou swiv vant chak jou yon mwa ta kenbe dat yo nan kolòn A (A1 jiska A31), ak montan vant korespondan nan kolòn B, chak liy reprezante yon jou espesifik ak vant li.\n\nEgzanp anplis: pou kalkile total vant tout mwa a, yon moun ta seleksyone ranje B1:B31 (tout selil montan vant yo) olye klike chak selil youn pa youn pou aplike yon fòmil sou yo tout.",
+            "pitfalls": [
+              "Eseye antre enfòmasyon ki relasyone nan selil diferan san okenn òganizasyon lojik (egzanp dat ak vant melanje nan menm kolòn) — sa fè analiz ak kalkil pita trè difisil, menm si tout enfòmasyon teknikman prezan nan fèy la."
+            ],
+            "summary": "Yon fèy kalkil òganize an liy ak kolòn, ak selil (entèseksyon yo) idantifye pa referans inik (A1, B5); chak selil ka kenbe tèks, nimewo, oswa fòmil; seleksyon ranje selil pèmèt aplike aksyon a plizyè selil an menm tan efikasman."
           }
         },
         {
@@ -6526,30 +6526,30 @@
           "title": "Itilize fòmil matematik.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Excel ka fè kalkil matematik dirèkteman nan selil yo ak senp fòmil — adisyon, soustraksyon, miltiplikasyon, divizyon — ki kòmanse toujou ak yon siy egal (=).",
+            "icon": "formula",
+            "intro": "Fòmil matematik nan Excel transfòme yon fèy kalkil soti nan yon senp tablo a yon zouti kalkil pwisan — konprann sentaks debaz fòmil yo ouvè pòt pou nenpòt kalkil, soti nan senp jiska konplèks.",
+            "theory": [
+              "Tout fòmil nan Excel kòmanse ak siy '=' (egal), ki di pwogram nan ke sa k ap swiv la se yon kalkil pou fè, olye senpleman tèks oswa nimewo pou afiche dirèkteman.",
+              "Operatè matematik debaz yo (+, -, *, /) fonksyone nan fòmil menm jan ak matematik estanda — '=A1+B1' adisyone valè nan selil A1 ak B1, pandan '=A1*B1' miltipliye yo.",
+              "Referans selil nan fòmil (olye tape nimewo dirèkteman) se kle avantaj fòmil yo — si valè nan A1 chanje, yon fòmil ki referans A1 otomatikman rekalkile, san bezwen chanje fòmil la limenm.",
+              "Lòd operasyon matematik estanda aplike nan fòmil Excel (miltiplikasyon/divizyon anvan adisyon/soustraksyon, sòf si parantèz itilize pou chanje lòd la) — '=A1+B1*C1' miltipliye B1*C1 anvan adisyone A1.",
+              "Kopye yon fòmil nan plizyè selil (glise poignée ranpli a, oswa kopye-kole) ajiste otomatikman referans selil yo relatif a nouvo pozisyon an, pèmèt aplike menm lojik kalkil la rapidman sou anpil liy san reekri fòmil la chak fwa."
+            ],
             "terms": [
               {
-                "term": "Fòmil (formula)",
-                "def": "Yon enstriksyon kalkil ou ekri nan yon selil, ki kòmanse ak =."
+                "term": "Fòmil (Formula)",
+                "def": "Ekspresyon ki kòmanse ak '=' ki kalkile yon valè baze sou operasyon ak/oswa referans selil."
               },
               {
-                "term": "Operatè matematik",
-                "def": "Siy tankou +, -, *, / ki endike ki kalkil pou fè."
+                "term": "Referans relatif",
+                "def": "Referans selil ki ajiste otomatikman lè yon fòmil kopye nan lòt selil."
               }
             ],
-            "example": "Ekri \"=A1+A2\" nan yon selil ap otomatikman montre total valè ki nan A1 ak A2 — si youn nan yo chanje, rezilta a ajiste tèt li.",
-            "summary": "Fòmil debaz (+, -, *, /) kòmanse ak = e pèmèt kalkil otomatik ki ajiste lè done yo chanje.",
-            "question": {
-              "q": "Ak ki siy yon fòmil Excel toujou kòmanse?",
-              "options": [
-                "=",
-                "#",
-                "@",
-                "%"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Pou kalkile total pri ak taks nan yon fakti (pri nan A1, taks nan B1), fòmil '=A1+B1' nan C1 kalkile total la otomatikman, e si pri a (A1) chanje, total la (C1) ajiste otomatikman san modifye fòmil la.\n\nEgzanp anplis: yon fòmil '=B2*C2' nan D2 (pou kalkile kantite * pri inite) ka kopye nan D3, D4, D5... e otomatikman vin '=B3*C3', '=B4*C4', elatriye, aplike menm lojik la sou chak liy san reekri fòmil la manyèlman chak fwa.",
+            "pitfalls": [
+              "Tape yon valè kalkile manyèlman (egzanp '=50') olye itilize yon fòmil ak referans selil (egzanp '=A1+A2') — si done sous yo chanje pita, valè manyèl la pa ajiste otomatikman, mennen nan enfòmasyon ki pa ajou san avètisman."
+            ],
+            "summary": "Fòmil Excel kòmanse ak '=', itilize operatè matematik (+, -, *, /) ak referans selil ki rekalkile otomatikman lè done sous chanje; kopye fòmil ajiste referans relatif otomatikman, pèmèt aplike menm kalkil rapidman sou anpil liy."
           }
         },
         {
@@ -6557,30 +6557,30 @@
           "title": "Itilize fonksyon SUM ak AVERAGE.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "SUM ak AVERAGE se de fonksyon debaz ki trè itilize: SUM adisyone yon seri valè, AVERAGE kalkile mwayèn yo otomatikman.",
+            "icon": "sumaverage",
+            "intro": "SUM ak AVERAGE se de fonksyon Excel pi itilize yo, ki kalkile respektivman total ak mwayèn yon ansanm valè — konpetans debaz ki itil nan prèske nenpòt tab done nimerik.",
+            "theory": [
+              "SUM adisyone tout valè nan yon ranje selil espesifye — '=SUM(A1:A10)' adisyone tout valè de A1 jiska A10, yon altènatif pi rapid e pi fasil pase ekri '=A1+A2+A3+...+A10' manyèlman.",
+              "AVERAGE kalkile mwayèn aritmetik yon ranje valè (total divize pa kantite valè yo) — '=AVERAGE(A1:A10)' bay mwayèn tout valè yo, itil pou konprann tandans santral yon ansanm done.",
+              "Toulède fonksyon yo aksepte yon ranje (A1:A10) oswa plizyè selil/ranje separe pa vigil (A1:A5, B1:B5) — fleksibilite ki pèmèt kalkil sou done ki pa nesesèman nan yon sèl blòk kontinyèl.",
+              "Fonksyon sa yo otomatikman ekskli selil vid nan kalkil yo (pa konte yo kòm zewo) — AVERAGE patikilyèman enpòtan la, paske enkli selil vid kòm zewo ta fose mwayèn nan enkòrèkteman ba.",
+              "Konbine SUM/AVERAGE ak lòt fonksyon (gade leson annapre sou MAX/MIN, ak IF) pèmèt kalkil plis sofistike, tankou mwayèn kondisyonèl (AVERAGEIF) ki kalkile mwayèn sèlman pou valè ki ranpli yon kondisyon espesifik."
+            ],
             "terms": [
               {
                 "term": "SUM",
-                "def": "Fonksyon ki adisyone tout valè nan yon plaj selil."
+                "def": "Fonksyon ki adisyone tout valè nan yon ranje selil espesifye."
               },
               {
                 "term": "AVERAGE",
-                "def": "Fonksyon ki kalkile mwayèn yon seri valè."
+                "def": "Fonksyon ki kalkile mwayèn aritmetik yon ranje valè."
               }
             ],
-            "example": "Pou konnen total lavant yon semèn, `=SUM(B2:B8)` adisyone tout 7 jou yo an yon sèl kou, san w bezwen adisyone yo alamen.",
-            "summary": "SUM ak AVERAGE sove tan pou kalkil debaz ki souvan itilize sou gwo seri done.",
-            "question": {
-              "q": "Kisa fonksyon SUM fè?",
-              "options": [
-                "Li adisyone tout valè nan yon plaj selil",
-                "Li jwenn pi gwo valè a",
-                "Li klase done yo an lòd",
-                "Li chanje koulè selil yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Pou kalkile total vant yon mwa (valè chak jou nan B1:B31), '=SUM(B1:B31)' bay total la imedyatman; '=AVERAGE(B1:B31)' bay vant mwayèn pa jou, itil pou konprann pèfòmans tipik san depann de yon sèl jou eksepsyonèl.\n\nEgzanp anplis: yon lis nòt elèv (A1:A30) ka resevwa yon mwayèn klas ak '=AVERAGE(A1:A30)', pandan '=SUM(A1:A30)' ta bay yon total ki pa vrèman itil nan kontèks nòt (yon total nòt pa gen sans menm jan ak yon mwayèn).",
+            "pitfalls": [
+              "Itilize SUM kote AVERAGE ta pi apwopriye (oswa vis-vèrsa) — egzanp, fè SUM sou yon lis nòt bay yon total ki pa gen sans, pandan AVERAGE ta bay enfòmasyon pi itil (nòt mwayèn klas la)."
+            ],
+            "summary": "SUM adisyone tout valè nan yon ranje; AVERAGE kalkile mwayèn aritmetik yo; toulède ekskli selil vid otomatikman nan kalkil yo; chwazi fonksyon apwopriye a selon kesyon w ap poze a (total ak mwayèn reponn kesyon diferan)."
           }
         },
         {
@@ -6588,30 +6588,30 @@
           "title": "Itilize fonksyon MAX ak MIN.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "MAX ak MIN jwenn rapid pi gwo ak pi piti valè nan yon seri done, san w pa bezwen gade chak chif yon pa yon.",
+            "icon": "maxmin",
+            "intro": "MAX ak MIN idantifye respektivman pi gwo ak pi piti valè nan yon ansanm done — fonksyon senp men trè itil pou idantifye valè ekstrèm nan yon gwo tab done rapidman san chèche manyèlman.",
+            "theory": [
+              "MAX retounen pi gwo valè nimerik nan yon ranje selil — '=MAX(A1:A10)' bay valè ki pi gwo pami tout selil ant A1 ak A10, itil pou idantifye rapidman yon pik oswa yon rekò nan yon seri done.",
+              "MIN fonksyone menm jan ak MAX men pou pi piti valè — '=MIN(A1:A10)' bay valè ki pi piti pami A1 jiska A10, itil pou idantifye pi ba pwen nan yon seri done.",
+              "Toulède fonksyon yo itil pou idantifye valè ekstrèm san bezwen gade manyèlman chak valè youn pa youn nan yon gwo tab done, yon pwosesis ki ta long e siye a erè pou gwo kantite done.",
+              "Konbine MAX/MIN ak fonksyon tankou INDEX/MATCH (fonksyon pi avanse) pèmèt jwenn pa sèlman valè ekstrèm lan, men tou ki liy/kategori espesifik sa a valè a asosye ak li (egzanp, ki jou te gen pi gwo vant la).",
+              "MAX/MIN itil nan kontèks analiz pèfòmans (pi bon/pi move rezilta), jesyon stock (valè ki pi wo/ba), oswa kontwòl kalite (idantifye valè ki ka endike yon pwoblèm si yo twò ekstrèm konpare ak valè tipik)."
+            ],
             "terms": [
               {
                 "term": "MAX",
-                "def": "Fonksyon ki jwenn pi gwo valè nan yon plaj selil."
+                "def": "Fonksyon ki retounen pi gwo valè nimerik nan yon ranje selil espesifye."
               },
               {
                 "term": "MIN",
-                "def": "Fonksyon ki jwenn pi piti valè nan yon plaj selil."
+                "def": "Fonksyon ki retounen pi piti valè nimerik nan yon ranje selil espesifye."
               }
             ],
-            "example": "Pou jwenn ki jou te gen pi gwo lavant nan yon mwa, `=MAX(B2:B32)` montre valè a dirèkteman, san w bezwen eskane 31 chif alamen.",
-            "summary": "MAX ak MIN idantifye ekstrèm (pi gwo/pi piti) nan yon seri done rapidman.",
-            "question": {
-              "q": "Kisa fonksyon MIN jwenn?",
-              "options": [
-                "Pi piti valè nan yon plaj selil",
-                "Mwayèn valè yo",
-                "Total valè yo",
-                "Kantite selil ki gen done"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ki swiv vant chak jou yon mwa ka itilize '=MAX(B1:B31)' pou idantifye rapidman ki jou te gen pi gwo vant la, e '=MIN(B1:B31)' pou idantifye jou ki te pi fèb, enfòmasyon itil pou analize tandans.\n\nEgzanp anplis: yon pwofesè k ap egzamine nòt yon klas ka itilize MAX pou konfime pi bon nòt la (verifye si yon elèv reyèlman fè byen), pandan MIN idantifye nòt pi ba a, ki ka siyale yon elèv ki bezwen èd siplemantè.",
+            "pitfalls": [
+              "Sipoze valè MAX/MIN yon fonksyon retounen otomatikman reprezante yon bon oswa move rezilta — kontèks toujou enpòtan (egzanp, yon valè MIN ba ka dezirab pou depans, men endezirab pou vant)."
+            ],
+            "summary": "MAX ak MIN idantifye rapidman pi gwo ak pi piti valè nan yon ranje selil, san bezwen chèche manyèlman; itil pou analiz pèfòmans, jesyon stock, ak kontwòl kalite; konbine ak lòt fonksyon pèmèt jwenn kontèks siplemantè valè ekstrèm yo."
           }
         },
         {
@@ -6619,30 +6619,30 @@
           "title": "Konprann fonksyon IF.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Fonksyon IF pèmèt Excel pran yon \"desizyon\" otomatik: si yon kondisyon vre, montre yon rezilta; sinon, montre yon lòt.",
+            "icon": "iffunction",
+            "intro": "Fonksyon IF pèmèt Excel pran desizyon otomatik baze sou yon kondisyon — transfòme yon fèy kalkil soti nan yon zouti kalkil senp a yon zouti ki ka aplike lojik kondisyonèl, trè itil pou anpil sitiyasyon pratik.",
+            "theory": [
+              "Sentaks IF gen twa pati: yon kondisyon (tès logik), yon valè si kondisyon an vrè, ak yon valè si kondisyon an fo — '=IF(A1>50, \"Bon\", \"Fèb\")' afiche 'Bon' si A1 pi gwo pase 50, 'Fèb' otreman.",
+              "Operatè konparezon (>, <, >=, <=, =, <>) itilize nan kondisyon an pou konpare valè — chak operatè pèmèt yon tip konparezon espesifik (pi gwo, pi piti, egal, pa egal) selon bezwen espesifik la.",
+              "IF ka 'niche' (yon IF anndan yon lòt IF) pou kreye lojik ak plis pase de rezilta posib — '=IF(A1>=90, \"Ekselan\", IF(A1>=70, \"Byen\", \"Fèb\"))' kreye twa kategori olye de sèlman.",
+              "Konbine IF ak lòt fonksyon (SUM, COUNT, AVERAGE, gade leson anvan ak annapre) kreye kalkil kondisyonèl pwisan — egzanp SUMIF ki adisyone sèlman valè ki ranpli yon kondisyon espesifik.",
+              "IF patikilyèman itil pou otomatize desizyon repetitif (egzanp klasifye anplwaye selon salè, etikèt pwodui selon stock) ki ta mande evalyasyon manyèl chak liy san fonksyon sa a."
+            ],
             "terms": [
               {
-                "term": "IF (SI)",
-                "def": "Fonksyon ki teste yon kondisyon e bay yon rezilta diferan selon si l vre oswa fo."
+                "term": "IF",
+                "def": "Fonksyon ki evalye yon kondisyon e retounen yon valè si vrè, yon lòt si fo."
               },
               {
-                "term": "Kondisyon lojik",
-                "def": "Yon konparezon (egzanp >, <, =) ki bay vre oswa fo kòm rezilta."
+                "term": "IF niche",
+                "def": "Yon fonksyon IF anndan yon lòt IF, pèmèt kreye plis pase de rezilta posib."
               }
             ],
-            "example": "`=IF(B2>=60,\"Reyisi\",\"Echwe\")` montre otomatikman \"Reyisi\" si nòt la 60 oswa plis, sinon \"Echwe\" — san w pa tcheke chak nòt alamen.",
-            "summary": "IF bay Excel kapasite pran yon ti desizyon otomatik selon yon kondisyon ou defini.",
-            "question": {
-              "q": "Kisa fonksyon IF fè nan Excel?",
-              "options": [
-                "Li bay yon rezilta diferan selon si yon kondisyon vre oswa fo",
-                "Li adisyone tout chif yo tout tan",
-                "Li chanje koulè background la",
-                "Li efase done yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon pwofesè ka itilize '=IF(A1>=60, \"Reyisi\", \"Echwe\")' pou klasifye otomatikman chak elèv selon nòt yo (A1) san bezwen evalye manyèlman chak nòt youn pa youn nan yon gwo klas.\n\nEgzanp anplis: yon biznis envantè ka itilize '=IF(B1<10, \"Kòmande ankò\", \"OK\")' pou idantifye otomatikman ki pwodui bezwen rekòmande baze sou kantite stock yo (B1), fasilite jesyon envantè san tcheke manyèlman chak pwodui.",
+            "pitfalls": [
+              "Kreye yon chèn IF niche trè long e konplèks (plis pase 3-4 nivo) — sa vin difisil pou li ak debogaj, souvan pi bon ranplase ak yon fonksyon altènatif pi lizib (tankou IFS, disponib nan kèk vèsyon Excel pi resan) pou anpil kondisyon."
+            ],
+            "summary": "IF evalye yon kondisyon e retounen yon valè si vrè, yon lòt si fo; operatè konparezon defini kondisyon an; IF niche pèmèt plis pase de rezilta; konbine ak lòt fonksyon kreye kalkil kondisyonèl pwisan pou otomatize desizyon repetitif."
           }
         },
         {
@@ -6650,30 +6650,30 @@
           "title": "Itilize filtè ak klasman.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Filtè ak klasman (sort) ede w jwenn ak òganize done nan yon gwo tablo rapid — egzanp wè sèlman lavant pi plis pase yon sèten montan, klase pa dat.",
+            "icon": "filter",
+            "intro": "Filtè ak klasman (filter/sort) pèmèt òganize ak eksplore gwo tab done Excel efikasman, montre sèlman enfòmasyon pètinan oswa reyòganize done nan yon lòd ki fasilite analiz.",
+            "theory": [
+              "Filtè pèmèt montre sèlman liy ki ranpli yon kritè espesifik (egzanp sèlman pwodui ak stock anba yon sèten nivo), kache tanporèman rès liy yo san efase okenn done, yon fason pisan pou konsantre sou enfòmasyon pètinan sèlman.",
+              "Klasman (sort) reyòganize liy yo selon yon kolòn espesifik, swa nan lòd kwasan (A-Z, 1-9) oswa desann (Z-A, 9-1) — itil pou idantifye rapidman valè pi wo/ba oswa òganize alfabetikman.",
+              "Filtè plizyè kritè an menm tan (egzanp sèlman pwodui nan yon kategori espesifik AK ak stock anba yon sèten nivo) pèmèt eksplorasyon pi presi e sible nan gwo ansanm done.",
+              "Klasman pa plizyè nivo (egzanp premye pa kategori, epi nan chak kategori pa pri) kreye yon òganizasyon yerachik ki fasilite analiz done ak plizyè dimansyon enpòtan.",
+              "Toulède fonksyonalite yo tanporè e revèsib — retire yon filtè oswa reklase yon lòt fason pa pèdi okenn done orijinal, pèmèt eksplorasyon lib san risk modifye done sous yo pèmanamman."
+            ],
             "terms": [
               {
-                "term": "Filtè (filter)",
-                "def": "Montre sèlman liy ki satisfè yon kondisyon espesifik, kache lòt yo tanporèman."
+                "term": "Filtè (Filter)",
+                "def": "Zouti ki montre sèlman liy ki ranpli yon kritè espesifik, kache rès yo tanporèman."
               },
               {
-                "term": "Klasman (sort)",
-                "def": "Reòganize liy yo an lòd (kwasan, desann, alfabetik)."
+                "term": "Klasman (Sort)",
+                "def": "Reyòganizasyon liy yo selon yon kolòn, nan lòd kwasan oswa desann."
               }
             ],
-            "example": "Nan yon tablo 500 kliyan, yon filtè ka montre sèlman sa ki nan yon vil espesifik, pandan yon klasman ka mete yo an lòd alfabetik.",
-            "summary": "Filtè ak klasman transfòme yon gwo tablo konfonn an yon vi klè e jere pou egzakteman sa w bezwen gade.",
-            "question": {
-              "q": "Kisa yon \"filtè\" fè nan Excel?",
-              "options": [
-                "Li montre sèlman liy ki satisfè yon kondisyon",
-                "Li efase tout done ki pa itil",
-                "Li kreye yon grafik otomatikman",
-                "Li chanje non kolòn yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ak yon gwo lis envantè ka itilize yon filtè pou montre sèlman pwodui ak stock anba 5 (pou idantifye sa ki bezwen rekòmande), epi klase rezilta yo pa kantite stock kwasan pou wè pwodui ki pi ijan yo an premye.\n\nEgzanp anplis: yon lekòl ak yon lis nòt elèv ka klase lis la pa nòt desann pou idantifye rapidman elèv ki pi byen reyisi yo, oswa filtre pou montre sèlman elèv ak nòt anba 60 ki ta bezwen sipò siplemantè.",
+            "pitfalls": [
+              "Klase yon tab done san seleksyone tout kolòn pètinan yo anvan (egzanp klase sèlman yon kolòn san enkli lòt kolòn asosye) — sa ka 'dezòganize' done yo, separe enfòmasyon ki te dwe rete ansanm pou chak liy."
+            ],
+            "summary": "Filtè montre sèlman liy ki ranpli kritè espesifik, kache rès tanporèman; klasman reyòganize liy yo nan yon lòd (kwasan/desann); toulède revèsib san pèdi done; itil pou eksplore ak analize gwo tab done efikasman."
           }
         },
         {
@@ -6681,30 +6681,26 @@
           "title": "Kreye yon fich prezans.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Yon fich prezans swiv ki jou ak ki lè anplwaye/elèv yo prezan — yon tablo senp ak non, dat, ak estati (prezan/absan) ka ranplase yon kaye papye.",
+            "icon": "attendancesheet",
+            "intro": "Yon fich prezans Excel swiv prezans/absans moun (elèv, anplwaye) sou tan, kombinan selil, fòmil, ak konsèp aprann nan leson anvan yo nan yon aplikasyon konkrè ak pratik.",
+            "theory": [
+              "Estrikti debaz yon fich prezans tipikman gen non moun yo nan yon kolòn, ak dat (chak jou, oswa chak semèn) nan kolòn adisyonèl, ak yon mak (P pou prezan, A pou absan, oswa 1/0) nan entèseksyon chak moun/dat.",
+              "Fòmil SUM (gade leson 168) aplike sou chak liy ka kalkile total jou prezans pou chak moun otomatikman, olye konte manyèlman chak mak prezans nan yon gwo tab done.",
+              "Fonksyon IF (gade leson 170) ka itilize pou idantifye otomatikman moun ak twòp absans (egzanp '=IF(SUM(B2:Z2)<15, \"Atansyon\", \"OK\")' pou siyale moun ak mwens pase 15 jou prezans sou yon peryòd espesifik).",
+              "Kalkil pousantaj prezans (total prezans divize pa total jou posib, gade leson sou pousantaj annapre) bay yon mezi pi estanda ak konparabl pase yon senp kantite total, espesyalman itil lè peryòd yo varye.",
+              "Fòmataj kondisyonèl (conditional formatting, yon fonksyonalite ki chanje koulè yon selil otomatikman selon valè li) ka itilize pou fè absans parèt an wouj vizyèlman, fasilite idantifikasyon rapid patèn san li chak selil endividyèlman."
+            ],
             "terms": [
               {
-                "term": "Fich prezans",
-                "def": "Yon tablo ki swiv prezans moun yo jou pa jou."
-              },
-              {
-                "term": "Kòd estati",
-                "def": "Yon senbòl kout (P/A/R) pou endike prezan, absan, oswa an reta."
+                "term": "Fòmataj kondisyonèl",
+                "def": "Fonksyonalite ki chanje koulè/aparans yon selil otomatikman selon valè li, amelyore vizyalizasyon done."
               }
             ],
-            "example": "Yon pwofesè ka kreye yon fich Excel ak non elèv yo an liy, ak yon kolòn pou chak jou klas la, pou make P (prezan) oswa A (absan) rapid.",
-            "summary": "Yon fich prezans Excel senp fasilite swiv ak kalkil total jou prezans/absans chak moun.",
-            "question": {
-              "q": "Ki itilite yon \"kòd estati\" (egzanp P/A) nan yon fich prezans?",
-              "options": [
-                "Li pèmèt make rapid si yon moun prezan oswa absan",
-                "Li chanje koulè tablo a",
-                "Li kalkile salè otomatikman",
-                "Li efase non moun ki absan yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ak yon fich prezans senp (elèv nan liy, dat nan kolòn, P/A nan selil) ka itilize SUM pou kalkile total jou prezans chak elèv, epi fòmataj kondisyonèl pou fè liy ak twòp absans parèt an wouj otomatikman.\n\nEgzanp anplis: yon biznis ka swiv prezans anplwaye yo menm jan, itilize IF pou idantifye otomatikman anplwaye ki depase yon sèten kantite absans, enfòmasyon itil pou diskisyon manadjman san kalkil manyèl chak mwa.",
+            "pitfalls": [
+              "Kreye yon fich prezans san fòmil otomatik (sèlman mak manyèl P/A san kalkil) — sa mande kalkil manyèl chak fwa yon total oswa pousantaj bezwen, olye fè Excel fè travay sa a otomatikman ak fòmil apwopriye."
+            ],
+            "summary": "Yon fich prezans konbine estrikti klè (non/dat/mak) ak fòmil otomatik (SUM pou total, IF pou alèt, fòmataj kondisyonèl pou vizyalizasyon) pou transfòme swiv prezans soti nan yon tab senp a yon zouti analiz otomatize."
           }
         },
         {
@@ -6712,30 +6708,30 @@
           "title": "Kreye yon fich salè.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Yon fich salè kalkile konbyen chak anplwaye dwe touche, baze sou orè travay, salè oswa, ak dediksyon si genyen — Excel ka otomatize anpil nan kalkil sa yo.",
+            "icon": "payslip",
+            "intro": "Yon fich salè Excel kalkile otomatikman salè anplwaye yo baze sou orè travay, to salè, ak dediksyon, redui erè manyèl ak ekonomize tan konsiderableman konpare ak kalkil a lamen chak mwa.",
+            "theory": [
+              "Estrikti debaz gen kolòn pou enfòmasyon debaz (non anplwaye, to salè pa lè oswa salè fiks), orè travay (kantite èdtan travay, souvan soti nan fich prezans, gade leson anvan), ak kalkil final (salè brit, dediksyon, salè net).",
+              "Fòmil matematik senp (gade leson 167) kalkile salè brit (to salè × kantite èdtan, oswa salè fiks si aplikab) ak dediksyon (taks, asirans, elatriye selon règ espesifik aplikab) otomatikman.",
+              "Fonksyon IF (gade leson 170) ka jere ka espesyal tankou sipleman (si èdtan travay depase yon sèten sèy, kalkile yon to diferan pou èdtan siplemantè yo) olye menm fòmil senp pou tout sitiyasyon.",
+              "Vizyalizasyon klè kalkil yo (chak etap kalkil nan yon kolòn separe, olye yon sèl fòmil konplèks opak) fasilite verifikasyon ak koreksyon si yon erè dekouvri, pase si tout kalkil la kache nan yon sèl fòmil konplike.",
+              "Konfidansyalite (gade Modil 19 sou jesyon anplwaye) patikilyèman enpòtan pou fich salè — aksè a fichye sa a ta dwe limite sèlman a moun ki bezwen wè enfòmasyon salè sansib sa a pou rezon travay espesifik."
+            ],
             "terms": [
               {
                 "term": "Salè brit",
-                "def": "Total lajan anvan dediksyon yo."
+                "def": "Montan total kalkile anvan okenn dediksyon (taks, asirans, elatriye)."
               },
               {
-                "term": "Dediksyon",
-                "def": "Montan yo retire (egzanp asirans, taks) anvan peman final la."
+                "term": "Salè net",
+                "def": "Montan final yon anplwaye resevwa apre tout dediksyon yo retire de salè brit la."
               }
             ],
-            "example": "Yon fòmil Excel ka kalkile otomatikman salè final yon anplwaye lè w antre sèlman kantite èdtan li travay ak salè orè li.",
-            "summary": "Yon fich salè byen bati ak fòmil otomatik diminye erè kalkil manyèl e sove tan chak peryòd peman.",
-            "question": {
-              "q": "Kisa \"salè brit\" reprezante?",
-              "options": [
-                "Total lajan anvan dediksyon yo",
-                "Lajan final apre tout dediksyon",
-                "Kantite èdtan travay la",
-                "Pri yon pwodwi"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis ak 10 anplwaye ka itilize yon fich salè Excel senp ki kalkile otomatikman salè brit (to × èdtan), dediksyon (yon pousantaj fiks), ak salè net pou chak anplwaye, olye kalkile chak youn manyèlman sou yon kalkilatris.\n\nEgzanp anplis: yon fòmil ak IF ka kalkile otomatikman yon to siplemantè pou anplwaye ki travay plis pase 40 èdtan nan yon semèn, aplikan règ konplèks sa a konsistan pou tout anplwaye san kalkil manyèl pou chak ka espesyal.",
+            "pitfalls": [
+              "Kenbe yon fich salè ak aksè ouvè a tout moun nan yon biznis (olye limite aksè a sèlman moun otorize) — done salè se enfòmasyon trè sansib ki mande pwoteksyon apwopriye pou evite tansyon oswa pwoblèm konfyans ant anplwaye yo."
+            ],
+            "summary": "Yon fich salè kalkile otomatikman salè brit, dediksyon, ak salè net baze sou to salè ak èdtan travay, ak fonksyon IF pou jere ka espesyal (sipleman); vizyalizasyon klè chak etap kalkil ak kontwòl aksè apwopriye (konfidansyalite) esansyèl."
           }
         },
         {
@@ -6743,34 +6739,26 @@
           "title": "Kreye yon tablo depans ak revni.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Yon tablo depans ak revni swiv lajan ki antre (revni) ak lajan ki sòti (depans), pou konnen si yon moun/biznis ap fè benefis oswa pèt.",
+            "icon": "budgettable",
+            "intro": "Yon tablo depans ak revni Excel swiv finans yon moun, fanmi, oswa biznis, bay yon vi klè sou antre ak sòti lajan pou pran desizyon finansye pi enfòme, yon zouti debaz itil nan jesyon finansye pèsonèl oswa biznis.",
+            "theory": [
+              "Estrikti debaz separe klèman revni (antre lajan — salè, vant, lòt sous) ak depans (sòti lajan — lwaye, manje, transpò), souvan ak yon kolòn kategori pou gwoupman (egzanp 'Manje', 'Transpò', 'Lwaye') pou analiz pi presi.",
+              "Fòmil SUM (gade leson 168) pou chak kategori ak pou total jeneral revni ak depans bay yon vi rapid sou sitiyasyon finansye, san bezwen kalkil manyèl chak fwa w vle konnen yon total.",
+              "Kalkil balans (revni total mwens depans total) montre si yon peryòd (mwa, semèn) te pozitif (plis antre pase sòti) oswa negatif (plis sòti pase antre), enfòmasyon kritik pou jesyon finansye sen.",
+              "Klasifikasyon pa kategori (gade leson sou filtè/klasman) pèmèt idantifye ki kategori depans ki pran pi gwo pòsyon bidjè a, enfòmasyon itil pou idantifye opòtinite redui depans si nesesè.",
+              "Swiv sou plizyè mwa (yon tablo separe oswa kolòn adisyonèl pou chak mwa) pèmèt idantifye tandans sou tan (gade Modil 16 sou analiz estatistik), pa jis yon foto yon sèl moman."
+            ],
             "terms": [
               {
-                "term": "Revni",
-                "def": "Tout lajan ki antre — lavant, salè, elatriye."
-              },
-              {
-                "term": "Depans",
-                "def": "Tout lajan ki sòti — acha, bòdwo, elatriye."
-              },
-              {
-                "term": "Balans (solde)",
-                "def": "Diferans ant revni ak depans — pozitif si revni plis gwo."
+                "term": "Balans (Revni - Depans)",
+                "def": "Diferans ant total revni ak total depans nan yon peryòd, montre si sitiyasyon pozitif oswa negatif."
               }
             ],
-            "example": "Yon fanmi ka swiv tout depans li chak mwa nan yon tablo senp, e wè imedyatman si yo depanse plis pase sa yo touche.",
-            "summary": "Yon tablo depans/revni byen fèt bay yon vi klè sou sante finansye yon moun oswa yon biznis.",
-            "question": {
-              "q": "Kisa yon \"balans\" pozitif vle di nan yon tablo depans/revni?",
-              "options": [
-                "Revni yo pi gwo pase depans yo",
-                "Depans yo pi gwo pase revni yo",
-                "Pa gen okenn done ankò",
-                "Tout lajan an depanse"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon fanmi ki kenbe yon tablo senp ak revni (salè) ak depans pa kategori (manje, lwaye, transpò, lòt) chak mwa ka idantifye rapidman si yo depanse plis pase yo antre, ak ki kategori ki pran pi gwo pòsyon bidjè a.\n\nEgzanp anplis: yon ti biznis ki swiv depans ak revni chak mwa sou yon peryòd 6 mwa ka idantifye yon tandans (egzanp depans transpò k ap ogmante chak mwa), pèmèt yo investige poukisa ak aji anvan sa vin yon pwoblèm pi gwo.",
+            "pitfalls": [
+              "Kenbe revni ak depans melanje nan menm kolòn san distenksyon klè oswa kategori — sa fè analiz (ki kategori depans ki pi gwo, ki balans final) trè difisil, menm si tout enfòmasyon teknikman prezan kòmsadwa."
+            ],
+            "summary": "Yon tablo depans/revni separe klèman antre ak sòti lajan pa kategori, ak SUM pou total chak kategori ak balans jeneral; swiv sou plizyè mwa idantifye tandans, ak klasifikasyon pa kategori idantifye opòtinite redui depans si nesesè."
           }
         },
         {
@@ -6778,30 +6766,26 @@
           "title": "Kreye yon tablo envantè.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Yon tablo envantè nan Excel swiv kantite chak pwodwi yon biznis genyen, pri yo, ak valè total stock la — itil pou jesyon ak kòmand nouvo materyèl.",
+            "icon": "inventorytable",
+            "intro": "Yon tablo envantè Excel swiv pwodui yon biznis genyen, kantite, ak valè yo — yon zouti pratik ki aplike konsèp fòmil ak fonksyon nou te aprann nan yon kontèks jesyon envantè konkrè (gade Modil 19, leson 134).",
+            "theory": [
+              "Estrikti debaz gen kolòn pou non pwodui, kantite stock aktyèl, pri inite, ak valè total (kantite × pri, kalkile ak yon fòmil senp, gade leson 167) pou chak pwodui nan envantè a.",
+              "Fonksyon IF (gade leson 170) ka idantifye otomatikman pwodui ak stock ba (egzanp '=IF(B2<5, \"Kòmande ankò\", \"OK\")'), kreye yon sistèm alèt vizyèl san verifye manyèlman chak liy.",
+              "SUM total valè tout envantè a (gade leson 168) bay yon chif global sou valè total envantè biznis la genyen, enfòmasyon itil pou konprann kapital envesti nan stock yo.",
+              "Klasman (gade leson 171) pa valè oswa kantite stock pèmèt idantifye rapidman pwodui ki pi valab oswa pwodui ak pi gwo/pi piti kantite, fasilite priyorizasyon atansyon sou pwodui ki pi enpòtan yo.",
+              "Mizajou regilye (chanje kantite stock chak fwa gen yon vant oswa livrezon) kenbe tab la ajou e itil — yon tab envantè ki pa ajou pèdi valè li anpil, paske li pa reflete reyalite aktyèl stock la ankò."
+            ],
             "terms": [
               {
-                "term": "Kantite an stock",
-                "def": "Konbyen inite yon pwodwi espesifik ki disponib kounye a."
-              },
-              {
-                "term": "Valè total stock",
-                "def": "Kantite × pri inite, pou konnen konbyen lajan ki envesti nan stock la."
+                "term": "Valè envantè",
+                "def": "Kantite yon pwodui miltipliye pa pri inite li, reprezante valè total stock yon pwodui."
               }
             ],
-            "example": "Yon fòmil `=kantite*pri` nan chak liy pèmèt Excel kalkile otomatikman valè total chak pwodwi nan stock la, ak yon total jeneral anba.",
-            "summary": "Yon tablo envantè byen bati bay vizibilite klè sou sa yon biznis genyen e konbyen li vo.",
-            "question": {
-              "q": "Kijan ou kalkile valè total stock yon sèl pwodwi?",
-              "options": [
-                "Kantite × pri inite",
-                "Kantite + pri inite",
-                "Pri inite sèlman",
-                "Kantite sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon magazen ak yon tablo envantè Excel senp ka jwenn imedyatman valè total stock yo genyen (SUM tout valè envantè), ak yon lis klè ki pwodui bezwen rekòmande (filtre pa etikèt 'Kòmande ankò' jenere ak IF).\n\nEgzanp anplis: yon biznis ki klase envantè yo pa valè total (kantite × pri) ka idantifye ki pwodui reprezante pi gwo envestisman kapital yo, enfòmasyon itil pou desizyon sou ki pwodui priyorize nan jesyon envantè ak sekirite.",
+            "pitfalls": [
+              "Pa mete ajou tablo envantè a regilyèman apre chak vant/livrezon — sa mennen nan yon divergans ant sa tablo a montre ak reyalite aktyèl stock la, fè desizyon baze sou enfòmasyon obsolèt ak potansyèlman pwoblematik."
+            ],
+            "summary": "Yon tablo envantè swiv non pwodui, kantite stock, pri, ak valè total (kalkile otomatikman), ak IF pou alèt stock ba, SUM pou valè total envantè, ak klasman pou priyorizasyon; mizajou regilye kritik pou rete itil e presi."
           }
         },
         {
@@ -6809,30 +6793,30 @@
           "title": "Konprann pousantaj ak pwopòsyon.",
           "ready": true,
           "content": {
-            "icon": "excel",
-            "intro": "Pousantaj ak pwopòsyon ede konpare valè youn ak lòt yon fason fasil pou konprann — tankou \"30% nan elèv yo reyisi\" olye jis di yon chif brit.",
+            "icon": "percentage",
+            "intro": "Pousantaj ak pwopòsyon se fòm matematik esansyèl pou konpare, analize, ak kominike done nan Excel klèman — konprann kijan pou kalkile yo kòrèkteman evite erè komen ki mennen nan entèpretasyon move.",
+            "theory": [
+              "Yon pousantaj reprezante yon pòsyon sou 100, kalkile ak fòmil '(pati/total) × 100' — pou afiche dirèkteman kòm pousantaj nan Excel, fòma selil la kòm 'Pousantaj' otomatikman miltipliye valè a pa 100 e ajoute siy '%'.",
+              "Pwopòsyon (yon fraksyon ki konpare de kantite) ak pousantaj reprezante menm konsèp fondalnatal men ak diferan prezantasyon — 0.25, 1/4, ak 25% reprezante egzakteman menm valè a, jis eksprime diferamman.",
+              "Chanjman pousantaj (pa egzanp, vant ki ogmante de 100 a 120) kalkile ak fòmil '((nouvo valè - ansyen valè) / ansyen valè) × 100' — nan egzanp sa a, (120-100)/100 × 100 = 20% ogmantasyon.",
+              "Erè komen nan kalkil pousantaj gen ladan konfonn 'pousantaj de total' ak 'pousantaj chanjman' (de konsèp diferan ki mande fòmil diferan), ak konfizyon ant yon ogmantasyon pousantaj pwen (pwen pousantaj) ak yon ogmantaasyon pousantaj relatif.",
+              "Vizyalizasyon pousantaj (gwafik sikilè, gade leson annapre) fasilite konpreyansyon rapid pwopòsyon relatif, espesyalman itil lè w ap konpare plizyè kategori youn ak lòt nan yon sèl vi senp."
+            ],
             "terms": [
               {
-                "term": "Pousantaj",
-                "def": "Yon fraksyon eksprime sou baz 100 — egzanp 25% = 25 sou 100."
+                "term": "Pousantaj de chanjman",
+                "def": "Kalkil ki montre konbyen yon valè chanje relatif a valè orijinal li, kòm yon pousantaj."
               },
               {
-                "term": "Pwopòsyon",
-                "def": "Relasyon ant yon pati ak tout antye a."
+                "term": "Pwen pousantaj",
+                "def": "Diferans dirèk ant de pousantaj (egzanp de 20% a 25% se 5 pwen pousantaj, pa 25% ogmantasyon)."
               }
             ],
-            "example": "Si 15 sou 50 elèv echwe yon tès, sa reprezante 30% — pi fasil pou konprann enpak la pase jis di \"15 elèv echwe\" san kontèks total la.",
-            "summary": "Pousantaj mete yon chif nan kontèks, fè l pi fasil pou konpare ak konprann.",
-            "question": {
-              "q": "Si 10 sou 40 moun reponn wi nan yon sondaj, ki pousantaj sa reprezante?",
-              "options": [
-                "25%",
-                "10%",
-                "40%",
-                "100%"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ki vann 80 inite nan yon kategori sou yon total 200 inite vann ka kalkile pousantaj kategori sa a reprezante ak '(80/200)×100 = 40%', enfòmasyon ki pi fasil konprann e konpare pase rapòte sèlman '80 sou 200'.\n\nEgzanp anplis: si yon to echèk pase de 5% a 7%, sa se yon ogmantasyon de 2 pwen pousantaj, men yon ogmantasyon relatif de 40% (2/5 × 100) — de fason diferan pou dekri menm chanjman an, chak apwopriye selon kontèks la.",
+            "pitfalls": [
+              "Konfonn yon chanjman an 'pwen pousantaj' ak yon chanjman pousantaj relatif — di yon to 'ogmante pa 2%' lè li reyèlman ogmante de 2 pwen pousantaj (ki ka reprezante yon chanjman relatif trè diferan) ka mennen nan malkonpreyansyon siyifikatif."
+            ],
+            "summary": "Pousantaj ak pwopòsyon reprezante menm konsèp (yon pòsyon sou yon total); kalkil pousantaj chanjman diferan de pousantaj de total; distenge ant pwen pousantaj ak pousantaj relatif evite konfizyon komen nan entèpretasyon ak kominikasyon done."
           }
         },
         {
@@ -6840,30 +6824,26 @@
           "title": "Kreye yon grafik ba.",
           "ready": true,
           "content": {
-            "icon": "chart",
-            "intro": "Yon grafik ba konpare valè ant plizyè kategori vizyèlman — pi wo ba a, pi gwo valè a, fasil pou wè diferans ant yo yon kout je.",
+            "icon": "barchart",
+            "intro": "Yon gwafik ba Excel transfòme chif brit an yon reprezantasyon vizyèl ki fasilite konparezon rapid ant kategori diferan — youn nan tip gwafik pi itilize ak konprann pou done kategoryèl.",
+            "theory": [
+              "Yon gwafik ba reprezante chak kategori (egzanp mwa, pwodui, depatman) ak yon ba vètikal oswa orizontal, longè/wotè ba a pwopòsyonèl a valè li reprezante — pi fò valè a, pi long/wo ba a.",
+              "Chwazi ant ba vètikal (kolonn, itil pou konparezon tan/kwonolojik) oswa orizontal (itil lè etikèt kategori yo long, pou evite tèks vire oswa kwense) depann de tip done ak kontèks espesifik yo.",
+              "Kreye yon gwafik ba nan Excel modèn souvan senp: seleksyone done yo (etikèt kategori ak valè korespondan), epi chwazi tip gwafik 'Ba' (Bar) nan meni ensere gwafik, ki jenere vizyalizasyon an otomatikman.",
+              "Etikèt klè (tit gwafik, tit aks yo) esansyèl pou lektè yo konprann sa gwafik la reprezante san bezwen eksplikasyon siplemantè — yon gwafik san etikèt klè pèdi anpil valè kominikasyon li.",
+              "Gwafik ba espesyalman efikas pou konpare kantite ant kategori distenk (pa pou montre tandans kontinyèl sou tan, kote yon gwafik liy — gade leson annapre — souvan pi apwopriye)."
+            ],
             "terms": [
               {
-                "term": "Grafik ba",
-                "def": "Reprezantasyon ba vètikal/orizontal pou konpare valè ant kategori."
-              },
-              {
-                "term": "Aks (axis)",
-                "def": "Liy referans ki montre echèl valè yo sou yon grafik."
+                "term": "Gwafik ba (Bar chart)",
+                "def": "Vizyalizasyon ki reprezante done kategoryèl ak ba ki longè pwopòsyonèl a valè yo, itil pou konparezon."
               }
             ],
-            "example": "Yon grafik ba ki konpare lavant 4 pwodwi diferan fè moun wè imedyatman ki pwodwi ki vann plis, san li chif yo youn pa youn.",
-            "summary": "Grafik ba se pi bon chwa pou konpare valè separe ant plizyè kategori diferan.",
-            "question": {
-              "q": "Pou ki objektif yon grafik ba itil anpil?",
-              "options": [
-                "Konpare valè ant plizyè kategori vizyèlman",
-                "Montre pousantaj nan yon sèk",
-                "Montre yon sèl chif inik",
-                "Kreye yon fòm Word"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ki vle konpare vant pa kategori pwodui (Elektwonik, Rad, Akseswa) ta itilize yon gwafik ba, ak chak kategori ak yon ba, longè/wotè ki montre imedyatman ki kategori ki vann pi byen san bezwen li yon tab chif.\n\nEgzanp anplis: yon lekòl k ap konpare pèfòmans mwayèn plizyè klas ka itilize yon gwafik ba orizontal (si non klas yo long) ak yon ba pou chak klas, fasilite idantifikasyon vizyèl rapid klas ki pi byen reyisi yo.",
+            "pitfalls": [
+              "Kreye yon gwafik ba san tit oswa etikèt aks klè — yon lektè k ap gade gwafik la san kontèks pa ka konprann sa li reprezante, menm si done ki anba l yo kòrèk e byen chwazi."
+            ],
+            "summary": "Yon gwafik ba reprezante vizyèlman kategori ak ba pwopòsyonèl a valè yo, itil pou konpare kategori distenk (pa pou tandans kontinyèl); etikèt klè (tit, aks) esansyèl, ak chwa ant ba vètikal/orizontal depann de kontèks ak longè etikèt yo."
           }
         },
         {
@@ -6871,30 +6851,26 @@
           "title": "Kreye yon grafik sikilè.",
           "ready": true,
           "content": {
-            "icon": "chart",
-            "intro": "Yon grafik sikilè (pie chart) montre kijan yon antye divize an pòsyon — chak pòsyon reprezante yon pousantaj nan total la.",
+            "icon": "piechart",
+            "intro": "Yon gwafik sikilè (pie chart) montre kijan yon antye divize an pati pwopòsyonèl, itil espesyalman pou montre konpozisyon relatif kategori diferan nan yon sèl antye total.",
+            "theory": [
+              "Yon gwafik sikilè reprezante yon antye antye kòm yon sèk konplè, divize an 'tranch' kote chak tranch gen yon gwosè (ang) pwopòsyonèl a pousantaj kategori sa a reprezante de total la.",
+              "Gwafik sikilè pi efikas lè gen yon kantite rezonab kategori (tipikman 5-7 oswa mwens) — twòp kategori kreye tranch trè piti difisil distenge vizyèlman, mennen nan yon gwafik konfizyon olye klarifyan.",
+              "Kontrèman ak gwafik ba (gade leson anvan), gwafik sikilè fokalize sou 'pòsyon de yon antye' olye konparezon valè absoli — li fonksyone byen lè total la gen sans (egzanp 100% vant total), mwens byen pou done ki pa reprezante yon antye klè.",
+              "Koulè distenk pou chak tranch (ak yon lejann klè ki idantifye ki koulè korespon ak ki kategori) esansyèl pou lizibilite, patikilyèman lè gen plizyè tranch ki ka gen gwosè similè youn ak lòt.",
+              "Varyasyon tankou gwafik 'don' (donut chart, yon gwafik sikilè ak yon twou nan mitan) ofri menm enfòmasyon ak yon estetik diferan, pafwa konsidere pi modèn oswa fasil pou li nan kèk kontèks."
+            ],
             "terms": [
               {
-                "term": "Grafik sikilè (pie chart)",
-                "def": "Yon sèk divize an pòsyon, chak reprezantan yon pati nan yon antye."
-              },
-              {
-                "term": "Legend",
-                "def": "Lis koulè/etikèt ki eksplike kisa chak pòsyon yon grafik reprezante."
+                "term": "Gwafik sikilè (Pie chart)",
+                "def": "Vizyalizasyon ki montre kijan yon antye divize an pati pwopòsyonèl, kòm tranch yon sèk."
               }
             ],
-            "example": "Yon grafik sikilè ki montre depans yon fanmi (lojman 40%, manje 30%, transpò 20%, lòt 10%) fè wè rapid ki kategori ki pran plis lajan.",
-            "summary": "Grafik sikilè pi adapte pou montre kijan yon antye divize an pati, pa pou konpare valè separe.",
-            "question": {
-              "q": "Ki kalite enfòmasyon yon grafik sikilè pi bon pou montre?",
-              "options": [
-                "Kijan yon antye divize an pòsyon/pousantaj",
-                "Evolisyon yon valè sou plizyè ane",
-                "Konparezon egzat ant de nimewo presi",
-                "Lis non moun"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis k ap montre kijan total depans mansyèl yo divize pa kategori (Lwaye 40%, Salè 30%, Founiti 20%, Lòt 10%) ta itilize yon gwafik sikilè pou vizyalize imedyatman ki kategori ki pran pi gwo pòsyon bidjè a.\n\nEgzanp anplis: yon gwafik sikilè ak 15 kategori diferan (anpil ak tranch trè piti, prèske envizib) pi difisil li pase yon gwafik ba ki ta ka montre menm done yo pi klèman, sijere gwafik sikilè pa toujou pi bon chwa kèlkeswa kantite kategori.",
+            "pitfalls": [
+              "Itilize yon gwafik sikilè ak twòp kategori (plis pase 7-8) — tranch yo vin trè piti e difisil distenge, fè gwafik la konfizyon olye klarifyan; yon gwafik ba souvan pi efikas pou anpil kategori."
+            ],
+            "summary": "Gwafik sikilè montre kijan yon antye divize an pati pwopòsyonèl, ideyal pou 5-7 kategori oswa mwens ak koulè/lejann klè; pi efikas pase gwafik ba lè objektif la se montre pòsyon relatif yon antye, men mwens efikas ak anpil kategori."
           }
         },
         {
@@ -6902,30 +6878,26 @@
           "title": "Kreye yon grafik evolisyon.",
           "ready": true,
           "content": {
-            "icon": "chart",
-            "intro": "Yon grafik evolisyon (line chart) montre kijan yon valè chanje sou tan, ak pwen konekte pa yon liy — pi bon pou wè tandans monte oswa desann.",
+            "icon": "linechart",
+            "intro": "Yon gwafik evolisyon (gwafik liy) montre kijan yon valè chanje sou tan, youn nan fòm vizyalizasyon pi efikas pou kominike tandans ak chanjman kwonolojik klèman.",
+            "theory": [
+              "Yon gwafik liy konekte pwen done (chak korespondan a yon moman tan espesifik, egzanp chak mwa) ak yon liy kontinyèl, pèmèt je a swiv tandans jeneral (monte, desann, stab) rapidman san analize chak valè endividyèl.",
+              "Aks orizontal (X) tipikman reprezante tan (jou, mwa, ane) nan lòd kwonolojik, pandan aks vètikal (Y) reprezante valè a (vant, tanperati, nenpòt mezi ki swiv sou tan).",
+              "Plizyè liy sou menm gwafik (chak ak koulè diferan) pèmèt konpare tandans plizyè kategori an menm tan (egzanp vant plizyè pwodui diferan sou menm peryòd tan), patikilyèman itil pou idantifye divergans oswa konvèjans ant yo.",
+              "Gwafik liy patikilyèman efikas pou idantifye patèn tankou sezonalite (repetisyon chak ane nan menm peryòd), tandans alontèm (ogmantasyon/diminisyon sou plizyè ane), oswa chanjman sibit ki ta mande envestigasyon.",
+              "Kontrèman ak gwafik ba (itil pou kategori distenk san lòd espesifik) ak gwafik sikilè (itil pou pwopòsyon yon antye), gwafik liy espesyalman apwopriye lè dimansyon tan/sekans lan se eleman santral enfòmasyon w ap kominike a."
+            ],
             "terms": [
               {
-                "term": "Grafik evolisyon (line chart)",
-                "def": "Yon liy ki konekte pwen done sou tan, pou montre yon tandans."
-              },
-              {
-                "term": "Tandans (trend)",
-                "def": "Direksyon jeneral done yo ap pran sou yon peryòd tan."
+                "term": "Gwafik evolisyon/liy (Line chart)",
+                "def": "Vizyalizasyon ki konekte pwen done sou tan ak yon liy, ideyal pou montre tandans kwonolojik."
               }
             ],
-            "example": "Yon grafik evolisyon ki montre tanperati chak mwa pandan yon ane fè wè klèman ki mwa ki pi cho ak ki mwa ki pi frèt, ak jan li chanje pwogresivman.",
-            "summary": "Grafik evolisyon se chwa ideyal pou montre jan yon valè chanje etap pa etap sou yon peryòd tan.",
-            "question": {
-              "q": "Ki kalite grafik pi bon pou montre tandans sou tan?",
-              "options": [
-                "Grafik evolisyon (line chart)",
-                "Grafik sikilè sèlman",
-                "Yon tablo san okenn grafik",
-                "Yon dokiman Word"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis k ap swiv vant chak mwa sou yon ane konplè ta itilize yon gwafik liy pou idantifye vizyèlman tandans jeneral (kwasans, diminisyon, oswa stabilite) ak patikilyèman sezon ki gen pi gwo/pi ba vant yo.\n\nEgzanp anplis: konpare tanperati chak mwa sou plizyè ane diferan sou menm gwafik liy ka idantifye si yon chanjman klima jeneral ap rive (tandans alontèm) oswa si patèn yo rete konsistan ane apre ane (sezonalite estab san chanjman).",
+            "pitfalls": [
+              "Itilize yon gwafik liy pou done ki pa gen okenn sekans lojik oswa kwonolojik (egzanp kategori ki pa gen yon lòd natirèl) — konekte pwen sa yo ak yon liy ka sijere yon relasyon oswa tandans ki pa vrèman egziste."
+            ],
+            "summary": "Gwafik liy konekte pwen done sou tan pou montre tandans kwonolojik klèman; plizyè liy sou menm gwafik pèmèt konpare plizyè kategori; ideyal pou sezonalite ak tandans alontèm, men pa apwopriye pou done san sekans lojik/kwonolojik."
           }
         },
         {
@@ -6933,30 +6905,26 @@
           "title": "Kreye yon dashboard estatistik otomatik.",
           "ready": true,
           "content": {
-            "icon": "dashboard",
-            "intro": "Konbine plizyè grafik ak chif enpòtan sou yon sèl fèy Excel kreye yon dashboard ki mete ajou tèt li otomatikman lè done sous yo chanje.",
+            "icon": "autodashboard",
+            "intro": "Kreye yon dashboard estatistik otomatik nan Excel konbine tout konsèp aprann nan modil sa a (fòmil, fonksyon, gwafik) nan yon sèl vi santral ki ajiste otomatikman lè done sous yo chanje.",
+            "theory": [
+              "Yon dashboard otomatik konekte direkteman ak yon sous done (egzanp yon tab envantè oswa vant) — lè done sous yo chanje, tout kalkil (SUM, AVERAGE, gade leson anvan) ak gwafik nan dashboard la ajiste otomatikman san entèvansyon manyèl.",
+              "Chwazi yon ti kantite mezi kle (gade Modil 16, leson 110) pou prezante, olye chak done posib, kenbe dashboard la klè e fokalize sou enfòmasyon ki vrèman enpòtan pou pran desizyon rapid.",
+              "Konbinezon plizyè tip gwafik (ba, sikilè, liy, gade leson anvan yo) selon tip enfòmasyon chak vle kominike kreye yon vi konplè e varye, chak tip gwafik chwazi selon si li montre konparezon, pwopòsyon, oswa tandans.",
+              "Aranjman vizyèl (mezi ki pi enpòtan yo pi vizib, pozisyone lojikman) gide atansyon moun k ap gade dashboard la, menm jan ak prensip dashboard jeneral nou te aprann nan Modil 16.",
+              "Tès ak done reyèl chanjan (ajoute nouvo done nan sous la, verifye dashboard la ajiste kòrèkteman) konfime dashboard la vrèman 'otomatik' anvan konte sou li pou desizyon enpòtan regilyèman."
+            ],
             "terms": [
               {
-                "term": "Tablo kwaze (pivot table)",
-                "def": "Zouti Excel ki rezime gwo kantite done rapid, san fòmil manyèl konplike."
-              },
-              {
-                "term": "Mizajou otomatik",
-                "def": "Lè grafik/rezime yo chanje tèt yo lè done sous orijinal yo modifye."
+                "term": "Dashboard otomatik",
+                "def": "Vi santral ki konekte dirèkteman ak done sous e ajiste kalkil/gwafik otomatikman lè sa yo chanje."
               }
             ],
-            "example": "Yon dashboard lavant ki konbine yon grafik ba (pa pwodwi), yon grafik evolisyon (pa mwa), ak kèk gwo chif kle (total, mwayèn) bay yon vi konplè nan yon sèl gade.",
-            "summary": "Yon dashboard Excel byen bati konbine plizyè vi (grafik, tablo kwaze, chif kle) pou rezime done konplèks rapidman.",
-            "question": {
-              "q": "Ki avantaj yon dashboard ki \"mizajou otomatikman\" genyen?",
-              "options": [
-                "Li rete egzat san w pa rebati l chak fwa done yo chanje",
-                "Li efase tout ansyen done yo",
-                "Li ranplase bezwen antre nouvo done",
-                "Li chanje non fichye a chak jou"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ak yon dashboard envantè ki kalkile otomatikman valè total stock (SUM), idantifye pwodui stock ba (IF), ak montre yon gwafik vant pa kategori (ba) ak tandans sou tan (liy) — tout sa ajiste otomatikman chak fwa yo antre nouvo done vant.\n\nEgzanp anplis: yon dashboard prezans lekòl ki kalkile otomatikman pousantaj prezans chak klas ak yon gwafik, epi ajiste tout sa a lè nouvo done prezans antre chak jou, san pwofesè a bezwen rebati gwafik oswa kalkil yo manyèlman.",
+            "pitfalls": [
+              "Kreye yon dashboard ak gwafik/kalkil ki referanse selil espesifik (egzanp '=SUM(B2:B31)') olye yon ranje ki ka grandi (oswa yon tab Excel fòmèl) — lè nouvo liy done ajoute apre B31, yo pa enkli otomatikman nan kalkil yo."
+            ],
+            "summary": "Yon dashboard otomatik konekte ak done sous pou ajiste kalkil ak gwafik san entèvansyon manyèl; chwazi kèk mezi kle, konbine diferan tip gwafik selon bezwen, aranje vizyèlman pou gide atansyon, e teste ak done chanjan pou konfime otomatizasyon reyèl."
           }
         }
       ]
