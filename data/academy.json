@@ -4772,33 +4772,29 @@
           "ready": true,
           "content": {
             "icon": "mobileapp",
-            "intro": "Yon aplikasyon mobil fèt atravè plizyè etap: konsepsyon (jan li pral parèt), devlopman (ekri kòd la), tès, epi pibliyezyon nan yon magazen tankou Play Store.",
+            "intro": "Chak aplikasyon mobil ou itilize chak jou (WhatsApp, Instagram, yon app bankè) soti nan yon pwosesis konsepsyon ak devlopman estriktire — konprann etap yo ede demistifye kijan zouti sa yo fèt, menm pou moun ki pa pwogramè.",
+            "theory": [
+              "Devlopman yon aplikasyon kòmanse anvan okenn kòd ekri — planifikasyon definiy ki pwoblèm aplikasyon an ap rezoud, ki moun k ap itilize l, ak ki fonksyonalite ki pi enpòtan, souvan atravè esketch oswa maket senp (wireframes).",
+              "Konsepsyon entèfas itilizatè (UI design) detèmine kijan aplikasyon an parèt e santi pandan itilizasyon — koulè, polis, aranjman bouton — pandan eksperyans itilizatè (UX design) konsantre sou kijan itilizasyon an santi ak koule lojikman pou itilizatè a.",
+              "Devlopman reyèl (kòd) tradui konsepsyon an an fonksyonalite travaye — sa enkli 'frontend' (sa itilizatè wè ak enteraji avèk li) ak 'backend' (lojik ak estokaj done ki fonksyone dèyè sèn, gade leson annapre).",
+              "Tès (testing) verifye aplikasyon an fonksyone kòrèkteman anvan piblikasyon — sa enkli tès fonksyonalite debaz, tès sou diferan aparèy/tay ekran, ak tès ak itilizatè reyèl pou jwenn pwoblèm konsepsyon ki pa evidan pou kreyatè yo.",
+              "Piblikasyon ak antretyen kontinye (lansman nan magazen aplikasyon, korije erè yo dekouvri, ajoute nouvo fonksyonalite) se yon pwosesis san fen — yon aplikasyon pa janm 'fini' nèt, li kontinye evolye selon bezwen itilizatè yo ak teknoloji k ap chanje."
+            ],
             "terms": [
               {
-                "term": "Maket (wireframe)",
-                "def": "Yon desen senp ki montre estrikti/aranjman yon aplikasyon anvan devlopman."
+                "term": "Wireframe",
+                "def": "Esketch/maket senp ki montre aranjman debaz yon ekran anvan konsepsyon detaye."
               },
               {
-                "term": "Vèsyon beta",
-                "def": "Yon vèsyon tès yon aplikasyon, avan l disponib bay tout moun."
-              },
-              {
-                "term": "Pibliyezyon (deployment)",
-                "def": "Mete yon aplikasyon disponib piblikman nan yon magazen app."
+                "term": "UI vs UX",
+                "def": "UI se aparans vizyèl; UX se kijan itilizasyon an santi ak koule lojikman pou itilizatè a."
               }
             ],
-            "example": "Anvan ekri yon sèl liy kòd, yon ekip ka desine yon maket senp sou papye pou montre kijan chak ekran ap parèt ak kijan itilizatè a ap navige ant yo.",
-            "summary": "Kreye yon app mande yon pwosesis òganize: planifye, bati, teste, epi pibliye.",
-            "question": {
-              "q": "Kisa yon \"maket\" (wireframe) itilize pou fè?",
-              "options": [
-                "Montre estrikti/aranjman yon app anvan devlopman reyèl",
-                "Chanje batri telefòn nan",
-                "Konekte Bluetooth la",
-                "Enprime dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ekip k ap kreye yon aplikasyon pou teknisyen antèn ta kòmanse ak esketch senp ki montre ki ekran yo bezwen (akèy, vizè antèn, rezilta), anvan yo menm panse a koulè oswa kòd reyèl.\n\nEgzanp anplis: menm aplikasyon ka gen yon UI bèl (koulè atiran, icon klè) men yon move UX si itilizatè a pèdi nan navigasyon an — de aspè diferan ki toulède enpòtan pou siksè aplikasyon an.",
+            "pitfalls": [
+              "Kòmanse ekri kòd imedyatman san okenn plan oswa esketch prealab — sa souvan mennen nan refè travay konsiderab lè yon pwoblèm konsepsyon dekouvri apre anpil kòd deja ekri."
+            ],
+            "summary": "Devlopman aplikasyon pase atravè planifikasyon, konsepsyon UI/UX, devlopman kòd (frontend/backend), tès, ak piblikasyon/antretyen kontinye — yon pwosesis ki kòmanse anvan kòd ak ki pa janm vrèman fini nèt."
           }
         },
         {
@@ -4806,34 +4802,30 @@
           "title": "Konprann frontend ak backend.",
           "ready": true,
           "content": {
-            "icon": "frontend",
-            "intro": "Frontend se tout sa itilizatè a WÈ e touche dirèkteman (bouton, koulè, meni); backend se travay ki fèt dèyè sèn nan (konsève done, kalkil) ke itilizatè a pa wè.",
+            "icon": "frontendbackend",
+            "intro": "Frontend ak backend se de mwatye konplemantè nenpòt aplikasyon modèn — konprann distenksyon sa a esansyèl pou konprann kijan enfòmasyon deplase ant sa itilizatè wè ak sa k ap pase dèyè sèn.",
+            "theory": [
+              "Frontend (oswa 'kote kliyan') se tout sa itilizatè a wè ak enteraji avèk li dirèkteman — bouton, tèks, imaj, fòm — tout eleman vizyèl ak enteraktif ki afiche sou ekran aparèy la.",
+              "Backend (oswa 'kote sèvè') se lojik ak enfrastrikti ki fonksyone dèyè sèn, envizib pou itilizatè a dirèkteman — trètman done, règ biznis, ak koneksyon ak bazdone (gade leson sou bazdone).",
+              "Kominikasyon ant frontend ak backend fèt atravè entènèt (lè aplikasyon an bezwen done oswa bezwen sovgad yon aksyon) — lè w apiye yon bouton 'voye' nan yon app, frontend voye enfòmasyon bay backend la, ki trete l e voye yon repons tounen.",
+              "Frontend ak backend ka devlope ak diferan teknoloji/lang pwogramasyon youn de lòt, chak espesyalize pou travay espesifik li — yon ekip ka gen moun ki espesyalize nan youn oswa lòt, oswa 'devlopè full-stack' ki travay sou toulède.",
+              "Yon aplikasyon ka fonksyone san backend pou fonksyonalite trè senp (yon kalkilatris senp, pa egzanp), men majorite aplikasyon itil jodi a (rezo sosyal, app bankè, app livrezon) mande toulède pati pou fonksyone konplètman."
+            ],
             "terms": [
               {
                 "term": "Frontend",
-                "def": "Pati yon aplikasyon itilizatè a wè e entèraji avè l dirèkteman."
+                "def": "Pati aplikasyon itilizatè a wè ak enteraji avèk li dirèkteman (bouton, tèks, imaj)."
               },
               {
                 "term": "Backend",
-                "def": "Pati yon aplikasyon ki trete lojik ak done, envizib bay itilizatè a."
-              },
-              {
-                "term": "Fullstack",
-                "def": "Yon devlopè ki travay sou toude frontend ak backend."
+                "def": "Lojik ak enfrastrikti dèyè sèn (trètman done, bazdone) envizib pou itilizatè a."
               }
             ],
-            "example": "Lè w ouvri yon app bankè, bouton ak kont ou wè se frontend; men lè sistèm nan verifye si w gen ase lajan pou yon tranzaksyon, se backend ki fè travay sa a.",
-            "summary": "Frontend se fasad vizib la; backend se mekanis envizib ki fè tout bagay fonksyone.",
-            "question": {
-              "q": "Kisa yo rele pati yon aplikasyon ki envizib bay itilizatè a e ki trete done yo?",
-              "options": [
-                "Backend",
-                "Frontend",
-                "Bluetooth",
-                "USB"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Nan yon app livrezon manje, frontend se sa w wè (meni, bouton 'kòmande', kat livrezon), pandan backend se sa k ap kalkile pri total, verifye kòmand lan, ak koneksyon ak restoran an dèyè sèn.\n\nEgzanp anplis: yon app ak yon bèl entèfas (frontend solid) men ki lan oswa ki kraze souvan lè w eseye kòmande ka gen yon backend fèb, pandan yon app ak yon UI senp men ki toujou fonksyone byen ka gen yon backend solid.",
+            "pitfalls": [
+              "Konsantre sèlman sou fè frontend lan bèl san bay ase atansyon a backend la — yon aplikasyon ka parèt enpresyonan men echwe konplètman lè li rive nan moman kritik yo (peman, sovgad done) si backend la pa solid."
+            ],
+            "summary": "Frontend se sa itilizatè a wè ak enteraji avèk li; backend se lojik ak bazdone dèyè sèn; de pati yo kominike atravè entènèt pou konplete fonksyonalite aplikasyon an, e toulède bezwen atansyon egal pou yon aplikasyon solid."
           }
         },
         {
@@ -4842,33 +4834,33 @@
           "ready": true,
           "content": {
             "icon": "api",
-            "intro": "Yon API se yon pon ki pèmèt de lojisyèl diferan kominike youn ak lòt — egzanp, yon app meteyo itilize yon API pou jwenn done tan reyèl nan men yon lòt sèvis.",
+            "intro": "API (Application Programming Interface) pèmèt diferan aplikasyon kominike youn ak lòt san bezwen konnen detay teknik entèn youn de lòt — yon konsèp fondalnatal ki pouvwa anpil sèvis entènèt modèn.",
+            "theory": [
+              "Yon API se esansyèlman yon ansanm règ ak pwen koneksyon (endpoints) ki defini kijan yon lojisyèl ka mande enfòmasyon oswa sèvis nan men yon lòt — tankou yon meni nan yon restoran ki montre ki plat disponib san w bezwen konnen kijan kizin nan fonksyone.",
+              "API yo pèmèt entegrasyon ant sèvis diferan — yon app ka itilize API Google Maps pou montre kat san devlope pwòp sistèm kat li, oswa itilize API yon sèvis peman pou trete kat kredi san jere tout konpleksite sekirite sa a limenm.",
+              "Yon demand API tipikman vwayaje atravè entènèt bay yon sèvè, ki trete demand lan e voye yon repons tounen (souvan nan yon fòma estriktire tankou JSON) — tout sa fèt an kèk segonn, envizib pou itilizatè final la.",
+              "Kle API (API key) se yon kòd inik ki idantifye ki aplikasyon k ap fè demand lan, pèmèt founisè sèvis la kontwole aksè, swiv itilizasyon, ak pafwa chaje pou sèvis la selon kantite demand fèt.",
+              "Dokimantasyon API (API documentation) esansyèl pou nenpòt devlopè ki vle itilize yon API — li dekri ki demand posib, ki enfòmasyon yo mande, ak ki fòma repons yo bay, sèvi kòm manyèl enstriksyon pou kominike ak sèvis la."
+            ],
             "terms": [
               {
-                "term": "API (Application Programming Interface)",
-                "def": "Yon seri règ/pon ki pèmèt yon lojisyèl mande/resevwa enfòmasyon nan men yon lòt."
+                "term": "API",
+                "def": "Ansanm règ ak pwen koneksyon ki pèmèt diferan lojisyèl kominike youn ak lòt."
               },
               {
-                "term": "Demann (request)",
-                "def": "Yon mesaj yon aplikasyon voye bay yon API pou mande enfòmasyon."
+                "term": "Endpoint",
+                "def": "Yon pwen koneksyon espesifik nan yon API, ki reponn a yon tip demand espesifik."
               },
               {
-                "term": "Repons (response)",
-                "def": "Enfòmasyon API a voye tounen apre yon demann."
+                "term": "Kle API (API key)",
+                "def": "Kòd inik ki idantifye ak otorize aplikasyon k ap fè yon demand API."
               }
             ],
-            "example": "Yon app livrezon manje itilize yon API kat (tankou Google Maps) pou montre kote machann lan ye ak kalkile wout la, san li pa bezwen kreye pwòp sistèm kat li.",
-            "summary": "API yo pèmèt aplikasyon yo \"pale\" youn ak lòt e pataje fonksyonalite san rekreye tout bagay de zewo.",
-            "question": {
-              "q": "Kisa yon API pèmèt de lojisyèl fè?",
-              "options": [
-                "Kominike/pataje enfòmasyon youn ak lòt",
-                "Chanje koulè ekran an",
-                "Chaje batri pi vit",
-                "Enprime dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon app livrezon ki montre pozisyon yon kliyan sou kat itilize API Google Maps pou afiche kat la, olye devlope pwòp sistèm kat konplè ki ta pran ane travay ak resous pou rekreye.\n\nEgzanp anplis: yon app ki voye yon SMS konfimasyon lè w kòmande itilize API yon founisè SMS (tankou Twilio) olye bati pwòp enfrastrikti telekominikasyon, ekonomize tan ak resous devlopman konsiderableman.",
+            "pitfalls": [
+              "Pataje yon kle API piblikman (egzanp nan yon repo GitHub piblik oswa kòd vizib) — moun mal entansyone ka itilize kle sa a pou fè demand ki ka koute lajan oswa abize sèvis la nan non w."
+            ],
+            "summary": "API yo pèmèt aplikasyon diferan kominike ak itilize sèvis youn lòt (kat, peman, SMS) san rekonstri chak fonksyonalite de zero; yo itilize endpoints ak kle API pou kontwole aksè, ak dokimantasyon ki dekri kijan pou itilize yo."
           }
         },
         {
@@ -4876,34 +4868,30 @@
           "title": "Kijan bouton ak meni fonksyone.",
           "ready": true,
           "content": {
-            "icon": "ui-logic",
-            "intro": "Chak fwa w klike yon bouton oswa ouvri yon meni, kòd la ap \"koute\" aksyon ou (yon evènman) epi egzekite yon enstriksyon espesifik an repons.",
+            "icon": "uibutton",
+            "intro": "Bouton ak meni se eleman enteraktif ki pèmèt itilizatè yo kominike enstriksyon bay yon aplikasyon — konprann mekanism dèyè yo ede apresye travay konsepsyon ki fè yon aplikasyon santi entwisyon e fasil pou itilize.",
+            "theory": [
+              "Chak bouton konekte ak yon 'evènman' (event) nan kòd la — lè itilizatè a apiye bouton an, sa deklannche yon fonksyon espesifik pwograme pou reponn a aksyon sa a, tankou voye yon fòm oswa chanje ekran.",
+              "Eta vizyèl yon bouton (aparans nòmal, aparans lè w apiye sou li, aparans lè li dezaktive) kominike a itilizatè a si yon aksyon posib epi konfime lè aksyon an te byen reyisi, yon siy enpòtan pou konfyans itilizatè a.",
+              "Meni (navigasyon) òganize opsyon yo nan yon fòm lojik ak fasil pou navige — meni yo ka parèt kòm yon lis vètikal senp, yon ba onglè an ba, oswa yon tiwa ki glise antre (drawer menu), chak apwopriye pou diferan kalite aplikasyon ak kantite opsyon.",
+              "Aksesibilite enpòtan nan konsepsyon bouton/meni — tay ase gwo pou touche fasil ak dwèt (patikilyèman enpòtan sou telefòn), kontras koulè sifi pou li klèman, ak etikèt klè ki dekri egzakteman sa chak bouton fè.",
+              "Reyaksyon rapid (yon bouton ki reponn imedyatman lè w apiye, menm si aksyon konplè a pran plis tan) amelyore eksperyans itilizatè konsiderableman — yon bouton ki pa montre okenn reyaksyon ka fè itilizatè a kwè li pa fonksyone e apiye plizyè fwa, ka kreye pwoblèm."
+            ],
             "terms": [
               {
-                "term": "Koutè evènman (event listener)",
-                "def": "Yon moso kòd ki \"veye\" pou yon aksyon espesifik (tankou yon klik) epi reyaji."
+                "term": "Evènman (Event)",
+                "def": "Deklanchman yon aksyon nan kòd lè itilizatè a fè yon aksyon (tankou apiye yon bouton)."
               },
               {
-                "term": "Eta (state)",
-                "def": "Enfòmasyon aplikasyon an kenbe sou sitiyasyon aktyèl li — egzanp si yon meni louvri oswa fèmen."
-              },
-              {
-                "term": "Navigasyon",
-                "def": "Chemen itilizatè a pran pou pase soti nan yon ekran rive nan yon lòt."
+                "term": "Eta vizyèl (Visual state)",
+                "def": "Diferan aparans yon bouton selon si li disponib, aktive, oswa dezaktive."
               }
             ],
-            "example": "Lè w klike yon bouton meni \"☰\" e li louvri yon lis opsyon, kòd la te \"koute\" klik ou a, chanje \"eta\" meni an soti fèmen a louvri, epi montre l sou ekran an.",
-            "summary": "Bouton ak meni mache gras a kòd ki koute aksyon itilizatè a epi chanje sa k parèt sou ekran an an repons.",
-            "question": {
-              "q": "Kisa yon \"koutè evènman\" fè nan yon aplikasyon?",
-              "options": [
-                "Li veye yon aksyon espesifik (tankou yon klik) epi reyaji",
-                "Li konsève foto yo",
-                "Li chanje batri a",
-                "Li efase Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon bouton 'Voye mesaj' ki chanje koulè oswa montre yon ti wou k ap tounen pandan mesaj la ap voye bay itilizatè a konfyans ke aksyon an an pwogrè, olye kite yo ap mande tèt yo si apiye a te reyisi.\n\nEgzanp anplis: yon meni ak twòp opsyon ki pa gwoupe lojikman (egzanp 15 bouton diferan nan yon sèl ekran san kategori) konfonn itilizatè yo, pandan yon meni byen òganize ak kategori klè (egzanp 'Kontak', 'Paramèt', 'Èd') fasil pou navige.",
+            "pitfalls": [
+              "Kreye yon bouton ki pa bay okenn reyaksyon vizyèl lè w apiye sou li — itilizatè yo souvan apiye plizyè fwa kwè premye apiye a pa t fonksyone, ki ka lakòz aksyon yo repete san vle (egzanp voye menm mesaj la plizyè fwa)."
+            ],
+            "summary": "Bouton konekte ak evènman kòd ki deklannche aksyon espesifik; eta vizyèl klè, reyaksyon rapid, ak aksesibilite (tay, kontras) fè yo fasil pou itilize; meni byen òganize ak kategori lojik fasilite navigasyon nan aplikasyon konplèks."
           }
         },
         {
@@ -4911,34 +4899,30 @@
           "title": "Konsepsyon paj koneksyon.",
           "ready": true,
           "content": {
-            "icon": "login",
-            "intro": "Yon paj koneksyon (login) bezwen konsepsyon prizantif: klè, sekirize, e senp — li souvan premye enteraksyon itilizatè a gen ak yon app.",
+            "icon": "loginpage",
+            "intro": "Paj koneksyon (login) se souvan premye enteraksyon yon itilizatè genyen ak yon aplikasyon apre enstalasyon — konsepsyon li fè yon gwo enpak sou premye enpresyon ak si moun ap kontinye itilize aplikasyon an.",
+            "theory": [
+              "Yon paj koneksyon efikas rekèt minimòm enfòmasyon nesesè (tipikman imèl/telefòn ak modpas) san bonbade itilizatè a ak twòp chan oswa opsyon ki ka antann pou yon etap pita (apre enskripsyon reyisi).",
+              "Validasyon an tan reyèl (montre imedyatman si yon imèl pa gen bon fòma, oswa si modpas yo pa matche) ede itilizatè a korije erè rapidman, olye soumèt fòm lan e dekouvri erè apre yon atant frustran.",
+              "Opsyon 'bliye modpas' esansyèl — itilizatè yo bliye modpas regilyèman, e yon chemen klè ak fasil pou reset modpas (souvan atravè imèl oswa SMS) evite itilizatè yo vin bloke nèt e abandone aplikasyon an.",
+              "Sekirite (chifreman done sansib, pa estoke modpas an tèks klè) se yon konsiderasyon kritik men envizib pou itilizatè final la — travay teknik dèyè sèn ki pwoteje enfòmasyon moun yo, menm si yo pa janm wè l dirèkteman.",
+              "Opsyon koneksyon altènatif (atravè Google, Facebook, oswa senpleman ak yon nimewo telefòn san modpas tradisyonèl) ka redui friksyon pou itilizatè yo, patikilyèman nan kontèks kote kreyasyon yon nouvo modpas yo dwe sonje ka santi tankou yon chay adisyonèl."
+            ],
             "terms": [
               {
-                "term": "Otantifikasyon",
-                "def": "Pwosesis pou verifye idantite yon itilizatè (modpas, kòd, elatriye)."
+                "term": "Validasyon an tan reyèl",
+                "def": "Verifikasyon fòm pandan itilizatè a ap tape, montre erè imedyatman olye apre soumèt."
               },
               {
-                "term": "Modpas kache (masked)",
-                "def": "Lè modpas la parèt kòm pwen (••••) olye karaktè klè, pou pwoteksyon."
-              },
-              {
-                "term": "\"Bliye modpas\"",
-                "def": "Yon fonksyon ki pèmèt itilizatè a reyajiste modpas li si l bliye l."
+                "term": "Chifreman (Encryption)",
+                "def": "Pwoteksyon teknik done sansib tankou modpas, pou yo pa vizib nan fòma lizib si vòlè."
               }
             ],
-            "example": "Yon bon paj koneksyon toujou gen opsyon \"Bliye modpas?\" byen vizib, paske anpil moun bliye modpas yo e app la dwe bay yon fason senp pou rezoud sa san frustrasyon.",
-            "summary": "Yon paj koneksyon byen fèt dwe senp, klè, e ofri yon fason pou rekipere aksè si itilizatè a bliye enfòmasyon l.",
-            "question": {
-              "q": "Poukisa fonksyon \"Bliye modpas\" enpòtan sou yon paj koneksyon?",
-              "options": [
-                "Li ede itilizatè yo rekipere aksè si yo bliye modpas yo",
-                "Li ogmante vitès app la",
-                "Li chanje koulè app la",
-                "Li efase kont itilizatè a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aplikasyon ki mande 10 chan diferan pou kreye yon kont (non konplè, adrès, dat nesans, elatriye) anvan menm itilizatè a wè valè aplikasyon an souvan pèdi itilizatè yo potansyèl, pandan yon enskripsyon rapid ak sèlman telefòn/modpas garanti plis moun ap kontinye.\n\nEgzanp anplis: yon itilizatè ki antre yon imèl san @ ta dwe wè yon mesaj erè imedyatman pandan y ap tape, olye dekouvri pwoblèm nan sèlman apre yo fin ranpli tout lòt chan yo e apiye 'soumèt'.",
+            "pitfalls": [
+              "Mande twòp enfòmasyon nan paj koneksyon/enskripsyon an anvan itilizatè a menm dekouvri valè aplikasyon an — sa ogmante chans yo abandone pwosesis la nèt anvan yo menm eseye itilize fonksyonalite prensipal yo."
+            ],
+            "summary": "Yon paj koneksyon efikas mande minimòm enfòmasyon, valide an tan reyèl, ofri yon chemen klè pou bliye modpas, ak opsyon altènatif pou redui friksyon — tout sa pandan sekirite done (chifreman) rete solid men envizib pou itilizatè a."
           }
         },
         {
@@ -4947,33 +4931,29 @@
           "ready": true,
           "content": {
             "icon": "pwa",
-            "intro": "Yon PWA (Progressive Web App) se yon sit entènèt ki konpòte tankou yon aplikasyon — li ka enstale sou ekran akèy, fonksyone san entènèt, e voye notifikasyon.",
+            "intro": "Aplikasyon PWA (Progressive Web App) konbine avantaj sit entènèt (aksè fasil, pa mande enstalasyon konplèks) ak karakteristik aplikasyon tradisyonèl (fonksyone san entènèt, ka enstale sou ekran akèy) — yon apwòch itilize pou Dam's Tech limenm.",
+            "theory": [
+              "Yon PWA se esansyèlman yon sit entènèt ki konstwi ak teknoloji espesyal pou l ka konpòte tankou yon aplikasyon natif — itilizatè a ka 'enstale' l sou ekran akèy telefòn lan san janm pase nan yon magazen aplikasyon (Google Play, App Store).",
+              "Service Worker (gade leson sou antretyen aparèy) se teknoloji kle dèyè yon PWA — li sovgad fichye enpòtan yo lokalman sou aparèy la, pèmèt aplikasyon an kontinye fonksyone menm san koneksyon entènèt aktif.",
+              "Avantaj prensipal yon PWA konpare ak yon aplikasyon natif tradisyonèl enkli: pa gen bezwen pase pa yon magazen aplikasyon (pwosesis pwolonje ki ka pran semèn pou apwobasyon), mizajou enstantane (itilizatè yo jwenn dènye vèsyon otomatikman), ak yon sèl kòd ki fonksyone sou tout aparèy (Android, iPhone, òdinatè).",
+              "Limit yon PWA konpare ak natif enkli aksè limite a kèk fonksyonalite aparèy avanse (sèten kapasite kamera oswa kapteur espesyalize), ak yon absans sou magazen aplikasyon prensipal yo ki ka diminye vizibilite pou nouvo itilizatè yo dekouvri li.",
+              "Pou yon teknisyen oswa ti biznis ki vle bati yon zouti rapid e aksesib san gwo depans devlopman ni konplikasyon magazen aplikasyon, PWA souvan reprezante yon bon balans ant fonksyonalite ak senplisite devlopman/deplwaman."
+            ],
             "terms": [
               {
-                "term": "PWA",
-                "def": "Yon sit entènèt ki ofri eksperyans tankou yon aplikasyon natif."
+                "term": "PWA (Progressive Web App)",
+                "def": "Sit entènèt konstwi pou konpòte tankou yon aplikasyon natif, enstalab san magazen aplikasyon."
               },
               {
-                "term": "Manifest",
-                "def": "Yon ti fichye ki bay enfòmasyon sou PWA a (non, icon) pou l ka enstale."
-              },
-              {
-                "term": "Service worker",
-                "def": "Yon script ki pèmèt yon PWA travay san entènèt e jere notifikasyon."
+                "term": "Service Worker",
+                "def": "Teknoloji ki pèmèt yon PWA sovgad fichye lokalman e fonksyone san entènèt."
               }
             ],
-            "example": "Dam's Tech li menm se yon egzanp PWA: li ka enstale sou telefòn ou tankou yon app, e li fonksyone menm san koneksyon entènèt, gras a yon manifest ak yon service worker.",
-            "summary": "PWA konbine fasilite yon sit entènèt (pa bezwen Play Store) ak kapasite yon aplikasyon natif (enstalasyon, offline).",
-            "question": {
-              "q": "Ki youn nan avantaj yon PWA genyen?",
-              "options": [
-                "Li ka fonksyone san koneksyon entènèt",
-                "Li toujou mande yon kat kredi pou enstale",
-                "Li sèlman mache sou iPhone",
-                "Li pa ka janm chanje"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Dam's Tech limenm se yon PWA — sa pèmèt li itilize kapteur aparèy tankou GPS ak bousòl (enposib nan yon senp paj web nòmal lè Claude kreye l kòm yon atifak) pandan li rete fasil enstale e mizajou san pase pa okenn magazen aplikasyon.\n\nEgzanp anplis: yon itilizatè ki vizite yon sit web ki se yon PWA ka wè yon ti mesaj ki mande si yo vle 'Ajoute sou ekran akèy', epi apre sa ikòn aplikasyon an parèt menm jan ak nenpòt lòt app telefòn lan, san janm ale nan Google Play.",
+            "pitfalls": [
+              "Eseye bati yon PWA ki konte sou fonksyonalite aparèy trè avanse e espesyalize (kapteur rat, pa egzanp) san verifye davans si teknoloji PWA sipòte aksè a kapasite sa yo sou tout aparèy vize yo."
+            ],
+            "summary": "PWA konbine aksè fasil sit entènèt ak karakteristik aplikasyon natif (fonksyone san entènèt, enstalab sou ekran akèy) gras a teknoloji Service Worker; yo evite pwosesis magazen aplikasyon men gen kèk limit sou fonksyonalite aparèy trè avanse."
           }
         },
         {
@@ -4981,34 +4961,30 @@
           "title": "Kreye yon aplikasyon ki mache san entènèt.",
           "ready": true,
           "content": {
-            "icon": "offline",
-            "intro": "Pou yon aplikasyon fonksyone san entènèt, li dwe konsève sou aparèy la tou sa li bezwen (kòd, done debaz) olye chèche chak bagay sou entènèt chak fwa.",
+            "icon": "offlineapp",
+            "intro": "Kreye yon aplikasyon ki fonksyone san entènèt se kritik pou anpil sitiyasyon reyèl (zòn ak koneksyon limite, deplasman, oswa senpleman pou fyabilite) — konprann teknik debaz yo itil menm pou moun ki pa pwogramè avanse.",
+            "theory": [
+              "Estrateji 'cache-first' (gade leson antretyen aparèy/sw.js) estoke fichye ak done kle lokalman sou aparèy la lè premye vizit la fèt, pèmèt aplikasyon an chaje ak fonksyone menm si koneksyon entènèt la koupe apre.",
+              "Done kreye pandan mòd san entènèt (egzanp yon fòm ranpli, yon nòt anrejistre) bezwen estoke lokalman tanporèman, epi yon mekanism 'senkwonizasyon' voye yo bay sèvè a otomatikman lè koneksyon an retabli.",
+              "Endikasyon klè pou itilizatè a (yon mesaj ki di 'Ou san entènèt — done w yo ap sovgade lokalman') kritik pou evite konfizyon — yon itilizatè ki pa konnen yo san entènèt ka kwè aplikasyon an kraze oswa pèdi travay yo.",
+              "Pa tout fonksyonalite ka fonksyone san entènèt — fonksyon ki mande enfòmasyon an tan reyèl soti nan yon sèvè distan (egzanp jwenn dènye pri yon pwodui ki chanje souvan) oblije atann koneksyon, men fonksyonalite lokal (kalkil, gade done deja chaje) ka kontinye.",
+              "Tès regilye nan 'mòd avyon' (airplane mode) pandan devlopman asire aplikasyon an vrèman fonksyone san entènèt jan planifye a, olye senpleman sipoze sa fonksyone san verifye konkrètman."
+            ],
             "terms": [
               {
-                "term": "Cache (depo lokal)",
-                "def": "Kopi fichye konsève dirèkteman sou aparèy la pou aksè rapid san entènèt."
+                "term": "Cache-first",
+                "def": "Estrateji ki chaje kontni estoke lokalman anvan/olye chèche li sou entènèt chak fwa."
               },
               {
-                "term": "Senkronizasyon diferye",
-                "def": "Konsève chanjman lokalman, voye yo bay sèvè a sèlman lè entènèt tounen."
-              },
-              {
-                "term": "Premye chaj (first load)",
-                "def": "Premye fwa yon app chaje, ki souvan mande entènèt pou telechaje tout fichye nesesè yo."
+                "term": "Senkwonizasyon otomatik",
+                "def": "Voye done kreye san entènèt bay sèvè a otomatikman lè koneksyon retabli."
               }
             ],
-            "example": "Dam's Tech konsève tout fichye ak done satelit li yo lokalman apre premye chaj la, sa ki fè yon teknisyen ka kontinye itilize l menm nan yon zòn san siyal.",
-            "summary": "Yon app \"san entènèt\" travay paske li konsève sa l bezwen lokalman, olye depann de yon koneksyon aktif tout tan.",
-            "question": {
-              "q": "Kisa ki pèmèt yon app kontinye fonksyone san entènèt?",
-              "options": [
-                "Konsève fichye ak done nesesè yo lokalman (cache)",
-                "Yon kat grafik pi pwisan",
-                "Plis mejapiksèl nan kamera a",
-                "Yon kab Ethernet"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap travay nan yon zòn mòn san siyal ka kontinye itilize Dam's Tech pou kalkil pozisyon antèn (fonksyon lokal, pa mande sèvè), menm si li pa ka voye rapò final la bay sèvè a jiskaske li jwenn koneksyon ankò.\n\nEgzanp anplis: yon itilizatè k ap ranpli yon fòm sèvis nan yon zòn san entènèt wè yon mesaj ki konfime fòm lan sovgade lokalman, epi resevwa yon notifikasyon apre lè fòm lan reyèlman voye bay sèvè a lè telefòn lan rekonekte.",
+            "pitfalls": [
+              "Sipoze aplikasyon an fonksyone san entènèt san janm teste sa konkrètman ak mòd avyon aktive — kèk eleman (imaj ki pa t sovgade lokalman, yon API ki mande koneksyon) ka kraze san avètisman nan itilizasyon reyèl san entènèt."
+            ],
+            "summary": "Fonksyonalite san entènèt mande estoke fichye/done lokalman (cache-first), kenbe aksyon itilizatè yo tanporèman pou senkwonize pita, bay endikasyon klè sou eta koneksyon an, ak teste konkrètman ak mòd avyon pou konfime fonksyònman reyèl."
           }
         },
         {
@@ -5017,33 +4993,29 @@
           "ready": true,
           "content": {
             "icon": "notification",
-            "intro": "Notifikasyon se mesaj kout yon aplikasyon voye bay itilizatè a menm lè app la pa ouvri — itil pou enfòme san fòse itilizatè a ouvri l pou kont li.",
+            "intro": "Notifikasyon aplikasyon atire atansyon itilizatè yo vè enfòmasyon enpòtan menm lè yo pa aktivman itilize aplikasyon an — zouti pwisan men ki mande itilizasyon atansyonèl pou pa vin initil oswa ankèt pou itilizatè yo.",
+            "theory": [
+              "De tip notifikasyon prensipal egziste: notifikasyon lokal (deklannche pa aplikasyon an limenm sou aparèy la, san bezwen sèvè, egzanp yon rapèl) ak notifikasyon 'push' (voye soti nan yon sèvè distan, menm lè aplikasyon an pa menm ouvri).",
+              "Notifikasyon push mande itilizatè a bay pèmisyon explicit davans — sistèm aparèy yo (Android, iOS) mande konfimasyon itilizatè a anvan yon aplikasyon ka voye notifikasyon, respektan chwa itilizatè a si yo refize.",
+              "Sinkronizasyon ant kontni notifikasyon an ak aksyon ki rive lè itilizatè a apiye sou li (egzanp yon notifikasyon mesaj ki mennen dirèkteman nan konvèsasyon an, pa jis ouvri aplikasyon an nan paj prensipal la) amelyore eksperyans itilizatè a konsiderableman.",
+              "Twòp notifikasyon (oswa notifikasyon ki pa pèrtinan/enpòtan) se yon erè komen ki mennen itilizatè yo dezaktive notifikasyon nèt oswa menm dezenstale aplikasyon an — kalite ak pètinans pi enpòtan pase kantite.",
+              "Notifikasyon byen chwazi (sèlman pou enfòmasyon vrèman enpòtan pou itilizatè espesifik sa a) kenbe itilizatè yo angaje san fè yo santi yo anvayi, yon balans delika ki mande panse atansyonèl sou kilè ak poukisa voye yo."
+            ],
             "terms": [
               {
+                "term": "Notifikasyon lokal",
+                "def": "Deklannche dirèkteman pa aplikasyon an sou aparèy la, san bezwen sèvè distan."
+              },
+              {
                 "term": "Notifikasyon push",
-                "def": "Mesaj yon aplikasyon voye bay telefòn ou menm lè l fèmen."
-              },
-              {
-                "term": "Pèmisyon notifikasyon",
-                "def": "Otorizasyon itilizatè a dwe bay anvan yon app ka voye notifikasyon."
-              },
-              {
-                "term": "Spam notifikasyon",
-                "def": "Twòp notifikasyon ki fè itilizatè a dezaktive yo nèt oswa efase app la."
+                "def": "Voye soti nan yon sèvè distan, rive menm lè aplikasyon an pa ouvri."
               }
             ],
-            "example": "Yon app livrezon ka voye yon notifikasyon \"Kòmand ou nan wout\" san itilizatè a bezwen louvri app la pou konn sa — men si l voye 20 notifikasyon pa jou, itilizatè a ka dezaktive yo.",
-            "summary": "Notifikasyon itil lè yo itilize ak mezi; twòp notifikasyon fè itilizatè yo vin dezaktive yo nèt.",
-            "question": {
-              "q": "Kisa ki ka rive si yon app voye twòp notifikasyon?",
-              "options": [
-                "Itilizatè a ka dezaktive yo nèt",
-                "App la ap mache pi vit",
-                "Batri telefòn nan ap chaje pi rapid",
-                "Wi-Fi a ap vin pi fò"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon app livrezon ki voye yon notifikasyon push lè kòmand yon kliyan rive (enfòmasyon ki chanje an tan reyèl, soti nan sèvè a) se diferan de yon aplikasyon kalandriye ki voye yon rapèl lokal pou yon evènman ki deja pwograme sou aparèy la.\n\nEgzanp anplis: yon itilizatè ki resevwa 15 notifikasyon pa jou pou bagay ki pa enpòtan (egzanp 'Yon moun w pa konnen vin sou app la') souvan dezaktive tout notifikasyon nèt, ki vle di yo ratatouille menm notifikasyon vrèman enpòtan yo pita.",
+            "pitfalls": [
+              "Voye twòp notifikasyon san diskresyon, patikilyèman pou enfòmasyon ki pa vrèman enpòtan — sa mennen itilizatè yo dezaktive tout notifikasyon, enkli sa ki vrèman itil, nan tan kap vini."
+            ],
+            "summary": "Notifikasyon lokal (san sèvè, pwograme davans) ak push (soti nan sèvè, an tan reyèl) mande pèmisyon itilizatè ak yon apwòch diskrè — kalite ak pètinans pi enpòtan pase kantite, paske twòp notifikasyon mennen itilizatè yo dezaktive yo nèt."
           }
         },
         {
@@ -5051,34 +5023,30 @@
           "title": "Tès fonksyonalite yon aplikasyon.",
           "ready": true,
           "content": {
-            "icon": "test",
-            "intro": "Anvan lage yon aplikasyon bay piblik la, li enpòtan teste chak fonksyon pou asire yo mache jan yo dwe, e jwenn/korije erè anvan itilizatè yo rankontre yo.",
+            "icon": "apptest",
+            "intro": "Tès fonksyonalite yon aplikasyon anvan piblikasyon idantifye pwoblèm anvan yo rive bay itilizatè final yo — yon etap souvan neglije men kritik pou kalite ak repitasyon nenpòt aplikasyon.",
+            "theory": [
+              "Tès manyèl (yon moun ki eseye chak fonksyonalite pa men, swiv chak chemen posib yon itilizatè ta ka pran) se fòm tès pi senp e aksesib, espesyalman itil pou ti pwojè oswa ekip san resous pou tès otomatik konplèks.",
+              "Tès sou divès aparèy ak kondisyon (diferan modèl telefòn, tay ekran, vèsyon sistèm operasyon, koneksyon entènèt fèb oswa absan) esansyèl paske yon aplikasyon ka fonksyone pafè sou yon aparèy men echwe konplètman sou yon lòt.",
+              "Tès ak itilizatè reyèl (itilizatè ki pa t enplike nan devlopman an) souvan dekouvri pwoblèm konsepsyon ki pa evidan pou kreyatè yo, ki konnen twò byen kijan aplikasyon an ta dwe fonksyone e ka manke konfizyon yon nouvo itilizatè ta santi.",
+              "Tès ka otomatize (script ki verifye otomatikman si fonksyonalite kle yo kontinye fonksyone apre chak chanjman nan kòd la) — sa pèmèt detekte rapidman si yon nouvo chanjman te kraze yon fonksyonalite ki te fonksyone anvan.",
+              "Swiv erè apre piblikasyon (menm apre tès prealab, erè ka toujou pase, patikilyèman ak konbinezon sitiyasyon difisil pou antisipe) pèmèt reyaji rapidman ak korije pwoblèm ki te chape pandan tès inisyal yo."
+            ],
             "terms": [
               {
                 "term": "Tès manyèl",
-                "def": "Yon moun ki eseye chak fonksyon aplikasyon an alamen, etap pa etap."
+                "def": "Yon moun ki eseye chak fonksyonalite pa men pou verifye yo fonksyone kòrèkteman."
               },
               {
                 "term": "Tès otomatize",
-                "def": "Script ki eseye otomatikman si yon fonksyon mache, san yon moun bezwen fè l alamen chak fwa."
-              },
-              {
-                "term": "Ka tès (test case)",
-                "def": "Yon sitiyasyon espesifik yo verifye — egzanp \"sa k rive si itilizatè a tape yon modpas fo\"."
+                "def": "Script ki verifye otomatikman fonksyonalite kle apre chak chanjman nan kòd la."
               }
             ],
-            "example": "Anvan pibliye yon app, yon ekip ta dwe teste sa k rive si yon itilizatè antre yon imel envalid nan yon fòm — app la dwe montre yon mesaj erè klè, pa kraze.",
-            "summary": "Tès detaye (manyèl ak/oswa otomatize) anvan pibliyezyon evite itilizatè yo dekouvri bug yo an premye.",
-            "question": {
-              "q": "Poukisa teste yon aplikasyon anvan pibliye l enpòtan?",
-              "options": [
-                "Pou jwenn ak korije erè anvan itilizatè yo rankontre yo",
-                "Pou ogmante pri aplikasyon an",
-                "Paske lalwa egzije sa pou tout app",
-                "Pou diminye kantite itilizatè yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Anvan piblikasyon Dam's Tech, chak nouvo modil Tech Academy teste ak yon script Playwright otomatik ki verifye chak leson afiche kòrèkteman (entwodiksyon, teyori, mo kle, ak si yo) pou kèk segonn, olye yon moun verifye chak leson pa men youn pa youn.\n\nEgzanp anplis: yon aplikasyon ki fonksyone pafè sou yon iPhone dènye modèl men ki gen pwoblèm sou yon telefòn Android pi ansyen ak mwens memwa montre poukisa tès sou divès aparèy esansyèl anvan piblikasyon final.",
+            "pitfalls": [
+              "Teste yon aplikasyon sèlman sou yon sèl aparèy/kondisyon (egzanp pwòp telefòn devlopè a ak bon koneksyon entènèt) san konsidere divèsite aparèy ak kondisyon itilizatè final yo reyèlman genyen."
+            ],
+            "summary": "Tès manyèl, tès sou divès aparèy/kondisyon, tès ak itilizatè reyèl, ak tès otomatize (lè posib) tout kontribye jwenn pwoblèm anvan piblikasyon; swiv erè apre lansman pèmèt reyaji rapid ak pwoblèm ki te chape pandan tès inisyal yo."
           }
         },
         {
@@ -5086,34 +5054,30 @@
           "title": "Kreye yon pwojè aplikasyon konplè.",
           "ready": true,
           "content": {
-            "icon": "project",
-            "intro": "Kreye yon pwojè aplikasyon konplè konbine tout sa w aprann nan modil sa a: konsepsyon, frontend/backend, API si nesesè, ak tès — yon bon fason pou konsolide konesans ou yo.",
+            "icon": "completeproject",
+            "intro": "Kreye yon pwojè aplikasyon konplè konbine tout konsèp yo aprann nan modil sa a (planifikasyon, UI/UX, frontend/backend, API, tès) nan yon sèl pwosesis kòrenan, soti nan premye ide jiska yon zouti fonksyonèl itilizatè yo ka itilize reyèlman.",
+            "theory": [
+              "Yon pwojè reyisi kòmanse ak yon definisyon klè pwoblèm espesifik l ap rezoud pou yon gwoup itilizatè espesifik — eseye rezoud twòp pwoblèm diferan an menm tan souvan mennen nan yon pwodwi konfizyon ki pa fè anyen byen.",
+              "Priyorizasyon fonksyonalite (chwazi ki fonksyon yo pi kritik pou yon premye vèsyon, olye eseye enkli tout ide posib depi kòmansman) pèmèt lanse yon pwodwi itilizab pi rapid, epi amelyore l pwogresivman ak vrè itilizasyon ak fidbak.",
+              "Yon 'MVP' (Minimum Viable Product, oswa pwodwi viyab minimòm) se vèsyon pi senp yon pwodwi ki kenbe sèlman fonksyonalite esansyèl yo — lanse yon MVP pi vit pase yon vèsyon 'konplè' pèmèt aprann de vrè itilizatè yo anvan envesti plis tan nan fonksyonalite ki ka pa menm itil.",
+              "Iterasyon kontinye (kolekte fidbak itilizatè yo, ajiste, amelyore) apre lansman inisyal la se kote pifò travay reyèl fèt — premye vèsyon yon pwodwi raman pafè, e siksè alontèm souvan depann de kapasite amelyore kontinyèlman baze sou vrè itilizasyon.",
+              "Dokimante desizyon ak pwogrè pwojè a (menm nòt senp sou sa ki fèt, ki rete, ak poukisa desizyon espesifik te pran) ede kenbe klète sou direksyon pwojè a, patikilyèman enpòtan lè yon pwojè dire plizyè mwa oswa ane tankou Dam's Tech."
+            ],
             "terms": [
               {
-                "term": "Kaye chaj (specifications)",
-                "def": "Lis klè sa yon aplikasyon dwe fè, anvan w kòmanse bati l."
+                "term": "MVP (Minimum Viable Product)",
+                "def": "Vèsyon pi senp yon pwodwi ak sèlman fonksyonalite esansyèl, lanse rapid pou aprann de itilizatè yo."
               },
               {
-                "term": "Etap pa etap (iterative)",
-                "def": "Bati yon app pitit pa pitit, ajoute fonksyon youn apre lòt, olye eseye fè tout bagay yon sèl kou."
-              },
-              {
-                "term": "Lage final (release)",
-                "def": "Vèsyon konplè yon app, pare pou itilizatè reyèl yo."
+                "term": "Iterasyon",
+                "def": "Pwosesis amelyore yon pwodwi kontinyèlman apre lansman, baze sou fidbak ak itilizasyon reyèl."
               }
             ],
-            "example": "Yon pwojè final senp ta ka yon ti app \"lis travay\" (to-do list): itilizatè ajoute yon travay, make l fini, e efase l — senp men konplè, ak frontend, lojik, ak depo lokal.",
-            "summary": "Yon pwojè pèsonèl konplè, menm senp, se pi bon fason pou mete ansanm tout konesans aprann yo nan yon rezilta konkrè.",
-            "question": {
-              "q": "Poukisa bati yon app \"etap pa etap\" (iterative) souvan pi bon pase eseye fè tout bagay yon sèl kou?",
-              "options": [
-                "Li fè pwosesis la pi fasil pou jere e teste",
-                "Li toujou pi rapid san eksepsyon",
-                "Li elimine bezwen tès nèt",
-                "Li ranplase bezwen yon plan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Dam's Tech limenm te kòmanse kòm yon zouti senp pou kalkil pozisyon antèn (yon MVP), epi grandi pwogresivman ak nouvo fonksyonalite (Tech Academy, katalòg aparèy) selon bezwen ak direksyon itilizatè a bay sou tan.\n\nEgzanp anplis: yon ekip ki eseye lanse yon premye vèsyon ak 20 fonksyonalite diferan an menm tan ka pran plizyè ane anvan lansman, pandan yon ekip ki lanse ak 3 fonksyon esansyèl ka jwenn vrè itilizatè yo, aprann, e amelyore rapidman apati de sa.",
+            "pitfalls": [
+              "Eseye bati yon vèsyon 'pafè' ak tout fonksyonalite imajinab depi premye lansman, olye lanse yon MVP senp rapidman e aprann de vrè itilizasyon pou gide pwochen etap yo."
+            ],
+            "summary": "Yon pwojè aplikasyon konplè reyisi konbine definisyon klè yon pwoblèm, priyorizasyon fonksyonalite, lansman yon MVP senp olye yon vèsyon 'pafè' ki pran twò lontan, ak iterasyon kontinye baze sou vrè fidbak itilizatè yo apre lansman."
           }
         }
       ]

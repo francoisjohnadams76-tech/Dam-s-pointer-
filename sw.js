@@ -1,4 +1,4 @@
-const CACHE = "dams-pointer-v17";
+const CACHE = "dams-pointer-v18";
 const ASSETS = [
   "./",
   "./index.html",
