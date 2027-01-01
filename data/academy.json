@@ -5726,34 +5726,30 @@
           "title": "Diferan metye nan enfòmatik.",
           "ready": true,
           "content": {
-            "icon": "career",
-            "intro": "Pi lwen pase teknisyen ak devlopè, domèn enfòmatik gen metye spesyalize tankou analis done, ekspè sekirite, ak jesyon pwojè — chak ak pwòp chemen fòmasyon.",
+            "icon": "careers",
+            "intro": "Domèn enfòmatik ofri yon varyete metye pi laj pase sa anpil moun imajine — pa sèlman 'pwogramè', men anpil espesyalite diferan ki chak mande konpetans ak enterè diferan, ofrann opòtinite pou plizyè tip moun ak talan.",
+            "theory": [
+              "Devlopman lojisyèl (pwogramasyon) se youn nan metye pi konni yo, men li limenm divize an plizyè espesyalite — devlopè frontend, backend, mobil, oswa jwèt, chak ak konpetans ak zouti espesifik yo.",
+              "Administrasyon rezo ak sistèm (gade leson Modil 5 ak 13) konsène jesyon enfrastrikti teknik (sèvè, rezo, sekirite) ki kenbe tout sistèm enfòmatik yon òganizasyon fonksyone san pwoblèm.",
+              "Analiz done ak syans done (data science) konsantre sou ekstrè konesans nan gwo kantite done (gade Modil 16), yon domèn ki konbine estatistik, pwogramasyon, ak konpreyansyon domèn biznis espesifik la.",
+              "Konsepsyon (UI/UX design, gade Modil 17) konsantre sou eksperyans itilizatè ak aparans vizyèl aplikasyon, yon metye ki konbine konpetans atistik ak konpreyansyon sikoloji itilizatè.",
+              "Sekirite enfòmatik (cybersecurity) konsantre sou pwoteje sistèm ak done kont atak oswa aksè san otorizasyon, yon domèn ki grandi rapidman akòz ogmantasyon menas dijital yo nan mond lan."
+            ],
             "terms": [
               {
-                "term": "Analis done",
-                "def": "Moun ki egzamine done pou ede yon òganizasyon pran desizyon."
+                "term": "Devlopè full-stack",
+                "def": "Devlopè ki travay ak toulède frontend ak backend yon aplikasyon."
               },
               {
-                "term": "Ekspè sekirite (cybersecurity)",
-                "def": "Moun ki pwoteje sistèm enfòmatik kont atak ak vòl done."
-              },
-              {
-                "term": "Chèf pwojè teknik",
-                "def": "Moun ki kowòdone yon ekip pou fini yon pwojè enfòmatik alè."
+                "term": "Syans done (Data science)",
+                "def": "Domèn ki konbine estatistik ak pwogramasyon pou ekstrè konesans nan done."
               }
             ],
-            "example": "Yon moun ki renmen chif ak modèl ka vize metye analis done, pandan yon lòt ki renmen pwoteje sistèm ka vize sekirite enfòmatik — toude fè pati gwo domèn lan.",
-            "summary": "Domèn enfòmatik ofri anpil espesyalizasyon spesifik, pa sèlman \"pwogramè\" oswa \"teknisyen\".",
-            "question": {
-              "q": "Kisa yon \"ekspè sekirite\" (cybersecurity) fè?",
-              "options": [
-                "Li pwoteje sistèm enfòmatik kont atak/vòl done",
-                "Li enprime dokiman sèlman",
-                "Li vann pwodwi elektwonik",
-                "Li konsève foto sou telefòn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ki renmen konpoze vizyèl ak konprann sikoloji moun ka pi atiri a konsepsyon UI/UX, pandan yon moun ki renmen rezoud pwoblèm lojik ak estriktire ka pi atiri a devlopman lojisyèl oswa administrasyon sistèm.\n\nEgzanp anplis: yon analis done nan yon biznis vant ka itilize konpetans estatistik pou idantifye ki pwodui ki vann pi byen, konbinan konesans teknik ak konpreyansyon biznis la pou konklizyon ki vrèman itil.",
+            "pitfalls": [
+              "Kwè 'enfòmatik' vle di sèlman pwogramasyon — sa ka dekouraje moun ak talan diferan (konsepsyon, analiz, kominikasyon) de eksplore metye ki ta konvni yo byen men ki pa fè parèt 'teknik' tradisyonèl la."
+            ],
+            "summary": "Enfòmatik ofri divès metye (devlopman, administrasyon sistèm, analiz done, konsepsyon UI/UX, sekirite) ki chak mande diferan konpetans ak enterè; chwazi yon chemen selon talan ak pasyon pèsonèl olye sipoze se sèlman pwogramasyon ki konte."
           }
         },
         {
@@ -5761,30 +5757,30 @@
           "title": "Kijan pou prepare yon CV dijital.",
           "ready": true,
           "content": {
-            "icon": "cv",
-            "intro": "Yon CV dijital byen prepare mete aksan sou konpetans ak eksperyans ki pi enpòtan pou djòb ou vize a, nan yon fòma klè e fasil pou li.",
+            "icon": "digitalcv",
+            "intro": "Yon CV dijital byen prepare se souvan premye enpresyon yon anplwayè potansyèl genyen de yon kandida — konprann prensip debaz li ede maksimize chans jwenn yon opòtinite travay nan domèn teknoloji a.",
+            "theory": [
+              "Fòma dijital (PDF, sitou) se estanda pou soumèt CV jodi a — li garanti aparans ak aranjman rete konsistan kèlkeswa aparèy oswa lojisyèl moun k ap li l itilize, diferan de yon dokiman Word ki ka parèt diferan selon lojisyèl.",
+              "Estrikti klè ak lizib (non, kontak, eksperyans, fòmasyon, konpetans) ak yon aranjman koyeran fasilite lekti rapid pa rekritè yo, ki souvan gen sèlman kèk segonn pou egzamine chak CV yo resevwa.",
+              "Adaptasyon CV a chak opòtinite espesifik (mete aksan sou eksperyans/konpetans ki pi pètinan pou pozisyon espesifik la) souvan pi efikas pase itilize egzakteman menm CV jeneral la pou tout aplikasyon.",
+              "Prezans an liy konplemantè (yon pwofil LinkedIn, oswa yon pòtfolyo senp, gade leson annapre) bay anplwayè yo yon chemen siplemantè pou konprann konpetans ak travay yon kandida pi an detay pase yon CV kout ka montre.",
+              "Presizyon ak onèt enpòtan — egzajere konpetans oswa eksperyans nan yon CV ka dekouvri rapidman pandan yon antretyen oswa premye jou travay, kreye yon move enpresyon ki pi domaje pase yon CV ki onèt sou nivo eksperyans reyèl la."
+            ],
             "terms": [
               {
-                "term": "CV (Kourikoulòm Vitae)",
-                "def": "Dokiman ki rezime fòmasyon, eksperyans, ak konpetans yon moun."
+                "term": "Adaptasyon CV",
+                "def": "Ajiste kontni CV la pou mete aksan sou eksperyans/konpetans ki pi pètinan pou chak pozisyon espesifik."
               },
               {
-                "term": "Mo kle",
-                "def": "Mo espesifik ki gen rapò ak yon djòb, itil pou CV a pase premye filtraj."
+                "term": "Pwofil pwofesyonèl an liy",
+                "def": "Prezans dijital (LinkedIn, pòtfolyo) ki konplemante CV ak plis detay sou travay/konpetans yon moun."
               }
             ],
-            "example": "Yon CV pou yon pozisyon teknisyen antèn ta dwe mete aksan sou eksperyans enstalasyon ak sètifika teknik, pa sou eksperyans ki pa gen rapò.",
-            "summary": "Yon bon CV dijital se klè, byen fòmate, e adapte espesyalman ak djòb ou aplike pou li.",
-            "question": {
-              "q": "Poukisa adapte CV ou ak djòb espesifik ou aplike pou li enpòtan?",
-              "options": [
-                "Pou mete aksan sou eksperyans ki pi rapò ak pozisyon an",
-                "Pou fè CV a pi long posib",
-                "Pou kache tout eksperyans ou",
-                "Paske tout djòb mande menm CV egzakteman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap aplike pou yon pozisyon devlopman lojisyèl ta mete aksan sou pwojè kòdaj espesifik yo fè, pandan menm moun nan ta ajiste CV a pou mete aksan sou konpetans kominikasyon ak jesyon pwojè si y ap aplike pou yon pozisyon jesyon ekip teknik.\n\nEgzanp anplis: yon kandida ki di yo 'metrize' yon lang pwogramasyon espesifik nan CV a men ki pa ka reponn kesyon debaz sou li pandan yon antretyen teknik kreye yon enpresyon negatif pi grav pase si yo te senpleman di yo gen yon nivo 'entèmedyè' onèt.",
+            "pitfalls": [
+              "Egzajere oswa envante konpetans/eksperyans nan yon CV — sa souvan dekouvri rapidman pandan pwosesis antretyen oswa premye semèn travay, kreye yon move enpresyon ak pèt konfyans ki pi grav pase yon CV modès men onèt."
+            ],
+            "summary": "Yon CV dijital efikas itilize fòma estanda (PDF), gen yon estrikti klè ak lizib, adapte a chak opòtinite espesifik, konplemante pa yon prezans an liy (LinkedIn/pòtfolyo), e rete onèt sou nivo konpetans ak eksperyans reyèl yo."
           }
         },
         {
@@ -5793,29 +5789,29 @@
           "ready": true,
           "content": {
             "icon": "portfolio",
-            "intro": "Yon pòtfolyo pwofesyonèl montre travay konkrè ou te fè, pa sèlman sa w di w konn fè — li se pi bon prèv konpetans ou genyen.",
+            "intro": "Yon pòtfolyo pwofesyonèl montre travay konkrè yon moun fè, souvan plis konvenkan pase senpleman dekri konpetans nan yon CV — yon zouti espesyalman valab nan domèn teknoloji kote travay reyèl ka montre dirèkteman.",
+            "theory": [
+              "Yon pòtfolyo pèmèt anplwayè potansyèl oswa kliyan wè dirèkteman kalite ak style travay yon moun, olye depann sèlman sou deskripsyon ekri nan yon CV ki ka pa reprezante kapasite reyèl yon moun ak presizyon.",
+              "Chwazi yon echantiyon travay ki reprezante pi byen konpetans ak objektif karyè yon moun (olye enkli tout bagay yon moun te janm fè) kreye yon pòtfolyo plis konvenkan e fokalize pase yon koleksyon san direksyon klè.",
+              "Kontèks pou chak pwojè (ki pwoblèm li rezoud, ki wòl espesifik moun nan te jwe, ki rezilta) ede moun k ap gade pòtfolyo a konprann valè ak enpòtans chak travay montre, olye jis wè yon rezilta final san konprann pwosesis la.",
+              "Pou moun nan domèn teknoloji espesifikman, yon pòtfolyo an liy (yon sit entènèt senp, oswa menm yon repo GitHub byen òganize ak dokimante) pèmèt montre travay reyèl, kòd fonksyonèl, oswa pwojè konplè itilizatè ka eseye yo menm.",
+              "Mizajou regilye yon pòtfolyo (ajoute nouvo pwojè, retire ansyen travay ki pa reprezante nivo aktyèl yon moun ankò) kenbe l pètinan e reflete toujou pi bon travay aktyèl moun nan, olye rete estatik ak pwojè depase."
+            ],
             "terms": [
               {
-                "term": "Pòtfolyo",
-                "def": "Yon koleksyon pwojè/travay ou te reyalize, pou montre konpetans ou."
+                "term": "Pòtfolyo pwofesyonèl",
+                "def": "Koleksyon chwazi travay konkrè ki montre konpetans ak style yon moun."
               },
               {
-                "term": "Etid ka (case study)",
-                "def": "Yon eksplikasyon detaye sou yon pwojè — pwoblèm, solisyon, rezilta."
+                "term": "Kontèks pwojè",
+                "def": "Eksplikasyon ki akonpaye yon pwojè nan pòtfolyo a, montre pwoblèm, wòl, ak rezilta."
               }
             ],
-            "example": "Yon moun ki fè sit entènèt ka mete 3-4 sit li te kreye nan yon pòtfolyo an liy, ak yon ti eksplikasyon sou chak pwojè, pou lòt moun ka jije travay la dirèkteman.",
-            "summary": "Yon pòtfolyo konkrè vo plis pase yon lis konpetans san prèv — li montre sa w reyèlman kapab fè.",
-            "question": {
-              "q": "Ki avantaj yon pòtfolyo genyen sou yon senp lis konpetans?",
-              "options": [
-                "Li montre travay konkrè, pa sèlman yon deklarasyon",
-                "Li toujou pi kout pase yon CV",
-                "Li ranplase bezwen yon antrevi",
-                "Li pa gen okenn valè pou anplwayè yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon devlopè ki kreye yon pòtfolyo senp an liy ak 3-4 pwojè byen chwazi, chak ak yon deskripsyon kout sou pwoblèm rezoud ak teknoloji itilize, bay yon enpresyon pi solid pase yon lis kout konpetans san okenn egzanp konkrè pou sipòte yo.\n\nEgzanp anplis: Dam's Tech limenm ta ka sèvi kòm yon pyès prensipal nan pòtfolyo yon moun k ap travay sou li, montre konpetans reyèl nan planifikasyon, konsepsyon, ak itilizasyon zouti teknik divès pou bati yon zouti fonksyonèl e itil.",
+            "pitfalls": [
+              "Mete tout travay yon moun te janm fè nan yon pòtfolyo san okenn seleksyon oswa priyorizasyon — sa dilye enpak travay pi fò yo e fè moun k ap gade a pèdi fokis sou kalite pi enpòtan yo ta dwe remake."
+            ],
+            "summary": "Yon pòtfolyo montre travay konkrè yon moun olye senpleman dekri konpetans, ak yon seleksyon fokalize ak kontèks klè pou chak pwojè; mizajou regilye kenbe l pètinan, e pou domèn teknoloji, yon vèsyon an liy pèmèt moun eseye travay reyèl la."
           }
         },
         {
@@ -5824,29 +5820,29 @@
           "ready": true,
           "content": {
             "icon": "presentation",
-            "intro": "Byen prezante yon pwojè teknolojik mande klè sou pwoblèm li rezoud, kijan li fonksyone, ak enpak li genyen — pa sèlman detay teknik konplike.",
+            "intro": "Prezante yon pwojè teknolojik efikas bay lòt moun (kliyan, envestisè, ekip) mande konpetans diferan de kreye pwojè a limenm — kapasite kominike valè ak fonksyònman yon bagay teknik bay yon odyans ki ka pa gen menm nivo konesans teknik la.",
+            "theory": [
+              "Adapte nivo teknik prezantasyon an selon odyans lan kritik — eksplike yon pwojè bay yon envestisè ki pa teknik mande yon apwòch diferan pase eksplike l bay lòt devlopè teknik ki konprann deja detay enplemantasyon yo.",
+              "Kòmanse ak 'poukisa' (ki pwoblèm pwojè a rezoud, poukisa sa enpòtan) anvan 'kijan' (detay teknik) souvan pi efikas — odyans lan bezwen konprann valè a anvan yo enterese nan detay teknik kijan sa fèt.",
+              "Demonstrasyon reyèl (montre pwojè a fonksyone an dirèk, olye jis dekri l verbalman oswa ak esklav) souvan pi konvenkan e memorizab pase yon deskripsyon pa mo sèlman, espesyalman pou yon pwodwi teknolojik.",
+              "Anticipe kesyon (prepare repons pou kesyon evidan odyans lan ta ka poze, tankou kout, konpetisyon, oswa limit teknik) montre preparasyon apwofondi ak bay konfyans siplemantè bay moun k ap tande prezantasyon an.",
+              "Konsizyon (evite detay teknik initil ki pa ajoute valè pou odyans espesifik la) respekte tan moun k ap koute yo e kenbe atansyon yo sou pwen pi enpòtan yo, olye pèdi yo nan detay teknik ki pa pètinan pou yo."
+            ],
             "terms": [
               {
-                "term": "Pwoblèm-solisyon",
-                "def": "Fason pou prezante yon pwojè: ki pwoblèm li rezoud, ki jan li rezoud li."
+                "term": "Demonstrasyon an dirèk",
+                "def": "Montre yon pwojè fonksyone reyèlman pandan prezantasyon an, olye jis dekri l verbalman."
               },
               {
-                "term": "Odyans sib",
-                "def": "Moun ou prezante pwojè a pou yo — ajiste nivo detay teknik selon yo."
+                "term": "Estrikti 'poukisa-kijan'",
+                "def": "Prezante motivasyon/valè yon pwojè anvan detay teknik kijan li fonksyone."
               }
             ],
-            "example": "Devan yon envestisè ki pa teknik, pi bon konsantre sou enpak pwojè a (konbyen tan li sove, konbyen lajan li fè rantre) pase sou detay kòd la.",
-            "summary": "Yon bon prezantasyon adapte nivo detay li ak kiyès k ap koute l, toujou gade pwoblèm-solisyon kòm baz.",
-            "question": {
-              "q": "Poukisa ajiste nivo detay teknik selon odyans lan enpòtan?",
-              "options": [
-                "Paske tout moun pa gen menm nivo konesans teknik",
-                "Paske sa diminye valè pwojè a",
-                "Paske lalwa mande sa",
-                "Paske sa ogmante pri pwojè a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap prezante Dam's Tech bay yon gwoup teknisyen ta ka montre aplikasyon an an dirèk (vizè antèn, Tech Academy), pandan yon prezantasyon bay yon envestisè ta konsantre plis sou valè biznis potansyèl ak mache vize a, san antre nan tout detay teknik devlopman an.\n\nEgzanp anplis: yon prezantasyon ki kòmanse dirèkteman ak detay teknik konplèks (kijan kòd la estriktire) san eksplike anvan ki pwoblèm pwojè a rezoud ka pèdi atansyon yon odyans ki pa teknik byen vit, menm si pwojè a vrèman valab.",
+            "pitfalls": [
+              "Prezante yon pwojè teknolojik ak menm nivo detay teknik kèlkeswa odyans lan — yon prezantasyon twò teknik pèdi yon odyans ki pa teknik, pandan youn twò senp ka frustre yon odyans teknik ki vle plis detay."
+            ],
+            "summary": "Prezantasyon pwojè efikas adapte nivo teknik a odyans lan, kòmanse ak 'poukisa' anvan 'kijan', itilize demonstrasyon reyèl lè posib, antisipe kesyon atann yo, e rete konsi pou respekte tan ak atansyon moun k ap koute yo."
           }
         },
         {
@@ -5854,30 +5850,30 @@
           "title": "Entwodiksyon nan antreprenarya dijital.",
           "ready": true,
           "content": {
-            "icon": "entrepreneur",
-            "intro": "Antreprenarya dijital se kreye yon biznis ki itilize teknoloji kòm baz li — yon sit, yon app, oswa yon sèvis an liy, souvan ak mwens kapital pase yon biznis tradisyonèl.",
+            "icon": "entrepreneurship",
+            "intro": "Antreprenarya dijital konbine konpetans teknik ak konpetans biznis pou kreye sèvis oswa pwodwi teknolojik ki reponn a yon bezwen mache — yon chemen posib pou moun ki vle itilize konpetans enfòmatik yo kreye pwòp opòtinite ekonomik yo.",
+            "theory": [
+              "Antreprenarya dijital diferan de antreprenarya tradisyonèl nan fason li souvan mande mwens kapital inisyal (yon òdinatè ak koneksyon entènèt ka sifi pou kòmanse, olye lokal fizik ak envantè) men mande konpetans teknik espesifik.",
+              "Idantifye yon bezwen mache reyèl (yon pwoblèm moun/biznis yo genyen ke yon solisyon teknolojik ka rezoud) se premye etap enpòtan — yon solisyon teknik enpresyonan ki rezoud yon pwoblèm pèsonn pa genyen pa gen valè biznis.",
+              "Validasyon ide a (teste si moun reyèlman vle e ap peye pou solisyon an, souvan ak yon vèsyon senp/MVP, gade Modil 17) anvan envesti gwo tan/resous nan yon vèsyon konplè redui risk echèk apre anpil envestisman.",
+              "Modèl biznis (kijan yon sèvis/pwodwi ap jenere revni — abònman, pèman inik, piblisite, elatriye) bezwen panse sou li menm jan ak aspè teknik yo, paske yon pwodwi teknik bon men san modèl revni klè pa soutenab alontèm.",
+              "Antreprenarya dijital nan kontèks tankou Ayiti ka ofri opòtinite espesyal — sèvis ki adrese bezwen lokal espesifik (tankou Dam's Tech pou teknisyen antèn) ka jwenn yon mache ki pa byen sèvi pa gwo konpayi entènasyonal yo."
+            ],
             "terms": [
               {
-                "term": "Antreprenarya dijital",
-                "def": "Kreye e jere yon biznis ki baze sou teknoloji/entènèt."
+                "term": "Bezwen mache",
+                "def": "Pwoblèm reyèl moun/biznis yo genyen ke yon solisyon ka rezoud, fondasyon nenpòt antrepriz viyab."
               },
               {
                 "term": "Modèl biznis",
-                "def": "Fason yon biznis fè lajan — vann pwodwi, abònman, sèvis, elatriye."
+                "def": "Kijan yon sèvis oswa pwodwi ap jenere revni (abònman, pèman inik, piblisite, elatriye)."
               }
             ],
-            "example": "Yon moun ki kreye yon sèvis kote li ede ti biznis lokal yo kreye sit entènèt senp se yon fòm antreprenarya dijital, menm san yon gwo envestisman kòmansman.",
-            "summary": "Antreprenarya dijital ouvri opòtinite kreye biznis ak pwa teknoloji, souvan ak mwens baryè finansye pase biznis tradisyonèl.",
-            "question": {
-              "q": "Kisa yon \"modèl biznis\" dekri?",
-              "options": [
-                "Fason yon biznis fè lajan",
-                "Koulè logo biznis la",
-                "Kantite anplwaye yon biznis genyen",
-                "Non domèn sit biznis la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Dam's Tech limenm se yon egzanp konkrè antreprenarya dijital — idantifye yon bezwen espesifik (teknisyen antèn ki bezwen zouti alignman) ak kreye yon solisyon teknik adapte a kontèks lokal la, olye eseye rezoud yon pwoblèm jeneral mondyal.\n\nEgzanp anplis: yon moun ki kreye yon solisyon teknik enpresyonan pou yon pwoblèm ke yo panse egziste, men ki pa janm verifye ak vrè itilizatè potansyèl si pwoblèm sa a reyèlman enpòtan pou yo, riske pase anpil tan sou yon bagay pèsonn pa vle itilize oswa peye pou li.",
+            "pitfalls": [
+              "Devlope yon solisyon teknik konplèks san janm verifye ak vrè itilizatè potansyèl si pwoblèm nan vrèman egziste e si yo ta peye pou yon solisyon — anpil tan/resous ka gaspiye sou yon bagay pèsonn pa bezwen oswa vle."
+            ],
+            "summary": "Antreprenarya dijital mande idantifye yon bezwen mache reyèl, valide ide a ak yon MVP anvan gwo envestisman, ak panse sou yon modèl biznis klè; kontèks lokal yo ka ofri opòtinite espesyal pou solisyon adapte ke gwo konpayi pa byen sèvi."
           }
         },
         {
@@ -5885,30 +5881,30 @@
           "title": "Kijan pou kreye yon sèvis enfòmatik.",
           "ready": true,
           "content": {
-            "icon": "service",
-            "intro": "Kreye yon sèvis enfòmatik (enstalasyon, sipò teknik, fòmasyon) mande idantifye yon bezwen reyèl nan kominote w e ofri yon solisyon klè ak yon pri jis.",
+            "icon": "itservice",
+            "intro": "Kreye yon sèvis enfòmatik (depanaj, enstalasyon, konsèy teknik) se yon fason pratik itilize konpetans teknik yo pou jenere revni, patikilyèman pou teknisyen ki gen ladrès pratik men ki pa nesesèman vle devlope lojisyèl.",
+            "theory": [
+              "Definisyon klè sèvis ofri yo (depanaj òdinatè, enstalasyon rezo, konfigirasyon aparèy, fòmasyon itilizatè) ede kliyan potansyèl konprann egzakteman ki èd yo ka jwenn, olye yon ofrann vag 'sèvis enfòmatik' ki pa presi.",
+              "Tarifikasyon klè (pa èdtan, pa sèvis, oswa pa pwojè) bay kliyan konfyans sou sa y ap peye, e evite malantandi oswa negosyasyon difisil apre sèvis la deja rann.",
+              "Repitasyon ak rekòmandasyon bouch-a-zorèy souvan gen plis enpòtans pase piblisite fòmèl pou yon sèvis lokal — kalite sèvis konsistan ak kliyan satisfè ki rekòmande w bay lòt moun se souvan meyè sous nouvo kliyan pou sèvis lokal yo.",
+              "Jesyon orè ak kominikasyon klè ak kliyan (konfime randevou, enfòme yo si gen reta, eksplike sa w fè ak kijan) bati konfyans pwofesyonèl, menm pou sèvis ki pa mande okenn dokiman fòmèl oswa kontra konplèks.",
+              "Diversifikasyon sèvis ofri sou tan (ajoute nouvo sèvis selon demand kliyan yo oswa nouvo konpetans devlope) pèmèt grandi biznis la pwogresivman, san bezwen kòmanse ak yon lis sèvis twò laj depi premye jou."
+            ],
             "terms": [
               {
-                "term": "Ofri sèvis (value proposition)",
-                "def": "Sa espesifikman ou ofri bay kliyan ki rezoud yon pwoblèm pou yo."
+                "term": "Tarifikasyon klè",
+                "def": "Estrikti pri transparan (pa èdtan/sèvis/pwojè) ki evite malantandi ant sèvis founisè ak kliyan."
               },
               {
-                "term": "Tarifikasyon",
-                "def": "Fason ou detèmine konbyen pou chaje pou yon sèvis."
+                "term": "Rekòmandasyon bouch-a-zorèy",
+                "def": "Pwomosyon nati ki soti nan kliyan satisfè ki rekòmande yon sèvis bay lòt moun."
               }
             ],
-            "example": "Yon moun ki wè anpil moun nan katye l gen pwoblèm ak Wi-Fi yo ka ofri yon sèvis senp: vizit, dyagnostik, ak konsèy pou amelyore siyal la, ak yon pri fiks pou vizit la.",
-            "summary": "Yon sèvis enfòmatik solid kòmanse ak yon bezwen reyèl idantifye e yon ofri klè pou rezoud li.",
-            "question": {
-              "q": "Ki premye bagay pou fè anvan kreye yon sèvis enfòmatik?",
-              "options": [
-                "Idantifye yon bezwen reyèl nan kominote a",
-                "Achte materyèl pi chè a disponib",
-                "Chanje non konpayi a chak mwa",
-                "Kopye yon sèvis san konprann bezwen an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki ofri sèvis klè (enstalasyon antèn, depanaj òdinatè, konfigirasyon rezo kay) ak pri transparan pou chak, ka bati yon repitasyon solid nan yon zòn espesifik, kreye yon flo kliyan konstan atravè rekòmandasyon.\n\nEgzanp anplis: yon teknisyen ki kòmanse sèlman ak enstalasyon antèn ka ajoute sèvis konfigirasyon Wi-Fi kay apre yo remake anpil kliyan mande pou sa tou, diversifye sèvis yo selon demand reyèl yo wè sou tan.",
+            "pitfalls": [
+              "Ofri yon sèvis enfòmatik trè vag ('mwen ka fè tout bagay ak òdinatè') san definisyon klè oswa tarifikasyon presi — sa kreye konfizyon pou kliyan potansyèl ak difikilte etabli konfyans/pwofesyonalis."
+            ],
+            "summary": "Kreye yon sèvis enfòmatik mande definisyon klè ofrann yo, tarifikasyon transparan, jesyon orè/kominikasyon pwofesyonèl, ak konte sou rekòmandasyon bouch-a-zorèy pou kwasans — diversifye sèvis pwogresivman selon demand reyèl kliyan yo."
           }
         },
         {
@@ -5917,33 +5913,29 @@
           "ready": true,
           "content": {
             "icon": "license",
-            "intro": "Lisans lojisyèl detèmine ki jan ou gen dwa itilize, modifye, oswa pataje yon lojisyèl — itilize yon lojisyèl san respekte lisans li ka mennen nan pwoblèm legal.",
+            "intro": "Lisans lojisyèl detèmine règ legal itilizasyon yon pwogram — konprann diferan tip lisans yo ede evite pwoblèm legal ak fè chwa enfòme lè w chwazi ki zouti pou itilize oswa distribye.",
+            "theory": [
+              "Lojisyèl pwopriyetè (proprietary) mande achte oswa abòne pou itilize l legalman, ak kòd sous la rete sekrè, kontwole konplètman pa konpayi ki kreye l la (egzanp Microsoft Windows, Adobe Photoshop).",
+              "Lojisyèl lib ak ouvè (open-source) pèmèt nenpòt moun wè, modifye, ak souvan distribye kòd sous la gratis, men avèk diferan règ selon tip lisans espesifik la (egzanp MIT, GPL) sou kijan moun ka itilize/modifye/distribye travay modifye a.",
+              "Lojisyèl 'freemium' ofri yon vèsyon baz gratis ak fonksyonalite limite, pandan yon vèsyon peye debloke fonksyonalite siplemantè — yon modèl komen pou anpil app mobil ak sèvis nwaj jodi a.",
+              "Itilize lojisyèl pirate (kopi ilegal lojisyèl peye san otorizasyon) ka sanble ekonomize lajan alekout, men riske konsekans legal e souvan vini san sipò/mizajou ofisyèl, epi ka gen vèsyon modifye ak kòd malveyan kache ladan.",
+              "Pou biznis ak enstitisyon espesifikman, konprann ak respekte lisans lojisyèl yo itilize enpòtan pou evite konsekans legal, patikilyèman si yo opere nan yon kontèks kote règ sa yo aplike oswa kontwole."
+            ],
             "terms": [
               {
-                "term": "Lisans gratis",
-                "def": "Yon lojisyèl ou ka itilize san peye, men ak kondisyon ki ka varye."
+                "term": "Lojisyèl open-source",
+                "def": "Pwogram ak kòd sous disponib piblikman, ki ka modifye/distribye selon règ lisans espesifik la."
               },
               {
-                "term": "Lisans peye (komèsyal)",
-                "def": "Yon lojisyèl ki mande yon peman pou itilize li legalman."
-              },
-              {
-                "term": "Open-source",
-                "def": "Lojisyèl ak kòd louvri, souvan gratis, ak règ espesifik sou modifikasyon/redistribisyon."
+                "term": "Freemium",
+                "def": "Modèl ki ofri yon vèsyon baz gratis ak fonksyonalite limite, yon vèsyon peye debloke plis."
               }
             ],
-            "example": "Itilize yon vèsyon \"pirat\" (san peye) yon lojisyèl peye pou yon biznis ka ekspoze biznis la a pwoblèm legal, menm si sanble senp fè l pou kont ou.",
-            "summary": "Konnen ak respekte lisans yon lojisyèl pwoteje w kont pwoblèm legal e soutni devlopè yo.",
-            "question": {
-              "q": "Ki rezon enpòtan pou respekte lisans yon lojisyèl?",
-              "options": [
-                "Pou evite pwoblèm legal e soutni travay devlopè yo",
-                "Paske sa fè lojisyèl la mache pi vit",
-                "Paske sa ogmante batri telefòn nan",
-                "Paske sa chanje koulè ekran an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ki itilize yon sistèm operasyon open-source (tankou Linux) san depans lisans konpare ak yon sistèm pwopriyetè ki mande achte lisans pou chak aparèy, ekonomize depans siplemantè pandan yo benefisye de yon kominote devlopè aktif.\n\nEgzanp anplis: yon moun ki modifye yon lojisyèl open-source ak yon lisans GPL epi eseye vann vèsyon modifye a kòm pwopriyetè konplètman (san respekte egzijans lisans GPL la sou pataje kòd modifye a) ka vyole tèm lisans sa a.",
+            "pitfalls": [
+              "Itilize lojisyèl pirate (kopi ilegal) nan yon kontèks pwofesyonèl/biznis kwè se san risk paske 'tout moun fè sa' — riske konsekans legal ak absans sipò ofisyèl, sou anpil ka ak danje sekirite kache (malveyan) nan vèsyon modifye yo."
+            ],
+            "summary": "Lisans lojisyèl pwopriyetè (achte, kòd sekrè) diferan de open-source (lib, souvan gratis, ak règ espesifik selon lisans) ak freemium (baz gratis, premium peye); itilize lojisyèl pirate riske konsekans legal ak pwoblèm sekirite san sipò ofisyèl."
           }
         },
         {
@@ -5952,29 +5944,29 @@
           "ready": true,
           "content": {
             "icon": "accessibility",
-            "intro": "Teknoloji aksesib fèt pou moun ki gen andikap (vizyèl, oditif, motè) ka itilize l tou — egzanp lekti ekran pou moun ki pa wè byen, oswa soutit pou moun ki pa tande byen.",
+            "intro": "Teknoloji aksesib asire moun ki gen andikap (vizyon, tande, mobilite, kognitif) ka itilize zouti dijital efikasman — yon konsiderasyon enpòtan ki souvan neglije men ki amelyore eksperyans pou tout moun, pa sèlman moun ki gen andikap.",
+            "theory": [
+              "Aksesibilite pou moun ak difikilte vizyon enkli sipò pou lekti ekran (screen readers, ki li tèks alawout pou yon moun avèg), kontras koulè sifi, ak opsyon agrandi tèks san kraze aranjman paj la.",
+              "Pou moun ak difikilte tande, soutit (gade Modil 15) ak alternativ vizyèl pou alèt sonò (yon klere ekran olye yon bri pou yon notifikasyon, pa egzanp) fè kontni ak aparèy aksesib.",
+              "Pou moun ak difikilte mobilite (ki ka gen difikilte itilize yon sourit oswa tape trè presizeman), navigasyon ak klavye sèlman ak bouton ase gwo pou touche fasil enpòtan, menm jan tou ak enteraksyon vokal kòm altènatif.",
+              "Konsepsyon aksesib souvan benefisye tout moun, pa sèlman moun ki gen andikap — soutit itil pou moun k ap gade san son, kontras bon koulè itil nan limyè solèy dirèk, ak navigasyon klè itil pou tout moun kèlkeswa kapasite yo.",
+              "Konsidere aksesibilite depi kòmansman konsepsyon yon pwojè (olye ajoute l pita kòm yon apre-panse) souvan pi efikas e mwens chè pase eseye 'retwofite' aksesibilite nan yon sistèm ki deja konplètman bati san konsidere sa."
+            ],
             "terms": [
               {
-                "term": "Aksesibilite",
-                "def": "Konsepsyon ki pèmèt moun ak andikap diferan itilize yon teknoloji/sèvis."
+                "term": "Lekti ekran (Screen reader)",
+                "def": "Zouti ki li tèks sou ekran alawout, pèmèt moun avèg itilize yon aparèy/aplikasyon."
               },
               {
-                "term": "Lekti ekran (screen reader)",
-                "def": "Lojisyèl ki li tèks sou ekran an awotvwa pou moun ki pa wè byen."
+                "term": "Konsepsyon aksesib inivèsèl",
+                "def": "Prensip ki di konsepsyon aksesib benefisye tout itilizatè, pa sèlman moun ki gen andikap."
               }
             ],
-            "example": "Yon sit entènèt ki dekri chak imaj li genyen ak tèks altènatif (alt text) pèmèt yon lekti ekran eksplike kisa imaj la ye bay yon moun ki pa wè byen.",
-            "summary": "Konsepsyon aksesib elaji ki moun ka benefisye de yon teknoloji, san okenn moun rete sou kote.",
-            "question": {
-              "q": "Kisa yon \"lekti ekran\" (screen reader) fè?",
-              "options": [
-                "Li li tèks sou ekran an awotvwa pou moun ki pa wè byen",
-                "Li chanje koulè ekran an",
-                "Li ogmante vitès Wi-Fi a",
-                "Li efase bri background la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aplikasyon ki konsevwa ak bon kontras koulè ak tèks ase gwo pou li fasilman benefisye yon moun ak difikilte vizyon espesifik, men tou yon moun nenpòt k ap eseye itilize telefòn yo anba limyè solèy dirèk, kote kontras ba fè tèks difisil li.\n\nEgzanp anplis: yon sit entènèt ki konpatib ak lekti ekran (screen reader) pèmèt yon moun avèg navige e itilize l konplètman, yon konsiderasyon ki souvan pa mande anpil travay siplemantè si konsidere depi kòmansman konsepsyon an.",
+            "pitfalls": [
+              "Konsidere aksesibilite kòm yon karakteristik siplemantè 'opsyonèl' pou ajoute sèlman si gen tan/resous ki rete, olye yon konsiderasyon fondalnatal depi kòmansman konsepsyon — sa mennen souvan nan yon pwodwi ki eksklu itilizatè ki gen andikap san rezon."
+            ],
+            "summary": "Teknoloji aksesib konsidere bezwen moun ak difikilte vizyon, tande, mobilite, ak kognitif (lekti ekran, soutit, navigasyon klavye); konsepsyon aksesib souvan benefisye tout itilizatè, e pi efikas konsidere depi kòmansman pase ajoute pita."
           }
         },
         {
@@ -5982,30 +5974,30 @@
           "title": "Enpak entèlijans atifisyèl sou sosyete a.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Entèlijans atifisyèl ap chanje fason nou travay, aprann, e kominike — li ofri gwo opòtinite, men li soulve tou kesyon enpòtan sou travay ak responsablite.",
+            "icon": "aisociety",
+            "intro": "Entèlijans atifisyèl (gade Modil 8) gen enpak pwofon sou sosyete a, transfòmman travay, kominikasyon, ak menm fason moun panse sou enfòmasyon — konprann konsekans sa yo (pozitif kou negatif) enpòtan pou nenpòt moun k ap viv nan yon mond kote AI vin omniprezan.",
+            "theory": [
+              "Otomatizasyon travay (AI/robo k ap fè travay moun te konn fè) ofri efikasite ak pwodiktivite ogmante, men tou soulve enkyetid sou pèt anplwa nan sèten metye, patikilyèman travay repetitif oswa predikab yo.",
+              "Jenerasyon kontni ak AI (tèks, imaj, videyo, gade Modil 8) kreye nouvo posiblite kreyatif men tou soulve kesyon sou otantisite, dezenfòmasyon (fo kontni ki sanble reyèl), ak enpak sou travayè kreyatif tradisyonèl yo.",
+              "Byè algoritm (algorithmic bias — kote yon sistèm AI trete diferan gwoup moun enjistis akòz done li te aprann sou yo) se yon konsèn serye, paske desizyon AI yo ka afekte lavi reyèl moun (prè bank, anboche, jistis) san transparans klè.",
+              "Konsantrasyon pouvwa ak kèk gwo konpayi ki kontwole teknoloji AI pi avanse yo (akòz resous enòm mande pou devlope yo) soulve kesyon sou ekite aksè ak enfliyans sou sosyete a alontèm.",
+              "Alfabetizasyon dijital/AI (konprann debaz kijan AI fonksyone, limit li, ak kijan pou itilize l responsableman) vin yon konpetans enpòtan pou tout moun nan sosyete modèn, pa sèlman espè teknik yo."
+            ],
             "terms": [
               {
-                "term": "Transfòmasyon dijital",
-                "def": "Chanjman gwo echèl nan fason sosyete/biznis yo fonksyone, akòz teknoloji."
+                "term": "Byè algoritm (Algorithmic bias)",
+                "def": "Trètman enjistis yon sistèm AI bay sèten gwoup moun, akòz done ak prejije ki te nan aprantisaj li."
               },
               {
-                "term": "Etik AI",
-                "def": "Kesyon sou kijan pou itilize AI yon fason jis ak responsab."
+                "term": "Alfabetizasyon AI",
+                "def": "Konesans debaz pou konprann kijan AI fonksyone, limit li, ak itilize l responsableman."
               }
             ],
-            "example": "AI ka ede yon moun aprann pi vit (eksplikasyon pèsonalize) oswa ranplase sèten travay repetitif, se de efè kontradiktwa sosyete a ap jere an menm tan.",
-            "summary": "AI pote anpil benefis pou sosyete a, men li mande refleksyon sou enpak li sou travay, edikasyon, ak etik.",
-            "question": {
-              "q": "Ki youn nan efè AI ka genyen sou sosyete a?",
-              "options": [
-                "Li ka ranplase sèten travay repetitif pandan l kreye lòt opòtinite",
-                "Li pa gen okenn efè ditou",
-                "Li ranplase tout emosyon moun",
-                "Li elimine bezwen entènèt"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sistèm AI pou triyaj CV ki te aprann sou done istorik anboche biyè ka kontinye replike menm biyè sa a (egzanp favorize sèten gwoup konsistan ak done ansyen yo), menm san okenn entansyon mechan nan konsepsyon sistèm nan.\n\nEgzanp anplis: yon moun ki pa ka distenge ant yon videyo reyèl ak yon videyo jenere pa AI (deepfake) riske kwè enfòmasyon fo, montre poukisa alfabetizasyon AI ak panse kritik vin konpetans esansyèl nan mond kote kontni jenere pa AI vin pi komen.",
+            "pitfalls": [
+              "Konsidere AI kòm yon zouti 'neitral' ki pa ka gen biyè — tout sistèm AI aprann sou done ki ka reflete prejije sosyete a, e itilize yo san vizyilans ka perpetwe oswa menm amplifye inegalite ki deja egziste."
+            ],
+            "summary": "AI transfòme travay (otomatizasyon, soulve enkyetid anplwa) ak kreyasyon kontni (nouvo posiblite, risk dezenfòmasyon), pandan byè algoritm ak konsantrasyon pouvwa nan men kèk gwo konpayi soulve kesyon etik; alfabetizasyon AI vin yon konpetans esansyèl pou tout moun."
           }
         },
         {
@@ -6013,30 +6005,30 @@
           "title": "Kreye yon pwojè final nan Tech Academy.",
           "ready": true,
           "content": {
-            "icon": "project",
-            "intro": "Pwojè final la rasanble tout sa w aprann nan premye 150 leson yo an yon sèl gwo travay konkrè, ki montre kapasite w byen panse ak bati yon solisyon konplè.",
+            "icon": "finalproject",
+            "intro": "Kreye yon pwojè final nan Tech Academy pèmèt konbine ak aplike tout konsèp aprann nan premye 150 leson yo (Modil 1-20) nan yon sèl travay konkrè — yon etap enpòtan pou konsolide konesans teyorik nan yon aplikasyon pratik.",
+            "theory": [
+              "Chwazi yon pwojè ki entewès pèsonèlman (olye jis swiv yon egzanp jeneral) ogmante motivasyon pou konplete l byen e pwofondè aprantisaj, paske enterè jenwen mennen nan plis eksplorasyon ak atansyon a detay.",
+              "Aplike apwòch MVP (Minimum Viable Product, gade Modil 17) pou pwojè final la — kòmanse ak yon vèsyon senp ki fonksyone, epi amelyore pwogresivman, olye eseye kreye yon vèsyon 'pafè' konplèks depi premye jou.",
+              "Dokimante pwosesis ak desizyon yo pandan devlopman pwojè a (menm nan nòt senp) kreye yon resous itil pou pi ta, e ka sèvi kòm baz pou yon pòtfolyo pwofesyonèl (gade leson anvan) si pwojè a gen valè pou montre bay lòt moun.",
+              "Chèche fidbak sou pwojè a pandan devlopman (menm de yon sèl moun ki ka teste l) ede idantifye pwoblèm oswa opòtinite amelyorasyon ki ka pa evidan pou kreyatè a limenm ki twò pre pwojè a.",
+              "Yon pwojè final reyisi pa oblije pafè oswa trè konplèks — objektif prensipal la se demontre aplikasyon konkrè konsèp aprann yo, e pwosesis aprantisaj pandan kreyasyon l gen valè menm si rezilta final la senp."
+            ],
             "terms": [
               {
                 "term": "Pwojè final",
-                "def": "Yon gwo travay ki konbine plizyè konpetans aprann pandan yon fòmasyon."
+                "def": "Travay konkrè ki aplike plizyè konsèp aprann nan yon sèl travay koyeran pou konsolide aprantisaj."
               },
               {
-                "term": "Prezantasyon final",
-                "def": "Moman kote ou prezante/defann pwojè final ou devan lòt moun."
+                "term": "Dokimantasyon pwosesis",
+                "def": "Nòt sou desizyon ak etap pandan devlopman yon pwojè, itil pou referans pita ak pòtfolyo."
               }
             ],
-            "example": "Yon pwojè final ta ka: kreye yon ti sit pou yon biznis lokal, ak yon paj kontak ki mache, byen prezante, e dokimante klèman kijan li fèt.",
-            "summary": "Pwojè final la se moman pou w montre, atravè yon travay konkrè, tout wout ou fè nan premye mwatye fòmasyon Tech Academy a.",
-            "question": {
-              "q": "Ki objektif prensipal yon pwojè final nan yon fòmasyon?",
-              "options": [
-                "Montre kapasite konbine konpetans aprann yo nan yon travay konkrè",
-                "Fini fòmasyon an pi vit posib san travay",
-                "Ranplase tout lòt leson yo",
-                "Jwenn yon sètifika san okenn travay"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ki fè yon pwojè final senp tankou yon katalòg pwodwi dijital pou yon ti biznis lokal, konbine konsèp sou bazdone (Modil 16), konsepsyon UI (Modil 17), ak prezantasyon pwojè (leson nan modil sa a) nan yon sèl aplikasyon konkrè.\n\nEgzanp anplis: Dam's Tech limenm se yon egzanp yon pwojè 'final' ki kontinye grandi — li te kòmanse senp e kontinye entegre plis konsèp (bazdone pou katalòg aparèy, konsepsyon pou UI, prezantasyon pou dokimantasyon) sou tan, demontran ke yon pwojè pa oblije fini nan yon sèl etap.",
+            "pitfalls": [
+              "Eseye bati yon pwojè final trè anbisye e konplèks depi kòmansman, dekouraje akòz anpil travay ki rete anvan menm gen yon vèsyon fonksyonèl — pi bon kòmanse ak yon MVP senp e grandi pwogresivman apati de sa."
+            ],
+            "summary": "Yon pwojè final konbine konsèp aprann nan Modil 1-20 nan yon sèl travay konkrè; chwazi yon sijè enterese, kòmanse ak yon MVP senp, dokimante pwosesis la, ak chèche fidbak — objektif se aplikasyon konkrè ak aprantisaj, pa pèfeksyon imedyat."
           }
         }
       ]
