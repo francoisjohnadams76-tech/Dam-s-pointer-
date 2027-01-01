@@ -6939,30 +6939,30 @@
           "title": "Konprann adrès IP.",
           "ready": true,
           "content": {
-            "icon": "ip",
-            "intro": "Chak aparèy ki konekte sou yon rezo (telefòn, òdinatè, routè) gen yon adrès IP — tankou yon adrès lakay nan mond dijital la, ki pèmèt done jwenn wout pou rive kote yo dwe rive.",
+            "icon": "ipaddress",
+            "intro": "Yon adrès IP (Internet Protocol) se idantifyan inik yon aparèy resevwa sou yon rezo, pèmèt li kominike ak lòt aparèy — konsèp fondalnatal ki anba fonksyònman tout entènèt ak rezo lokal yo.",
+            "theory": [
+              "Yon adrès IP fonksyone tankou yon adrès postal pou yon aparèy sou yon rezo — li idantifye kote espesifik yon aparèy ye pou lòt aparèy ka voye enfòmasyon (pake done) dirèkteman bay li.",
+              "De vèsyon prensipal adrès IP egziste: IPv4 (fòma pi ansyen ak pi komen, kat gwoup nimewo separe pa pwen, egzanp 192.168.1.1) ak IPv6 (fòma pi nouvo, pi long, kreye paske IPv4 pa gen ase adrès pou tout aparèy k ap konekte jodi a).",
+              "Adrès IP 'piblik' (public) idantifye yon rezo sou entènèt laj la, pandan adrès IP 'prive' (private, egzanp 192.168.x.x) itilize sèlman anndan yon rezo lokal (kay oswa biwo) e pa vizib dirèkteman soti deyò.",
+              "Yon routeur (gade Modil 5) tipikman jere atribisyon adrès IP prive pou chak aparèy konekte nan rezo lokal la, pandan li limenm itilize yon sèl adrès IP piblik pou reprezante tout rezo a sou entènèt laj la.",
+              "Adrès IP ka 'estatik' (fiks, menm adrès toutan) oswa 'dinamik' (chanje peryodikman, atribiye otomatikman pa DHCP, gade leson annapre) — majorite aparèy itilizatè òdinè yo itilize adrès dinamik."
+            ],
             "terms": [
               {
                 "term": "Adrès IP",
-                "def": "Yon seri nimewo inik ki idantifye yon aparèy sou yon rezo."
+                "def": "Idantifyan inik yon aparèy sou yon rezo, pèmèt li kominike ak lòt aparèy."
               },
               {
-                "term": "IP lokal vs piblik",
-                "def": "IP lokal valab sèlman nan rezo kay ou; IP piblik se sa entènèt la wè pou tout rezo w la."
+                "term": "IP prive vs piblik",
+                "def": "IP prive itilize anndan yon rezo lokal; IP piblik idantifye yon rezo sou entènèt laj la."
               }
             ],
-            "example": "Lè w tape adrès yon sit entènèt, òdinatè w voye yon demann ki gen IP li pou sèvè a konnen kote pou l voye repons lan tounen.",
-            "summary": "Adrès IP se baz idantifikasyon pou nenpòt aparèy ki konekte sou yon rezo oswa sou entènèt.",
-            "question": {
-              "q": "Kisa yon adrès IP sèvi pou fè?",
-              "options": [
-                "Idantifye yon aparèy sou yon rezo",
-                "Chanje koulè ekran an",
-                "Mezire vitès pwosesè a",
-                "Enstale yon lojisyèl"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon òdinatè kay ak adrès IP prive 192.168.1.5 kominike ak lòt aparèy nan menm kay la (yon enprimant, yon lòt telefòn) dirèkteman, pandan routeur kay la itilize yon sèl adrès IP piblik pou tout kominikasyon ak entènèt laj la.\n\nEgzanp anplis: de òdinatè diferan nan de kay diferan ka toulède gen adrès IP prive '192.168.1.5' san okenn konfli, paske adrès prive yo sèlman inik anndan yon rezo lokal espesifik, pa sou tout entènèt la.",
+            "pitfalls": [
+              "Konfonn adrès IP prive (itilize sèlman anndan yon rezo lokal) ak adrès IP piblik (vizib sou entènèt laj la) — de aparèy diferan ka gen menm adrès IP prive san konfli, men sa pa ta posib ak adrès IP piblik."
+            ],
+            "summary": "Yon adrès IP idantifye yon aparèy sou yon rezo, fòma IPv4 oswa IPv6; adrès prive itilize anndan yon rezo lokal pandan piblik idantifye sou entènèt laj la; yo ka estatik (fiks) oswa dinamik (chanje, souvan atribiye pa DHCP)."
           }
         },
         {
@@ -6970,26 +6970,30 @@
           "title": "Konprann adrès MAC.",
           "ready": true,
           "content": {
-            "icon": "mac",
-            "intro": "Chak kat rezo (Wi-Fi oswa Ethernet) gen yon adrès MAC inik, mete nan faktori a, ki pa chanje menm si aparèy la chanje rezo.",
+            "icon": "macaddress",
+            "intro": "Yon adrès MAC (Media Access Control) se yon idantifyan inik ak pèmanan asiyen a chak kat rezo fizik — diferan de adrès IP, li rete fiks kèlkeswa ki rezo aparèy la konekte a.",
+            "theory": [
+              "Yon adrès MAC se yon sekans 12 karaktè egzagonal (egzanp 00:1A:2B:3C:4D:5E) grave dirèkteman nan materyèl kat rezo a (wired oswa wifi) pa fabrikan an, diferan de adrès IP ki atribiye pa yon rezo espesifik.",
+              "Chak kat rezo (nan telefòn, òdinatè, routeur) gen yon adrès MAC inik nan mond lan — menm jan de moun pa ka gen menm nimewo sekirite sosyal, de kat rezo pa ta dwe teyorikman gen menm adrès MAC.",
+              "Adrès MAC itilize prensipalman pou kominikasyon nan yon rezo lokal (LAN) — aparèy yo itilize adrès MAC pou livrezon done presi anndan menm rezo a, pandan adrès IP jere wout done sou distans pi long (ant rezo diferan).",
+              "Filtraj MAC (yon fonksyonalite sekirite sou kèk routeur) pèmèt limite aksè a yon rezo Wi-Fi sèlman a aparèy ak adrès MAC espesifik ki pre-otorize, yon kouch sekirite siplemantè (byenke pa enfayib, paske adrès MAC ka 'usurpe' teknikman).",
+              "Kontrèman ak adrès IP (ki ka chanje selon rezo oswa atribisyon DHCP), adrès MAC yon aparèy rete menm jan kèlkeswa ki rezo li konekte a — yon telefòn gen menm adrès MAC nan kay ou ak nan yon kafe piblik."
+            ],
             "terms": [
               {
                 "term": "Adrès MAC",
-                "def": "Yon idantifyan fizik inik pou chak kat rezo, mete depi faktori a."
+                "def": "Idantifyan inik ak pèmanan grave nan materyèl yon kat rezo, diferan de adrès IP ki chanje selon rezo."
+              },
+              {
+                "term": "Filtraj MAC",
+                "def": "Fonksyonalite sekirite ki limite aksè rezo Wi-Fi sèlman a aparèy ak adrès MAC pre-otorize."
               }
             ],
-            "example": "Yon routé ka itilize adrès MAC pou blòke oswa otorize sèlman sèten aparèy espesifik sou rezo Wi-Fi li, san li pa gade adrès IP yo.",
-            "summary": "Adrès MAC se yon idantifyan fizik ki diferan ak IP, e ki pa chanje kèlkeswa rezo aparèy la konekte sou li.",
-            "question": {
-              "q": "Kisa ki diferan ant yon adrès MAC ak yon adrès IP?",
-              "options": [
-                "MAC la fiks sou materyèl la, IP la ka chanje selon rezo",
-                "Yo se menm bagay la, jis non diferan",
-                "MAC se pou entènèt, IP se pou rezo lokal sèlman",
-                "MAC chanje chak jou otomatikman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon telefòn ak adrès MAC 'AA:BB:CC:DD:EE:FF' kenbe menm adrès sa a kit li konekte nan Wi-Fi kay, biwo, oswa yon kafè, pandan adrès IP li chanje selon ki rezo li konekte sou a chak fwa.\n\nEgzanp anplis: yon biwo ki itilize filtraj MAC pou limite aksè Wi-Fi yo sèlman a aparèy anplwaye yo konnen davans (adrès MAC anrejistre) bloke aparèy enkoni menm si yo ta konnen modpas Wi-Fi a.",
+            "pitfalls": [
+              "Konte sèlman sou filtraj MAC kòm yon mezi sekirite san okenn lòt pwoteksyon (modpas, chifreman) — adrès MAC ka teyorikman 'usurpe' (imite) pa moun ak konesans teknik, fè filtraj MAC sèl pa yon sekirite konplè."
+            ],
+            "summary": "Adrès MAC se yon idantifyan inik ak pèmanan pou chak kat rezo fizik, diferan de adrès IP ki chanje selon rezo; itilize pou kominikasyon nan rezo lokal ak pafwa pou filtraj sekirite, byenke li ka teyorikman usurpe san yon sèl sekirite depann de li."
           }
         },
         {
@@ -6998,25 +7002,29 @@
           "ready": true,
           "content": {
             "icon": "dns",
-            "intro": "DNS se tankou yon anyè telefòn pou entènèt la: li konvèti non yon sit (egzanp google.com) an adrès IP ki pèmèt òdinatè w jwenn vrè sèvè a.",
+            "intro": "DNS (Domain Name System) tradui non domèn lizib pa moun (tankou google.com) an adrès IP nimerik ke machin yo itilize reyèlman — yon sèvis envizib men esansyèl ki fè entènèt aksesib ak itilizab pou moun òdinè.",
+            "theory": [
+              "San DNS, itilizatè yo ta oblije sonje ak tape adrès IP nimerik konplèks (egzanp 172.217.1.14) pou vizite chak sit entènèt, olye senpleman tape yon non fasil sonje tankou 'google.com'.",
+              "Lè w tape yon non domèn nan yon navigatè, yon demand DNS voye bay yon sèvè DNS ki tradui non sa a an adrès IP korespondan li, epi navigatè a itilize adrès sa a pou konekte ak sèvè reyèl sit la.",
+              "Sèvè DNS yo òganize nan yon yerachi — sèvè DNS founisè entènèt ou a (ISP) souvan premye pwen kontak, men yo ka refere bay sèvè DNS plis otoritè si yo pa gen enfòmasyon an deja nan memwa kache yo.",
+              "Memwa kache DNS (DNS cache, estokaj tanporè rezilta demand anvan yo) amelyore vitès — lè w vizite yon sit ankò, sistèm lan ka itilize rezilta kache a olye fè yon nouvo demand DNS konplè chak fwa.",
+              "Pwoblèm DNS (lè yon sèvè DNS pa reponn oswa bay enfòmasyon obsolèt) ka fè yon sit entènèt parèt 'pa disponib' menm si sèvè reyèl sit la fonksyone pafètman — chanje sèvè DNS (egzanp a Google DNS) pafwa rezoud pwoblèm sa yo."
+            ],
             "terms": [
               {
                 "term": "DNS (Domain Name System)",
-                "def": "Sistèm ki konvèti non domèn an adrès IP."
+                "def": "Sèvis ki tradui non domèn lizib (google.com) an adrès IP nimerik ke machin yo itilize."
+              },
+              {
+                "term": "Memwa kache DNS",
+                "def": "Estokaj tanporè rezilta demand DNS anvan, amelyore vitès pou vizit repete menm sit la."
               }
             ],
-            "example": "Lè w ekri \"google.com\" nan navigatè w, DNS tradwi sa an yon adrès IP tankou 142.250.xxx.xxx pou navigatè a ka konekte ak vrè sèvè a.",
-            "summary": "DNS fè li posib pou moun sèvi ak non fasil pou sonje olye adrès IP kout dwat.",
-            "question": {
-              "q": "Ki wòl DNS jwe sou entènèt?",
-              "options": [
-                "Li konvèti non yon sit an adrès IP",
-                "Li chanje vitès koneksyon an",
-                "Li kreye paj HTML otomatikman",
-                "Li pwoteje kont viris"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon moun tape 'facebook.com' nan navigatè yo, DNS tradui sa a an adrès IP reyèl sèvè Facebook, epi navigatè a konekte ak adrès sa a — tout pwosesis sa a fèt an kèk milisegonn, envizib pou itilizatè a.\n\nEgzanp anplis: yon moun k ap gen pwoblèm ouvri sèten sit entènèt (pandan lòt sit fonksyone nòmalman) ka eseye chanje sèvè DNS aparèy yo a a yon sèvè DNS piblik altènatif (egzanp 8.8.8.8, Google DNS), ki pafwa rezoud pwoblèm nan si se sèvè DNS default la ki te gen yon pwoblèm.",
+            "pitfalls": [
+              "Sipoze yon sit entènèt 'kraze' oswa 'pa disponib' lè an reyalite se yon pwoblèm DNS lokal (sèvè DNS ou itilize a ki gen pwoblèm) — verifye ak yon lòt sèvè DNS oswa yon lòt rezo anvan konklize sit la limenm gen pwoblèm."
+            ],
+            "summary": "DNS tradui non domèn lizib (google.com) an adrès IP nimerik machin yo bezwen pou konekte, fonksyone ak yon yerachi sèvè ak memwa kache pou vitès; pwoblèm DNS ka fè sit yo parèt 'pa disponib' menm lè sèvè reyèl yo fonksyone nòmalman."
           }
         },
         {
@@ -7025,25 +7033,29 @@
           "ready": true,
           "content": {
             "icon": "dhcp",
-            "intro": "DHCP otomatikman bay chak aparèy ki konekte sou yon rezo yon adrès IP, san pèsonn pa oblije antre li alamen.",
+            "intro": "DHCP (Dynamic Host Configuration Protocol) atribiye otomatikman adrès IP ak lòt paramèt rezo a chak aparèy k ap konekte, elimine bezwen konfigire manyèlman chak aparèy youn pa youn sou yon rezo.",
+            "theory": [
+              "San DHCP, yon administratè rezo ta oblije konfigire manyèlman yon adrès IP inik pou chak aparèy k ap konekte a yon rezo — yon pwosesis long e siye a erè (konfli adrès si de aparèy resevwa menm adrès) pou rezo ak plizyè aparèy.",
+              "DHCP otomatize pwosesis sa a konplètman — lè yon aparèy konekte (egzanp yon telefòn nan Wi-Fi), yon sèvè DHCP (tipikman entegre nan routeur a) atribiye otomatikman yon adrès IP disponib, san okenn entèvansyon manyèl.",
+              "Anplis adrès IP, DHCP atribiye lòt paramèt nesesè pou yon koneksyon fonksyonèl — tankou adrès sèvè DNS pou itilize, ak 'gateway' (adrès routeur a, pwen sòti pou trafik ki prale deyò rezo lokal la).",
+              "Adrès IP atribiye pa DHCP tipikman 'louye' (lease) pou yon peryòd tan espesifik — lè peryòd sa a fini, aparèy la ka resevwa yon nouvo adrès (ki souvan menm youn, men pa garanti) oswa renouvle lease a si li toujou konekte.",
+              "DHCP fè rejwenn yon nouvo rezo Wi-Fi yon pwosesis senp e rapid pou itilizatè final yo — ou senpleman chwazi rezo a, antre modpas si nesesè, e DHCP jere tout konfigirasyon teknik rezo a otomatikman dèyè sèn."
+            ],
             "terms": [
               {
-                "term": "DHCP (Dynamic Host Configuration Protocol)",
-                "def": "Sèvis ki bay otomatikman adrès IP ak lòt reglaj rezo bay aparèy ki konekte."
+                "term": "DHCP",
+                "def": "Pwotokòl ki atribiye otomatikman adrès IP ak paramèt rezo a chak aparèy k ap konekte."
+              },
+              {
+                "term": "Lease DHCP",
+                "def": "Peryòd tan yon adrès IP atribiye pa DHCP valab anvan renouvèlman/reatribisyon."
               }
             ],
-            "example": "Lè telefòn ou konekte ak Wi-Fi kay ou, routé a itilize DHCP pou bay telefòn nan yon adrès IP otomatikman, san w pa tape anyen manyèlman.",
-            "summary": "DHCP simplifye konfigirasyon rezo lè li bay adrès IP otomatikman olye moun antre yo alamen.",
-            "question": {
-              "q": "Kisa DHCP fè pou yon aparèy ki konekte sou yon rezo?",
-              "options": [
-                "Li bay li yon adrès IP otomatikman",
-                "Li enstale lojisyèl otomatikman",
-                "Li chanje modpas Wi-Fi a",
-                "Li mezire vitès entènèt la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon envite konekte telefòn yo nan Wi-Fi yon kay pou premye fwa, DHCP otomatikman atribiye yon adrès IP disponib (san konfli ak lòt aparèy deja konekte), ak tout paramèt rezo nesesè, san pwopriyetè kay la bezwen fè anyen manyèlman.\n\nEgzanp anplis: yon biwo ak 50 anplwaye konekte chak jou ta pran anpil tan pou yon administratè konfigire chak adrès IP manyèlman; ak DHCP, tout 50 aparèy yo resevwa otomatikman yon adrès apwopriye lè yo konekte chak maten.",
+            "pitfalls": [
+              "Konfigire de sèvè DHCP separe sou menm rezo a (egzanp de routeur diferan ak DHCP aktive toulède) san konsidere konfli posib — sa ka kreye konfizyon ak konfli adrès IP, paske de sistèm ap eseye atribiye adrès endepandamman."
+            ],
+            "summary": "DHCP atribiye otomatikman adrès IP ak paramèt rezo (DNS, gateway) a chak aparèy k ap konekte, eliminan konfigirasyon manyèl siye a erè; adrès yo 'louye' pou yon peryòd ak renouvle otomatikman, fè koneksyon rezo senp e rapid pou itilizatè final yo."
           }
         },
         {
@@ -7051,26 +7063,30 @@
           "title": "Konprann rezo filè.",
           "ready": true,
           "content": {
-            "icon": "network",
-            "intro": "Yon rezo filè konekte aparèy yo ansanm ak kab fizik (Ethernet), ki bay yon koneksyon souvan pi stab e pi rapid pase Wi-Fi.",
+            "icon": "wirednetwork",
+            "intro": "Rezo filè (wired networks) konekte aparèy fizikman ak kab olye san fil, ofri avantaj espesifik (vitès, fyabilite) konpare ak rezo san fil nan sèten kontèks, menm si rezo san fil vin pi komen jodi a.",
+            "theory": [
+              "Yon rezo filè konekte chak aparèy dirèkteman a yon swit (switch) oswa routeur ak yon kab fizik (tipikman Ethernet, gade leson annapre) — koneksyon fizik sa a elimine plizyè pwoblèm ki afekte koneksyon san fil yo.",
+              "Vitès ak fyabilite souvan pi wo pou rezo filè konpare ak san fil — yon koneksyon fizik pa soufri de entèferans (mi, lòt siyal san fil, distans) ki ka diminye pèfòmans koneksyon Wi-Fi.",
+              "Latans (gade leson annapre) tipikman pi ba ak rezo filè, fè yo preferab pou aplikasyon ki sansib a reta (jwèt videyo konpetitif, oswa transmisyon done trè presi an tan reyèl nan kontèks endistriyèl/medikal).",
+              "Sekirite ka pi fasil jere ak rezo filè nan sèten kontèks — yon moun bezwen aksè fizik a kab la oswa pò a pou konekte, olye senpleman nan zòn Wi-Fi a (byenke sekirite Wi-Fi modèn byen konfigire ka rete solid).",
+              "Limit pratik rezo filè enkli mobilite redui (aparèy konekte pa kab pa ka deplase lib tankou yon aparèy Wi-Fi) ak enstalasyon plis konplèks/chè pou kouvri gwo espas (bezwen fè kab pase atravè mi, plafon, elatriye)."
+            ],
             "terms": [
               {
-                "term": "Rezo filè",
-                "def": "Yon rezo kote aparèy yo konekte ak kab olye siyal san fil."
+                "term": "Rezo filè (Wired network)",
+                "def": "Rezo ki konekte aparèy fizikman ak kab, olye san fil (wireless)."
+              },
+              {
+                "term": "Switch (Swit rezo)",
+                "def": "Aparèy ki konekte plizyè aparèy filè ansanm sou yon rezo lokal."
               }
             ],
-            "example": "Yon biwo ki fè anpil transfè gwo fichye ka prefere konekte òdinatè yo ak kab Ethernet pou evite ralanti ak koupi Wi-Fi ka genyen.",
-            "summary": "Rezo filè ofri stabilite ak vitès ki souvan siperyè a yon rezo san fil.",
-            "question": {
-              "q": "Ki avantaj prensipal yon rezo filè genyen konpare ak Wi-Fi?",
-              "options": [
-                "Koneksyon pi stab e souvan pi rapid",
-                "Li pa bezwen okenn kab",
-                "Li otomatikman pi bon mak",
-                "Li itilize mwens kouran"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biwo ak anpil konpitè fiks (ki pa deplase souvan) ka prefere yon rezo filè pou vitès ak fyabilite siplemantè, pandan yon espas kote moun deplase ak telefòn/laptop regilyèman benefisye plis de Wi-Fi pou mobilite.\n\nEgzanp anplis: yon jwè videyo konpetitif ki bezwen latans minim posib ta prefere konekte konsòl/òdinatè jwèt li ak yon kab Ethernet olye Wi-Fi, menm si Wi-Fi ta sifizan pou itilizasyon jeneral tankou navige entènèt.",
+            "pitfalls": [
+              "Chwazi rezo san fil pou tout sitiyasyon san konsidere avantaj rezo filè nan kontèks espesifik (vitès maksimòm, latans minim, sekirite siplemantè) — kèk sitiyasyon vrèman benefisye de yon koneksyon filè olye toujou san fil."
+            ],
+            "summary": "Rezo filè konekte aparèy ak kab fizik, ofri vitès, latans, ak fyabilite souvan siperyè a Wi-Fi, ak sekirite pi fasil jere nan sèten kontèks; limit enkli mobilite redui ak enstalasyon plis konplèks pou kouvri gwo espas."
           }
         },
         {
@@ -7078,30 +7094,30 @@
           "title": "Konprann kab Ethernet.",
           "ready": true,
           "content": {
-            "icon": "ethernet",
-            "intro": "Kab Ethernet se kab prensipal ki itilize pou konekte aparèy nan yon rezo filè — li gen plizyè kategori (Cat5e, Cat6) ki detèmine vitès maksimòm li.",
+            "icon": "ethernetcable",
+            "intro": "Kab Ethernet se kab fizik ki konekte aparèy nan yon rezo filè, transpòte done ant aparèy ak routeur/swit — konprann baz li itil menm pou yon teknisyen ki pa espesyalize nan rezo pou diyagnostike pwoblèm konekson debaz.",
+            "theory": [
+              "Kab Ethernet itilize yon konektè estanda ki rele RJ45 (gade leson annapre), ki ensere nan pò korespondan sou yon òdinatè, routeur, oswa swit, kreye yon koneksyon fizik pou transmisyon done.",
+              "Plizyè 'kategori' kab Ethernet egziste (Cat5e, Cat6, Cat6a, elatriye), chak ak yon kapasite vitès ak distans maksimòm diferan — kategori pi resan yo jeneralman sipòte vitès pi wo sou distans konparab.",
+              "Longè yon kab Ethernet afekte pèfòmans li — kab trè long (plis pase 100 mèt san ekipman siplemantè) ka soufri degradasyon siyal, diminye vitès oswa fyabilite koneksyon an.",
+              "Domaj fizik a yon kab (pli, koupi, konektè domaje) se yon kòz komen pwoblèm koneksyon filè — verifye eta fizik yon kab se souvan premye etap dyagnostik lè yon koneksyon filè pa fonksyone.",
+              "Chwa yon kab bon kalite e ak bon kategori (adapte a vitès rezo w ap eseye jwenn) ka fè yon gwo diferans nan pèfòmans, espesyalman pou koneksyon ki mande gwo vitès (egzanp transfè gwo fichye, stream videyo wo kalite)."
+            ],
             "terms": [
               {
                 "term": "Kab Ethernet",
-                "def": "Kab ki transpòte done nan yon rezo filè, ak konektè RJ45 nan bout li."
+                "def": "Kab fizik ki konekte aparèy nan yon rezo filè, transpòte done ant aparèy ak routeur/swit."
               },
               {
-                "term": "Kategori kab (Cat5e, Cat6...)",
-                "def": "Nivo ki detèmine vitès ak distans maksimòm yon kab Ethernet ka sipòte."
+                "term": "Kategori kab (Cat5e, Cat6)",
+                "def": "Klasifikasyon kab Ethernet selon kapasite vitès ak distans maksimòm yo sipòte."
               }
             ],
-            "example": "Yon kab Cat6 ka sipòte vitès pi wo pase yon Cat5e sou menm distans, sa fè l pi bon chwa pou enstalasyon modèn.",
-            "summary": "Kategori kab Ethernet enpòtan paske yo detèmine vitès maksimòm ak distans yon koneksyon filè ka kenbe.",
-            "question": {
-              "q": "Kisa yon kategori kab Ethernet (tankou Cat6) detèmine?",
-              "options": [
-                "Vitès ak distans maksimòm kab la ka sipòte",
-                "Koulè kab la",
-                "Pri kab la sèlman",
-                "Mak faktori a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap enstale yon rezo kay ak kab Ethernet Cat6 (olye yon Cat5e pi ansyen) ka jwenn vitès koneksyon pi wo, patikilyèman itil si yo gen yon plan entènèt trè rapid ke yon kab pi ansyen pa ta ka pleinman itilize.\n\nEgzanp anplis: yon teknisyen k ap dyagnostike poukisa yon òdinatè pèdi koneksyon entènèt filè yo ta premye verifye si kab Ethernet la byen ensere nan toulède bout, epi tcheke si kab la gen domaj fizik vizib (pli, koupi) anvan konsidere pwoblèm pi konplèks.",
+            "pitfalls": [
+              "Itilize yon kab Ethernet ansyen/ba kalite (egzanp Cat5) pou yon koneksyon entènèt trè rapid modèn — kab la ka limite vitès total posib, menm si routeur ak founisè entènèt sipòte vitès pi wo."
+            ],
+            "summary": "Kab Ethernet konekte aparèy fizikman nan yon rezo ak yon konektè RJ45, ak diferan kategori (Cat5e, Cat6) ki afekte vitès/distans maksimòm sipòte; longè, kategori, ak eta fizik kab la tout afekte pèfòmans ak fyabilite koneksyon an."
           }
         },
         {
@@ -7109,30 +7125,30 @@
           "title": "Diferans ant konektè RJ45 ak USB.",
           "ready": true,
           "content": {
-            "icon": "connector",
-            "intro": "Konektè RJ45 (pou rezo Ethernet) ak konektè USB gen fòm ak itilizasyon diferan — konnen diferans lan evite konfizyon lè w ap enstale ekipman.",
+            "icon": "connectortype",
+            "intro": "Konektè RJ45 ak USB se de tip koneksyon fizik trè diferan, chak ak yon rezon ak yon itilizasyon espesifik — konprann diferans yo senp men itil pou evite konfizyon lè w ap konekte aparèy diferan.",
+            "theory": [
+              "Konektè RJ45 (itilize pou kab Ethernet, gade leson anvan) espesifikman konsevwa pou koneksyon rezo — li gen yon fòm rektangilè ak 8 ti fil kwiv andedan, e itilize sèlman pou transmisyon done rezo.",
+              "Konektè USB (Universal Serial Bus) gen plizyè fòm (USB-A, USB-C, Micro-USB, elatriye) e sèvi pou yon laj varyete itilizasyon — konekte aparèy peryferik (klavye, sourit, disk dur eksteral) ak transfè done/chaje pouvwa.",
+              "Fizikman, RJ45 ak USB-A gen fòm rektangilè men diferan — RJ45 pi gwo e ak yon ti klip vizib sou kote a, pandan USB-A pi plat e pa gen klip vizib menm jan an.",
+              "USB ka transpòte toulède done ak pouvwa elektrik (chaje yon aparèy pandan tou transfere done, egzanp yon telefòn konekte ak yon òdinatè), pandan RJ45/Ethernet tipikman transpòte sèlman done (byenke 'Power over Ethernet' ka transpòte pouvwa tou pou kèk aplikasyon espesyalize).",
+              "Konprann ki konektè yon pò espesifik la aksepte (gade fòm ak tay li anvan eseye fòse yon konektè nan yon pò ki pa matche) evite domaje pò oswa konektè a pa fòse yon koneksyon ki pa kòrèk."
+            ],
             "terms": [
               {
                 "term": "RJ45",
-                "def": "Konektè kare itilize pou konekte kab Ethernet nan yon pò rezo."
+                "def": "Konektè rektangilè espesifik itilize pou kab Ethernet, sèlman pou koneksyon rezo."
               },
               {
                 "term": "USB",
-                "def": "Konektè itilize pou konekte peryferik ak transfè done ant aparèy."
+                "def": "Konektè inivèsèl ak plizyè fòm (USB-A, USB-C) pou konekte divès peryferik ak transfere done/pouvwa."
               }
             ],
-            "example": "Yon routé ap toujou gen pò RJ45 pou kab rezo, pandan l ka genyen yon pò USB separe pou konekte yon kle memwa oswa yon enprimant.",
-            "summary": "RJ45 ak USB se de kalite konektè ki sèvi a objektif konplètman diferan nan yon enstalasyon rezo.",
-            "question": {
-              "q": "Pou ki sèvis konektè RJ45 itilize?",
-              "options": [
-                "Pou konekte kab rezo Ethernet",
-                "Pou chaje telefòn",
-                "Pou konekte yon klavye san fil",
-                "Pou transfere done ant de telefòn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap konekte yon òdinatè dirèkteman ak yon routeur pou yon koneksyon entènèt filè itilize yon kab ak konektè RJ45, pandan menm moun nan ta konekte yon sourit oswa yon disk dur eksteral ak yon kab ak konektè USB.\n\nEgzanp anplis: yon moun ki eseye fòse yon konektè RJ45 nan yon pò ki sanble men ki se an reyalite yon pò telefòn pi ansyen (RJ11, pi piti pase RJ45) ka domaje konektè a, montran enpòtans verifye konpatibilite anvan fòse nenpòt koneksyon.",
+            "pitfalls": [
+              "Eseye fòse yon konektè (RJ45 oswa USB) nan yon pò ki pa fèt espesyalman pou li, san verifye konpatibilite fòm ak tay anvan — sa ka domaje konektè a, pò a, oswa toulède pèmanamman."
+            ],
+            "summary": "RJ45 konsevwa espesifikman pou kab Ethernet/koneksyon rezo, pandan USB sèvi yon laj varyete aparèy peryferik ak transfè done/pouvwa; diferans fòm fizik yo (gwosè, prezans klip) ede distenge yo e evite eseye fòse yon koneksyon ensiy."
           }
         },
         {
@@ -7140,26 +7156,30 @@
           "title": "Konprann pwen aksè Wi-Fi.",
           "ready": true,
           "content": {
-            "icon": "wifiap",
-            "intro": "Yon pwen aksè Wi-Fi (access point) difize siyal san fil pou aparèy yo ka konekte sou rezo a san kab.",
+            "icon": "accesspoint",
+            "intro": "Pwen aksè Wi-Fi (access point) se aparèy ki kreye yon rezo san fil, pèmèt aparèy konekte san bezwen kab fizik — konprann fonksyon li ak diferans ak yon routeur ede konprann enfrastrikti rezo Wi-Fi modèn.",
+            "theory": [
+              "Yon pwen aksè (access point, AP) konekte a yon rezo filè egzistan epi 'difize' yon siyal Wi-Fi ki pèmèt aparèy san fil konekte ak rezo sa a, esansyèlman elaji pòte yon rezo filè atravè siyal san fil.",
+              "Anpil routeur kay modèn (gade Modil 5) konbine fonksyon pwen aksè ak lòt fonksyon (DHCP, gateway entènèt) nan yon sèl aparèy, fè distenksyon ant 'routeur' ak 'pwen aksè' konfonn pou majorite itilizatè òdinè.",
+              "Pou espas gwo (biwo, lekòl, biyan piblik), plizyè pwen aksè separe souvan nesesè pou kouvri tout espas la ak yon siyal Wi-Fi solid — yon sèl routeur senp pa ka kouvri efikasman yon bilding konplè ak anpil etaj.",
+              "Yon pwen aksè 'tras' (mesh network, plizyè pwen aksè ki travay ansanm) pèmèt yon aparèy deplase atravè yon gwo espas san deyon Wi-Fi, koneksyon an transfere soti nan yon pwen aksè a yon lòt san koupi pèsepti ble.",
+              "Konfigirasyon sekirite (modpas solid, chifreman modèn tankou WPA3) nan yon pwen aksè esansyèl pou pwoteje rezo a kont aksè san otorizasyon, menm jan ak nenpòt lòt konpozan rezo ki expoze/aksesib piblikman."
+            ],
             "terms": [
               {
                 "term": "Pwen aksè (Access Point)",
-                "def": "Aparèy ki kreye yon zòn siyal Wi-Fi pou aparèy san fil konekte sou yon rezo."
+                "def": "Aparèy ki konekte a yon rezo filè epi difize yon siyal Wi-Fi pou aparèy san fil konekte."
+              },
+              {
+                "term": "Mesh network",
+                "def": "Plizyè pwen aksè ki travay ansanm pou kouvri yon gwo espas san deyon Wi-Fi perceptibl."
               }
             ],
-            "example": "Nan yon gwo biwo, plizyè pwen aksè Wi-Fi mete nan diferan zòn pou garanti siyal rive byen nan tout etaj yo, pa sèlman tou pre routé prensipal la.",
-            "summary": "Pwen aksè Wi-Fi ogmante pòte ak kalite siyal san fil nan yon espas, espesyalman nan gwo bilding.",
-            "question": {
-              "q": "Ki wòl yon pwen aksè Wi-Fi jwe?",
-              "options": [
-                "Li difize siyal san fil pou aparèy konekte san kab",
-                "Li chanje adrès IP otomatikman",
-                "Li kreye paj entènèt",
-                "Li ranplase kab Ethernet pou tout rezo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ak yon gwo bilding plizyè etaj ta bezwen plizyè pwen aksè pozisyone estratejikman (yon pa etaj, pa egzanp) pou asire kouvèti Wi-Fi solid nan tout sal klas yo, olye konte sou yon sèl routeur ki pa ta kouvri tout espas la.\n\nEgzanp anplis: yon moun k ap deplase nan yon gwo kay ak yon sistèm mesh network (plizyè pwen aksè) ka kontinye yon apèl videyo san koupi, pandan koneksyon an transfere otomatikman ant pwen aksè diferan selon ki youn pi pre a.",
+            "pitfalls": [
+              "Konte sou yon sèl routeur/pwen aksè pou kouvri yon gwo espas ak plizyè etaj oswa mi epè — sa mennen nan zòn 'mò' ak siyal Wi-Fi fèb oswa absan, olye deplwaye plizyè pwen aksè estratejikman pozisyone."
+            ],
+            "summary": "Pwen aksè konekte a yon rezo filè epi difize siyal Wi-Fi pou aparèy san fil; routeur kay souvan konbine fonksyon sa a ak lòt fonksyon; gwo espas bezwen plizyè pwen aksè (posiblman nan yon konfigirasyon mesh) pou kouvèti solid san zòn mò."
           }
         },
         {
@@ -7167,30 +7187,26 @@
           "title": "Konprann vitès koneksyon.",
           "ready": true,
           "content": {
-            "icon": "speed",
-            "intro": "Vitès koneksyon mezire konbyen done ka transfere nan yon segonn — pi wo vitès la, pi vit videyo, telechajman, ak paj entènèt chaje.",
+            "icon": "speedtest",
+            "intro": "Vitès koneksyon mezire konbyen done ka transfere nan yon peryòd tan done — konprann konsèp sa a ede entèprete rezilta tès vitès ak chwazi yon plan entènèt apwopriye pou bezwen espesifik yon moun.",
+            "theory": [
+              "Vitès koneksyon mezire an 'megabit pa segonn' (Mbps) oswa 'gigabit pa segonn' (Gbps) — plis chif la wo, pi rapid done ka transfere, pèmèt telechajman pi rapid, streaming kalite pi wo san koupi, elatriye.",
+              "Distenksyon enpòtan ant vitès 'download' (telechajman, resevwa done — itil pou gade videyo, telechaje fichye) ak vitès 'upload' (anvoye, voye done — itil pou voye gwo fichye, fè apèl videyo) — majorite plan rezidansyèl yo gen download pi rapid pase upload.",
+              "Zouti tès vitès an liy (egzanp Speedtest.net) mezire vitès reyèl koneksyon ou nan moman espesifik la, konekte ak yon sèvè tès pwòch e mezire konbyen done transfere nan yon ti peryòd tan.",
+              "Plizyè faktè afekte vitès reyèl eksperyans (olye senpleman vitès plan entènèt la), enkli kantite aparèy konekte an menm tan, distans de routeur (pou Wi-Fi), ak kongèstyon rezo nan zòn lan nan moman espesifik la.",
+              "Chwazi yon plan entènèt ak vitès apwopriye depann de itilizasyon — streaming videyo senp mande mwens vitès pase yon kay ak plizyè moun k ap fè apèl videyo, jwe jwèt videyo, ak telechaje gwo fichye an menm tan."
+            ],
             "terms": [
               {
-                "term": "Vitès koneksyon",
-                "def": "Kantite done ki ka transfere pa segonn, souvan mezire an Mbps."
-              },
-              {
-                "term": "Mbps",
-                "def": "Megabit pa segonn, inite ki mezire vitès transfè done."
+                "term": "Download vs Upload",
+                "def": "Download se vitès resevwa done; upload se vitès voye done — majorite plan rezidansyèl gen download pi rapid."
               }
             ],
-            "example": "Yon koneksyon 50 Mbps pèmèt plizyè aparèy gade videyo an HD an menm tan san anpil blokaj, pandan yon koneksyon 2 Mbps ta lite.",
-            "summary": "Konprann vitès koneksyon ede w chwazi yon plan entènèt ki adapte ak bezwen itilizasyon w.",
-            "question": {
-              "q": "Nan ki inite vitès koneksyon entènèt yo souvan mezire?",
-              "options": [
-                "Mbps (megabit pa segonn)",
-                "Kilogram",
-                "Lit",
-                "Volt"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap fè sèlman navige entènèt ak voye email ka satisfè ak yon vitès ba (egzanp 10 Mbps), pandan yon fanmi ak plizyè moun k ap gade videyo an HD an menm tan ta bezwen yon plan ak vitès download pi wo (egzanp 50+ Mbps) pou evite koupi oswa kalite redui.\n\nEgzanp anplis: yon moun ki fè tès vitès yo ak wè yon rezilta pi ba pase sa yo peye pou li ta dwe verifye kantite aparèy konekte an menm tan (yo ka redui vitès disponib pou chak youn) anvan konsidere gen yon pwoblèm ak koneksyon founisè entènèt la.",
+            "pitfalls": [
+              "Fè yon tès vitès pandan plizyè aparèy ap itilize entènèt la intansivman an menm tan (egzanp yon videyo k ap telechaje nan background) — rezilta a ap montre vitès pi ba pase vrè kapasite plan entènèt la lè itilize san konpetisyon."
+            ],
+            "summary": "Vitès koneksyon mezire an Mbps/Gbps, distenge ant download (resevwa) ak upload (voye); tès vitès an liy mezire rezilta reyèl nan yon moman; chwazi yon plan apwopriye depann de itilizasyon (kantite aparèy, tip aktivite) pou evite koupi oswa kalite redui."
           }
         },
         {
@@ -7198,30 +7214,30 @@
           "title": "Konprann bandwidth ak latans.",
           "ready": true,
           "content": {
-            "icon": "speed",
-            "intro": "Bandwidth se kantite done maksimòm yon koneksyon ka transfere, pandan latans se tan li pran pou yon siyal fè yon ale-vini — de bagay diferan ki toulede afekte eksperyans entènèt ou.",
+            "icon": "bandwidth",
+            "intro": "Bandwidth (lajè bann) ak latans se de mezi diferan men konplemantè ki dekri pèfòmans yon koneksyon rezo — konprann distenksyon yo ede diyagnostike kòrèkteman pwoblèm rezo diferan.",
+            "theory": [
+              "Bandwidth reprezante kapasite maksimòm done ki ka transfere nan yon peryòd tan (menm konsèp ak vitès koneksyon, gade leson anvan) — konpare ak lajè yon tiyo dlo, plis bandwidth, plis 'dlo' (done) ka koule an menm tan.",
+              "Latans (latency) mezire tan li pran pou yon ti pake done vwayaje soti nan yon pwen rive nan yon lòt e tounen (souvan mezire an milisegonn, ms) — pa konbyen done, men konbyen tan li pran pou vwayaje.",
+              "Yon koneksyon ka gen bon bandwidth (anpil done ka transfere) men move latans (chak ti pake done pran tan long pou vwayaje), oswa vis-vèrsa — de karakteristik endepandan ki chak afekte diferan tip itilizasyon.",
+              "Aplikasyon tankou streaming videyo (gade yon film) benefisye plis de bon bandwidth (anpil done total bezwen transfere), pandan aplikasyon tan reyèl (jwèt videyo konpetitif, apèl videyo) trè sansib a latans (reta menm minim afekte eksperyans).",
+              "Distans fizik ant ou ak sèvè w ap konekte a, ak kantite 'etap' (hops, pwen entèmedyè) done a dwe pase, tout afekte latans — yon sèvè trè lwen jeyografikman tipikman gen pi wo latans pase yon sèvè pre."
+            ],
             "terms": [
               {
-                "term": "Bandwidth",
-                "def": "Kapasite maksimòm done yon koneksyon ka transpòte."
+                "term": "Bandwidth (Lajè bann)",
+                "def": "Kapasite maksimòm done ki ka transfere nan yon peryòd tan, menm konsèp ak vitès koneksyon."
               },
               {
-                "term": "Latans (latency)",
-                "def": "Tan li pran pou yon siyal fè yon ale-vini ant de pwen."
+                "term": "Latans (Latency)",
+                "def": "Tan li pran pou yon ti pake done vwayaje ale-tounen ant de pwen, mezire an milisegonn."
               }
             ],
-            "example": "Yon jwèt videyo an liy ka mande latans ba pou aksyon yo reyaji byen vit, pandan telechaje yon gwo fichye mande plis bandwidth pase latans ba.",
-            "summary": "Bandwidth ak latans se de mezi diferan: youn se kapasite, lòt la se vitès reyaksyon.",
-            "question": {
-              "q": "Kisa latans mezire?",
-              "options": [
-                "Tan pou yon siyal fè yon ale-vini ant de pwen",
-                "Kantite total done yon disk ka kenbe",
-                "Pri yon plan entènèt",
-                "Nimewo IP yon aparèy"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon jwè videyo ak yon bon bandwidth men latans wo (egzanp 200ms) ap eksperyanse yon reta pèseptib ant aksyon yo fè ak rezilta a parèt sou ekran, menm si yo ka telechaje yon gwo fichye rapidman gras a bon bandwidth la.\n\nEgzanp anplis: yon moun k ap gade videyo an streaming benefisye anpil de bon bandwidth (pèmèt kalite videyo pi wo san koupi), men yon reta minim nan kòmansman videyo a (latans) pa afekte eksperyans jeneral la menm jan li ta afekte yon jwèt konpetitif.",
+            "pitfalls": [
+              "Konsantre sèlman sou bandwidth (vitès plan entènèt) lè dyagnostike yon pwoblèm ak aplikasyon sansib a latans (jwèt videyo, apèl videyo) — yon plan ak bon bandwidth men move latans ka toujou pwodwi yon eksperyans frustran pou itilizasyon sa yo."
+            ],
+            "summary": "Bandwidth mezire kantite done ki ka transfere (kapasite), pandan latans mezire tan li pran pou done vwayaje (vitès reyaksyon); de konsèp endepandan ki afekte diferan tip itilizasyon diferamman — streaming benefisye bandwidth, jwèt/apèl sansib a latans."
           }
         },
         {
@@ -7230,29 +7246,29 @@
           "ready": true,
           "content": {
             "icon": "clientserver",
-            "intro": "Achitekti kliyan-sèvè se fason pifò aplikasyon entènèt fonksyone: yon \"kliyan\" (telefòn/navigatè) mande enfòmasyon, yon \"sèvè\" reponn ak done yo.",
+            "intro": "Achitekti kliyan-sèvè (client-server) se yon modèl fondalnatal ki estriktire kijan aplikasyon ak sèvis rezo fonksyone — konprann li ede konprann kijan prèske tout sèvis entènèt modèn yo fonksyone anba kapòt.",
+            "theory": [
+              "Nan modèl kliyan-sèvè, yon 'kliyan' (yon aplikasyon oswa aparèy, egzanp yon telefòn k ap itilize yon app) mande sèvis/enfòmasyon, pandan yon 'sèvè' (yon òdinatè pwisan, souvan distan, ki toujou limen) founi sèvis/enfòmasyon sa a.",
+              "Yon sèl sèvè ka sèvi anpil kliyan an menm tan — pa egzanp, sèvè Facebook reponn a demand milyon itilizatè diferan an menm tan, chak resevwa enfòmasyon pèsonalize pou yo.",
+              "Avantaj prensipal modèl sa a enkli santralizasyon (done/lojik ki kenbe yon sèl kote, fasil pou jere e mete ajou pou tout itilizatè an menm tan) ak separasyon responsabilite (kliyan konsantre sou entèfas, sèvè sou lojik/estokaj).",
+              "Altènativ a modèl kliyan-sèvè se 'peer-to-peer' (P2P, gade itilizasyon nan kontèks tankou pataj fichye) kote aparèy kominike dirèkteman youn ak lòt san yon sèvè santral dedye, chak aparèy ka jwe wòl kliyan ak sèvè an menm tan.",
+              "Majorite aplikasyon entènèt modèn (rezo sosyal, app bankè, email) itilize yon varyasyon modèl kliyan-sèvè, ak sèvè yo souvan distribye sou plizyè machin fizik (sèvè nwaj, gade Modil 16) pou jere gwo chaj itilizatè."
+            ],
             "terms": [
               {
-                "term": "Kliyan",
-                "def": "Aparèy oswa aplikasyon ki fè demann enfòmasyon."
+                "term": "Kliyan (Client)",
+                "def": "Aplikasyon/aparèy ki mande sèvis/enfòmasyon nan modèl kliyan-sèvè."
               },
               {
-                "term": "Sèvè",
-                "def": "Òdinatè oswa sistèm ki resevwa demann yo e voye repons."
+                "term": "Sèvè (Server)",
+                "def": "Òdinatè distan ki founi sèvis/enfòmasyon a kliyan yo k ap mande yo."
               }
             ],
-            "example": "Lè w louvri yon rezo sosyal, telefòn ou (kliyan) mande dènye pòs yo nan men sèvè konpayi a, ki voye done yo tounen pou w gade.",
-            "summary": "Achitekti kliyan-sèvè se baz fonksyonman pifò sit entènèt ak aplikasyon modèn.",
-            "question": {
-              "q": "Nan achitekti kliyan-sèvè, ki wòl \"kliyan\" an jwe?",
-              "options": [
-                "Li fè demann enfòmasyon",
-                "Li estoke tout done pou tout moun",
-                "Li se routé prensipal rezo a",
-                "Li kreye adrès IP"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè w ouvri app WhatsApp sou telefòn ou (kliyan) e voye yon mesaj, telefòn ou kominike ak sèvè WhatsApp (distan) ki trete mesaj la e livre l bay telefòn moun k ap resevwa a — tout sa fèt atravè modèl kliyan-sèvè.\n\nEgzanp anplis: yon app pataje fichye P2P (peer-to-peer) diferan de sa a paske yon moun k ap telechaje yon fichye ka resevwa l dirèkteman de òdinatè yon lòt itilizatè, olye pase pa yon sèvè santral ki kenbe fichye a li menm.",
+            "pitfalls": [
+              "Konfonn wòl kliyan ak sèvè nan kontèks modèn kote anpil aparèy ka jwe toulède wòl selon sitiyasyon (egzanp nan P2P) — konprann ki wòl yon aparèy ap jwe nan yon sitiyasyon espesifik kritik pou konprann fonksyònman yon sistèm."
+            ],
+            "summary": "Achitekti kliyan-sèvè estriktire kominikasyon kote yon kliyan mande sèvis e yon sèvè founi li; modèl sa a pèmèt santralizasyon ak separasyon responsabilite, itilize pa majorite aplikasyon entènèt modèn, diferan de modèl altènatif tankou peer-to-peer (P2P)."
           }
         },
         {
@@ -7260,26 +7276,30 @@
           "title": "Konprann pataj enprimant.",
           "ready": true,
           "content": {
-            "icon": "printer",
-            "intro": "Pataj enprimant sou yon rezo pèmèt plizyè òdinatè itilize menm enprimant lan san yo pa bezwen chak gen pwòp enprimant pa yo.",
+            "icon": "printersharing",
+            "intro": "Pataj enprimant sou yon rezo pèmèt plizyè aparèy itilize menm enprimant san chak youn bezwen yon koneksyon fizik dirèk a li — yon fonksyonalite pratik k ap ekonomize kòt ak espas pou fanmi ak biwo.",
+            "theory": [
+              "Yon enprimant konekte a yon rezo (swa dirèkteman pa Wi-Fi, oswa atravè yon òdinatè ki pataje l) vin aksesib a tout lòt aparèy sou menm rezo lokal la, olye mande yon koneksyon fizik dirèk (kab USB) a chak aparèy endividyèlman.",
+              "Enprimant modèn souvan gen kapasite Wi-Fi entegre, pèmèt yo konekte dirèkteman a rezo a san bezwen yon òdinatè entèmedyè pou pataje yo — yon amelyorasyon konpare ak enprimant pi ansyen ki te mande konekte a yon sèl òdinatè.",
+              "Pou enprimant san Wi-Fi entegre, pataj atravè yon òdinatè (konekte enprimant la ak yon kab USB a yon sèl òdinatè, epi konfigire pataj sou rezo lokal la) rete yon opsyon viyab, byenke mwens pratik pase Wi-Fi dirèk.",
+              "Drivè enprimant (lojisyèl ki pèmèt yon sistèm operasyon kominike kòrèkteman ak yon modèl enprimant espesifik) bezwen enstale sou chak aparèy k ap eseye itilize enprimant la, menm lè li pataje sou rezo a.",
+              "Sekirite pataj enprimant (kiyès ki ka itilize l sou rezo a) ka jere atravè paramèt rezo lokal la — yon konsiderasyon patikilyèman enpòtan nan yon kontèks biwo kote pa tout moun ta dwe gen aksè a chak enprimant."
+            ],
             "terms": [
               {
-                "term": "Enprimant rezo",
-                "def": "Yon enprimant ki konekte sou yon rezo pou plizyè itilizatè ka itilize l."
+                "term": "Enprimant sou rezo",
+                "def": "Enprimant aksesib a plizyè aparèy sou yon rezo lokal, san bezwen koneksyon fizik dirèk a chak aparèy."
+              },
+              {
+                "term": "Drivè enprimant",
+                "def": "Lojisyèl ki pèmèt yon sistèm operasyon kominike kòrèkteman ak yon modèl enprimant espesifik."
               }
             ],
-            "example": "Nan yon biwo ak 10 anplwaye, yon sèl enprimant rezo ka sèvi tout moun, chak moun ka voye dokiman enprime a soti nan pwòp òdinatè yo.",
-            "summary": "Pataj enprimant sou rezo diminye depans e fasilite aksè a enprime pou tout moun sou yon rezo.",
-            "question": {
-              "q": "Ki avantaj yon enprimant rezo genyen?",
-              "options": [
-                "Plizyè moun ka itilize menm enprimant lan",
-                "Li otomatikman pi vit pase yon enprimant lokal",
-                "Li ranplase bezwen yon òdinatè",
-                "Li elimine bezwen papye"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon fanmi ak 4 aparèy diferan (2 laptop, 2 telefòn) ka tout enprime dirèkteman sou yon sèl enprimant Wi-Fi nan kay la, san bezwen konekte chak aparèy fizikman a enprimant la youn apre lòt chak fwa yo bezwen enprime.\n\nEgzanp anplis: yon biwo ak yon ansyen enprimant san Wi-Fi ka toujou pataje l sou rezo a konekte l a yon sèl òdinatè epi konfigire pataj, pèmèt lòt anplwaye enprime atravè rezo a san bezwen achte yon nouvo enprimant Wi-Fi.",
+            "pitfalls": [
+              "Eseye itilize yon enprimant pataje sou rezo san enstale drivè apwopriye pou modèl espesifik la sou aparèy k ap eseye enprime a — menm si enprimant la teknikman 'vizib' sou rezo a, li pa fonksyone san drivè kòrèk enstale."
+            ],
+            "summary": "Pataj enprimant sou rezo pèmèt plizyè aparèy itilize yon enprimant san koneksyon fizik dirèk chak youn; enprimant ak Wi-Fi entegre konekte dirèkteman, pandan ansyen enprimant ka pataje atravè yon òdinatè; drivè apwopriye toujou nesesè sou chak aparèy k ap enprime."
           }
         },
         {
@@ -7287,30 +7307,30 @@
           "title": "Konprann pataj fichye sou rezo lokal.",
           "ready": true,
           "content": {
-            "icon": "files",
-            "intro": "Pataj fichye sou rezo lokal pèmèt plizyè aparèy aksede, modifye, ak sove dokiman ansanm san yo pa bezwen itilize kle USB chak fwa.",
+            "icon": "filesharing",
+            "intro": "Pataj fichye sou rezo lokal pèmèt plizyè aparèy aksè ak modifye menm fichye san bezwen transfere yo manyèlman (clé USB, email) chak fwa, fasilite kolaborasyon ak aksè san manyen nan yon kay oswa biwo.",
+            "theory": [
+              "Yon dosye pataje sou rezo lokal (network share) fè kontni li aksesib a lòt aparèy sou menm rezo a, ki ka gade, telechaje, oswa (selon pèmisyon) modifye fichye yo san pase pa transfè manyèl.",
+              "Pèmisyon aksè (ki moun ka sèlman gade kont ki moun ka modifye) konfigirab pou chak dosye pataje, pèmèt kontwòl presi sou kiyès ka fè ki aksyon ak ki fichye, enpòtan pou biznis ak done sansib.",
+              "Sèvè NAS (Network Attached Storage, yon aparèy estokaj dedye konekte a yon rezo) souvan itilize pou pataj fichye santralize nan yon biwo, ofri plis espas ak fonksyonalite pase senpleman pataje yon dosye soti nan yon òdinatè òdinè.",
+              "Kontrèman ak estokaj nwaj (Google Drive, gade Modil 5) ki pase pa entènèt, pataj fichye sou rezo lokal fèt dirèkteman anndan rezo kay/biwo a, souvan pi rapid pou gwo fichye men sèlman aksesib pandan w konekte a menm rezo a.",
+              "Sinkronizasyon ak backup pataj fichye lokal diferan de konsèp konplètman — yon dosye pataje senp pa otomatikman sovgade yon lòt kote, e pèt aparèy ki kenbe dosye sa a ka mennen nan pèt tout done si pa gen backup separe."
+            ],
             "terms": [
               {
-                "term": "Pataj fichye (file sharing)",
-                "def": "Fonksyon ki pèmèt plizyè aparèy aksede menm fichye yo sou yon rezo."
+                "term": "Pataj fichye sou rezo (Network share)",
+                "def": "Dosye ki aksesib a lòt aparèy sou menm rezo lokal san transfè manyèl."
               },
               {
-                "term": "Dosye pataje (shared folder)",
-                "def": "Yon dosye espesyal ki aksesib a tout moun otorize sou rezo a."
+                "term": "NAS (Network Attached Storage)",
+                "def": "Aparèy estokaj dedye konekte a yon rezo, souvan itilize pou pataj fichye santralize nan biznis."
               }
             ],
-            "example": "Yon ekip travay ka mete tout dokiman pwojè yo nan yon dosye pataje sou rezo lokal, pou tout moun ka travay sou menm vèsyon fichye yo.",
-            "summary": "Pataj fichye sou rezo lokal fè kolaborasyon pi fasil san bezwen transfè manyèl chak fwa.",
-            "question": {
-              "q": "Kisa yon \"dosye pataje\" pèmèt fè?",
-              "options": [
-                "Plizyè moun aksede menm fichye yo sou rezo a",
-                "Chanje adrès IP otomatikman",
-                "Kreye yon sit entènèt",
-                "Pwoteje kont viris"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis ak yon NAS nan biwo a ka kenbe tout dosye enpòtan yo nan yon sèl plas aksesib a tout anplwaye (ak pèmisyon apwopriye), evite kopi fichye yo manyèlman soti nan yon òdinatè a lòt chak fwa yon moun bezwen travay sou yon dokiman.\n\nEgzanp anplis: yon fanmi ki pataje yon dosye sou yon laptop ak foto fanmi an ka gade e telechaje foto sa yo soti nan lòt aparèy sou menm rezo Wi-Fi kay la, san bezwen transfere yo manyèlman ak yon clé USB chak fwa.",
+            "pitfalls": [
+              "Konte sou pataj fichye lokal kòm yon fòm backup — si sèl kopi yon fichye enpòtan la kenbe sou yon dosye pataje ki sou yon aparèy ki ka pèdi/domaje, pa gen okenn backup reyèl si aparèy sa a echwe oswa pèdi."
+            ],
+            "summary": "Pataj fichye sou rezo lokal pèmèt aksè/modifikasyon fichye san transfè manyèl, ak pèmisyon konfigirab; sèvè NAS ofri yon solisyon dedye pou biznis; pataj lokal diferan de backup — dosye pataje ka toujou pèdi si sèl kopi a sou yon aparèy ki echwe."
           }
         },
         {
@@ -7319,29 +7339,25 @@
           "ready": true,
           "content": {
             "icon": "mobiledata",
-            "intro": "Konsomasyon done mobil se kantite enfòmasyon telefòn ou itilize sou rezo selilè a — konnen l ede evite depase limit plan done w yo oswa gen chaj siplemantè.",
+            "intro": "Konsomasyon done mobil (itilizasyon entènèt atravè rezo selilè, pa Wi-Fi) se yon konsiderasyon enpòtan patikilyèman nan kontèks kote plan done limite oswa chè, yon sitiyasyon komen nan anpil kontèks tankou Ayiti.",
+            "theory": [
+              "Chak aktivite an liy konsome yon kantite done diferan — navige tèks senp (email, mesaj) konsome relativman piti kantite done, pandan streaming videyo (patikilyèman an wo rezolisyon) konsome done anpil pi rapid.",
+              "Aplikasyon yo ka konfigire (nan paramèt telefòn oswa paramèt aplikasyon yo limenm) pou limite itilizasyon done an background, oswa sèlman pèmèt sèten aktivite (tankou telechajman gwo fichye, mizajou otomatik) pandan konekte a Wi-Fi olye done mobil.",
+              "Kalite videyo (rezolisyon) se youn nan faktè ki afekte konsomasyon done plis — redui kalite videyo stream (egzanp de HD a 'kalite estanda') ka redui konsiderableman done konsome pou menm dire vizyonaj.",
+              "Swiv itilizasyon done (anpil telefòn gen yon fonksyon entegre ki montre konbyen done chak app konsome) ede idantifye ki aplikasyon k ap konsome plis done, pèmèt ajisteman konpòtman oswa paramèt pou redui itilizasyon si nesesè.",
+              "Mizajou aplikasyon ak sistèm operasyon yo (ki ka gwo fichye) pi bon fè sou Wi-Fi olye done mobil pou evite konsomasyon done enpòtan san vle, yon paramèt souvan ka konfigire pou fè sa otomatikman."
+            ],
             "terms": [
               {
-                "term": "Done mobil",
-                "def": "Koneksyon entènèt ki pase atravè rezo selilè operatè a (3G/4G/5G) olye Wi-Fi."
-              },
-              {
-                "term": "Kota done (data cap)",
-                "def": "Limit kantite done yon plan mobil otorize chak mwa."
+                "term": "Konsomasyon done",
+                "def": "Kantite done itilize nan aktivite entènèt atravè rezo selilè, varye anpil selon tip aktivite."
               }
             ],
-            "example": "Gade videyo an estriming konsome plis done mobil pase li yon mesaj tèks — konnen sa ede chwazi lè pou itilize Wi-Fi olye done mobil.",
-            "summary": "Konprann konsomasyon done mobil ede jere depans ak evite depase kota chak mwa.",
-            "question": {
-              "q": "Ki aktivite ki konsome plis done mobil?",
-              "options": [
-                "Gade videyo an estriming",
-                "Voye yon mesaj tèks",
-                "Gade lè a sou telefòn",
-                "Louvri yon kalkilatris"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ak yon plan done limite ki aktive paramèt 'sèlman mete ajou sou Wi-Fi' sou telefòn yo ka evite konsome tout done mansyèl yo nan mizajou aplikasyon otomatik ki ta rive san yo pa remake si paramèt sa a pa t konfigire.\n\nEgzanp anplis: yon moun k ap gade videyo sou yon plan done limite ka chanje paramèt kalite videyo a (sou app tankou YouTube) pou yon rezolisyon pi ba pandan yo sou done mobil, ekonomize done konsiderableman pandan yo toujou ka gade kontni an.",
+            "pitfalls": [
+              "Kite mizajou otomatik aplikasyon/sistèm ak streaming videyo kalite wo aktive pandan konekte sou done mobil (olye sèlman Wi-Fi) — sa ka konsome done rapidman e dekouvri san avètisman lè plan done a fini anvan lè atann."
+            ],
+            "summary": "Konsomasyon done varye anpil selon aktivite (tèks senp vs streaming videyo); konfigirasyon aplikasyon pou limite itilizasyon background ak prefere Wi-Fi pou mizajou/gwo telechajman ede jere itilizasyon done, patikilyèman enpòtan ak plan done limite oswa chè."
           }
         },
         {
@@ -7349,30 +7365,26 @@
           "title": "Konsepsyon yon rezo pou yon lekòl.",
           "ready": true,
           "content": {
-            "icon": "networkdesign",
-            "intro": "Konsevwa yon rezo pou yon lekòl mande konsidere kantite aparèy, kote pwen aksè yo dwe mete, ak kijan pou separe rezo elèv ak rezo administrasyon pou sekirite.",
+            "icon": "schoolnetwork",
+            "intro": "Konsepsyon yon rezo pou yon lekòl konbine prèske tout konsèp aprann nan modil sa a (adrès IP, DHCP, Wi-Fi, pataj fichye/enprimant) nan yon aplikasyon pratik konkrè, adapte a bezwen ak defi espesifik yon enstitisyon edikatif.",
+            "theory": [
+              "Evalyasyon bezwen kòmanse ak konprann itilizasyon prevwa (konbyen aparèy ap konekte — elèv, pwofesè, administrasyon, kijan anpil itilizasyon entansif, egzanp streaming edikatif ki mande plis bandwidth pase senp navigasyon).",
+              "Kouvèti Wi-Fi nan tout sal klas ak espas komen yo (gade Modil 23, leson 188 sou pwen aksè) mande planifikasyon atansyon pozisyon pwen aksè selon tay ak estrikti bilding lekòl la, evite zòn mò.",
+              "Segmantasyon rezo (separe rezo administratif/anplwaye de rezo elèv/envite, atravè konfigirasyon routeur/swit avanse) amelyore sekirite, limite aksè elèv yo a sistèm sansib (dosye elèv, fich salè pwofesè yo).",
+              "Pataj resous (enprimant, dosye dokiman pedagojik, gade leson 192-193) konfigire selon bezwen espesifik chak gwoup (pwofesè aksè a dosye pedagojik pataje, administrasyon aksè a dosye administratif).",
+              "Konsiderasyon bidjè ak evolutivite (kapasite ajoute plis aparèy/pwen aksè nan lavni san refè tout enfrastrikti a) enpòtan patikilyèman pou enstitisyon ak resous limite, favorize solisyon ki ka grandi pwogresivman."
+            ],
             "terms": [
               {
-                "term": "Plan rezo (network design)",
-                "def": "Òganizasyon jan aparèy ak ekipman rezo yo konekte ak pozisyone nan yon espas."
-              },
-              {
                 "term": "Segmantasyon rezo",
-                "def": "Separe yon rezo an plizyè pati pou rezon sekirite oswa pèfòmans."
+                "def": "Separasyon yon rezo an seksyon diferan (egzanp administratif vs elèv) pou sekirite ak kontwòl aksè."
               }
             ],
-            "example": "Yon lekòl ka mete yon rezo separe pou elèv yo (ak limit sou sit yo ka vizite) ak yon lòt rezo pou biwo administratif la, pou pwoteje done sansib yo.",
-            "summary": "Yon bon konsepsyon rezo konsidere kantite itilizatè, kouvèti siyal, ak sekirite depi nan kòmansman an.",
-            "question": {
-              "q": "Poukisa yon lekòl ta vle separe rezo elèv ak rezo administrasyon an?",
-              "options": [
-                "Pou rezon sekirite ak kontwòl aksè",
-                "Pou ogmante vitès Wi-Fi otomatikman",
-                "Paske se obligatwa pa lalwa toupatou",
-                "Pou diminye konsomasyon kouran"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl k ap konsepsyon rezo li ta separe yon rezo Wi-Fi pou elèv yo (aksè entènèt limite, pa okenn aksè a sistèm administratif) de yon rezo separe pou pwofesè/administrasyon (aksè a dosye nòt, fich pèsonèl elèv, fich salè).\n\nEgzanp anplis: yon lekòl ak yon bidjè limite ka kòmanse ak yon rezo debaz (kèk pwen aksè, aksè entènèt pataje) epi pwogresivman ajoute segmantasyon ak sekirite siplemantè sou tan selon resous disponib ak bezwen k ap grandi.",
+            "pitfalls": [
+              "Konsepsyon yon rezo lekòl san separasyon (segmantasyon) ant rezo elèv ak rezo administratif — sa ekspoze done sansib (nòt, enfòmasyon pèsonèl, fich salè) a risk aksè san otorizasyon pa elèv ki ta ka gen konpetans teknik pou eksplwate yon rezo ouvè."
+            ],
+            "summary": "Konsepsyon rezo lekòl konbine evalyasyon bezwen, kouvèti Wi-Fi planifye, segmantasyon pou sekirite (elèv vs administratif), pataj resous selon gwoup, ak konsiderasyon bidjè/evolutivite — yon aplikasyon konkrè tout konsèp rezo Modil sa a."
           }
         }
       ]

@@ -55,7 +55,9 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 >   nouvo fòma v2 a, ~2,250 karaktè an mwayèn pou chak leson.
 > - ✅ **Modil 22 — Excel ak analiz estatistik** (15 leson): deja nan
 >   nouvo fòma v2 a, ~2,170 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 23-30** (120 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 23 — Rezo ak enfrastrikti enfòmatik** (15 leson): deja nan
+>   nouvo fòma v2 a, ~2,330 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 24-30** (105 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >
