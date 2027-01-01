@@ -5410,29 +5410,29 @@
           "ready": true,
           "content": {
             "icon": "school",
-            "intro": "Enfòmatik nan yon lekòl ede jere enfòmasyon elèv yo, fasilite kominikasyon ak paran, e ba pwofesè yo zouti pou prepare kou pi byen.",
+            "intro": "Enfòmatik transfòme fason lekòl yo fonksyone, soti nan jesyon nòt elèv yo jiska kominikasyon ak paran — konprann aplikasyon konkrè sa yo ede apresye valè teknoloji nan yon kontèks edikasyon lokal.",
+            "theory": [
+              "Jesyon enskripsyon ak done elèv (non, klas, enfòmasyon kontak paran) atravè yon sistèm dijital redui erè ak tan pase konpare ak achiv papye tradisyonèl, patikilyèman lè kantite elèv ogmante chak ane.",
+              "Kanè nòt dijital pèmèt swiv pèfòmans elèv yo pi efikasman — pwofesè yo ka antre nòt rapidman, epi sistèm nan ka kalkile mwayèn otomatikman e jenere rapò pou paran yo san kalkil manyèl ki ka gen erè.",
+              "Kominikasyon dijital (SMS, email, oswa yon app espesyal) ant lekòl ak paran yo amelyore koòdinasyon — anonse fèmti lekòl, evènman, oswa konsèn sou yon elèv espesifik yo ka rive rapidman san depann sou mesaj vèbal ki ka pèdi nan transmisyon.",
+              "Resous pedagojik dijital (videyo, egzèsis entèraktif, liv elektwonik) konplemante metòd ansèyman tradisyonèl yo, ofri opsyon aprantisaj siplemantè pou elèv ki aprann pi byen ak diferan apwòch.",
+              "Defi enpòtan nan enfòmatik edikasyon nan kontèks tankou Ayiti enkli aksè limite a entènèt fyab, depans ekipman (òdinatè, tablèt), ak bezwen fòmasyon pwofesè yo pou itilize nouvo zouti yo efikasman."
+            ],
             "terms": [
               {
-                "term": "Sistèm jesyon lekòl",
-                "def": "Lojisyèl ki konsève enfòmasyon elèv, nòt, ak prezans an yon sèl kote."
+                "term": "Kanè nòt dijital",
+                "def": "Sistèm ki swiv pèfòmans elèv dijitalman, kalkile mwayèn otomatikman."
               },
               {
-                "term": "Dosye elèv",
-                "def": "Ansanm enfòmasyon konplè sou yon elèv — nòt, prezans, kontak paran."
+                "term": "Resous pedagojik dijital",
+                "def": "Materyèl aprantisaj dijital (videyo, egzèsis entèraktif) ki konplemante ansèyman tradisyonèl."
               }
             ],
-            "example": "Olye kenbe nòt tout elèv yo sou papye, yon lekòl ka itilize yon sistèm dijital kote pwofesè chak klas antre nòt yo dirèkteman, e direksyon an wè yo imedyatman.",
-            "summary": "Enfòmatik fè jesyon lekòl la pi rapid, pi egzat, e pi fasil pou swiv pou tout moun konsène.",
-            "question": {
-              "q": "Ki avantaj yon sistèm jesyon lekòl dijital genyen sou papye?",
-              "options": [
-                "Li pi rapid, pi egzat, e pi fasil pou swiv",
-                "Li toujou mwens chè pase papye",
-                "Li elimine bezwen pwofesè yo",
-                "Li ranplase bezwen elèv yo vini lekòl"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ki pase de yon sistèm papye pou anrejistreman nòt a yon tablo senp sou Excel ka redui konsiderableman tan pwofesè yo pase kalkile mwayèn manyèlman, e bay paran yo rapò pi klè ak konsistan.\n\nEgzanp anplis: yon lekòl nan yon zòn ak koneksyon limite ka toujou benefisye de zouti dijital senp (yon Excel lokal, pa egzanp) menm san koneksyon entènèt konstan, pandan zouti pi avanse (app nwaj an tan reyèl) ta mande koneksyon pi fyab.",
+            "pitfalls": [
+              "Eseye adopte yon sistèm dijital trè avanse e konplèks san konsidere aksè limite a entènèt ak nivo konfò teknoloji pwofesè yo reyèlman genyen — zouti twò konplèks ka abandone rapidman si yo pa pratik pou kontèks espesifik la."
+            ],
+            "summary": "Enfòmatik nan lekòl amelyore jesyon enskripsyon, nòt, ak kominikasyon ak paran, e ofri resous pedagojik siplemantè; adopte zouti apwopriye a kontèks lokal (aksè entènèt, konfò teknoloji pwofesè) pi enpòtan pase chwazi zouti ki pi avanse teknikman."
           }
         },
         {
@@ -5441,29 +5441,29 @@
           "ready": true,
           "content": {
             "icon": "business",
-            "intro": "Nan yon antrepriz, enfòmatik jere tout bagay soti nan kominikasyon anplwaye yo rive nan jesyon lajan ak lavant — li se kolòn vètebral operasyon chak jou.",
+            "intro": "Enfòmatik transfòme fason antrepriz yo opere, soti nan jesyon envantè jiska kominikasyon ak kliyan — konprann aplikasyon sa yo ede apresye poukisa adopsyon teknoloji vin esansyèl pou nenpòt biznis k ap grandi.",
+            "theory": [
+              "Jesyon kontab ak finans dijital (lojisyèl oswa menm Excel byen òganize) redui erè kalkil manyèl e bay yon vi klè sou sante finansye biznis la an tan reyèl, olye depann sou rejis papye ki ka pèdi oswa domaje.",
+              "Sistèm pwen vant (POS, Point of Sale) otomatize pwosesis vant, swiv envantè an tan reyèl, e jenere rapò vant otomatikman — elimine anpil travay manyèl e redui erè nan kalkil pri ak monnen.",
+              "Prezans an liy (yon sit entènèt senp, yon paj rezo sosyal, oswa yon app) ogmante vizibilite biznis la bay nouvo kliyan potansyèl, patikilyèman enpòtan nan yon mache kote konpetisyon k ap grandi chak jou.",
+              "Zouti kominikasyon dijital (WhatsApp Business, email) pèmèt biznis yo reponn kesyon kliyan rapidman e jere relasyon kliyan plis efikasman pase depann sèlman sou apèl telefòn oswa vizit an pèsòn.",
+              "Adopsyon teknoloji pa oblije tout fèt an menm tan — yon ti biznis ka kòmanse ak zouti senp ak gratis (Excel, WhatsApp Business) epi pwogresivman adopte zouti pi avanse selon bezwen ak kwasans biznis la sou tan."
+            ],
             "terms": [
               {
-                "term": "Lojisyèl jesyon antrepriz",
-                "def": "Zouti ki ede kowòdone divès aktivite yon biznis (lavant, depans, anplwaye)."
+                "term": "Sistèm pwen vant (POS)",
+                "def": "Sistèm ki otomatize vant, swiv envantè an tan reyèl, ak jenere rapò vant otomatikman."
               },
               {
-                "term": "Efikasite operasyonèl",
-                "def": "Fè plis travay ak mwens tan/resous, souvan gras a bon zouti enfòmatik."
+                "term": "Prezans an liy",
+                "def": "Vizibilite dijital yon biznis (sit, rezo sosyal, app) ki ogmante dekouvèt pa nouvo kliyan."
               }
             ],
-            "example": "Yon ti biznis ki itilize yon ti aplikasyon pou swiv kòmand ak stock li evite pèdi tan ap chèche enfòmasyon nan kaye separe.",
-            "summary": "Enfòmatik pèmèt yon antrepriz, menm piti, travay pi efikasman e pran pi bon desizyon.",
-            "question": {
-              "q": "Kisa \"efikasite operasyonèl\" vle di?",
-              "options": [
-                "Fè plis travay ak mwens tan ak resous",
-                "Achte plis materyèl enfòmatik",
-                "Ogmante pri pwodwi yo",
-                "Diminye kantite kliyan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon boutik ti detay ki adopte yon sistèm POS senp ka swiv otomatikman ki pwodui ki vann pi byen e ki moman nan mwa a ki pi fò, enfòmasyon ki ta difisil jwenn ak yon rejis papye tradisyonèl.\n\nEgzanp anplis: yon biznis ki kreye yon paj WhatsApp Business senp pou kliyan yo kòmande ak poze kesyon ka wè yon ogmantasyon kliyan konsiderab, menm san envesti nan yon sit entènèt konplèks oswa yon app pèsonalize.",
+            "pitfalls": [
+              "Envesti nan zouti teknolojik konplèks ak chè anvan verifye si yo vrèman adrese yon bezwen konkrè biznis la genyen — zouti ki pa byen adapte a bezwen reyèl yo souvan abandone oswa soubitilize apre achte yo."
+            ],
+            "summary": "Enfòmatik nan yon antrepriz amelyore jesyon finansye, vant (POS), prezans an liy, ak kominikasyon kliyan; adopsyon ka pwogresif, kòmanse ak zouti senp/gratis ak evolye selon bezwen ak kwasans reyèl biznis la sou tan."
           }
         },
         {
@@ -5472,29 +5472,29 @@
           "ready": true,
           "content": {
             "icon": "office",
-            "intro": "Nan yon biwo administratif, enfòmatik senplifye kreyasyon dokiman, achivaj, ak kominikasyon ant anplwaye ak sèvis diferan.",
+            "intro": "Biwo administratif yo (gouvènman, enstitisyon piblik, òganizasyon) benefisye anpil de enfòmatik pou jere dosye, kominikasyon, ak pwosesis ki souvan enplike gwo kantite papye ak moun.",
+            "theory": [
+              "Jesyon dosye elektwonik (olye papye) fasilite estokaj, rechèch, ak pataj enfòmasyon — jwenn yon dosye espesifik pami milye yo ka pran segonn nan yon sistèm byen òganize, konpare ak èdtan nan yon achiv papye fizik.",
+              "Otomatizasyon fòmilè ak pwosesis (demand sètifika, kòmann dokiman) redui tan atant pou sitwayen/kliyan yo ak chaj travay pou anplwaye yo, patikilyèman pou demand repetitif ak règ klè.",
+              "Sekirite ak aksè kontwole enpòtan patikilyèman pou biwo administratif, paske anpil dosye genyen enfòmasyon sansib (done pèsonèl, finansye, legal) ki mande pwoteksyon apwopriye kont aksè san otorizasyon.",
+              "Kominikasyon ant diferan depatman/biwo (atravè email, oswa sistèm jesyon dokiman pataje) ede koòdinasyon ak redui doub travay ki souvan rive lè enfòmasyon pa pataje efikasman ant gwoup diferan.",
+              "Defi nan adopsyon teknoloji nan biwo administratif souvan enkli rezistans a chanjman (anplwaye ki abitye ak metòd papye depi lontan), bezwen fòmasyon, ak depans inisyal pou ekipman ak lojisyèl."
+            ],
             "terms": [
               {
-                "term": "Achivaj dijital",
-                "def": "Konsève dokiman administratif an fòma elektwonik olye papye sèlman."
+                "term": "Jesyon dosye elektwonik",
+                "def": "Estokaj ak òganizasyon dokiman nan fòma dijital, fasilitan rechèch ak pataj."
               },
               {
-                "term": "Workflow",
-                "def": "Chemen yon dokiman/demann swiv ant diferan moun/sèvis anvan l fini."
+                "term": "Otomatizasyon fòmilè",
+                "def": "Pwosesis ki redui travay manyèl pou demand repetitif ak règ klè (sètifika, dokiman)."
               }
             ],
-            "example": "Yon demann konje ki te konn pran plizyè jou pase ant biwo yo sou papye ka apwouve an kèk minit atravè yon senp imel oswa aplikasyon jesyon.",
-            "summary": "Dijitalizasyon yon biwo administratif akselere pwosesis e redui papye ak pèt tan.",
-            "question": {
-              "q": "Kisa \"achivaj dijital\" pèmèt yon biwo fè?",
-              "options": [
-                "Konsève dokiman an fòma elektwonik, fasil pou jwenn",
-                "Efase tout ansyen dosye otomatikman",
-                "Ranplase tout anplwaye yo",
-                "Chanje pri sèvis yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biwo administratif ki pase de dosye papye a yon sistèm elektwonik senp ka jwenn enfòmasyon yon sitwayen an kèk segonn olye fouye nan achiv fizik pandan plizyè minit oswa menm èdtan pou ka konplike yo.\n\nEgzanp anplis: yon biwo ki otomatize pwosesis demand yon sètifika senp (ak règ klè ak san ekseksyon konplike) ka redui tan atant sitwayen yo konsiderableman, pandan ka ki mande jijman imen rete trete pa anplwaye yo dirèkteman.",
+            "pitfalls": [
+              "Dijitalize dosye sansib san planifye sekirite aksè apwopriye davans — done pèsonèl oswa finansye ki vin aksesib fasilman pa moun ki pa otorize reprezante yon risk serye pou moun konsène yo."
+            ],
+            "summary": "Enfòmatik nan biwo administratif amelyore jesyon dosye, otomatize pwosesis repetitif, ak fasilite kominikasyon ant depatman; sekirite/aksè kontwole kritik akòz sansiblite anpil dosye administratif, e adopsyon mande jere byen rezistans a chanjman."
           }
         },
         {
@@ -5503,29 +5503,29 @@
           "ready": true,
           "content": {
             "icon": "inventory",
-            "intro": "Jesyon envantè dijital swiv kantite pwodwi yon biznis genyen an stock, e avèti lè yon atik ap fini, pou evite rate vann oswa achte twòp.",
+            "intro": "Jesyon envantè dijital transfòme fason biznis swiv pwodui yo genyen, vann, ak bezwen rekòmande — yon aplikasyon pratik konsèp bazdone ak katalòg pwodwi nou te aprann nan modil anvan yo.",
+            "theory": [
+              "Yon sistèm envantè dijital swiv kantite chak pwodui an tan reyèl, ajiste otomatikman chak fwa gen yon vant oswa nouvo livrezon, olye depann sou konte manyèl peryodik ki ka gen erè e pran anpil tan.",
+              "Alèt stock ba (low stock alerts) notifye otomatikman lè yon pwodui ap fini, pèmèt biznis la kòmande ranplasman anvan yo konplètman manke yon pwodui e pèdi vant potansyèl akòz sa.",
+              "Analiz tandans vant pa pwodui (gade leson sou analiz estatistik) ede detèmine ki pwodui ki vann pi byen ak nan ki peryòd, enfòmasyon itil pou planifye kòmand ak pwomosyon estratejikman.",
+              "Jesyon plizyè kote estokaj (si yon biznis gen plis pase yon magazen oswa depo) vin pi konplèks manyèlman men trè jerab ak yon sistèm dijital ki swiv envantè chak kote separeman men aksesib santralman.",
+              "Entegrasyon ant sistèm envantè ak sistèm vant (POS, gade leson anvan) kreye yon sikl konplè otomatik — lè yon vant fèt, envantè ajiste otomatikman san bezwen antre enfòmasyon a la men nan de sistèm separe."
+            ],
             "terms": [
               {
-                "term": "Envantè (stock)",
-                "def": "Kantite pwodwi yon biznis genyen disponib pou vann nan yon moman."
+                "term": "Alèt stock ba",
+                "def": "Notifikasyon otomatik lè yon pwodui ap fini, pèmèt kòmande ranplasman a tan."
               },
               {
-                "term": "Sèy minimòm",
-                "def": "Yon limit ki deklanche yon alèt lè stock yon atik ap desann twò ba."
+                "term": "Entegrasyon envantè-vant",
+                "def": "Koneksyon ant sistèm vant ak envantè ki ajiste kantite otomatikman apre chak vant."
               }
             ],
-            "example": "Yon ti magazen ki swiv stock li nan yon tablo senp ka wè rapid ki pwodwi prèske fini, e kòmande plis anvan yo rive 0 nèt.",
-            "summary": "Yon bon jesyon envantè evite pèt lavant (atik fini) ak gaspiyaj lajan (twòp stock ki pa vann).",
-            "question": {
-              "q": "Ki avantaj yon \"sèy minimòm\" nan jesyon envantè?",
-              "options": [
-                "Li avèti anvan yon pwodwi fini nèt",
-                "Li ogmante pri pwodwi a otomatikman",
-                "Li efase pwodwi ki pa vann yo",
-                "Li chanje koulè etikèt yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon magazen ki itilize yon sistèm envantè dijital senp resevwa yon notifikasyon otomatik lè yon pwodui popilè rive nan dènye 5 inite, pèmèt yo kòmande ranplasman anvan yo konplètman soti de stock e pèdi vant kliyan k ap chèche pwodui sa a.\n\nEgzanp anplis: yon biznis ak plizyè boutik ka wè nan yon sèl vi santral kantite chak pwodui nan chak boutik, pèmèt yo deplase stock ant boutik yo si youn gen twòp pandan yon lòt manke, olye chak boutik jere envantè li apa san vizyon ansanm.",
+            "pitfalls": [
+              "Kenbe yon sistèm envantè dijital separe de sistèm vant reyèl la (pa entegre yo), ki mande antre chak vant manyèlman nan de plas separe — sa ogmante risk erè ak diferans ant envantè rapòte a ak envantè reyèl la."
+            ],
+            "summary": "Jesyon envantè dijital swiv stock an tan reyèl, deklannche alèt otomatik lè yon pwodui ap fini, e pèmèt analiz tandans vant pou planifye estratejikman; entegrasyon ak sistèm vant (POS) kreye yon sikl konplè san antre manyèl doub."
           }
         },
         {
@@ -5533,30 +5533,30 @@
           "title": "Jesyon anplwaye ak lojisyèl.",
           "ready": true,
           "content": {
-            "icon": "hr",
-            "intro": "Lojisyèl jesyon anplwaye ede yon antrepriz swiv enfòmasyon anplwaye yo — kontra, salè, konje — yon fason òganize e pwoteje.",
+            "icon": "hrmanagement",
+            "intro": "Jesyon anplwaye ak lojisyèl otomatize anpil aspè administratif ki vin ak gen yon ekip travayè — soti nan swiv enfòmasyon debaz jiska kalkil salè, yon domèn kote erè manyèl ka gen konsekans serye.",
+            "theory": [
+              "Yon sistèm jesyon anplwaye dijital (HRIS, Human Resources Information System) santralize enfòmasyon debaz chak anplwaye (kontak, pozisyon, dat anboche, dokiman kontra) nan yon sèl plas aksesib, olye gaye nan plizyè dosye papye separe.",
+              "Kalkil salè otomatik (payroll) redui erè nan kalkil konplèks ki enplike orè travay, konje, ak dediksyon — yon erè manyèl nan kalkil salè ka lakòz pwoblèm serye ak konfyans anplwaye yo nan biznis la.",
+              "Swiv pèfòmans ak objektif (gade leson annapre sou rapò ak endikatè pèfòmans) pèmèt dokimante pwogrè chak anplwaye sou tan, itil pou desizyon pwomosyon oswa fòmasyon siplemantè bezwen.",
+              "Jesyon konje ak absans dijital (demand konje, apwobasyon, swiv balans konje disponib) fasilite koòdinasyon ant anplwaye yo ak direksyon, evitan konfizyon sou konbyen jou konje yon moun genyen toujou.",
+              "Konfidansyalite enpòtan patikilyèman nan jesyon anplwaye dijital — done sansib (salè, evalyasyon pèfòmans, enfòmasyon pèsonèl) mande kontwòl aksè apwopriye, limite sèlman a moun ki bezwen wè yo pou rezon travay espesifik."
+            ],
             "terms": [
               {
-                "term": "Dosye anplwaye",
-                "def": "Ansanm enfòmasyon sou yon anplwaye — kontra, pozisyon, istorik."
+                "term": "HRIS",
+                "def": "Sistèm Jesyon Resous Imèn ki santralize enfòmasyon chak anplwaye nan yon sèl plas."
               },
               {
-                "term": "Konfidansyalite",
-                "def": "Pwoteksyon enfòmasyon sansib anplwaye yo kont aksè san otorizasyon."
+                "term": "Payroll (Kalkil salè)",
+                "def": "Pwosesis kalkile salè otomatik ki enkli orè, konje, ak dediksyon."
               }
             ],
-            "example": "Yon antrepriz ak 50 anplwaye jwenn li pi fasil swiv dat anivèsè kontra chak moun ak yon sistèm dijital pase ak dosye papye gaye nan plizyè klasè.",
-            "summary": "Yon bon sistèm jesyon anplwaye òganize enfòmasyon enpòtan e pwoteje yo kont pèt oswa aksè san otorizasyon.",
-            "question": {
-              "q": "Poukisa konfidansyalite enpòtan nan jesyon dosye anplwaye?",
-              "options": [
-                "Pou pwoteje enfòmasyon sansib kont aksè san otorizasyon",
-                "Pou ogmante salè otomatikman",
-                "Pou efase ansyen anplwaye yo",
-                "Pou chanje non konpayi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antrepriz ak 20 anplwaye ki pase de kalkil salè manyèl (Excel senp oswa menm papye) a yon sistèm payroll dijital ka redui tan pase chak mwa kalkile salè konsiderableman, pandan redui risk erè nan kalkil konplèks yo.\n\nEgzanp anplis: yon anplwaye ki vle konnen konbyen jou konje li rete ka verifye dirèkteman nan yon sistèm dijital, olye mande manadjè a oswa konte manyèlman soti nan dosye papye ki ka pa toujou ajou.",
+            "pitfalls": [
+              "Bay aksè a done sansib anplwaye (salè, evalyasyon) bay plis moun pase sa ki vrèman nesesè pou rezon travay — sa ogmante risk enfòmasyon konfidansyèl yo vin konnen pa moun ki pa dwe gen aksè a yo."
+            ],
+            "summary": "Lojisyèl jesyon anplwaye santralize enfòmasyon (HRIS), otomatize kalkil salè (payroll), swiv pèfòmans, ak jere konje/absans efikasman; kontwòl aksè apwopriye kritik akòz sansiblite done pèsonèl ak finansye yo enplike."
           }
         },
         {
@@ -5564,30 +5564,30 @@
           "title": "Jesyon prezans ak orè.",
           "ready": true,
           "content": {
-            "icon": "schedule",
-            "intro": "Jesyon prezans ak orè dijital swiv ki lè anplwaye yo rive/kite travay, e ede planifye orè travay yon fason ekitab ak efikas.",
+            "icon": "attendance",
+            "intro": "Jesyon prezans ak orè dijital swiv lè anplwaye yo rive, soti, ak travay, transfòmman yon pwosesis souvan fastidye e siye a erè an yon sistèm pi presi ak transparan pou toulède anplwaye ak direksyon.",
+            "theory": [
+              "Sistèm prezans dijital (atravè yon app telefòn, yon kat, oswa yon kapteur biometrik) anrejistre otomatikman lè egzat yon anplwaye rive ak pati, elimine bezwen siyati manyèl nan yon rejis papye ki ka manipile oswa pèdi.",
+              "Kalkil otomatik èdtan travay (enkli sipleman, reta, ak absans) soti dirèkteman nan done prezans lan, redui travay manyèl ak erè nan kalkil pou kalkil salè (gade leson anvan) ki depann de enfòmasyon sa a.",
+              "Transparans pou anplwaye yo (kapasite wè pwòp istorik prezans yo, konfime egzatitid enfòmasyon an) bati konfyans ak redui dezakò sou konbyen lè yon moun reyèlman travay, konpare ak yon sistèm opak kote sèlman direksyon gen aksè a done yo.",
+              "Flèksibilite pou diferan tip orè travay (orè fiks, orè varyab, travay a distans) se yon konsiderasyon enpòtan — yon sistèm ki jis sipòte yon sèl tip orè ka pa apwopriye pou yon biznis ak divès kalite anplwaye.",
+              "Rapò jenere otomatikman (tandans prezans, konpare depatman, idantifye patèn reta frekan) bay direksyon yon zouti pou idantifye pwoblèm oswa rekonèt bon pèfòmans, enfòmasyon ki ta difisil ranmase manyèlman."
+            ],
             "terms": [
               {
-                "term": "Pwentaj (clock-in/out)",
-                "def": "Aksyon pou anrejistre lè yon anplwaye kòmanse/fini travay li."
+                "term": "Kapteur biometrik (Prezans)",
+                "def": "Aparèy ki itilize anprint dwèt oswa rekonesans figi pou anrejistre prezans otomatikman."
               },
               {
-                "term": "Orè wotasyon",
-                "def": "Yon plan ki chanje kilès anplwaye k ap travay chak jou/semèn."
+                "term": "Rapò prezans otomatik",
+                "def": "Analiz jenere otomatikman sou tandans prezans, reta, ak absans pa depatman/anplwaye."
               }
             ],
-            "example": "Yon biznis ki itilize yon ti app pou pwentaj ka wè imedyatman si yon anplwaye an reta, olye tann yon rapò alafen mwa a.",
-            "summary": "Jesyon dijital prezans/orè bay plis transparans e fasilite planifikasyon travay la.",
-            "question": {
-              "q": "Kisa \"pwentaj\" (clock-in) pèmèt swiv?",
-              "options": [
-                "Lè yon anplwaye kòmanse/fini travay li",
-                "Kantite lajan yon anplwaye touche",
-                "Koulè inifòm travay la",
-                "Non kliyan yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antrepriz ki itilize yon app senp pou anplwaye 'siyen antre/soti' sou telefòn yo (ak lokalizasyon pou konfime yo sou sit la) elimine bezwen yon rejis papye ki ka pèdi oswa fasil manipile pa moun k ap eseye rapòte prezans fo.\n\nEgzanp anplis: yon manadjè ki wè nan yon rapò dijital ke yon depatman espesifik gen anpil reta chak lendi ka envestige poukisa (transpò, orè ki pa apwopriye) olye senpleman remake pwoblèm nan san okenn done konkrè pou konfime patèn nan.",
+            "pitfalls": [
+              "Enstale yon sistèm prezans dijital san konsidere ak kominike klèman ak anplwaye yo sou kijan done yo ap itilize — sa ka kreye mefyans si anplwaye yo santi yo sou siveyans san konprann objektif oswa limit sistèm nan."
+            ],
+            "summary": "Jesyon prezans dijital anrejistre otomatikman lè anplwaye yo rive/soti, kalkile èdtan travay presizeman, e bay transparans ak rapò itil pou direksyon; kominikasyon klè ak anplwaye sou itilizasyon done yo enpòtan pou evite mefyans."
           }
         },
         {
@@ -5596,29 +5596,29 @@
           "ready": true,
           "content": {
             "icon": "crm",
-            "intro": "Yon sistèm jesyon kliyan (CRM) konsève istorik ak enfòmasyon chak kliyan, pou byen swiv relasyon ak yo e ofri yon pi bon sèvis.",
+            "intro": "Yon sistèm jesyon kliyan (CRM, Customer Relationship Management) òganize tout enfòmasyon ak istorik enteraksyon ak chak kliyan, transfòmman relasyon kliyan de memwa endividyèl anplwaye a yon sistèm santral ak fyab.",
+            "theory": [
+              "Yon CRM santralize enfòmasyon kliyan (kontak, istorik acha, preferans, kominikasyon pase) nan yon sèl plas, aksesib pa tout manm ekip ki bezwen enteraji ak kliyan sa a, olye enfòmasyon gaye nan memwa endividyèl anplwaye diferan.",
+              "Swiv istorik enteraksyon (chak apèl, mesaj, oswa acha ak yon kliyan) pèmèt sèvis pi pèsonalize — yon anplwaye ka wè rapidman kontèks konplè yon kliyan anvan reponn yo, menm si se premye fwa anplwaye sa a pale ak kliyan an.",
+              "Segmantasyon kliyan (gwoupman kliyan selon karakteristik oswa konpòtman similè — kantite acha, tip pwodui, frekans) pèmèt estrateji maketin ak kominikasyon pi sible, olye yon apwòch jeneral pou tout kliyan san distenksyon.",
+              "Swiv opòtinite vant (yon kliyan ki montre enterè men ki poko achte) ede ekip vant yo prioritize efò yo, asire okenn opòtinite vant potansyèl pa pèdi oswa bliye nan mitan anpil lòt travay.",
+              "Pou ti biznis, yon CRM ka senp ase (menm yon Excel byen òganize ak kolòn pou istorik enteraksyon chak kliyan) — konplèksite sistèm nan ta dwe grandi selon bezwen reyèl biznis la, pa pa depans o aza sou zouti ki pi avanse yo."
+            ],
             "terms": [
               {
-                "term": "CRM (Customer Relationship Management)",
-                "def": "Sistèm ki jere enfòmasyon ak istorik relasyon ak kliyan yo."
+                "term": "CRM",
+                "def": "Sistèm Jesyon Relasyon Kliyan ki santralize enfòmasyon ak istorik enteraksyon chak kliyan."
               },
               {
-                "term": "Istorik kliyan",
-                "def": "Tout echanj/acha yon kliyan te fè ak yon biznis, konsève pou referans."
+                "term": "Segmantasyon kliyan",
+                "def": "Gwoupman kliyan selon karakteristik similè pou estrateji maketin/kominikasyon pi sible."
               }
             ],
-            "example": "Yon biznis ki konn ki pwodwi yon kliyan rejilye achte souvan ka ofri l rekòmandasyon pèsonalize, gras a enfòmasyon konsève nan yon CRM senp.",
-            "summary": "Yon CRM ede yon biznis konnen kliyan li yo pi byen e ofri yon sèvis pi pèsonalize.",
-            "question": {
-              "q": "Kisa yon CRM ede yon biznis fè?",
-              "options": [
-                "Swiv istorik ak enfòmasyon kliyan yo",
-                "Chanje kouran elektrik la",
-                "Konekte Bluetooth la",
-                "Enprime lis pri sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis sèvis ki itilize yon CRM senp ka wè imedyatman lè yon kliyan rele ankò ke yo te gen yon pwoblèm espesifik de semèn anvan, pèmèt yon repons plis enfòme e pèsonalize olye mande kliyan an repete tout istwa a ankò.\n\nEgzanp anplis: yon biznis k ap vann pwodui ka itilize segmantasyon pou voye yon pwomosyon espesyal sèlman bay kliyan ki pa t achte depi plizyè mwa, olye voye menm mesaj la bay tout kliyan san distenksyon, ogmantan pètinans ak efikasite kominikasyon an.",
+            "pitfalls": [
+              "Envesti nan yon CRM konplèks ak chè anvan menm gen ase kliyan oswa konplèksite pou jistifye l — pou yon ti biznis ak kèk kliyan, yon sistèm senp (menm Excel) souvan sifi e pi pratik."
+            ],
+            "summary": "Yon CRM santralize enfòmasyon ak istorik kliyan, pèmèt sèvis pi pèsonalize, segmantasyon pou maketin sible, ak swiv opòtinite vant; chwazi konplèksite sistèm nan selon bezwen reyèl biznis la, pa selon sa ki parèt pi 'avanse' teknikman."
           }
         },
         {
@@ -5627,29 +5627,29 @@
           "ready": true,
           "content": {
             "icon": "kpi",
-            "intro": "Rapò ak endikatè pèfòmans (KPI) bay yon vi klè sou kijan yon antrepriz oswa sèvis ap mache, atravè chif konkrè olye enpresyon jeneral.",
+            "intro": "Rapò ak endikatè pèfòmans (KPI, Key Performance Indicators) transfòme aktivite yon enstitisyon an mezi konkrè ak swiv, pèmèt desizyon baze sou fè olye sou enpresyon oswa sipozisyon san prèv.",
+            "theory": [
+              "Yon KPI se yon mezi espesifik chwazi pou reprezante pèfòmans nan yon domèn enpòtan (vant mansyèl, satisfaksyon kliyan, tan repons sèvis) — chwazi bon KPI yo pou objektif espesifik yon enstitisyon kritik pou yo itil reyèlman.",
+              "KPI yo ta dwe 'SMART': Spesifik, Mezirab, Atenyab, Pètinan, ak limite nan Tan — yon KPI vag tankou 'amelyore sèvis' mwens itil pase 'redui tan repons mwayèn a 24 è' ki spesifik e mezirab.",
+              "Rapò peryodik (chak semèn, chak mwa) ki swiv KPI yo sou tan pèmèt idantifye tandans — yon sèl lekti izole bay mwens enfòmasyon pase wè kijan yon mezi evolye sou plizyè peryòd konsekitif.",
+              "Prezantasyon vizyèl KPI yo (gade leson sou dashboard estatistik) fasilite konpreyansyon rapid pa moun k ap pran desizyon yo, souvan moun ki pa gen tan pou analize gwo tab chif konplèks chak fwa.",
+              "Reyinyon egzamen rapò (review meetings) kote ekip yo diskite KPI yo ansanm transfòme done an aksyon konkrè — yon rapò ki jis rete san diskite oswa san aksyon suiv pèdi valè li anpil."
+            ],
             "terms": [
               {
                 "term": "KPI (Key Performance Indicator)",
-                "def": "Yon chif espesifik ki mezire pèfòmans yon aktivite."
+                "def": "Mezi espesifik chwazi pou reprezante pèfòmans nan yon domèn enpòtan pou enstitisyon an."
               },
               {
-                "term": "Rapò pewodik",
-                "def": "Yon rezime regilye (chak semèn/mwa) sou endikatè enpòtan yo."
+                "term": "SMART (KPI)",
+                "def": "Prensip ki di yon KPI ta dwe Spesifik, Mezirab, Atenyab, Pètinan, ak Limite nan Tan."
               }
             ],
-            "example": "Olye di \"biznis la ap mache byen\", yon rapò ak KPI ta di \"lavant yo monte 15% mwa sa a konpare ak mwa pase\" — pi presi e itil pou desizyon.",
-            "summary": "KPI tranfòme enpresyon vag an chif konkrè ki ka gide bon desizyon.",
-            "question": {
-              "q": "Poukisa yon KPI pi itil pase yon enpresyon jeneral?",
-              "options": [
-                "Li bay yon chif konkrè ak presi pou mezire pèfòmans",
-                "Li toujou pozitif",
-                "Li ranplase bezwen done",
-                "Li chanje chak jou san rezon"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis sèvis kliyan ki swiv 'tan repons mwayèn' chak semèn ka idantifye rapidman si yon chanjman nan pwosesis (egzanp yon nouvo anplwaye, oswa yon nouvo zouti) amelyore oswa domaje pèfòmans, olye senpleman sipoze sa fonksyone san prèv konkrè.\n\nEgzanp anplis: yon lekòl ki swiv 'pousantaj elèv ki reyisi egzamen final' chak ane ka konpare pèfòmans ant ane diferan, idantifye si yon chanjman nan metòd ansèyman te gen yon enpak pozitif oswa negatif mezirab.",
+            "pitfalls": [
+              "Swiv twòp KPI diferan an menm tan san priyorite klè, oswa swiv KPI ki pa vrèman pètinan pou objektif enstitisyon an — sa ka konfonn ekip yo ak gaspiye tan sou done ki pa vrèman enfòme okenn desizyon konkrè."
+            ],
+            "summary": "KPI transfòme pèfòmans an mezi konkrè ak swiv (ideyalman 'SMART'); rapò peryodik idantifye tandans sou tan, prezante vizyèlman pou konpreyansyon rapid, ak diskite nan reyinyon pou transfòme done an aksyon konkrè olye rete pasif."
           }
         },
         {
@@ -5657,30 +5657,30 @@
           "title": "Jesyon pwojè teknolojik.",
           "ready": true,
           "content": {
-            "icon": "project-mgmt",
-            "intro": "Jesyon pwojè teknolojik mande planifye etap, swiv delè, e kowòdone moun k ap travay sou yon pwojè enfòmatik, pou l fini alè e byen fèt.",
+            "icon": "projectmanagement",
+            "intro": "Jesyon pwojè teknolojik mande planifikasyon ak koòdinasyon espesifik, kote konpreyansyon debaz konsèp teknik (modil anvan yo) konbine ak kapasite jesyon tan, resous, ak ekip pou asire siksè pwojè yo.",
+            "theory": [
+              "Definisyon objektif klè ak limit (scope) yon pwojè teknolojik anvan kòmanse travay evite 'elajisman objektif' (scope creep) kote nouvo demand ajoute kontinyèlman, fè pwojè a pa janm fini oswa depase anpil tan/bidjè prevwa.",
+              "Divizyon yon gwo pwojè an ti etap jerab (milestones) pèmèt swiv pwogrè konkrètman e idantifye reta bonè, olye dekouvri sèlman nan fen yon pwojè long ke li pa t sou bon chemen depi lontan.",
+              "Zouti jesyon pwojè dijital (menm senp, tankou yon tablo Trello oswa yon lis tach nan Google Sheets) ede vizyalize sa ki fèt, sa k ap fèt, ak sa ki rete — patikilyèman itil pou ekip ki travay a distans oswa nan lè diferan.",
+              "Jesyon risk (idantifye posib pwoblèm anvan yo rive, ak yon plan pou reponn si yo rive) diminye enpak siprann negatif sou yon pwojè — pa egzanp, prevwa ki ta pase si yon founisè kle pa livre atan.",
+              "Kominikasyon regilye ant manm ekip yo ak moun enterese (stakeholders) kenbe tout moun aliyen sou eta pwojè a, evite siprann oswa atant ki pa matche ant sa kliyan/direksyon espere ak sa k ap reyèlman devlope."
+            ],
             "terms": [
               {
-                "term": "Delè (deadline)",
-                "def": "Dat limit pou fini yon travay oswa yon etap pwojè."
+                "term": "Scope creep",
+                "def": "Elajisman objektif yon pwojè san kontwòl, souvan akòz nouvo demand ajoute kontinyèlman."
               },
               {
-                "term": "Etap (milestone)",
-                "def": "Yon gwo pwen pwogrè enpòtan nan yon pwojè, ki montre kibò yo rive."
+                "term": "Milestone",
+                "def": "Ti etap jerab nan yon gwo pwojè ki pèmèt swiv pwogrè konkrètman."
               }
             ],
-            "example": "Yon pwojè pou kreye yon sit entènèt ka divize an etap: design, devlopman, tès, epi lansman — chak ak pwòp delè pa li.",
-            "summary": "Yon bon jesyon pwojè divize gwo travay la an pi piti etap klè, ak delè, pou fasilite swiv pwogrè a.",
-            "question": {
-              "q": "Kisa yon \"milestone\" (etap) reprezante nan yon pwojè?",
-              "options": [
-                "Yon gwo pwen pwogrè enpòtan nan pwojè a",
-                "Kantite lajan pwojè a koute",
-                "Non moun k ap dirije pwojè a",
-                "Yon kalite lojisyèl"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon pwojè devlopman yon aplikasyon ki divize an milestones klè (planifikasyon, konsepsyon, devlopman vèsyon 1, tès, lansman) pèmèt ekip la ak kliyan an swiv pwogrè konkrètman chak semèn, olye atann jiska fen pou wè si pwojè a sou bon chemen.\n\nEgzanp anplis: yon pwojè ki kòmanse san limit klè ka wè demand siplemantè ajoute san sès pandan devlopman (scope creep), fè yon pwojè ki te dwe pran de mwa etann pou sis mwa san ogmantasyon bidjè oswa delè korespondan.",
+            "pitfalls": [
+              "Aksepte nouvo demand siplemantè pandan devlopman san ajiste delè oswa bidjè an konsekans — sa ka mennen nan yon pwojè ki pa janm fini vrèman e ekip la fristre paske objektif yo kontinye chanje san limit."
+            ],
+            "summary": "Jesyon pwojè teknolojik mande definisyon klè objektif/limit, divizyon an milestones jerab, itilizasyon zouti vizyèl pou swiv pwogrè, jesyon risk proaktif, ak kominikasyon regilye ant ekip ak moun enterese pou evite siprann ak delè."
           }
         },
         {
@@ -5689,29 +5689,29 @@
           "ready": true,
           "content": {
             "icon": "decision",
-            "intro": "Teknoloji bay desizè yo done ak zouti pou pran desizyon pi enfòme, olye baze sèlman sou enstenk oswa enpresyon.",
+            "intro": "Teknoloji transfòme fason enstitisyon yo pran desizyon, soti nan enpresyon ak eksperyans pèsonèl jiska desizyon baze sou done konkrè ak analiz — yon chanjman ki amelyore presizyon men ki mande nouvo konpetans ak atansyon.",
+            "theory": [
+              "Desizyon baze sou done (data-driven decision making) itilize enfòmasyon kolekte ak analize (gade leson sou KPI ak analiz estatistik) olye konte sèlman sou enstenk oswa eksperyans pèsonèl yon lidè, ki ka byen souvan men ki ka tou gen byè pèsonèl.",
+              "Zouti vizyalizasyon (dashboard, rapò) fè done konplèks aksesib a moun k ap pran desizyon yo, menm si yo pa espè teknik, pèmèt yo konprann sitiyasyon an rapidman e aji an konsekans san depann sou yon espè entèprete chak fwa.",
+              "Similasyon ak senaryo ('sa ki ta rive si...') pèmèt enstitisyon yo eksplore konsekans posib diferan desizyon anvan angaje resous reyèl nan youn espesifik, redui risk yon chwa mal enfòme.",
+              "Vitès aksè a enfòmasyon (atravè sistèm dijital olye pwosesis manyèl long) pèmèt desizyon pi rapid nan sitiyasyon ki mande reyaksyon vit — yon avantaj konpetitif enpòtan nan anpil kontèks biznis ak enstitisyonèl.",
+              "Limit enpòtan pou rekonèt: done ak teknoloji enfòme desizyon, men yo pa ranplase jijman imen konplètman — kontèks, valè, ak konsiderasyon etik ki pa toujou kaptire nan done chif rete esansyèl nan desizyon final yo."
+            ],
             "terms": [
               {
-                "term": "Desizyon ki baze sou done",
-                "def": "Yon chwa ki fèt apre analize chif/enfòmasyon konkrè, pa sèlman santiman."
+                "term": "Desizyon baze sou done",
+                "def": "Apwòch ki itilize enfòmasyon kolekte/analize pou gide desizyon, olye enstenk sèlman."
               },
               {
-                "term": "Previzyon (forecast)",
-                "def": "Yon estimasyon sou sa k ap pase alavni, baze sou tandans done pase yo."
+                "term": "Similasyon senaryo",
+                "def": "Eksplore konsekans posib diferan desizyon avanjan pa itilize done ak modèl."
               }
             ],
-            "example": "Yon biznis ki wè, gras a done, ke lavant monte chak fen semèn ka deside mete plis anplwaye disponib jis pandan jou sa yo, olye tout semèn nan.",
-            "summary": "Teknoloji ak done pèmèt pran desizyon pi presi e redui erè ki baze sèlman sou enpresyon.",
-            "question": {
-              "q": "Kisa yon \"previzyon\" (forecast) ye?",
-              "options": [
-                "Yon estimasyon sou alavni baze sou tandans done pase",
-                "Yon kalite lojisyèl trètman tèks",
-                "Yon kalite kab rezo",
-                "Yon kalite batri"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl k ap deside si yo ta dwe ouvri yon nouvo pwogram ka analize done enskripsyon ak demand paran yo sou plizyè ane anvan pran desizyon an, olye senpleman deside baze sou enpresyon jeneral san prèv konkrè sou demand reyèl la.\n\nEgzanp anplis: yon biznis ki konsidere ouvri yon nouvo kote ka itilize done sou popilasyon, konpetisyon, ak trafik pyeton zòn nan pou enfòme desizyon an, konbine ak jijman pèsonèl sou faktè kalitatif ke done yo pa ka kaptire konplètman.",
+            "pitfalls": [
+              "Konte eksklizivman sou done ak chif san konsidere kontèks ki pa kaptire nan done yo (faktè imen, etik, oswa sitiyasyon espesifik) — done itil men yo pa ranplase jijman imen konplètman nan desizyon final yo."
+            ],
+            "summary": "Teknoloji pèmèt desizyon baze sou done (olye sèlman enstenk), ak zouti vizyalizasyon ak similasyon senaryo ki fè enfòmasyon konplèks aksesib ak eksplorab; done enfòme men pa ranplase jijman imen, kontèks, ak konsiderasyon etik nan desizyon final yo."
           }
         }
       ]
