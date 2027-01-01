@@ -5093,33 +5093,29 @@
           "ready": true,
           "content": {
             "icon": "electronics",
-            "intro": "Elektwonik se syans ki etidye kijan kontwole kouran elektrik atravè ti pyès (konpozan) pou fè yon aparèy fè yon travay espesifik — tout aparèy enfòmatik baze sou elektwonik.",
+            "intro": "Elektwonik se syans ak teknoloji ki kontwole kouran elektrik pou kreye fonksyonalite itil — soti nan yon senp lanp jiska yon òdinatè konplèks, tout aparèy elektwonik repoze sou menm prensip debaz yo.",
+            "theory": [
+              "Elektwonik diferan de elektrisite jeneral nan fason li kontwole kouran an presizyon pou trete enfòmasyon oswa kreye fonksyon espesifik, olye senpleman transfere enèji (tankou yon fil elektrik senp k ap chofe yon rezistans pou lè).",
+              "Yon sikwi elektwonik (gade leson annapre) konbine plizyè konpozan (rezistans, transistò, sikwi entegre) ki chak jwe yon wòl espesifik nan kontwole kijan kouran an deplase ak transfòme pou akonpli yon travay.",
+              "Sinyal elektwonik yo ka analòg (ki varye kontinyèlman, tankou volim yon radyo ansyen) oswa dijital (ki itilize sèlman de valè, 0 ak 1 — gade leson sou baz enfòmatik) — majorite elektwonik modèn itilize sinyal dijital pou presizyon ak fyabilite.",
+              "Konpozan elektwonik debaz yo (rezistans, kondansatè, transistò) konbine nan plizyè konfigirasyon pou kreye fonksyon konplèks — menm jan lèt alfabè konbine pou kreye mo ak fraz, konpozan elektwonik senp konbine pou kreye aparèy sofistike.",
+              "Konprann baz elektwonik itil menm pou yon teknisyen ki pa espesyalize nan repasyon elektwonik — li ede konprann poukisa sèten aparèy fonksyone jan yo fonksyone e diagnostik pwoblèm debaz (tankou yon pil ki fèb oswa yon koneksyon ki pa byen fèt) avan voye yon aparèy bay yon espesyalis."
+            ],
             "terms": [
               {
-                "term": "Elektwonik",
-                "def": "Domèn ki etidye kontwòl kouran elektrik atravè konpozan pou fè yon fonksyon."
+                "term": "Sinyal analòg",
+                "def": "Sinyal elektrik ki varye kontinyèlman, san etap fiks ant valè yo."
               },
               {
-                "term": "Konpozan",
-                "def": "Ti pyès endividyèl (rezistans, kondansatè, elatriye) ki konpoze yon sikwi."
-              },
-              {
-                "term": "Sikwi",
-                "def": "Chemen konplè kote kouran elektrik ka sikile pou fè yon travay."
+                "term": "Sinyal dijital",
+                "def": "Sinyal ki itilize sèlman de valè (0 ak 1), plis presizyon ak fyabilite pase analòg."
               }
             ],
-            "example": "Yon ti kalkilatris senp se yon aparèy elektwonik ki itilize konpozan senp pou tranfòme yon antre (bouton w peze) an yon rezilta (yon chif sou ekran).",
-            "summary": "Elektwonik se baz tout aparèy modèn — li itilize konpozan ak sikwi pou kontwole kouran ak fè yon travay presi.",
-            "question": {
-              "q": "Kisa yon \"sikwi\" elektwonik ye?",
-              "options": [
-                "Yon chemen konplè kote kouran ka sikile",
-                "Yon kalite lojisyèl",
-                "Yon kalite kab Ethernet",
-                "Yon kalite antèn satelit"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon telefòn modèn se yon sistèm elektwonik trè konplèks ki konbine milyon transistò nan yon sèl chip, pandan yon lanp senp elektrik se yon sikwi elektwonik trè debaz ki jis aliminen oswa etenn yon LED.\n\nEgzanp anplis: yon mikwofòn ansyen (analòg) konvèti son dirèkteman an yon sinyal elektrik ki varye kontinyèlman, pandan yon mikwofòn dijital modèn konvèti menm son an an yon seri nimewo (0 ak 1) pou trètman pi presi pa sistèm dijital.",
+            "pitfalls": [
+              "Konfonn elektwonik ak elektrisite jeneral (egzanp enstalasyon kay) — elektwonik mande konesans espesifik sou konpozan ak sikwi presi, diferan de konesans debaz sou fil ak switch pou enstalasyon elektrik jeneral."
+            ],
+            "summary": "Elektwonik kontwole kouran elektrik an presizyon pou kreye fonksyon espesifik, itilizan sinyal analòg (kontinyèl) oswa dijital (0/1); konpozan debaz (rezistans, transistò) konbine pou kreye aparèy konplèks, soti nan yon lanp senp jiska yon telefòn modèn."
           }
         },
         {
@@ -5128,33 +5124,29 @@
           "ready": true,
           "content": {
             "icon": "voltage",
-            "intro": "Kouran ak vòltaj se de konsèp debaz elektwonik: vòltaj se \"presyon\" ki pouse kouran an, pandan kouran se kantite elektrisite k ap sikile reyèlman.",
+            "intro": "Kouran ak vòltaj se de konsèp fondalnatal ki dekri kijan elektrisite fonksyone — konprann yo ede konprann etikèt sou pil, chajè, ak aparèy elektwonik, ak evite domaje ekipman ak konbinezon ensitik.",
+            "theory": [
+              "Vòltaj (mezire an volt, V) reprezante 'fòs' ki pouse elektrisite nan yon sikwi — konpare ak presyon dlo nan yon tiyo, plis vòltaj, plis fòs disponib pou 'pouse' kouran an atravè yon aparèy.",
+              "Kouran (mezire an anpè, A) reprezante kantite elektrisite k ap deplase reyèlman atravè yon sikwi nan yon moman done — konpare ak kantite dlo k ap koule atravè tiyo a (olye jis presyon an).",
+              "Chak aparèy elektwonik konsevwa pou fonksyone ak yon seri vòltaj/kouran espesifik — konekte yon aparèy ak yon vòltaj twò wo pase sa l konsevwa pou li ka domaje l pèmanamman, pandan yon vòltaj twò ba souvan senpleman anpeche l fonksyone.",
+              "Chajè ak adaptè yo (ki konvèti kouran elektrik kay an fòm ke aparèy elektwonik ka itilize) espesifik a chak tip aparèy — itilize yon chajè ak move spesifikasyon (vòltaj twò wo, pa egzanp) se youn nan kòz pi komen domaj pil ak aparèy elektwonik.",
+              "Mezi vòltaj/kouran yo itilize ak yon aparèy ki rele yon multimèt (multimeter), yon zouti itil pou teknisyen k ap dyagnostike pwoblèm elektwonik oswa verifye si yon sous elektrik (pil, chajè) bay bon vòltaj anvan konekte yon aparèy sansib."
+            ],
             "terms": [
               {
-                "term": "Vòltaj (Volt)",
-                "def": "Fòs ki pouse elektrisite a sikile nan yon sikwi."
+                "term": "Vòltaj (Volt, V)",
+                "def": "Fòs ki pouse elektrisite nan yon sikwi, konpare ak presyon dlo nan yon tiyo."
               },
               {
-                "term": "Kouran (Ampè)",
-                "def": "Kantite elektrisite k ap sikile reyèlman nan yon moman."
-              },
-              {
-                "term": "Pisans (Wat)",
-                "def": "Kantite enèji total yon aparèy konsome, kalkile ak vòltaj × kouran."
+                "term": "Kouran (Anpè, A)",
+                "def": "Kantite elektrisite k ap deplase reyèlman atravè yon sikwi nan yon moman done."
               }
             ],
-            "example": "Yon pil 12V gen plis \"presyon\" pase yon pil 1.5V — se poutèt sa ou pa ka senpleman ranplase yon pil 1.5V ak yon pil 12V nan yon ti aparèy san domaje l.",
-            "summary": "Vòltaj se presyon elektrik la, kouran se kantite ki sikile; ansanm yo detèmine pisans yon aparèy konsome.",
-            "question": {
-              "q": "Kisa vòltaj reprezante nan yon sikwi elektrik?",
-              "options": [
-                "Fòs ki pouse elektrisite a sikile",
-                "Kantite done yon òdinatè konsève",
-                "Vitès Wi-Fi a",
-                "Rezolisyon yon ekran"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon telefòn ki konsevwa pou chaje ak 5V men ki konekte pa aksidan ak yon sous 12V (egzanp yon chajè move etikèt oswa move itilize) ka domaje batri a oswa sikwi entèn telefòn nan pèmanamman.\n\nEgzanp anplis: yon teknisyen k ap dyagnostike poukisa yon aparèy pa ranmase pouvwa ka itilize yon multimèt pou verifye si yon pil oswa chajè bay vòltaj ak kouran atann yo anvan konsidere sikwi entèn aparèy la limenm defektye.",
+            "pitfalls": [
+              "Itilize yon chajè oswa adaptè ak spesifikasyon vòltaj ki pa matche ak sa yon aparèy espesifik mande — menm si konektè a fizikman matche, yon vòltaj twò wo ka domaje aparèy la pèmanamman."
+            ],
+            "summary": "Vòltaj (fòs ki pouse elektrisite) ak kouran (kantite k ap deplase) se de mezi fondalnatal elektrisite; chak aparèy konsevwa pou yon seri espesifik — itilize move chajè/adaptè (vòltaj pa matche) youn nan kòz pi komen domaj aparèy elektwonik."
           }
         },
         {
@@ -5163,33 +5155,29 @@
           "ready": true,
           "content": {
             "icon": "circuit",
-            "intro": "Yon sikwi elektwonik se yon chemen konplè kote konpozan konekte ansanm pou pèmèt kouran sikile e fè yon travay espesifik — si chemen an kase, kouran pa ka pase.",
+            "intro": "Yon sikwi elektwonik se chemen konplè ki pèmèt elektrisite deplase e fè yon travay espesifik — konprann estrikti debaz li ede konprann kijan tout aparèy elektwonik, senp kou konplèks, reyèlman fonksyone.",
+            "theory": [
+              "Yon sikwi konplè mande yon chemen fèmen san enterispsyon — kouran elektrik dwe ka vwayaje soti nan yon sous (pil, pa egzanp), atravè konpozan yo, epi tounen nan sous la, pou yon aparèy fonksyone; yon koupi (menm ti koupi) anpeche tout sikwi a fonksyone.",
+              "Sikwi ka an seri (konpozan yo konekte youn apre lòt nan yon sèl chemen, kouran menm nan tout pwen) oswa an paralèl (plizyè chemen posib, pèmèt diferan pati sikwi a fonksyone endepandamman youn de lòt).",
+              "Konpozan debaz yon sikwi (gade leson annapre pou rezistans/kondansatè) chak gen yon fonksyon espesifik — kontwole kantite kouran, estoke enèji tanporèman, oswa anplifye yon sinyal fèb.",
+              "Sikwi entegre (IC, Integrated Circuit) konbine milye oswa menm milyon ti konpozan nan yon sèl ti chip — teknoloji sa a pèmèt aparèy elektwonik modèn yo vin trè ti e pisan konpare ak sikwi ansyen ki te itilize konpozan separe ki pran plis plas.",
+              "Dyagram sikwi (circuit diagram) se yon reprezantasyon vizyèl ki montre kijan konpozan yo konekte — menm jan yon plan kay montre kijan chanm yo òganize, dyagram sikwi montre kijan kouran an ta dwe deplase nan yon sistèm elektwonik."
+            ],
             "terms": [
               {
-                "term": "Sikwi fèmen",
-                "def": "Yon sikwi konplè kote kouran ka sikile san enteripsyon."
+                "term": "Sikwi an seri",
+                "def": "Konpozan konekte youn apre lòt nan yon sèl chemen, kouran menm nan tout pwen."
               },
               {
-                "term": "Sikwi louvri",
-                "def": "Yon sikwi ki kase yon kote, ki anpeche kouran sikile."
-              },
-              {
-                "term": "Kout sikwi (short circuit)",
-                "def": "Yon koneksyon dirèk ak twò piti rezistans ki ka kreye danje/domaj."
+                "term": "Sikwi entegre (IC)",
+                "def": "Chip ki konbine milye oswa milyon ti konpozan elektwonik nan yon sèl pati miniskil."
               }
             ],
-            "example": "Yon entèriptè limyè (switch) senpleman louvri oswa fèmen yon sikwi — lè l fèmen, kouran pase e limyè a limen; lè l louvri, chemen an kase e limyè a etenn.",
-            "summary": "Yon sikwi dwe fèmen (konplè) pou kouran sikile e yon aparèy fonksyone.",
-            "question": {
-              "q": "Kisa yon \"sikwi louvri\" vle di?",
-              "options": [
-                "Chemen an kase, kouran pa ka sikile",
-                "Chemen an konplè, kouran ap sikile nòmalman",
-                "Yon kalite batri solè",
-                "Yon kalite kab USB"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sikwi an seri senp pou limen yon LED ak yon pil gen tout konpozan konekte nan yon sèl chemen — si yon sèl koneksyon koupi, LED la pa limen menm si rès sikwi a entak.\n\nEgzanp anplis: yon sikwi entegre modèn nan yon telefòn konbine fonksyon ki ta mande yon tab konplè konpozan separe nan kèk deseni anvan, pèmèt telefòn yo vin trè mens e pisan konpare ak premye aparèy elektwonik yo.",
+            "pitfalls": [
+              "Eseye dyagnostike yon aparèy elektwonik ki pa fonksyone san konprann konsèp debaz sikwi fèmen — yon sèl koneksyon ki pa byen fèt (menm yon ki parèt minè) ka anpeche tout sistèm nan fonksyone."
+            ],
+            "summary": "Yon sikwi elektwonik mande yon chemen fèmen pou kouran deplase, ka an seri oswa an paralèl; konpozan debaz konbine (souvan nan sikwi entegre modèn) pou kreye fonksyon konplèks, e dyagram sikwi montre kijan tout sa konekte vizyèlman."
           }
         },
         {
@@ -5198,33 +5186,29 @@
           "ready": true,
           "content": {
             "icon": "resistor",
-            "intro": "Rezistans ak kondansatè se de konpozan debaz ki kontwole kijan kouran sikile nan yon sikwi — rezistans limite kouran, kondansatè konsève yon ti kantite enèji tanporèman.",
+            "intro": "Rezistans ak kondansatè se de nan konpozan elektwonik pi fondalnatal e pi komen yo — prèske chak sikwi elektwonik itilize youn oswa toulède, fè konprann fonksyon yo esansyèl pou nenpòt moun enterese nan elektwonik.",
+            "theory": [
+              "Yon rezistans (resistor) kontwole/limite kantite kouran k ap koule nan yon pati sikwi an, konvèti yon pati enèji elektrik an chalè — li pwoteje konpozan sansib yo kont twò kouran ki ta ka domaje yo.",
+              "Valè yon rezistans mezire an om (Ω, ohm) — plis valè a wo, plis li limite kouran an; chak rezistans fizik gen yon kòd koulè sou li ki endike valè egzak li, yon sistèm itilize depi plizyè deseni nan endistri elektwonik.",
+              "Yon kondansatè (capacitor) estoke enèji elektrik tanporèman e lage l lè bezwen — menm jan yon ti batri trè rapid, li ka chaje e dechaje trè vit, itil pou stabilize vòltaj oswa filtre sinyal initil.",
+              "Konbinezon rezistans ak kondansatè yo kreye fonksyon plis konplèks — pa egzanp, yon sikwi 'filtraj' itilize toulède pou elimine bri oswa sinyal initil nan yon sistèm, lèsè sinyal enpòtan an rete klè.",
+              "Chwa bon valè rezistans/kondansatè pou yon sikwi espesifik mande konesans teknik ak kalkil, men konsèp debaz yo (limite kouran, estoke/lage enèji tanporèman) senp ase pou konprann san bezwen devni yon espesyalis elektwonik konplè."
+            ],
             "terms": [
               {
-                "term": "Rezistans (resistor)",
-                "def": "Konpozan ki limite kantite kouran k ap sikile nan yon pati sikwi a."
+                "term": "Rezistans (Resistor)",
+                "def": "Konpozan ki limite kouran nan yon sikwi, mezire an om (Ω)."
               },
               {
-                "term": "Kondansatè (capacitor)",
-                "def": "Konpozan ki konsève yon ti kantite enèji elektrik tanporèman e lage l lè bezwen."
-              },
-              {
-                "term": "Ohm (Ω)",
-                "def": "Inite ki mezire valè yon rezistans."
+                "term": "Kondansatè (Capacitor)",
+                "def": "Konpozan ki estoke enèji elektrik tanporèman e lage l lè bezwen."
               }
             ],
-            "example": "Yon rezistans itilize nan yon LED anpeche twòp kouran pase ladan l epi brile l — li aji tankou yon \"frenn\" pou kouran an.",
-            "summary": "Rezistans kontwole kantite kouran; kondansatè konsève e lage enèji tanporèman — toude enpòtan nan prèske tout sikwi.",
-            "question": {
-              "q": "Ki wòl yon rezistans jwe nan yon sikwi?",
-              "options": [
-                "Li limite kantite kouran k ap sikile",
-                "Li konsève foto",
-                "Li ogmante vòltaj la san limit",
-                "Li konekte Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sikwi ki limen yon LED dirèkteman san rezistans ka domaje LED la rapidman akòz twòp kouran; ajoute yon rezistans ak bon valè limite kouran an a yon nivo sekiritè pou LED la dire pi lontan.\n\nEgzanp anplis: yon kondansatè nan yon sous pouvwa (power supply) ede lisifye vòltaj la, retire ti varyasyon ki ta ka lakòz pwoblèm nan konpozan elektwonik sansib ki konekte ak sous pouvwa sa a.",
+            "pitfalls": [
+              "Konekte yon LED oswa lòt konpozan sansib dirèkteman san yon rezistans apwopriye pou limite kouran — sa souvan domaje konpozan an imedyatman oswa redui dirab li anpil."
+            ],
+            "summary": "Rezistans limite kouran nan yon sikwi (mezire an om) pou pwoteje konpozan sansib; kondansatè estoke e lage enèji elektrik tanporèman, itil pou stabilize vòltaj; konbine yo kreye fonksyon plis konplèks tankou filtraj sinyal."
           }
         },
         {
@@ -5233,33 +5217,29 @@
           "ready": true,
           "content": {
             "icon": "led",
-            "intro": "LED (Light Emitting Diode) se yon ti konpozan ki pwodui limyè lè kouran pase ladan l — li itilize anpil nan ekran dijital ak limyè modèn poutèt li konsome pwòp enèji e li dire lontan.",
+            "intro": "LED ak ekran dijital se teknoloji ki transfòme sinyal elektrik an limyè vizib — teknoloji sa yo omniprezan nan lavi modèn, soti nan yon senp lanp indikatè jiska ekran wo-rezolisyon yon telefòn entelijan.",
+            "theory": [
+              "LED (Light Emitting Diode) se yon konpozan elektwonik ki pwodwi limyè lè kouran elektrik pase atravè l nan yon sèl direksyon — pi efikas enèjetikman pase lanp tradisyonèl (ensandesan) e dire pi lontan anpil.",
+              "Koulè limyè yon LED pwodwi depann de materyèl espesifik itilize nan konstriksyon li — sa pèmèt kreye LED nan prèske nenpòt koulè vizib, ak menm LED enfrawouj/iltravyolèt envizib pou je imen.",
+              "Yon ekran dijital (tankou yon ekran telefòn oswa televizyon) se esansyèlman yon gwo ranjman milye oswa milyon ti LED (oswa teknoloji similè tankou OLED) òganize an piksel, chak ka kontwole endepandamman pou kreye imaj konplèks.",
+              "Rezolisyon yon ekran (gade leson sou rezolisyon imaj) korespon dirèkteman ak kantite piksel (e donk ti limyè endividyèl) ekran an genyen — plis piksel, plis detay ekran an ka afiche klèman.",
+              "Teknoloji ekran kontinye evolye — OLED (Organic LED) pèmèt chak piksel pwodwi pwòp limyè l san bezwen background limyè separe, rezilta nan koulè nwa pi pwofon ak ekonomi enèji konpare ak teknoloji ekran pi ansyen."
+            ],
             "terms": [
               {
-                "term": "LED",
-                "def": "Konpozan elektwonik ki pwodui limyè lè kouran pase ladan l."
+                "term": "LED (Light Emitting Diode)",
+                "def": "Konpozan ki pwodwi limyè lè kouran elektrik pase atravè l, efikas e dirab."
               },
               {
-                "term": "Ekran LED/OLED",
-                "def": "Ekran ki itilize anpil ti LED (oswa vèsyon OLED) pou fòme imaj yo."
-              },
-              {
-                "term": "Efikasite enèjetik",
-                "def": "Konbyen limyè yon aparèy pwodui konpare ak enèji li konsome — LED yo trè efikas."
+                "term": "Piksel (Pixel)",
+                "def": "Ti pwen endividyèl kontwolab sou yon ekran dijital, konpoze souvan de plizyè LED/sous limyè."
               }
             ],
-            "example": "Anpoul LED modèn konsome lajman mwens elektrisite pase ansyen anpoul enkandesan, pandan y ap bay menm kantite limyè, sa ki fè yo ekonomize sou bòdwo kouran.",
-            "summary": "LED yo efikas e dirab, se poutèt sa yo ranplase ansyen teknoloji limyè ak ekran yo nan anpil aparèy modèn.",
-            "question": {
-              "q": "Ki youn nan rezon LED yo popilè nan anpoul ak ekran modèn yo?",
-              "options": [
-                "Yo efikas e konsome mwens enèji",
-                "Yo toujou mwens chè pase tout lòt teknoloji",
-                "Yo pa janm domaje",
-                "Yo pa bezwen kouran ditou"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lanp indikatè senp sou yon chajè (ki montre si l ap chaje) itilize yon sèl LED, pandan ekran yon telefòn modèn itilize milyon ti LED (oswa OLED) òganize an piksel pou kreye imaj konplèks ak koulè vivan.\n\nEgzanp anplis: yon ekran OLED ka afiche yon nwa trè pwofon lè yon piksel senpleman etenn nèt (pa bezwen limyè), pandan yon ekran ansyen (LCD) toujou gen yon ti background limyè ki fè nwa a parèt mwens pwofon.",
+            "pitfalls": [
+              "Konekte yon LED ak move polarite (direksyon) oswa san rezistans apwopriye (gade leson anvan) — LED yo fonksyone sèlman nan yon sèl direksyon e ka domaje si konekte mal oswa ak twòp kouran."
+            ],
+            "summary": "LED pwodwi limyè lè kouran pase atravè yo, efikas e dirab pase lanp tradisyonèl; ekran dijital se ranjman milyon ti LED/OLED òganize an piksel, e rezolisyon ekran depann dirèkteman de kantite piksel sa yo genyen."
           }
         },
         {
@@ -5268,33 +5248,29 @@
           "ready": true,
           "content": {
             "icon": "sensor",
-            "intro": "Yon kaptè (capteur) se yon ti aparèy ki detekte yon chanjman nan anviwònman an (limyè, mouvman, tanperati) e tranfòme l an yon siyal yon machin ka konprann.",
+            "intro": "Kaptè (capteurs) pèmèt aparèy elektwonik 'santi' mond fizik la — limyè, tanperati, mouvman, pozisyon — transfòme enfòmasyon fizik an sinyal elektrik yon sistèm ka trete ak reponn.",
+            "theory": [
+              "Yon kaptè konvèti yon fenomèn fizik (chalè, limyè, son, mouvman, presyon) an yon sinyal elektrik ki korespon ak entansite fenomèn sa a — pi fò/pi wo fenomèn nan, pi fò/pi diferan sinyal elektrik la jeneralman.",
+              "Kaptè yo la nan pifò aparèy jodi a, souvan envizib pou itilizatè final la — telefòn yo itilize plizyè kaptè an menm tan (gade leson sou GPS/bousòl pou egzanp konkrè nan kontèks Dam's Tech), bay aparèy la konsyans sou anviwonnman l.",
+              "Prekizyon ak kalite yon kaptè afekte fyabilite done li bay — yon kaptè ba kalite ka bay lekti enpresi oswa ki chanje san rezon (bri), pandan yon kaptè wo kalite bay lekti konsistan e presi.",
+              "Kalibrasyon (calibration) se pwosesis ajiste yon kaptè pou asire lekti li yo kòrèk — yon kaptè san kalibrasyon apwopriye ka bay lekti ki konsistan men ki pa egzat (egzanp tanperati ki toujou parèt 2 degre pi wo pase reyalite a).",
+              "Konbinezon plizyè kaptè diferan (sensor fusion) pèmèt sistèm yo jwenn yon konpreyansyon plis konplè ak presi de anviwonnman yo pase itilize yon sèl kaptè pou kont li, yon teknik itilize nan navigasyon avanse e sistèm otonòm."
+            ],
             "terms": [
               {
-                "term": "Kaptè (capteur/sensor)",
-                "def": "Aparèy ki detekte yon fenomèn fizik e tranfòme l an siyal elektrik."
+                "term": "Kaptè (Sensor/Capteur)",
+                "def": "Aparèy ki konvèti yon fenomèn fizik (chalè, limyè, mouvman) an sinyal elektrik."
               },
               {
-                "term": "Kaptè mouvman",
-                "def": "Detekte si yon bagay deplase — itilize nan limyè otomatik, alam."
-              },
-              {
-                "term": "Kaptè tanperati",
-                "def": "Mezire chalè anviwònman an, itilize nan termostat ak frijidè."
+                "term": "Kalibrasyon",
+                "def": "Pwosesis ajiste yon kaptè pou asire lekti li yo kòrèk e presi."
               }
             ],
-            "example": "Limyè otomatik yon antre ki limen lè yon moun pase se gras a yon kaptè mouvman ki detekte chanjman an epi voye siyal la bay sikwi ki kontwole anpoul la.",
-            "summary": "Kaptè yo se \"sans\" aparèy enfòmatik yo — yo pèmèt machin yo \"santi\" sa k ap pase nan anviwònman fizik la.",
-            "question": {
-              "q": "Kisa yon kaptè mouvman fè?",
-              "options": [
-                "Li detekte si yon bagay deplase nan yon zòn",
-                "Li enprime dokiman",
-                "Li konsève modpas yo",
-                "Li chanje koulè yon ekran"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon telefòn modèn itilize yon kaptè limyè pou ajiste otomatikman briyans ekran li selon limyè anviwonnman an, ak yon kaptè mouvman (akselewomèt) pou detekte lè telefòn lan vire oswa souke.\n\nEgzanp anplis: yon ansyen termomèt dijital ki pa byen kalibre ka toujou montre yon tanperati yon ti kras twò wo oswa twò ba konpare ak yon lòt enstriman pi presi, menm si li rete konsistan nan erè sa a chak fwa.",
+            "pitfalls": [
+              "Konte sou lekti yon sèl kaptè san verifye kalibrasyon oswa konpare ak yon lòt sous lè presizyon kritik — yon kaptè ki pa byen kalibre ka bay konfyans fo nan done ki an reyalite pa egzat."
+            ],
+            "summary": "Kaptè konvèti fenomèn fizik (chalè, limyè, mouvman) an sinyal elektrik yon sistèm ka trete; kalite ak kalibrasyon yo afekte presizyon lekti yo, e konbine plizyè kaptè (sensor fusion) bay yon konpreyansyon plis konplè de anviwonnman an."
           }
         },
         {
@@ -5302,34 +5278,30 @@
           "title": "Konprann aparèy entelijan.",
           "ready": true,
           "content": {
-            "icon": "smart-device",
-            "intro": "Aparèy entelijan (smart devices) se aparèy ki konekte ak entènèt oswa lòt aparèy, e ki ka pran ti desizyon otomatik, pa senpleman swiv yon sèl fonksyon fiks.",
+            "icon": "smartdevice",
+            "intro": "Aparèy entelijan (smart devices) konbine konpozan elektwonik, kaptè, ak lojik pwogramasyon pou fonksyone otomatikman e adapte konpòtman yo selon sitiyasyon — yon evolisyon natirèl de elektwonik debaz yo aprann anvan.",
+            "theory": [
+              "Yon aparèy 'entelijan' diferan de yon aparèy elektwonik senp nan kapasite li pou trete enfòmasyon (souvan atravè yon ti pwosesè entegre) e pran desizyon oswa ajiste konpòtman li selon done kaptè yo resevwa oswa enstriksyon pwograme.",
+              "Konekte nan entènèt (gade leson annapre sou IoT) se yon karakteristik komen men pa obligatwa pou aparèy entelijan — yon aparèy ka 'entelijan' lokalman (trete done kaptè li menm sou plas) san bezwen koneksyon entènèt pou fonksyone.",
+              "Kontwòl a distans (atravè yon app telefòn, pa egzanp) se yon fonksyonalite komen nan aparèy entelijan modèn, pèmèt itilizatè yo ajiste paramèt oswa kontwole aparèy la menm lè yo pa fizikman prezan devan l.",
+              "Otomatizasyon (automation) se youn nan avantaj pi gwo aparèy entelijan — yo ka pwograme pou reyaji otomatikman a sèten kondisyon (egzanp yon lanp ki limen otomatikman lè deteke mouvman), elimine bezwen enteraksyon manyèl chak fwa.",
+              "Konplèksite teknik siplemantè aparèy entelijan genyen (pwosesè, koneksyon, lojisyèl) ka vin tou yon sous pwoblèm siplemantè (bug lojisyèl, bezwen mizajou, vilnerabilite sekirite) konpare ak aparèy elektwonik senp ki gen mwens pati ki ka echwe."
+            ],
             "terms": [
               {
-                "term": "Aparèy entelijan",
-                "def": "Yon aparèy konekte ki ka kominike, kolekte done, e aji otomatikman."
-              },
-              {
-                "term": "Kontwòl a distans",
-                "def": "Kapasite kontwole yon aparèy soti nan yon telefòn, menm si w pa fizikman la."
+                "term": "Aparèy entelijan (Smart device)",
+                "def": "Aparèy ki trete enfòmasyon e ajiste konpòtman li otomatikman, souvan ak koneksyon entènèt."
               },
               {
                 "term": "Otomatizasyon",
-                "def": "Yon aparèy ki aji tèt li selon yon règ (egzanp: \"limen limyè a lè l fènwa\")."
+                "def": "Kapasite yon aparèy reyaji otomatikman a sèten kondisyon san enteraksyon manyèl chak fwa."
               }
             ],
-            "example": "Yon anpoul entelijan ka pwograme pou limen otomatikman a 6è diswa chak jou, oswa itilizatè a ka limen l soti nan yon app telefòn menm si l pa lakay.",
-            "summary": "Aparèy entelijan yo ajoute konekte ak otomatizasyon ak objè toulejou, pou plis konfò ak kontwòl.",
-            "question": {
-              "q": "Kisa ki fè yon aparèy \"entelijan\" konpare ak yon aparèy klasik?",
-              "options": [
-                "Li ka konekte, kolekte done, e aji otomatikman",
-                "Li toujou pi gwo pase vèsyon klasik la",
-                "Li pa janm bezwen kouran elektrik",
-                "Li toujou mwens chè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lanp entelijan ki ajiste limyè li otomatikman selon limyè natirèl nan chanm nan (gras a yon kaptè limyè) ak ki ka kontwole atravè yon app telefòn reprezante yon evolisyon konsiderab konpare ak yon senp switch manyèl.\n\nEgzanp anplis: yon termostat entelijan ki aprann orè itilizatè yo e ajiste tanperati otomatikman pou ekonomize enèji lè pèsonn pa lakay la montre kijan kombinezon kaptè ak lojik pwogramasyon kreye valè siplemantè pase yon senp termostat manyèl.",
+            "pitfalls": [
+              "Chwazi yon aparèy 'entelijan' san konsidere konplèksite teknik siplemantè li genyen — yon aparèy pi senp men pi fyab ka pi pratik pase yon aparèy entelijan ki mande mizajou konstan oswa ki ka echwe akòz pwoblèm lojisyèl."
+            ],
+            "summary": "Aparèy entelijan konbine elektwonik, kaptè, ak lojik pwogramasyon pou trete enfòmasyon e reyaji otomatikman; yo ofri kontwòl a distans ak otomatizasyon itil, men yo ka tou ogmante konplèksite ak sous pwoblèm siplemantè konpare ak aparèy senp."
           }
         },
         {
@@ -5338,33 +5310,29 @@
           "ready": true,
           "content": {
             "icon": "iot",
-            "intro": "Internet of Things (IoT) se gwo rezo objè toulejou (frijidè, kamera, montr) ki konekte ak entènèt e ki ka pataje done ant yo — yon ekstansyon entènèt la depase òdinatè ak telefòn sèlman.",
+            "intro": "Internet of Things (IoT, oswa Entènèt Objè yo) refere a rezo aparèy fizik konekte ak entènèt ki ka kolekte e pataje done — yon konsèp ki transfòme fason objè toulejou (lanp, fiserèz, montr) kominike youn ak lòt.",
+            "theory": [
+              "IoT dekri yon ekosistèm kote aparèy fizik (ki souvan pa t konsidere 'teknoloji' tradisyonèlman — frijidè, limyè, sèrir pòt) ekipe ak kaptè ak koneksyon entènèt pou kolekte, voye, e resevwa done.",
+              "Avantaj prensipal IoT se kapasite pou kolekte done sou itilizasyon reyèl oswa kondisyon anviwonnman an tan reyèl, ak kapasite pou kontwole e otomatize aparèy sa yo a distans, souvan atravè yon sèl app santral.",
+              "Yon sistèm IoT tipik konbine twa eleman: aparèy (ak kaptè ak koneksyon), yon platfòm nwaj (ki rasanble e trete done soti nan tout aparèy yo), ak yon entèfas itilizatè (app oswa sit web kote itilizatè a wè e kontwole sistèm nan).",
+              "Defi enpòtan nan IoT enkli sekirite (anpil aparèy IoT gen sekirite fèb, yo ka vin pwen vilnerab nan yon rezo), ak konpatibilite (diferan mak aparèy IoT pa toujou kominike byen youn ak lòt san yon platfòm/estanda komen).",
+              "Aplikasyon IoT yo laj — soti nan kay entelijan (gade leson annapre) jiska agrikilti entelijan (kaptè ki swiv imidite tè pou optimize wouzaj), endistri (swiv ekipman machin pou predi panfay anvan yo rive), ak vil entelijan (jesyon trafik, limyè lari otomatik)."
+            ],
             "terms": [
               {
-                "term": "IoT",
-                "def": "Rezo objè fizik konekte ak entènèt ki ka kolekte/pataje done."
+                "term": "IoT (Internet of Things)",
+                "def": "Rezo aparèy fizik konekte ak entènèt ki kolekte e pataje done youn ak lòt."
               },
               {
-                "term": "Objè konekte",
-                "def": "Yon aparèy toulejou (frijidè, kamera) ki gen kapasite rezo/entènèt."
-              },
-              {
-                "term": "Done an tan reyèl",
-                "def": "Enfòmasyon ki voye/resevwa imedyatman pandan yon evènman ap pase."
+                "term": "Platfòm nwaj (Cloud platform)",
+                "def": "Sistèm santral ki rasanble ak trete done soti nan tout aparèy IoT konekte yo."
               }
             ],
-            "example": "Yon kamera sekirite ki konekte ak entènèt epi voye yon notifikasyon bay telefòn ou lè l detekte mouvman se yon egzanp konkrè IoT nan aksyon.",
-            "summary": "IoT elaji entènèt la bay objè fizik toulejou, pèmèt yo kominike ak kolekte done pou plis itilite.",
-            "question": {
-              "q": "Kisa IoT (Internet of Things) reprezante?",
-              "options": [
-                "Rezo objè fizik konekte ak entènèt",
-                "Yon kalite lojisyèl trètman tèks",
-                "Yon kalite kab Ethernet",
-                "Yon kalite batri telefòn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sistèm iriigasyon agrikòl IoT ak kaptè imidite tè ki voye done bay yon platfòm santral, ki epi otomatikman deklannche iriigasyon sèlman lè tè a vrèman sèk, ekonomize dlo konsiderableman konpare ak yon orè fiks san konsidere kondisyon reyèl tè a.\n\nEgzanp anplis: yon biznis ki itilize kaptè IoT pou swiv tanperati frijidè estokaj manje yo ka resevwa yon alèt imedyat si tanperati a monte twò wo, evitan pèt pwodui ki ta ka pase san detekte avan anpil domaj deja fèt.",
+            "pitfalls": [
+              "Enstale aparèy IoT san chanje modpas default yo oswa konsidere sekirite rezo jeneral la — anpil aparèy IoT vin pwen antre fasil pou moun mal entansyone si sekirite debaz yo neglije."
+            ],
+            "summary": "IoT konekte aparèy fizik (lanp, frijidè, kaptè) ak entènèt pou kolekte e pataje done an tan reyèl, pèmèt kontwòl a distans ak otomatizasyon; defi prensipal yo enkli sekirite (souvan fèb) ak konpatibilite ant diferan mak aparèy."
           }
         },
         {
@@ -5372,34 +5340,30 @@
           "title": "Konprann otomatik nan kay entelijan.",
           "ready": true,
           "content": {
-            "icon": "smart-home",
-            "intro": "Yon kay entelijan itilize aparèy IoT konekte ansanm (limyè, sekirite, tanperati) pou otomatize ak fasilite jesyon kay la, souvan atravè yon sèl app santral.",
+            "icon": "homeautomation",
+            "intro": "Otomatizasyon kay entelijan aplike konsèp IoT ak aparèy entelijan nou aprann yo nan kontèks konkrè yon kay rezidansyèl — yon domèn ki vin pi aksesib ak popilè chak ane pou konsomatè òdinè.",
+            "theory": [
+              "Yon kay entelijan tipikman konbine plizyè aparèy entelijan endividyèl (lanp, sèrir, kamera, termostat) kontwole atravè yon sèl app santral oswa yon asistan vokal (tankou Google Home oswa Amazon Alexa).",
+              "Sèn (scenes) ak otomatizasyon nan kay entelijan pèmèt gwoupman plizyè aksyon nan yon sèl kòmand — pa egzanp, yon sèl kòmand 'Bòn nwit' ka etenn tout limyè, fèmen sèrir pòt, e bese termostat an menm tan.",
+              "Deklancheur (triggers) baze sou kondisyon espesifik (lè, lokalizasyon telefòn, oswa done kaptè) pèmèt otomatizasyon vrèman 'entelijan' — egzanp, limyè ki limen otomatikman lè yon telefòn rekonèt antre nan zòn kay la, san bezwen kòmand manyèl.",
+              "Entegrasyon ant mak diferan aparèy yo ka yon defi (gade leson anvan sou konpatibilite IoT) — chwazi yon ekosistèm (Google, Amazon, Apple) ak konsistans ede asire aparèy diferan yo kominike byen youn ak lòt.",
+              "Konsiderasyon sekirite ak vi prive enpòtan patikilyèman nan yon kay entelijan — kamera ak mikwofòn konekte ka vin pwen vilnerab si sekirite rezo kay la pa solid, e done kolekte yo (orè itilizasyon, abitid) ka revele enfòmasyon sansib sou fanmi an si yo pa byen pwoteje."
+            ],
             "terms": [
               {
-                "term": "Kay entelijan (smart home)",
-                "def": "Yon kay ki itilize aparèy konekte pou otomatize fonksyon toulejou."
+                "term": "Sèn (Scene)",
+                "def": "Gwoupman plizyè aksyon aparèy entelijan diferan deklannche pa yon sèl kòmand."
               },
               {
-                "term": "Ib santral (hub)",
-                "def": "Yon aparèy/app ki konekte e kontwole tout lòt aparèy entelijan kay la."
-              },
-              {
-                "term": "Senaryo (routine)",
-                "def": "Yon seri aksyon otomatik ki deklanche ansanm — egzanp \"mòd lannwit\" ki etenn tout limyè yon sèl kou."
+                "term": "Deklancheur (Trigger)",
+                "def": "Kondisyon espesifik (lè, lokalizasyon, kaptè) ki deklannche yon aksyon otomatik."
               }
             ],
-            "example": "Yon \"senaryo\" senp ta ka: lè yon moun di \"bonswa\" bay asistan vokal la, li otomatikman etenn tout limyè kay la e bare pòt prensipal la.",
-            "summary": "Otomatizasyon kay entelijan konekte plizyè aparèy ansanm pou kreye konfò, sekirite, ak ekonomi enèji.",
-            "question": {
-              "q": "Kisa yon \"senaryo\" (routine) nan yon kay entelijan fè?",
-              "options": [
-                "Li deklanche plizyè aksyon otomatik ansanm ak yon sèl kòmand",
-                "Li chanje batri aparèy yo",
-                "Li konekte Wi-Fi a sèl fwa",
-                "Li efase tout limyè kay la pou tout tan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon fanmi ki konfigire yon sèn 'Ale dòmi' ka gen yon sèl kòmand vokal ki etenn tout limyè, fèmen sèrir pòt antre, e ajiste termostat a yon tanperati pi fre pou dòmi, olye fè chak aksyon separeman chak swa.\n\nEgzanp anplis: yon kay entelijan ki itilize lokalizasyon telefòn kòm deklancheur ka limen lanp antre kay la otomatikman lè yon manm fanmi an ap pwoche kay la, san bezwen sonje apiye okenn bouton.",
+            "pitfalls": [
+              "Enstale plizyè aparèy entelijan soti nan mak diferan san verifye konpatibilite yo anvan achte — sa ka mennen nan yon sistèm fragmante ak plizyè app separe olye yon ekosistèm inifye e fasil kontwole."
+            ],
+            "summary": "Otomatizasyon kay entelijan konbine aparèy endividyèl nan sèn ak otomatizasyon baze sou deklancheur (lè, lokalizasyon, kaptè); chwazi yon ekosistèm konsistan evite pwoblèm konpatibilite, e sekirite/vi prive merite atansyon patikilyè nan yon kontèks kay."
           }
         },
         {
@@ -5408,33 +5372,29 @@
           "ready": true,
           "content": {
             "icon": "robotics",
-            "intro": "Robotik se domèn ki konbine elektwonik, pwogramasyon, ak mekanik pou bati machin ki ka fè travay otomatikman, souvan ak kapasite pou detekte ak reyaji ak anviwònman yo.",
+            "intro": "Robotik konbine elektwonik, mekanik, ak pwogramasyon pou kreye machin ki ka pèsepsyon anviwonnman yo e aji sou li otonòmman — yon domèn ki konbine prèske tout konsèp nou aprann nan modil sa a.",
+            "theory": [
+              "Yon robo konbine twa eleman fondalnatal: pèsepsyon (kaptè ki rasanble enfòmasyon sou anviwonnman an), trètman (yon pwosesè/lojik ki analize enfòmasyon ak detèmine aksyon), ak aksyon (aktyatè — motè, bra mekanik — ki egzekite desizyon an fizikman).",
+              "Otonomi (autonomy) varye anpil ant diferan robo — kèk robo senp swiv enstriksyon fiks san adaptasyon (tankou yon bra robo endistriyèl ki repete menm mouvman an), pandan lòt pi avanse adapte konpòtman yo an tan reyèl selon sa kaptè yo detekte.",
+              "Robotik endistriyèl (itilize nan fabrikasyon, egzanp bra robo nan faktori machin) se aplikasyon pi komen e matirite jodi a, souvan fè travay repetitif, presi, oswa danjere pou moun fè yo pi byen ke yon travayè imen.",
+              "Robotik sèvis (service robotics — robo netwayaj, robo livrezon, dron) vin pi komen nan lavi toulejou, aplikan menm prensip yo nan kontèks ki pi dirèkteman vizib pou konsomatè òdinè pase robo endistriyèl izole nan faktori.",
+              "Entèlijans atifisyèl (gade leson Modil 8) vin kontribye anpil nan robotik modèn — robo k ap itilize AI ka rekonèt objè, aprann de eksperyans, e pran desizyon pi konplèks pase robo tradisyonèl ki jis swiv règ fiks pwograme davans."
+            ],
             "terms": [
               {
-                "term": "Robo",
-                "def": "Yon machin ki ka egzekite yon seri aksyon otomatikman, souvan gide pa yon pwogram."
+                "term": "Pèsepsyon-Trètman-Aksyon",
+                "def": "Twa eleman fondalnatal yon robo: kolekte enfòmasyon, analize l, epi aji fizikman."
               },
               {
-                "term": "Aktyatè (actuator)",
-                "def": "Pati yon robo ki fè mouvman fizik (yon mota, yon bra mekanik)."
-              },
-              {
-                "term": "Otonomi",
-                "def": "Kapasite yon robo pran desizyon san yon moun gide l chak etap."
+                "term": "Otonomi (Autonomy)",
+                "def": "Kapasite yon robo adapte konpòtman li selon anviwonnman an, san enstriksyon fiks chak etap."
               }
             ],
-            "example": "Yon robo senp ki netwaye tapi otomatikman itilize kaptè pou evite mèb yo, ak aktyatè (wou ak bwòs) pou deplase e netwaye san yon moun kontwole l dirèkteman.",
-            "summary": "Robotik konbine plizyè domèn (elektwonik, pwogramasyon, mekanik) pou kreye machin ki aji otomatikman nan mond fizik la.",
-            "question": {
-              "q": "Kisa yon \"aktyatè\" fè nan yon robo?",
-              "options": [
-                "Li fè mouvman fizik (egzanp yon mota oswa yon bra)",
-                "Li konsève done sèlman",
-                "Li konekte Bluetooth la",
-                "Li chanje koulè ekran an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon bra robo nan yon faktori machin ki soude menm pyès plizyè fwa chak jou gen otonomi ba (swiv menm mouvman egzak chak fwa), pandan yon dron livrezon ki navige otonòmman atravè obstak vivan reprezante otonomi pi wo ak plis adaptasyon an tan reyèl.\n\nEgzanp anplis: yon aspiratè robo senp ki jis vwayaje an liy dwat jiskaske li frape yon mi epi chanje direksyon gen mwens 'entèlijans' pase yon modèl pi avanse ki kreye yon kat konplè chanm nan e planifye chemen optimal pou netwaye chak zòn yon sèl fwa.",
+            "pitfalls": [
+              "Sipoze tout robo yo 'entelijan' nan menm fason — konfonn yon machin ki senpleman swiv enstriksyon fiks repetitif ak yon sistèm ki vrèman adapte konpòtman li baze sou pèsepsyon an tan reyèl de anviwonnman an ka mennen nan atant ki pa reyalis."
+            ],
+            "summary": "Robotik konbine pèsepsyon (kaptè), trètman (lojik), ak aksyon (motè/bra mekanik); otonomi varye de senp (enstriksyon fiks repetitif) jiska avanse (adaptasyon an tan reyèl ak AI), ak aplikasyon k ap grandi nan endistri ak sèvis toulejou."
           }
         }
       ]
