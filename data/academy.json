@@ -4431,33 +4431,33 @@
           "ready": true,
           "content": {
             "icon": "data",
-            "intro": "Done enfòmatik se nenpòt bagay brit yon machin ka konsève — chif, tèks, oswa siyal — anvan yo òganize yon fason ki bay yo sans pou yon moun.",
+            "intro": "Done enfòmatik se baz tout teknoloji modèn — chak foto, mesaj, achte, ak rapò kòmanse kòm done brit yo trete e estoke. Konprann sa yo ye ede konprann kijan tout sistèm enfòmatik fonksyone anba kapòt.",
+            "theory": [
+              "Done se reprezantasyon nimerik (bit ak oktè, gade leson sou baz enfòmatik) nenpòt enfòmasyon — tèks, nimewo, imaj, son, videyo — tout konvèti an fòma ke yon òdinatè ka estoke, trete, ak transmèt.",
+              "De gwo kategori done egziste: done estriktire (òganize nan yon fòma predetèmine, tankou tab ak kolòn — egzanp yon lis kliyan ak non, telefòn, adrès) ak done ki pa estriktire (san fòma fiks, tankou tèks lib, imaj, oswa videyo).",
+              "Sik vi done yo pase atravè plizyè etap: kolekte (antre enfòmasyon nan sistèm nan), estokaj (sovgad pou itilizasyon pita), trètman (analiz, kalkil, oswa transfòmasyon), ak distribisyon (pataje oswa afiche rezilta).",
+              "Kalite done kritik pou nenpòt sistèm itil — done ki gen erè, ki manke, oswa ki pa ajou mennen nan desizyon move oswa rezilta ensidan, menm si lojisyèl ki trete yo a pafèt teknikman san okenn erè pwogram.",
+              "Konfidansyalite ak sekirite done (patikilyèman done pèsonèl tankou non, nimewo telefòn, enfòmasyon finansye) se yon responsabilite enpòtan pou nenpòt moun oswa biznis ki kolekte done sou lòt moun."
+            ],
             "terms": [
               {
-                "term": "Done (data)",
-                "def": "Fòm brit enfòmasyon, anvan trètman oswa òganizasyon."
-              },
-              {
                 "term": "Done estriktire",
-                "def": "Done ki byen òganize nan yon fòma fiks (tankou yon tablo)."
+                "def": "Done òganize nan yon fòma predetèmine (tab, kolòn), fasil pou chèche ak analize."
               },
               {
-                "term": "Done non-estriktire",
-                "def": "Done ki pa swiv yon fòma fiks — tèks lib, foto, videyo."
+                "term": "Done ki pa estriktire",
+                "def": "Done san fòma fiks, tankou tèks lib, imaj, oswa videyo."
+              },
+              {
+                "term": "Sik vi done",
+                "def": "Etap yon done pase: kolekte, estoke, trete, ak distribye."
               }
             ],
-            "example": "Yon lis chif tankou \"32, 45, 28\" san kontèks se jis done; lè w di \"32, 45, ak 28 moun te vizite magazen an pandan twa dènye jou yo\", sa vin yon enfòmasyon ki gen sans.",
-            "summary": "Done se materyèl brit; trètman ak òganizasyon bay yo sans ak itilite.",
-            "question": {
-              "q": "Ki diferans ant \"done\" ak \"enfòmasyon\"?",
-              "options": [
-                "Done se fòm brit; enfòmasyon se done ki gen sans/kontèks",
-                "Yo se egzakteman menm bagay la",
-                "Done se sèlman chif, enfòmasyon se sèlman tèks",
-                "Enfòmasyon pa janm soti nan done"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ki vann pwodui kolekte done kliyan (non, telefòn, acha yo fè) nan yon fòm senp, estoke yo nan yon sistèm (menm si se yon Excel senp), epi analize yo pita pou wè ki pwodui vann pi byen.\n\nEgzanp anplis: yon foto pran ak telefòn se done ki pa estriktire (pa gen tab ak kolòn), pandan yon lis kontak telefòn ak non ak nimewo nan kolòn separe se done estriktire.",
+            "pitfalls": [
+              "Kolekte done pèsonèl san okenn plan sekirite oswa konfidansyalite — done sansib ki tonbe nan move men ka lakòz pwoblèm serye pou moun ki te bay enfòmasyon yo."
+            ],
+            "summary": "Done se reprezantasyon nimerik enfòmasyon, ki ka estriktire (tab/kolòn) oswa pa estriktire (tèks lib/imaj); yo pase atravè yon sik vi (kolekte, estoke, trete, distribye), e kalite ak sekirite yo kritik pou nenpòt sistèm itil."
           }
         },
         {
@@ -4466,33 +4466,33 @@
           "ready": true,
           "content": {
             "icon": "database",
-            "intro": "Yon bazdone se yon sistèm òganize pou konsève, chèche, ak jere gwo kantite enfòmasyon yon fason estriktire ak efikas.",
+            "intro": "Yon bazdone se yon sistèm òganize pou estoke, jere, ak jwenn gwo kantite done efikasman — fondasyon dèyè prèske tout aplikasyon modèn, soti nan rezo sosyal jiska sistèm bankè.",
+            "theory": [
+              "Yon bazdone diferan de yon senp fichye (tankou yon fèy Excel) nan echèl ak kapasite li — li ka jere milyon antre done, pèmèt plizyè moun aksè an menm tan san konfli, e garanti done yo rete konsistan menm si gen panfay sistèm.",
+              "Sistèm jesyon bazdone (DBMS, Database Management System) se lojisyèl ki kontwole kreyasyon, aksè, ak modifikasyon bazdone a — egzanp enkli MySQL, PostgreSQL, ak SQLite, chak ak fòs ak fèblès diferan selon itilizasyon vize a.",
+              "De gwo tip bazdone egziste: relasyonèl (ki itilize tab ak liyen ant yo, estrikti rijid men trè efikas pou done estriktire) ak NoSQL (pi fleksib, bon pou done ki pa estriktire oswa ki chanje souvan).",
+              "Yon bazdone byen konsevwa redui redondans (repete menm enfòmasyon plizyè fwa san rezon) ak ogmante entegrite (asire done rete kòrèk e konsistan) — konsiderasyon ki enpòtan menm pou ti pwojè senp.",
+              "Sovgad regilye (backup) yon bazdone esansyèl — yon panfay disk dur oswa yon erè imèn ka detwi done ki reprezante ane travay si pa gen okenn kopi sovgad disponib pou restore."
+            ],
             "terms": [
               {
-                "term": "Bazdone (database)",
-                "def": "Yon sistèm ki konsève done an fòma estriktire pou aksè/jesyon fasil."
+                "term": "DBMS",
+                "def": "Lojisyèl ki kontwole kreyasyon, aksè, ak modifikasyon yon bazdone (MySQL, PostgreSQL, elatriye)."
               },
               {
-                "term": "SGBD",
-                "def": "Sistèm Jesyon Baz Done — lojisyèl ki jere yon bazdone (egzanp MySQL)."
+                "term": "Bazdone relasyonèl",
+                "def": "Tip bazdone ki itilize tab ak liyen ant yo, trè efikas pou done estriktire."
               },
               {
-                "term": "Rechèch (query)",
-                "def": "Yon demann espesifik pou jwenn sèten done nan yon bazdone."
+                "term": "Redondans",
+                "def": "Repetisyon initil menm enfòmasyon an plizyè fwa, siy yon bazdone ki pa byen konsevwa."
               }
             ],
-            "example": "Yon lekòl ka itilize yon bazdone pou konsève enfòmasyon tout elèv yo — non, klas, nòt — e fè yon rechèch rapid pou jwenn tout elèv nan yon klas espesifik an segonn.",
-            "summary": "Yon bazdone pèmèt konsève ak jwenn gwo kantite enfòmasyon rapid e byen òganize.",
-            "question": {
-              "q": "Kisa yon \"rechèch\" (query) fè nan yon bazdone?",
-              "options": [
-                "Li jwenn sèten done espesifik yo mande yo",
-                "Li efase tout bazdone a",
-                "Li chanje koulè ekran an",
-                "Li konekte Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aplikasyon livrezon manje itilize yon bazdone pou jere milyon kòmand, kliyan, ak restoran an menm tan, san okenn konfli, pandan yon senp fèy Excel pa ta kapab jere menm chaj la san vin dakòdan oswa lan anpil.\n\nEgzanp anplis: yon ti biznis ki kòmanse ak yon Excel pou jere kliyan li yo ka pase nan yon bazdone senp (tankou SQLite oswa Airtable) lè kantite kliyan vin twò gwo pou Excel jere efikasman.",
+            "pitfalls": [
+              "Konte sèlman sou yon sèl kopi done enpòtan san okenn sovgad regilye — yon sèl panfay teknik ka efase rezilta ane travay si pa gen backup disponib."
+            ],
+            "summary": "Yon bazdone se yon sistèm òganize pou estoke ak jere gwo kantite done efikasman, kontwole pa yon DBMS; chwazi ant estrikti relasyonèl (rijid, efikas) oswa NoSQL (fleksib) selon bezwen, e toujou kenbe sovgad regilye."
           }
         },
         {
@@ -4501,33 +4501,33 @@
           "ready": true,
           "content": {
             "icon": "table",
-            "intro": "Yon bazdone souvan òganize done yo an tab, menm jan ak yon tablo Excel — chak liy se yon antre, chak kolòn se yon kalite enfòmasyon.",
+            "intro": "Tab, kolòn, ak liy se eleman debaz ki konpoze yon bazdone relasyonèl — konprann estrikti sa a se premye etap pou konprann kijan done yo òganize ak jwenn nan prèske tout sistèm enfòmatik.",
+            "theory": [
+              "Yon tab (table) reprezante yon kategori spesifik enfòmasyon (egzanp 'Kliyan', 'Pwodui', oswa 'Kòmand') — chak tab fonksyone tankou yon fèy Excel, men ak règ pi strik sou tip done ke chak kolòn ka kenbe.",
+              "Yon kolòn (column) reprezante yon atribi spesifik nan tab la (egzanp 'Non', 'Telefòn', 'Pri') — chak kolòn gen yon tip done defini (tèks, nimewo, dat) ki kontwole ki kalite valè yo ka mete ladan l.",
+              "Yon liy (row/record) reprezante yon antre endividyèl nan tab la (egzanp yon sèl kliyan espesifik ak tout enfòmasyon li) — chak liy gen yon valè pou chak kolòn nan tab la.",
+              "Yon kle prensipal (primary key) se yon kolòn (oswa konbinezon kolòn) ki idantifye inikman chak liy nan yon tab — pa egzanp yon nimewo ID inik pou chak kliyan, ki asire pa gen konfizyon menm si de kliyan gen menm non.",
+              "Relasyon ant tab yo kreye atravè kle etranje (foreign key) — yon kolòn nan yon tab ki refere a kle prensipal yon lòt tab, pèmèt koneksyon ant, pa egzanp, yon kòmand ak kliyan ki te pase l."
+            ],
             "terms": [
               {
-                "term": "Tab (table)",
-                "def": "Yon gwoup done òganize an liy ak kolòn andedan yon bazdone."
+                "term": "Kle prensipal (Primary key)",
+                "def": "Kolòn ki idantifye inikman chak liy nan yon tab, evite konfizyon ant antre similè."
               },
               {
-                "term": "Kolòn (column)",
-                "def": "Reprezante yon kalite done espesifik — egzanp \"non\", \"laj\"."
+                "term": "Kle etranje (Foreign key)",
+                "def": "Kolòn nan yon tab ki konekte ak kle prensipal yon lòt tab, kreye relasyon ant tab yo."
               },
               {
-                "term": "Liy (row/record)",
-                "def": "Yon antre konplè — egzanp tout enfòmasyon sou YON sèl elèv."
+                "term": "Liy (Row/Record)",
+                "def": "Yon antre endividyèl nan yon tab, ak yon valè pou chak kolòn."
               }
             ],
-            "example": "Nan yon tab \"Elèv\", chak liy ta reprezante yon elèv diferan, ak kolòn tankou \"Non\", \"Klas\", ak \"Nòt\" pou chak elèv la.",
-            "summary": "Tab, kolòn, ak liy se fason debaz bazdone yo òganize enfòmasyon, menm jan ak yon tablo.",
-            "question": {
-              "q": "Kisa yon \"liy\" (row) reprezante nan yon tab bazdone?",
-              "options": [
-                "Yon antre konplè, egzanp tout enfòmasyon sou yon sèl elèv",
-                "Yon sèl kalite enfòmasyon pou tout moun",
-                "Non bazdone a",
-                "Yon kalite lojisyèl"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon tab 'Kliyan' ta gen kolòn tankou ID, Non, Telefòn, ak Adrès; chak liy nan tab sa a reprezante yon kliyan espesifik, pandan yon tab 'Kòmand' separe konekte ak tab Kliyan atravè yon kle etranje (ID kliyan an).\n\nEgzanp anplis: nan yon sistèm lekòl, tab 'Elèv' ak tab 'Klas' konekte atravè yon kle etranje, pèmèt sistèm nan konnen ki elèv ki nan ki klas san repete tout enfòmasyon elèv la nan chak liy klas.",
+            "pitfalls": [
+              "Kreye yon tab san kle prensipal klè — sa ka mennen nan duplikata oswa konfizyon lè w eseye idantifye oswa modifye yon antre espesifik pita."
+            ],
+            "summary": "Yon tab reprezante yon kategori enfòmasyon ak kolòn (atribi) ak liy (antre endividyèl); kle prensipal idantifye chak liy inikman, ak kle etranje kreye relasyon ant diferan tab pou òganize done konplèks efikasman."
           }
         },
         {
@@ -4535,34 +4535,34 @@
           "title": "Diferans ant done ak enfòmasyon.",
           "ready": true,
           "content": {
-            "icon": "data",
-            "intro": "Done brit yo pa toujou gen sans pou kont yo; se analiz ak kontèks ki transfòme yo an enfòmasyon itil pou pran desizyon.",
+            "icon": "information",
+            "intro": "Done brit ak enfòmasyon itil se de bagay diferan — konprann distenksyon sa a ede valorize travay analiz ak prezantasyon ki transfòme chif senp an konesans aksyonab.",
+            "theory": [
+              "Done se fèt brit, san kontèks oswa entèpretasyon — pa egzanp, chif '35' pa vle di anyen pou kont li; li ka yon laj, yon tanperati, yon kantite, oswa yon pri selon kontèks la.",
+              "Enfòmasyon se done ki trete, òganize, e mete nan yon kontèks ki fè l itil pou pran desizyon — '35°C nan Pòtoprens jodi a' se enfòmasyon, paske li gen kontèks ki fè l konprann e itil.",
+              "Pwosesis transfòme done an enfòmasyon enplike plizyè etap: netwayaj (retire erè oswa duplikata), aranjman (òganize nan yon fòma li ka), ak analiz (chèche patèn oswa tandans ki pa vizib nan done brit yo).",
+              "Konesans (knowledge) reprezante yon nivo pi wo toujou — se konpreyansyon ki soti nan konbine enfòmasyon ak eksperyans oswa jijman pou pran bon desizyon; yon analis ki wè '35°C chak jou pou yon semèn' ka konkli gen yon vag chalè, yon konklizyon ki soti nan konesans.",
+              "Nan yon biznis, menm done brit (egzanp lis acha kliyan) ka tounen diferan tip enfòmasyon selon kesyon w ap poze yo — ki pwodui vann pi byen, nan ki peryòd, ak ki kliyan — chak kesyon trete menm done yo diferamman."
+            ],
             "terms": [
               {
-                "term": "Analiz done",
-                "def": "Pwosesis pou egzaminen done yo e jwenn modèl oswa konklizyon itil."
+                "term": "Done (Data)",
+                "def": "Fèt brit san kontèks oswa entèpretasyon ankò."
               },
               {
-                "term": "Entèpretasyon",
-                "def": "Fason ou konprann/esplike sa yon done vle di nan yon kontèks espesifik."
+                "term": "Enfòmasyon (Information)",
+                "def": "Done trete e mete nan kontèks ki fè yo itil pou pran desizyon."
               },
               {
-                "term": "Desizyon ki baze sou done",
-                "def": "Pran yon desizyon apati sa analiz done yo montre, pa sèlman sou santiman."
+                "term": "Konesans (Knowledge)",
+                "def": "Konpreyansyon ki soti nan konbine enfòmasyon ak eksperyans/jijman."
               }
             ],
-            "example": "Sèlman konnen \"20 moun te vizite\" se done; konnen \"20 moun te vizite SAMDI men sèlman 5 LENDI\" se enfòmasyon ki ka ede yon komèsan deside ki jou pou ofri pwomosyon.",
-            "summary": "Done vin tounen enfòmasyon itil lè yo analize e mete nan yon kontèks ki ka gide yon desizyon.",
-            "question": {
-              "q": "Kisa ki transfòme done brit an enfòmasyon itil?",
-              "options": [
-                "Analiz ak kontèks",
-                "Senpleman kolekte plis done",
-                "Chanje koulè tablo a",
-                "Efase ansyen done yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lis nimewo vant chak jou pou yon mwa se done brit; lè w kalkile mwayèn ak idantifye ki jou vann pi byen, sa vin enfòmasyon itil; lè w konprann poukisa (egzanp wikenn yo vann plis) e aji sou sa, sa vin konesans/estrateji.\n\nEgzanp anplis: yon GPS ki montre koordone '18.5392, -72.3364' bay done brit; lè sistèm nan montre 'Ou nan Pòtoprens, 2km de Channmas' sa vin enfòmasyon moun ka itilize imedyatman.",
+            "pitfalls": [
+              "Prezante done brit san okenn kontèks oswa trètman bay moun k ap resevwa yo, kwè yo kominike yon mesaj klè — chif san kontèks souvan pa itil oswa menm konfizyon pou moun ki pa espè."
+            ],
+            "summary": "Done se fèt brit san kontèks; enfòmasyon se done trete e kontekstyalize ki itil pou desizyon; konesans se nivo pi wo ankò, konpreyansyon ki soti nan konbine enfòmasyon ak jijman/eksperyans pou aji efikasman."
           }
         },
         {
@@ -4571,33 +4571,33 @@
           "ready": true,
           "content": {
             "icon": "sql",
-            "intro": "SQL se yon lang espesyal ki pèmèt ou pale ak yon bazdone — mande l jwenn, ajoute, oswa chanje enfòmasyon, atravè kòmand presi.",
+            "intro": "SQL (Structured Query Language) se lang estanda pou kominike ak bazdone relasyonèl yo — konprann baz li ouvè pòt pou jwenn, modifye, ak analize done nan prèske nenpòt sistèm enfòmatik modèn.",
+            "theory": [
+              "SQL se yon lang deklaratif, sa vle di w dekri *sa* w vle jwenn olye *kijan* pou jwenn li — w ekri yon demand (query) ki dekri rezilta final yo, e DBMS la detèmine metòd ki pi efikas pou jwenn li.",
+              "Kòmand SELECT se youn nan pi itilize yo — li pèmèt jwenn (retrieve) done espesifik nan yon oswa plizyè tab, souvan konbine ak WHERE (pou filtre rezilta) ak ORDER BY (pou klase rezilta nan yon lòd espesifik).",
+              "Kòmand INSERT, UPDATE, ak DELETE pèmèt respektivman ajoute nouvo done, modifye done ki egziste deja, ak retire done nan yon bazdone — operasyon fondalnatal ki kite yon aplikasyon reyèlman 'vivan' ak enteraktif.",
+              "JOIN se yon konsèp enpòtan ki konbine done soti nan plizyè tab ki konekte atravè kle etranje — pa egzanp, konbine done kliyan ak done kòmand pou wè ki moun ki achte ki pwodui.",
+              "Pandan SQL gen règ sentaks strik li, lojik debaz li (chèche, filtre, konbine, modifye done) aplikab menm si yon moun pa janm ekri SQL dirèkteman — anpil zouti modèn (Excel, Airtable) itilize menm konsèp yo anba yon entèfas pi senp."
+            ],
             "terms": [
               {
-                "term": "SQL",
-                "def": "Structured Query Language — lang pou kominike ak bazdone relasyonèl yo."
-              },
-              {
                 "term": "SELECT",
-                "def": "Kòmand SQL pou jwenn/li done nan yon bazdone."
+                "def": "Kòmand SQL pou jwenn (retrieve) done espesifik nan yon oswa plizyè tab."
               },
               {
-                "term": "INSERT/UPDATE",
-                "def": "Kòmand SQL pou ajoute oswa chanje done nan yon bazdone."
+                "term": "WHERE",
+                "def": "Kloz SQL ki filtre rezilta yon demand selon yon kondisyon espesifik."
+              },
+              {
+                "term": "JOIN",
+                "def": "Konsèp ki konbine done soti nan plizyè tab konekte atravè kle etranje."
               }
             ],
-            "example": "Yon kòmand SQL senp tankou `SELECT non FROM elèv WHERE klas = 'Filo'` ta jwenn tout non elèv ki nan klas Filo a, dirèkteman nan bazdone a.",
-            "summary": "SQL se lang debaz pou kominike ak bazdone relasyonèl — SELECT pou li, INSERT/UPDATE pou modifye.",
-            "question": {
-              "q": "Ki kòmand SQL yo itilize pou jwenn/li done?",
-              "options": [
-                "SELECT",
-                "DELETE sèlman",
-                "PRINT",
-                "OPEN"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon demand SQL senp tankou 'SELECT non, telefòn FROM kliyan WHERE vil = \"Okap\"' ta retounen non ak telefòn tout kliyan ki soti nan Okap, san bezwen gade manyèlman nan tout tab la.\n\nEgzanp anplis: yon biznis ki vle konnen total vant pa pwodui itilize yon JOIN ant tab 'Kòmand' ak tab 'Pwodui' pou konbine enfòmasyon de tab separe yo nan yon sèl rapò.",
+            "pitfalls": [
+              "Eseye modifye oswa efase done dirèkteman nan yon bazdone pwodiksyon san teste demand lan anvan sou yon kopi oswa yon ti echantiyon — yon demand UPDATE/DELETE mal ekri ka afekte oswa detwi anpil done enpòtan rapidman."
+            ],
+            "summary": "SQL se lang estanda pou kominike ak bazdone relasyonèl; kòmand debaz tankou SELECT, WHERE, INSERT, UPDATE, DELETE, ak JOIN pèmèt jwenn, filtre, konbine, ak modifye done — lojik ki anba anpil zouti modèn menm san SQL vizib."
           }
         },
         {
@@ -4605,34 +4605,30 @@
           "title": "Kijan yon aplikasyon anrejistre enfòmasyon.",
           "ready": true,
           "content": {
-            "icon": "app-data",
-            "intro": "Chak fwa ou ranpli yon fòm sou yon aplikasyon (kreye yon kont, ekri yon kòmantè), aplikasyon an anrejistre enfòmasyon sa a nan yon bazdone pou l ka itilize l pita.",
+            "icon": "appdata",
+            "intro": "Chak fwa yon aplikasyon 'sonje' yon bagay (yon pwofil, yon mesaj, yon preferans), gen yon pwosesis teknik dèyè sa — konprann baz li ede demistifye kijan aplikasyon ou itilize chak jou travay anba kapòt.",
+            "theory": [
+              "Lè yon itilizatè antre enfòmasyon nan yon aplikasyon (egzanp kreye yon kont, voye yon mesaj), done sa yo jeneralman voye bay yon sèvè distan (atravè entènèt) ki estoke yo nan yon bazdone, olye rete sèlman sou aparèy itilizatè a.",
+              "Pwosesis sa a pèmèt done yo disponib sou plizyè aparèy (yon moun ka konekte sou telefòn ak òdinatè e wè menm enfòmasyon an) ak pèmèt plizyè itilizatè enteraji (egzanp wè mesaj youn ak lòt nan yon app messagerie).",
+              "Validasyon done (data validation) se yon etap kritik anvan estokaj — aplikasyon an verifye done antre yo gen sans (egzanp yon imèl gen yon fòma kòrèk, yon nimewo telefòn gen bon kantite chif) anvan aksepte yo, evite erè oswa abi.",
+              "Pou aplikasyon ki fonksyone san entènèt (offline), done souvan estoke tanporèman sou aparèy la (lokal), epi senkwonize ak sèvè a lè koneksyon entènèt disponib ankò — yon teknik enpòtan pou zòn ak koneksyon limite.",
+              "Pèfòmans (vitès reyaksyon aplikasyon an) depann anpil de efikasite ak kijan done yo estoke ak jwenn — yon aplikasyon ak bazdone mal konsevwa ka vin trè lan menm si rès kòd la byen ekri."
+            ],
             "terms": [
               {
-                "term": "Backend",
-                "def": "Pati aplikasyon an ki trete ak konsève done yo, ou pa wè l dirèkteman."
+                "term": "Validasyon done",
+                "def": "Verifikasyon done antre yo gen sans anvan aksepte yo nan yon sistèm."
               },
               {
-                "term": "API",
-                "def": "Pon ki pèmèt aplikasyon an (sa w wè) pale ak bazdone/sèvè a dèyè sèn nan."
-              },
-              {
-                "term": "Fòm (form)",
-                "def": "Entèfas kote itilizatè a antre enfòmasyon pou anrejistre."
+                "term": "Senkwonizasyon (Sync)",
+                "def": "Pwosesis ki aliyen done estoke lokalman ak done sou sèvè distan lè koneksyon disponib."
               }
             ],
-            "example": "Lè w kreye yon kont sou yon app, non ak modpas ou tape yo voye bay backend lan, ki konsève yo nan bazdone a pou w ka konekte ankò pita.",
-            "summary": "Aplikasyon yo itilize backend ak bazdone pou konsève tout enfòmasyon itilizatè yo antre yo.",
-            "question": {
-              "q": "Ki wòl \"backend\" yon aplikasyon jwe?",
-              "options": [
-                "Li trete ak konsève done yo dèyè sèn",
-                "Li se sèlman koulè ekran an",
-                "Li se non aplikasyon an",
-                "Li ranplase Wi-Fi a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon moun ekri yon mesaj nan WhatsApp, mesaj la estoke sou aparèy li, voye bay yon sèvè, epi distribiye bay moun k ap resevwa l — tout sa fèt an kèk segonn, envizib pou itilizatè a.\n\nEgzanp anplis: yon aplikasyon pou teknisyen k ap travay nan zòn san entènèt ka kenbe done (fòm sèvis, nòt) lokalman sou telefòn lan, epi voye yo otomatikman bay sèvè a lè telefòn nan rekonekte ak entènèt.",
+            "pitfalls": [
+              "Pa valide done antre itilizatè yo anvan estoke yo — sa ka mennen nan done enkonsistan, erè sistèm, oswa menm vilnerabilite sekirite si moun mal entansyone eseye antre done danjere."
+            ],
+            "summary": "Aplikasyon modèn estoke done antre itilizatè yo (souvan sou yon sèvè distan apre validasyon) pou pèmèt aksè sou plizyè aparèy ak enteraksyon ant itilizatè; senkwonizasyon pèmèt fonksyone menm san koneksyon konstan."
           }
         },
         {
@@ -4640,34 +4636,30 @@
           "title": "Òganizasyon fichye ak achiv dijital.",
           "ready": true,
           "content": {
-            "icon": "files",
-            "intro": "Byen òganize fichye ak achiv dijital (dokiman, foto, videyo) fè w jwenn enfòmasyon rapid e evite pèdi bagay enpòtan nan yon gwo pil fichye san lòd.",
+            "icon": "folder",
+            "intro": "Yon sistèm òganizasyon fichye klè ekonomize anpil tan e evite frustrasyon, kit se pou dokiman pèsonèl oswa pou achiv dijital konplèks yon biznis ki akimile sou plizyè ane.",
+            "theory": [
+              "Yon estrikti dosye yerarchik (dosye prensipal ak sou-dosye) pèmèt gwoupman lojik fichye yo pa kategori (egzanp pa dat, pa kliyan, oswa pa tip pwojè) — chwazi yon sistèm konsistan ki fè sans pou travay espesifik ou a kle pou efikasite alontèm.",
+              "Konvansyon non klè pou fichye (ki enkli dat, deskripsyon, ak vèsyon si aplikab, egzanp '2026-12-31_Rapò-Final-v2') fasilite jwenn yon fichye espesifik rapidman, menm plizyè mwa oswa ane apre kreyasyon l.",
+              "Achivaj (archiving) se pwosesis deplase fichye ki pa itilize souvan ankò (men ki bezwen kenbe pou rezon legal oswa referans) nan yon espas separe, distenk de fichye travay aktif yo — sa kenbe espas travay pi pwòp e fasil pou navige.",
+              "Sovgad (backup) regilye fichye enpòtan yo (lokalman sou yon lòt aparèy ak/oswa sou yon sèvis nwaj tankou Google Drive) pwoteje kont pèt total si yon aparèy domaje, pèdi, oswa vòlè.",
+              "Pou achiv dijital gwo echèl (biznis ak plizyè ane dokiman), yon sistèm endèks oswa katalòg (yon lis ki dekri ki kote chak kategori fichye ye) fè rechèch pi rapid pase konte sèlman sou memwa oswa navigasyon manyèl."
+            ],
             "terms": [
               {
-                "term": "Achivaj",
-                "def": "Konsève ansyen fichye yon fason òganize pou referans fiti, san yo bloke espas travay aktif la."
+                "term": "Estrikti yerarchik",
+                "def": "Òganizasyon dosye an nivo (dosye prensipal, sou-dosye) pou gwoupman lojik fichye."
               },
               {
-                "term": "Non fichye koyeran",
-                "def": "Yon sistèm non ki fè idantifye yon fichye fasil san louvri l — egzanp Rapò_Janvye_2026.docx."
-              },
-              {
-                "term": "Dosye pa dat/kategori",
-                "def": "Òganize dosye pa ane/mwa oswa pa sijè, selon sa k pi lojik pou travay la."
+                "term": "Achivaj (Archiving)",
+                "def": "Deplase fichye ki pa itilize souvan nan yon espas separe, distenk de travay aktif."
               }
             ],
-            "example": "Yon biznis ki konsève tout fakti li yo nan dosye pa ane (2024, 2025, 2026) jwenn yon fakti ansyen pi vit pase si tout fakti yo te mele ansanm san lòd.",
-            "summary": "Yon sistèm klè pou non ak klasman fichye sove anpil tan rechèch alavni.",
-            "question": {
-              "q": "Ki avantaj yon sistèm non fichye koyeran genyen?",
-              "options": [
-                "Li fè idantifye yon fichye fasil san bezwen louvri l",
-                "Li ogmante vitès entènèt la",
-                "Li chanje kalite imaj yo",
-                "Li efase ansyen fichye otomatikman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antrepriz k ap jere plizyè kliyan ka kreye yon dosye prensipal pa kliyan, ak sou-dosye pou kontra, faktè, ak kominikasyon pou chak kliyan, fasilitan jwenn nenpòt dokiman rapidman san chèche nan yon sèl gwo dosye konfonn.\n\nEgzanp anplis: yon fotograf k ap achive travay plizyè ane ka òganize dosye pa ane epi pa evènman ('2026/Maryaj-Jan-Pierre'), fasil pou jwenn menm foto espesifik plizyè ane apre san sonje non fichye egzat la.",
+            "pitfalls": [
+              "Kite tout fichye yo nan yon sèl gwo dosye san okenn estrikti oswa konvansyon non — sa ka fonksyone byen ak kèk fichye, men vin yon kochma lè kantite fichye yo ogmante sou tan."
+            ],
+            "summary": "Yon estrikti yerarchik klè ak konvansyon non konsistan fasilite jwenn fichye rapidman; achivaj kenbe espas travay pwòp pandan sovgad regilye pwoteje kont pèt total, e yon endèks itil pou achiv dijital gwo echèl."
           }
         },
         {
@@ -4676,33 +4668,29 @@
           "ready": true,
           "content": {
             "icon": "catalog",
-            "intro": "Yon katalòg pwodwi se yon lis òganize tout sa yon biznis ofri, ak detay tankou pri, deskripsyon, ak foto — li ka sou papye oswa dijital.",
+            "intro": "Kreye yon katalòg pwodwi dijital pèmèt yon biznis prezante ofrann li yo klèman bay kliyan, kit se pou vant an liy oswa jis pou rechèch entèn efikas — yon aplikasyon konkrè konsèp bazdone nou te aprann yo.",
+            "theory": [
+              "Yon katalòg pwodwi se esansyèlman yon bazdone (menm senp, tankou yon fèy Excel oswa Airtable) ak enfòmasyon kle sou chak pwodui: non, deskripsyon, pri, kantite disponib (stock), ak souvan yon foto.",
+              "Òganizasyon pa kategori (egzanp 'Elektwonik', 'Rad', 'Akseswa') fasilite navigasyon pou kliyan ak jesyon pou biznis la, patikilyèman lè kantite pwodui yo ogmante sou tan.",
+              "Enfòmasyon stock (kantite disponib) kritik pou evite vann yon pwodui ki pa disponib ankò — yon katalòg ki pa ajou ka lakòz kliyan fristre lè yo dekouvri apre peman ke pwodui a pa disponib.",
+              "Imaj pwodui kalite (gade leson sou fotografi) enfliyanse desizyon acha konsiderableman — foto klè, byen eklere, ki montre pwodui a byen souvan ogmante konfyans kliyan e diminye kesyon repetitif sou aparans pwodui a.",
+              "Pou biznis ki grandi, yon katalòg senp (Excel) ka evantyèlman bezwen pase nan yon sistèm pi wo (bazdone reyèl oswa platfòm e-commerce) kote jesyon stock otomatik, lè chak vant redui kantite disponib otomatikman."
+            ],
             "terms": [
               {
-                "term": "Katalòg",
-                "def": "Lis estriktire pwodwi/sèvis yon biznis ofri, ak detay sou chak."
+                "term": "Katalòg pwodwi",
+                "def": "Lis òganize pwodui yon biznis ak enfòmasyon kle (non, pri, stock) pou chak."
               },
               {
-                "term": "Kategori pwodwi",
-                "def": "Gwoup pwodwi ki sanble ansanm, pou fasilite navigasyon nan katalòg la."
-              },
-              {
-                "term": "Fich pwodwi",
-                "def": "Enfòmasyon konplè sou YON sèl pwodwi — non, pri, foto, deskripsyon."
+                "term": "Jesyon stock",
+                "def": "Swiv kantite yon pwodui disponib, souvan ajiste otomatikman lè gen vant."
               }
             ],
-            "example": "Yon moun ki vann pyès telefòn ka kreye yon katalòg senp nan yon fèy Excel oswa yon ti sit, ak chak pyès klase pa mak telefòn (Samsung, Tecno, elatriye) pou kliyan jwenn sa yo bezwen vit.",
-            "summary": "Yon katalòg byen òganize ede kliyan jwenn sa yo bezwen fasil, e fè biznis la parèt pi pwofesyonèl.",
-            "question": {
-              "q": "Kisa yon \"fich pwodwi\" genyen ladan l?",
-              "options": [
-                "Enfòmasyon konplè sou yon sèl pwodwi (non, pri, foto)",
-                "Lis tout kliyan yon biznis",
-                "Kòd sous yon sit entènèt",
-                "Modpas kont biznis la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis ki vann akseswa telefòn ka kòmanse ak yon katalòg Excel senp (non, pri, stock, foto) epi evantyèlman pase nan yon platfòm Instagram Shop oswa yon sit e-commerce lè kantite pwodui ak kliyan ogmante.\n\nEgzanp anplis: yon kliyan ki chèche yon pwodui espesifik nan katalòg byen òganize pa kategori jwenn li rapidman, pandan yon lis dezòdone san kategori fè menm kliyan an pèdi enterè ak ale chèche lòt kote.",
+            "pitfalls": [
+              "Kenbe yon katalòg pwodui ki pa ajou sou kantite stock — lè kliyan yo kòmande pwodui ki pa disponib ankò, sa kreye fristrasyon ak domaje repitasyon biznis la."
+            ],
+            "summary": "Yon katalòg pwodwi se yon bazdone ki prezante pwodui yon biznis klèman (non, pri, stock, foto), òganize pa kategori; kenbe stock ajou ak itilize bon imaj kritik, e katalòg senp ka evolye nan sistèm pi wo lè biznis grandi."
           }
         },
         {
@@ -4710,34 +4698,34 @@
           "title": "Analiz estatistik ak done.",
           "ready": true,
           "content": {
-            "icon": "stats",
-            "intro": "Analiz estatistik ede w wè modèl ak tandans nan gwo kantite done — tankou mwayèn, pousantaj, oswa konparezon — pou pran pi bon desizyon.",
+            "icon": "statistics",
+            "intro": "Analiz estatistik transfòme gwo kantite done an konklizyon itil — zouti debaz tankou mwayèn, pousantaj, ak tandans pèmèt nenpòt moun (pa sèlman espè) jwenn konesans valab nan done yo genyen.",
+            "theory": [
+              "Mwayèn (average) rezime yon ansanm valè an yon sèl nimewo santral, men li ka kache varyasyon enpòtan — pa egzanp, mwayèn vant chak jou ka kache ke kèk jou espesifik (wikenn) vann anpil plis pase lòt yo.",
+              "Pousantaj ak pwopòsyon pèmèt konpare gwoup diferan gwosè fasilman — di '30 kliyan sou 50 pa kontan' mwens klè pase '60% kliyan pa kontan' lè w ap konpare ak lòt peryòd oswa lòt gwoup.",
+              "Tandans (trends) idantifye chanjman sou tan — vant k ap ogmante, diminye, oswa rete stab chak mwa, pa egzanp, bay enfòmasyon pi aksyonab pase yon sèl chif izole san kontèks tan.",
+              "Vizyalizasyon (gwafik, chat) souvan pi efikas pase tab chif brit pou kominike tandans ak patèn rapidman — je imen rekonèt patèn vizyèl pi rapid pase konpare lis nimewo youn pa youn.",
+              "Atansyon ak koralasyon vs kozalite se yon prensip kritik — de bagay ki chanje ansanm (koreasyon) pa vle di youn kòz lòt la (kozalite); konfonn de konsèp sa yo mennen nan konklizyon fo souvan."
+            ],
             "terms": [
               {
-                "term": "Mwayèn",
-                "def": "Valè total tout chif yo, divize pa kantite chif yo."
+                "term": "Mwayèn (Average)",
+                "def": "Nimewo santral ki rezime yon ansanm valè, men ki ka kache varyasyon enpòtan."
               },
               {
-                "term": "Mediàn",
-                "def": "Valè nan mitan yon lis chif klase — mwens afekte pa valè ekstrèm pase mwayèn."
+                "term": "Tandans (Trend)",
+                "def": "Chanjman sou tan nan done yo (ogmantasyon, diminisyon, stabilite)."
               },
               {
-                "term": "Tandans",
-                "def": "Direksyon jeneral done yo ap pran sou tan — monte, desann, oswa estab."
+                "term": "Koralasyon vs Kozalite",
+                "def": "De bagay ki chanje ansanm pa vle di youn kòz lòt la nesesèman."
               }
             ],
-            "example": "Si lavant yon biznis se 100, 120, 90, 500 (yon mwa eksepsyonèl), mwayèn nan ka twonpe w; medyàn nan ta bay yon pi bon lide sou yon mwa \"tipik\".",
-            "summary": "Estatistik tankou mwayèn ak medyàn ede rezime gwo kantite done an chif senp ki fasil pou konprann ak konpare.",
-            "question": {
-              "q": "Poukisa medyàn nan ka pi itil pase mwayèn nan kèk ka?",
-              "options": [
-                "Li mwens afekte pa valè ekstrèm (twò wo oswa twò ba)",
-                "Li toujou pi gwo pase mwayèn nan",
-                "Li pa gen rapò ak chif ditou",
-                "Li se menm bagay ak mwayèn nan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ki analize vant li chak mwa remake yon tandans kwasans pandan sezon fèt yo, enfòmasyon ki pèmèt yo prepare plis stock davans pou peryòd sa a, olye senpleman reyaji apre vant yo deja kòmanse monte.\n\nEgzanp anplis: yon biznis ki remake vant ogmante lè yo ogmante piblisite yo dwe verifye si se vrèman piblisite a ki lakòz ogmantasyon an, oswa si se yon lòt faktè (egzanp sezon) ki rive an menm tan pa aza.",
+            "pitfalls": [
+              "Konkli ke paske de bagay chanje ansanm (egzanp vant ak move tan), youn oblijatwaman kòz lòt la — koralasyon san prèv adisyonèl pa etabli kozalite, e konklizyon sa a ka mennen nan desizyon biznis mal enfòme."
+            ],
+            "summary": "Analiz estatistik debaz (mwayèn, pousantaj, tandans, vizyalizasyon) transfòme done brit an konesans aksyonab; rete prekosyone ak konfonn koralasyon ak kozalite, yon erè komen ki mennen nan konklizyon fo."
           }
         },
         {
@@ -4746,33 +4734,29 @@
           "ready": true,
           "content": {
             "icon": "dashboard",
-            "intro": "Yon dashboard estatistik rasanble plizyè chif ak grafik enpòtan sou yon sèl ekran, pou yon moun ka wè sitiyasyon jeneral yon biznis oswa pwojè yon sèl kout je.",
+            "intro": "Yon dashboard estatistik prezante done kle yon biznis oswa pwojè nan yon vi santral, fasil pou konprann rapidman — yon zouti enpòtan pou pran desizyon enfòme san bezwen fouye nan gwo tab done chak fwa.",
+            "theory": [
+              "Yon dashboard efikas konsantre sou kèk mezi kle (key metrics) ki pi enpòtan pou objektif espesifik la, olye eseye montre tout done posib an menm tan — twòp enfòmasyon an menm tan ka konfonn olye klarifye.",
+              "Chwa vizyalizasyon (gwafik liy pou tandans sou tan, gwafik ba pou konparezon kategori, gwo chif pou yon sèl mezi enpòtan) ta dwe matche tip done a ak mesaj w vle kominike a, pa senpleman chwazi yon style o aza.",
+              "Mizajou (lè dashboard la montre done ki pi resan posib, oswa omwen klèman endike kilè done yo te dènye ajou) kritik pou konfyans — yon dashboard ki montre done demode san okenn endikasyon ka mennen nan desizyon ki baze sou enfòmasyon ki pa valab ankò.",
+              "Òganizasyon vizyèl (mezi ki pi enpòtan yo an premye, pozisyone kote je a ale premye) gide atansyon moun k ap gade dashboard la vè enfòmasyon ki pi enpòtan, olye kite yo chèche pami tout eleman yo egalman.",
+              "Zouti kreye dashboard varye soti nan senp (Excel/Google Sheets ak gwafik entegre) jiska avanse (platfòm espesyalize) — pou majorite ti biznis ak pwojè pèsonèl, zouti senp sifi lajman san bezwen envesti nan solisyon konplèks."
+            ],
             "terms": [
               {
-                "term": "Dashboard",
-                "def": "Yon ekran ki rasanble plizyè endikatè kle sou yon sèl vi."
+                "term": "Mezi kle (Key metric)",
+                "def": "Done enpòtan ki chwazi pou reprezante pèfòmans oswa eta yon biznis/pwojè."
               },
               {
-                "term": "Endikatè kle (KPI)",
-                "def": "Yon chif espesifik ki enpòtan pou swiv pèfòmans yon aktivite."
-              },
-              {
-                "term": "Mizajou an tan reyèl",
-                "def": "Lè chif sou dashboard la chanje otomatikman kòm nouvo done antre."
+                "term": "Mizajou (Freshness)",
+                "def": "Kilè done yon dashboard te dènye aktyalize; kritik pou konfyans nan desizyon."
               }
             ],
-            "example": "Yon pwopriyetè biznis ka gen yon dashboard ki montre total lavant jodi a, pwodwi ki pi vann, ak nivo stock — tout sou yon sèl paj, san l pa bezwen fouye nan plizyè fèy Excel.",
-            "summary": "Yon dashboard transfòme gwo kantite done an yon rezime vizyèl rapid pou konprann ak aji sou li.",
-            "question": {
-              "q": "Ki avantaj yon dashboard ofri konpare ak gade chak chif separeman?",
-              "options": [
-                "Li rasanble enfòmasyon kle sou yon sèl vi rapid",
-                "Li efase tout done ansyen yo",
-                "Li ranplase bezwen kolekte done",
-                "Li se sèlman yon kalite foto"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon dashboard senp pou yon biznis vant ta ka montre total vant chak mwa (gwafik liy pou tandans), vant pa kategori pwodui (gwafik ba), ak kantite kliyan total (yon sèl gwo chif) — twa mezi kle ki bay yon vi rapid san konfizyon.\n\nEgzanp anplis: yon dashboard ki montre 20 gwafik diferan an menm tan souvan mwens itil pase yon dashboard senp ak 3-4 mezi byen chwazi ki reponn kesyon ki pi enpòtan yo imedyatman.",
+            "pitfalls": [
+              "Kreye yon dashboard ki eseye montre chak done posib an menm tan san priyorite klè — sa konfonn espektatè a olye ede yo pran desizyon rapid, ki se objektif prensipal yon dashboard."
+            ],
+            "summary": "Yon dashboard estatistik efikas konsantre sou kèk mezi kle byen chwazi, itilize bon tip vizyalizasyon pou chak, rete ajou, e òganize vizyèlman pou gide atansyon — pi bon kreye ak zouti senp pase konplike l san rezon."
           }
         }
       ]
