@@ -7399,30 +7399,30 @@
           "title": "Estrikti yon paj HTML.",
           "ready": true,
           "content": {
-            "icon": "html",
-            "intro": "Yon paj HTML bati ak eleman ki anbrase youn lòt — tit, paragraf, lis, imaj — chak youn make ak yon \"tag\" ki di navigatè a kijan pou l afiche kontni an.",
+            "icon": "htmlstructure",
+            "intro": "HTML (HyperText Markup Language) se lang fondalnatal ki estriktire kontni chak paj entènèt — konprann estrikti debaz li se premye etap esansyèl pou nenpòt moun ki vle kreye paj entènèt, kèlkeswa konpleksite final pwojè a.",
+            "theory": [
+              "Yon dokiman HTML gen yon estrikti debaz obligatwa: '<!DOCTYPE html>' (ki idantifye vèsyon HTML), '<html>' (eleman rasin nan), ki anndan l gen '<head>' (enfòmasyon meta, pa vizib dirèkteman) ak '<body>' (kontni vizib sou paj la).",
+              "HTML itilize 'balise' (tags, mo ant kwochè '<' ak '>') pou idantifye diferan tip kontni — '<h1>' pou yon gwo tit, '<p>' pou yon paragraf, '<img>' pou yon imaj, chak balise ak yon rezon espesifik.",
+              "Majorite balise yo vini an pè (yon balise ouvèti ak yon balise fèmti, egzanp '<p>tèks</p>') ki anvlope kontni an, pandan kèk balise yo 'san fèmti' (egzanp '<img>') paske yo pa anvlope okenn kontni.",
+              "Yerachi ak 'anbwate' balise yo (yon balise anndan yon lòt, egzanp yon '<p>' anndan yon '<div>') kreye estrikti dokiman an — respekte lòd fèmti kòrèk (fèmen balise ki pi resan ouvè anvan youn).",
+              "Kòmantè HTML ('<!-- kòmantè -->') pèmèt ajoute nòt nan kòd la ki pa parèt sou paj la vizib, itil pou eksplike oswa òganize kòd la pou lòt devlopè (oswa pwòp tèt ou pita) san afekte rezilta final la."
+            ],
             "terms": [
               {
-                "term": "Tag HTML",
-                "def": "Yon mo ant < > ki make kòmansman/fen yon eleman nan yon paj (egzanp <p>, <h1>)."
+                "term": "Balise (Tag)",
+                "def": "Mo ant kwochè (< >) ki idantifye yon tip kontni espesifik nan HTML."
               },
               {
-                "term": "Estrikti HTML",
-                "def": "Lòd lojik eleman yo nan yon dokiman: antèt, kò, pye paj."
+                "term": "Eleman anbwate",
+                "def": "Yon balise HTML ki anndan yon lòt, kreye yon yerachi ki estriktire dokiman an."
               }
             ],
-            "example": "Yon estrikti debaz tankou <h1>Tit</h1><p>Yon paragraf.</p> montre navigatè a pou afiche \"Tit\" an gwo karaktè, ak paragraf la anba.",
-            "summary": "Konprann estrikti HTML se premye etap pou konstwi nenpòt paj entènèt.",
-            "question": {
-              "q": "Kisa yon \"tag\" HTML fè?",
-              "options": [
-                "Li make kòmansman/fen yon eleman nan paj la",
-                "Li chanje koulè background la otomatikman",
-                "Li konekte paj la ak yon bazdone",
-                "Li anpeche viris antre nan sit la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon paj HTML senp ka gen '<h1>Byenveni</h1>' pou yon gwo tit, swiv pa '<p>Sa se yon paj entènèt senp.</p>' pou yon paragraf — de balise diferan, chak ak yon objektif vizyèl e sémantik espesifik.\n\nEgzanp anplis: yon lis atik (<ul>) ak twa eleman lis (<li>) anbwate andedan l kreye yon estrikti yerachik — '<ul><li>Atik 1</li><li>Atik 2</li></ul>' — kote lis la se eleman paran e chak atik se yon eleman pitit anndan l.",
+            "pitfalls": [
+              "Fèmen balise yo nan move lòd (egzanp fèmen yon balise paran anvan fèmen yon balise pitit anndan l) — sa kreye yon estrikti HTML ki pa valab, ki ka lakòz paj la afiche enkòrèkteman nan kèk navigatè."
+            ],
+            "summary": "HTML estriktire kontni paj entènèt ak balise ant kwochè, òganize an yon dokiman ak DOCTYPE, html, head, ak body; balise yo anbwate pou kreye yerachi, ak yon lòd fèmti kòrèk esansyèl pou yon estrikti HTML valab."
           }
         },
         {
@@ -7430,30 +7430,30 @@
           "title": "Kreye yon meni navigasyon.",
           "ready": true,
           "content": {
-            "icon": "html",
-            "intro": "Yon meni navigasyon se seri lyen (tankou \"Akèy\", \"Sèvis\", \"Kontak\") ki pèmèt vizitè yon sit deplase ant diferan paj fasilman.",
+            "icon": "navmenu",
+            "intro": "Yon meni navigasyon pèmèt vizitè yon sit antènèt navige ant diferan paj oswa sektyon fasilman — yon eleman esansyèl nan prèske nenpòt sit entènèt, itilize eleman HTML debaz nou te aprann nan leson anvan an.",
+            "theory": [
+              "Yon meni navigasyon tipikman konstwi ak yon eleman '<nav>' (ki idantifye sémantikman zòn sa a kòm navigasyon) ki anvlope yon lis (souvan '<ul>'/'<li>') ak lyen ('<a>') pou chak opsyon navigasyon.",
+              "Chak lyen nan meni an itilize balise '<a href=\"...\">' ak atribi 'href' ki espesifye ki paj oswa sektyon lyen sa a mennen lè klike — sa ka yon lòt paj HTML, oswa yon sektyon nan menm paj la (atravè yon ankraj, gade leson annapre).",
+              "Pozisyon meni an (anwo paj la, sou kote, oswa anba) ak style vizyèl li (koulè, fòma) defini ak CSS (gade leson annapre), pandan HTML la sèlman defini estrikti ak kontni meni an.",
+              "Pou sit ak anpil paj/sektyon, yon meni kòrèkteman estriktire (olye yon melanj lyen dezòganize) amelyore konsiderableman eksperyans itilizatè, fasilite navigasyon entwitiv atravè tout sit la.",
+              "Meni 'aktif' (ki endike vizyèlman sou ki paj vizitè a ye kounye a, souvan ak yon koulè oswa souliyen diferan) bay kontèks siplemantè itil, espesyalman nan sit ak plizyè paj oswa sektyon."
+            ],
             "terms": [
               {
-                "term": "Meni navigasyon",
-                "def": "Yon seri lyen ki pèmèt moun deplase ant diferan seksyon/paj yon sit."
+                "term": "<nav>",
+                "def": "Balise HTML sémantik ki idantifye yon zòn kòm navigasyon nan yon paj."
               },
               {
-                "term": "Lyen (link)",
-                "def": "Yon eleman klikab ki mennen a yon lòt paj oswa seksyon."
+                "term": "<a href>",
+                "def": "Balise lyen ki mennen vizitè a a yon lòt paj oswa sektyon lè yo klike sou li."
               }
             ],
-            "example": "Yon sit antrepriz ka gen yon meni anwo paj la ak lyen \"Akèy\", \"Sèvis Nou Yo\", \"Kontak\", chak youn mennen vizitè a sou paj kòrèk la.",
-            "summary": "Yon meni navigasyon byen fèt fè vizitè yon sit jwenn enfòmasyon yo vle san difikilte.",
-            "question": {
-              "q": "Ki objektif prensipal yon meni navigasyon sou yon sit entènèt?",
-              "options": [
-                "Pèmèt vizitè deplase fasilman ant paj/seksyon",
-                "Chanje koulè tèks otomatikman",
-                "Konekte sit la ak rezo sosyal",
-                "Pwoteje done itilizatè yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sit biznis senp ta ka gen yon meni navigasyon ak kat lyen: 'Akèy', 'Sèvis', 'Sou Nou', ak 'Kontak', chak ak yon 'href' ki mennen vizitè a a sektyon/paj korespondan an.\n\nEgzanp anplis: yon sit ak yon sèl paj long (yon 'paj inik') ka itilize lyen ankraj ('<a href=\"#sèvis\">') nan meni an ki mennen vizitè a dirèkteman a yon sektyon espesifik nan menm paj la, olye chaje yon nouvo paj HTML konplètman.",
+            "pitfalls": [
+              "Kreye lyen nan meni an ak 'href' ki pa kòrèkteman pwente a paj/sektyon vize a (yon erè nan non fichye oswa idantifyan) — sa kreye lyen 'kraze' ki pa mennen vizitè a ale okenn kote, yon erè komen men fristran pou vizitè yo."
+            ],
+            "summary": "Yon meni navigasyon konstwi ak '<nav>', yon lis, ak lyen '<a href>' ki mennen vè diferan paj/sektyon; style vizyèl defini separeman ak CSS; endikasyon meni 'aktif' ak lyen kòrèk (san erè) amelyore eksperyans navigasyon vizitè yo."
           }
         },
         {
@@ -7461,30 +7461,30 @@
           "title": "Mete imaj ak lyen sou yon sit.",
           "ready": true,
           "content": {
-            "icon": "html",
-            "intro": "Mete imaj ak lyen nan yon paj HTML fè l pi vivan ak enteraktif — imaj montre kontni vizyèl, lyen pèmèt vizitè navige ale nan lòt paj oswa sit.",
+            "icon": "imagelink",
+            "intro": "Imaj ak lyen se de eleman esansyèl ki anrichi yon sit entènèt, transfòmman tèks senp an yon eksperyans vizyèl ak enteraktif pi rich pou vizitè yo.",
+            "theory": [
+              "Balise '<img src=\"...\" alt=\"...\">' ensere yon imaj nan yon paj HTML — atribi 'src' espesifye ki kote fichye imaj la ye (chemen lokal oswa URL), pandan 'alt' bay yon deskripsyon tèks altènatif (itil pou aksesibilite, gade Modil 20, ak si imaj la pa chaje).",
+              "Lyen ('<a href=\"...\">tèks</a>') ka mennen a plizyè tip destinasyon: yon lòt paj sou menm sit la, yon sit entènèt konplètman eksteral, yon sektyon espesifik nan menm paj la (atravè yon ankraj), oswa menm yon email (mailto:) oswa nimewo telefòn (tel:).",
+              "Atribi siplemantè sou lyen yo (tankou 'target=\"_blank\"') pèmèt kontwole konpòtman, egzanp ouvri yon lyen nan yon nouvo onglè olye ranplase paj aktyèl la — itil patikilyèman pou lyen ki mennen deyò sit ou a.",
+              "Optimize imaj pou entènèt (rezolisyon ak gwosè fichye apwopriye, gade Modil 15) kritik pou vitès chajman paj — yon sit ak imaj twò gwo chaje lantman, frustran pou vizitè yo e ka afekte negativman eksperyans jeneral la.",
+              "Imaj ka yo menm vin lyen (mete yon '<img>' anndan yon balise '<a>') kreye yon bouton oswa eleman vizyèl klikab, yon teknik komen pou logo (ki mennen tounen a paj akèy la) oswa galri foto enteraktif."
+            ],
             "terms": [
               {
-                "term": "Tag <img>",
-                "def": "Eleman HTML ki afiche yon imaj nan yon paj."
+                "term": "Atribi 'alt'",
+                "def": "Deskripsyon tèks altènatif pou yon imaj, itil pou aksesibilite ak si imaj la pa chaje."
               },
               {
-                "term": "Tag <a>",
-                "def": "Eleman HTML ki kreye yon lyen klikab."
+                "term": "target=\"_blank\"",
+                "def": "Atribi lyen ki fè yon lyen ouvri nan yon nouvo onglè olye ranplase paj aktyèl la."
               }
             ],
-            "example": "Yon tag <img src=\"logo.png\"> afiche yon imaj logo, pandan yon tag <a href=\"kontak.html\">Kontakte Nou</a> kreye yon lyen ki mennen nan paj kontak la.",
-            "summary": "Imaj ak lyen se de nan eleman HTML ki pi itilize pou fè yon paj entènèt enteresan e enteraktif.",
-            "question": {
-              "q": "Ki tag HTML yo itilize pou afiche yon imaj?",
-              "options": [
-                "<img>",
-                "<link>",
-                "<style>",
-                "<body>"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sit biznis ta ensere logo li ak '<img src=\"logo.png\" alt=\"Logo Biznis\">' nan tèt paj la, epi anvlope logo sa a ak yon lyen ('<a href=\"/\">') ki mennen tounen a paj akèy lè yon vizitè klike sou li.\n\nEgzanp anplis: yon lyen ('<a href=\"https://facebook.com/biznis\" target=\"_blank\">') ki mennen a paj rezo sosyal yon biznis ouvri nan yon nouvo onglè, pèmèt vizitè a toujou gen sit orijinal la ouvè nan onglè orijinal yo.",
+            "pitfalls": [
+              "Ensere imaj gwo fòma (rezolisyon ak tay fichye trè wo) san optimizasyon anvan mete yo sou sit la — sa ralanti chajman paj la konsiderableman, patikilyèman pwoblematik pou vizitè ak koneksyon entènèt pi lan."
+            ],
+            "summary": "Balise '<img>' ensere imaj (ak 'alt' pou aksesibilite), pandan '<a href>' kreye lyen vè plizyè tip destinasyon; 'target=\"_blank\"' kontwole si yon lyen ouvri nan nouvo onglè; optimize imaj pou vitès chajman se yon pratik kritik pou nenpòt sit entènèt."
           }
         },
         {
@@ -7492,30 +7492,30 @@
           "title": "Kreye yon fòm kontak.",
           "ready": true,
           "content": {
-            "icon": "html",
-            "intro": "Yon fòm kontak pèmèt vizitè yon sit voye yon mesaj dirèkteman nan paj la, ak chan tankou non, imèl, ak mesaj.",
+            "icon": "contactform",
+            "intro": "Yon fòm kontak pèmèt vizitè yon sit antènèt voye mesaj dirèkteman bay pwopriyetè sit la san bezwen yon app email separe — yon fonksyonalite komen ak itil sou prèske tout sit biznis oswa pwofesyonèl.",
+            "theory": [
+              "Yon fòm HTML konstwi ak balise '<form>' ki anvlope divès 'chan antre' (input fields) tankou '<input type=\"text\">' (pou non), '<input type=\"email\">' (pou imèl), ak '<textarea>' (pou yon mesaj pi long).",
+              "Atribi 'required' sou yon chan antre fòse vizitè a ranpli l anvan soumèt fòm lan, yon validasyon debaz kote navigatè a rejte soumèt la otomatikman si chan obligatwa yo vid.",
+              "Yon bouton soumèt ('<button type=\"submit\">' oswa '<input type=\"submit\">') deklannche voye done fòm lan lè vizitè a klike sou li, apre tout validasyon debaz (chan 'required') pase.",
+              "HTML sèlman kreye estrikti vizyèl fòm lan — trètman reyèl done soumèt yo (voye yon email, sovgad nan yon bazdone, gade Modil 16) mande lojik backend (gade Modil 17) oswa yon sèvis tyès pati espesyalize.",
+              "Etikèt klè ('<label>') asosye ak chak chan antre (atravè atribi 'for' ki matche ak 'id' chan an) amelyore aksesibilite (gade Modil 20) ak klète pou tout vizitè, patikilyèman enpòtan pou moun k ap itilize lekti ekran."
+            ],
             "terms": [
               {
-                "term": "Fòm (form)",
-                "def": "Yon seksyon HTML ki kolekte enfòmasyon itilizatè antre nan chan tèks."
+                "term": "<input required>",
+                "def": "Atribi ki fòse yon chan antre ranpli anvan soumèt fòm lan posib."
               },
               {
-                "term": "Chan fòm (input field)",
-                "def": "Yon kazye kote itilizatè ka antre done (tèks, imèl, elatriye)."
+                "term": "<label for>",
+                "def": "Etikèt ki asosye klèman ak yon chan antre espesifik, amelyore aksesibilite."
               }
             ],
-            "example": "Yon antrepriz ka mete yon fòm kontak ak chan \"Non\", \"Imèl\", ak \"Mesaj\" pou kliyan poko gen kont ka kontakte yo dirèkteman.",
-            "summary": "Fòm kontak se yon fason senp pou vizitè yon sit kominike ak pwopriyetè sit la san bezwen imèl separe.",
-            "question": {
-              "q": "Pou ki objektif yon fòm kontak itil sou yon sit entènèt?",
-              "options": [
-                "Pèmèt vizitè voye yon mesaj dirèkteman",
-                "Chanje lang sit la otomatikman",
-                "Kreye yon kont bankè",
-                "Anpeche vizitè kite sit la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon fòm kontak senp ta gen chan 'Non' (text), 'Imèl' (email, required), ak 'Mesaj' (textarea, required), ak yon bouton 'Voye' ki soumèt enfòmasyon yo pou trètman (atravè yon sèvis backend oswa tyès pati).\n\nEgzanp anplis: yon fòm ak yon chan 'Telefòn' ki pa gen 'required' pèmèt vizitè yo soumèt fòm lan san ranpli chan sa a si yo pa vle bay nimewo telefòn yo, pandan chan 'Imèl' ki gen 'required' oblije yo founi yon imèl pou soumèt reyisi.",
+            "pitfalls": [
+              "Kreye yon fòm HTML san okenn lojik backend pou trete done soumèt yo — HTML sèlman bati estrikti vizyèl, san yon sistèm pou reyèlman resevwa ak aji sou done yo, fòm lan pa fè anyen lè yon vizitè klike 'Voye'."
+            ],
+            "summary": "Yon fòm kontak itilize '<form>', '<input>', ak '<textarea>' pou kolekte enfòmasyon vizitè; 'required' valide chan obligatwa avan soumèt; '<label>' amelyore aksesibilite; lojik backend (separe de HTML) nesesè pou reyèlman trete done soumèt yo."
           }
         },
         {
@@ -7523,26 +7523,26 @@
           "title": "Kreye yon paj prezantasyon antrepriz.",
           "ready": true,
           "content": {
-            "icon": "html",
-            "intro": "Yon paj prezantasyon antrepriz montre sèvis, misyon, ak enfòmasyon kontak yon biznis bay vizitè yo — souvan premye bagay yon kliyan potansyèl wè.",
+            "icon": "businesspage",
+            "intro": "Yon paj prezantasyon antrepriz konbine tout eleman HTML aprann yo (estrikti, meni, imaj, lyen, fòm) nan yon sit koyeran ki prezante yon biznis bay vizitè potansyèl, yon aplikasyon pratik konkrè premye leson modil sa a.",
+            "theory": [
+              "Yon paj biznis efikas tipikman gen sektyon estanda: yon antèt ak meni navigasyon (gade leson 197), yon sektyon 'akèy' prezante biznis la kout, yon sektyon sèvis/pwodui, yon sektyon 'sou nou', ak yon sektyon kontak (gade leson 199).",
+              "Òd lojik ak koyerans ant sektyon yo (kòmanse ak yon entwodiksyon klè, swiv ak detay, fini ak yon apèl a aksyon) gide vizitè a atravè yon 'istwa' koyeran, olye enfòmasyon prezante san okenn lojik oswa priyorite.",
+              "Kontni klè e konsi (gade prensip Modil 17 sou konsepsyon prezantasyon) pi efikas pase paragraf long e dans — vizitè yo souvan eskane yon paj rapidman anvan deside li an detay, kidonk tit klè ak pwen kle vizib enpòtan.",
+              "Enfòmasyon kontak vizib e fasil jwenn (pa kache nan yon kwen obskure) esansyèl pou yon paj biznis — vizitè enterese ki pa ka jwenn fasil kijan pou kontakte biznis la ka senpleman ale ale lòt kote.",
+              "Sit la ta dwe reflete pwofesyonalis ak karaktè biznis la atravè chwa design (koulè, polis, gade leson annapre sou CSS) konsistan ak idantite mak la, kreye yon premye enpresyon koyeran ak kredib."
+            ],
             "terms": [
               {
-                "term": "Paj prezantasyon (landing page)",
-                "def": "Premye paj yon sit ki prezante biznis la ak sa li ofri."
+                "term": "Apèl a aksyon (Call to action)",
+                "def": "Eleman (tèks/bouton) ki ankouraje vizitè a fè yon aksyon espesifik (kontakte, achte, enskri)."
               }
             ],
-            "example": "Yon pleonbye ka kreye yon paj prezantasyon ak foto travay li, lis sèvis li ofri, ak nimewo telefòn pou kliyan rele l dirèkteman.",
-            "summary": "Yon paj prezantasyon byen fèt bay premye enpresyon kliyan sou yon antrepriz e ankouraje yo kontakte l.",
-            "question": {
-              "q": "Ki objektif yon paj prezantasyon antrepriz?",
-              "options": [
-                "Prezante biznis la ak sa li ofri bay vizitè yo",
-                "Estoke done kliyan yo sèlman",
-                "Ranplase yon fòm kontak",
-                "Kreye yon aplikasyon mobil"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sit pou Dam's Tech limenm ta ka gen yon sektyon akèy ('Zouti teknisyen antèn nan Ayiti'), yon sektyon karakteristik (vizè antèn, Tech Academy, Katalòg Aparèy), ak yon apèl a aksyon klè ('Komanse Kounye a').\n\nEgzanp anplis: yon ti biznis sèvis teknisyen ta estriktire paj li ak yon entwodiksyon ('Sèvis enstalasyon antèn pwofesyonèl nan Pòtoprens'), lis sèvis offer, temwayaj kliyan satisfè si disponib, epi yon fòm kontak klè pou demand sèvis.",
+            "pitfalls": [
+              "Kreye yon paj biznis ak enfòmasyon enpòtan (tankou enfòmasyon kontak oswa sèvis ofri) difisil jwenn, mande vizitè yo chèche atravè anpil kontni initil pou jwenn sa yo t ap chèche a orijinalman."
+            ],
+            "summary": "Yon paj prezantasyon antrepriz konbine antèt/meni, entwodiksyon klè, sèvis/pwodui, sou nou, ak kontak nan yon estrikti koyeran ak lojik; kontni konsi, enfòmasyon kontak vizib, ak design konsistan ak idantite mak la kreye yon premye enpresyon solid."
           }
         },
         {
@@ -7550,30 +7550,30 @@
           "title": "Itilize CSS pou koulè ak polis.",
           "ready": true,
           "content": {
-            "icon": "css",
-            "intro": "CSS se lang ki kontwole aparans yon paj HTML — koulè, gwosè tèks, espas — san li pa chanje kontni an, sèlman jan li parèt.",
+            "icon": "csscolor",
+            "intro": "CSS (Cascading Style Sheets) kontwole aparans vizyèl yon sit entènèt — koulè, polis, espasman — separe konplètman de HTML ki jis defini estrikti/kontni, pèmèt chanjman design san afekte kontni fondalnatal la.",
+            "theory": [
+              "CSS aplike a HTML atravè selektè (selectors) ki idantifye ki eleman HTML estil la ap aplike a — egzanp 'p { color: blue; }' fè tout paragraf yo ble, pandan '.special { color: red; }' fè sèlman eleman ak klas 'special' wouj.",
+              "Propriete koulè aksepte plizyè fòma: non koulè estanda ('red', 'blue'), kòd egzagonal ('#FF0000' pou wouj), oswa fonksyon RGB ('rgb(255, 0, 0)'), chak ofri diferan nivo presizyon ak kontwòl.",
+              "Propriete polis ('font-family' pou chwazi yon style polis, 'font-size' pou gwosè, 'font-weight' pou epesè tankou bold) kontwole aparans tèks la, konplemante koulè pou kreye yon aparans vizyèl konplè.",
+              "CSS ka ensere nan HTML plizyè fason: dirèkteman nan yon balise (style='...'), nan yon sektyon '<style>' nan tèt dokiman an, oswa (pi bon pratik) nan yon fichye CSS separe ki lye ak HTML la.",
+              "Fichye CSS separe (olye entegre dirèkteman nan HTML) pèmèt aplike menm style a plizyè paj HTML diferan san repete kòd, ak fasilite chanjman design global atravè tout yon sit ak yon sèl modifikasyon."
+            ],
             "terms": [
               {
-                "term": "CSS",
-                "def": "Cascading Style Sheets — lang ki defini estil vizyèl yon paj HTML."
+                "term": "CSS (Cascading Style Sheets)",
+                "def": "Lang ki kontwole aparans vizyèl (koulè, polis) yon sit HTML, separe de estrikti/kontni."
               },
               {
-                "term": "Pwopriyete CSS",
-                "def": "Yon reg ki defini yon aspè vizyèl espesifik (koulè, gwosè, elatriye)."
+                "term": "Selektè (Selector)",
+                "def": "Mekanism CSS ki idantifye ki eleman HTML yon règ estil aplike a."
               }
             ],
-            "example": "Yon reg CSS tankou `h1 { color: blue; }` chanje koulè tout tit prensipal yo an ble, san li pa touche kontni tèks la.",
-            "summary": "CSS separe aparans yon paj de kontni li, sa fè l pi fasil pou chanje style san touche tèks la.",
-            "question": {
-              "q": "Kisa CSS kontwole nan yon paj entènèt?",
-              "options": [
-                "Aparans vizyèl la (koulè, gwosè, espas)",
-                "Done ki estoke nan yon bazdone",
-                "Konesyon rezo a",
-                "Sekirite modpas yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sit biznis ta ka itilize CSS pou fè tout tit yo ('h1, h2') yon koulè mak espesifik ('#1A3C5E') ak yon polis patikilye ('font-family: Arial'), kreye yon aparans konsistan ak rekonèsab atravè tout paj sit la.\n\nEgzanp anplis: yon moun ki ekri CSS nan yon fichye separe ('style.css') lye ak tout paj yo nan sit la ka chanje koulè prensipal sit la antye (pou yon rebranding, pa egzanp) ak yon sèl modifikasyon nan fichye sa a, olye modifye chak paj HTML endividyèlman.",
+            "pitfalls": [
+              "Ekri CSS dirèkteman nan chak balise HTML (style='...') repete nan tout paj la, olye itilize yon fichye CSS separe — sa mande modifye anpil kote diferan si yon chanjman design nesesè pita, olye yon sèl modifikasyon santralize."
+            ],
+            "summary": "CSS kontwole koulè, polis, ak aparans vizyèl HTML, aplike atravè selektè ki idantifye eleman vize; fichye CSS separe (olye entegre nan chak balise) pèmèt chanjman design efikas/santralize atravè tout yon sit ak minimòm repetisyon kòd."
           }
         },
         {
@@ -7581,26 +7581,30 @@
           "title": "Konprann CSS Flexbox.",
           "ready": true,
           "content": {
-            "icon": "css",
-            "intro": "Flexbox se yon sistèm CSS ki fasilite aliyman ak distribisyon eleman nan yon liy oswa yon kolòn, san kalkil konplike.",
+            "icon": "flexbox",
+            "intro": "CSS Flexbox se yon sistèm aranjman pwisan ki fasilite pozisyone ak aliyen eleman nan yon paj entènèt, rezoud anpil defi konsepsyon aranjman ki te difisil ak teknik CSS pi ansyen yo.",
+            "theory": [
+              "Flexbox transfòme yon eleman paran an yon 'kontenè flex' (ak 'display: flex;'), kote tout eleman pitit li yo otomatikman aliyen nan yon liy (orizontal pa default) olye anpile vètikalman jan eleman yo fè nòmalman.",
+              "Propriete 'justify-content' kontwole aliyman orizontal eleman yo andan kontenè a (egzanp 'center' pou santre yo, 'space-between' pou espase yo egalman soti nan bò a bò), pandan 'align-items' kontwole aliyman vètikal.",
+              "Flexbox rezoud fasilman pwoblèm konsepsyon komen tankou santre yon eleman pafètman (vètikalman ak orizontalman) andan yon lòt, yon defi ki te mande teknik konplike/fragil ak CSS pi ansyen yo.",
+              "Flèksibilite (d'ayè non 'flex') pèmèt eleman yo grandi oswa redui otomatikman pou ranpli espas disponib (ak propriete 'flex-grow', 'flex-shrink'), itil pou aranjman ki adapte a diferan tay ekran (gade leson annapre).",
+              "Flexbox patikilyèman apwopriye pou aranjman yon dimansyon (yon sèl liy oswa kolòn, tankou yon meni navigasyon), pandan CSS Grid (gade leson annapre) pi apwopriye pou aranjman de dimansyon (liy AK kolòn an menm tan)."
+            ],
             "terms": [
               {
-                "term": "Flexbox",
-                "def": "Sistèm layout CSS pou aliyman fleksib eleman an liy oswa kolòn."
+                "term": "display: flex",
+                "def": "Propriete CSS ki transfòme yon eleman an kontenè flex, aliyen pitit li yo otomatikman."
+              },
+              {
+                "term": "justify-content",
+                "def": "Propriete flexbox ki kontwole aliyman orizontal eleman yo andan kontenè a."
               }
             ],
-            "example": "Ak Flexbox, `display: flex; justify-content: space-between;` ka aliyen twa bwat egalman separe sou yon liy san kalkil manyèl pozisyon yo.",
-            "summary": "Flexbox senplifye jan ou aliyen ak distribye eleman sou yon paj entènèt.",
-            "question": {
-              "q": "Pou ki objektif Flexbox itil nan CSS?",
-              "options": [
-                "Aliyman ak distribisyon fasil eleman yo",
-                "Kreye bazdone",
-                "Konekte ak yon sèvè",
-                "Ekri kòd JavaScript"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon meni navigasyon orizontal ta itilize 'display: flex; justify-content: space-between;' pou pozisyone logo a agoch ak lyen navigasyon yo adwat, ak espasman egal otomatik ant yo, san kalkil manyèl pozisyon.\n\nEgzanp anplis: yon kat pwodui ak yon imaj, yon tit, ak yon pri ka itilize flexbox ak 'flex-direction: column' pou anpile eleman sa yo vètikalman men santre otomatikman, olye pozisyone chak youn manyèlman ak koòdone presi.",
+            "pitfalls": [
+              "Eseye santre eleman ak ansyen teknik CSS konplike (padding, margin, pozisyon absoli kalkile manyèlman) olye itilize Flexbox ki fè menm bagay la ak mwens liy kòd e plis fyabilite atravè diferan kontni/tay."
+            ],
+            "summary": "Flexbox ('display: flex') aliyen eleman pitit yon kontenè otomatikman, fasilite santraj ak espasman (ak justify-content/align-items) san kalkil manyèl konplike; ideyal pou aranjman yon dimansyon (yon liy/kolòn), konpare ak Grid pou de dimansyon."
           }
         },
         {
@@ -7608,26 +7612,30 @@
           "title": "Konprann CSS Grid.",
           "ready": true,
           "content": {
-            "icon": "css",
-            "intro": "CSS Grid pèmèt ou òganize yon paj an liy ak kolòn tankou yon tablo, itil pou layout konplèks ak plizyè seksyon.",
+            "icon": "cssgrid",
+            "intro": "CSS Grid se yon sistèm aranjman dezyèm dimansyon (liy AK kolòn an menm tan) ki konplemante Flexbox, espesyalman pisan pou kreye aranjman konplèks tankou galri imaj oswa mizanpaj paj antye.",
+            "theory": [
+              "Grid transfòme yon eleman paran an yon 'kontenè grid' (ak 'display: grid;'), kote w defini espisitman estrikti (konbyen liy, konbyen kolòn, ak tay chak) ak propriete tankou 'grid-template-columns'.",
+              "Kontrèman ak Flexbox (ki aliyen eleman nan yon sèl dimansyon), Grid pèmèt pozisyone eleman presizeman nan yon gri bidimansyonèl — espesifye egzakteman ki liy/kolòn yon eleman espesifik ta dwe okipe.",
+              "Espas ant selil grid yo ('gap') ka defini fasilman ak yon sèl propriete, kreye yon espasman konsistan ant tout eleman san bezwen margin/padding manyèl sou chak eleman endividyèlman.",
+              "Grid patikilyèman itil pou mizanpaj paj konplè (antèt, navigasyon, kontni prensipal, pye paj, chak nan yon zòn grid espesifik) oswa galri imaj ak yon kantite kolòn konsistan ki adapte otomatikman a kantite eleman.",
+              "Grid ak Flexbox pa mityèlman eksklizif — anpil sit modèn itilize Grid pou estrikti jeneral paj la (gwo sektyon), ak Flexbox andan sèten sektyon sa yo pou aranjman pi detaye/lokal (egzanp yon meni andan antèt la)."
+            ],
             "terms": [
               {
-                "term": "CSS Grid",
-                "def": "Sistèm layout CSS ki òganize eleman an liy ak kolòn tankou yon griy."
+                "term": "display: grid",
+                "def": "Propriete CSS ki kreye yon gri bidimansyonèl (liy ak kolòn) pou pozisyone eleman presizeman."
+              },
+              {
+                "term": "grid-template-columns",
+                "def": "Propriete ki defini kantite ak tay kolòn nan yon gri CSS Grid."
               }
             ],
-            "example": "Yon galri foto ak 12 imaj ka itilize Grid pou mete yo an 3 kolòn ak 4 liy otomatikman, san kalkil pozisyon chak imaj manyèlman.",
-            "summary": "CSS Grid se zouti ideyal pou kreye layout de dimansyon (liy ak kolòn) konplèks.",
-            "question": {
-              "q": "Ki diferans prensipal ant Flexbox ak Grid?",
-              "options": [
-                "Grid òganize an liy AK kolòn, Flexbox pi fò nan yon sèl direksyon",
-                "Yo fè egzakteman menm bagay la san okenn diferans",
-                "Flexbox se pou imaj, Grid se pou tèks sèlman",
-                "Grid pa travay sou telefòn"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon galri foto ak 12 imaj ta itilize Grid ak 'grid-template-columns: repeat(3, 1fr)' pou kreye yon aranjman 3 kolòn egal, 4 liy, san kalkil manyèl ki imaj ale nan ki pozisyon espesifik.\n\nEgzanp anplis: yon paj biznis antye ka itilize Grid pou defini estrikti jeneral li (antèt anlè, navigasyon agoch, kontni prensipal sant, pye paj anba), epi Flexbox andan antèt la pou aliyen logo ak meni orizontalman.",
+            "pitfalls": [
+              "Itilize Grid pou yon aranjman senp yon dimansyon (egzanp yon sèl liy eleman) kote Flexbox ta pi senp e apwopriye — Grid pisan men ka vin overkill (twò konplike) pou aranjman senp ki pa mande kontwòl bidimansyonèl."
+            ],
+            "summary": "CSS Grid kreye yon gri bidimansyonèl (liy AK kolòn) pou pozisyone eleman presizeman, ideyal pou mizanpaj paj antye ak galri; diferan de Flexbox (yon dimansyon); souvan konbine ansanm — Grid pou estrikti jeneral, Flexbox pou detay andan sektyon."
           }
         },
         {
@@ -7635,30 +7643,30 @@
           "title": "Kreye yon sit ki adapte ak telefòn.",
           "ready": true,
           "content": {
-            "icon": "css",
-            "intro": "Yon sit \"ki adapte ak telefòn\" (responsive) ajiste layout li selon gwosè ekran an, pou l rete fasil pou li sou telefòn, tablèt, ak òdinatè.",
+            "icon": "responsive",
+            "intro": "Yon sit ki adapte ak telefòn (responsive design) ajiste aparans ak aranjman li otomatikman selon tay ekran aparèy k ap gade l la — yon karakteristik esansyèl jodi a kote majorite navigasyon entènèt fèt sou telefòn.",
+            "theory": [
+              "'Media queries' nan CSS (egzanp '@media (max-width: 600px) { ... }') pèmèt defini règ CSS diferan ki aplike sèlman lè ekran an anba yon tay espesifik, pèmèt style diferan pou telefòn konpare ak òdinatè.",
+              "Yon 'meta viewport' tag nan '<head>' HTML la ('<meta name=\"viewport\" content=\"width=device-width\">') esansyèl — san li, telefòn yo tipikman 'zoum deyò' yon sit ki pa responsive, fè tèks trè piti e difisil li.",
+              "Teknik 'mobile-first' (kreye design pou telefòn anvan, epi ajoute konplèksite pou ekran pi gwo ak media queries) souvan rekòmande, paske li fòse priyorizasyon kontni esansyèl depi kòmansman.",
+              "Eleman tankou Flexbox ak Grid (gade leson anvan yo) fasilite kreyasyon aranjman ki adapte natirèlman a diferan tay ekran, konpare ak pozisyonman absoli fiks ki souvan kraze sou diferan tay.",
+              "Tès sou vrè aparèy (oswa omwen simulasyon nan zouti devlopè navigatè yo) esansyèl pou konfime yon sit vrèman 'responsive' — sa ka parèt byen sou yon gwo ekran men gen pwoblèm vizib sèlman sou yon telefòn vrè."
+            ],
             "terms": [
               {
-                "term": "Responsive design",
-                "def": "Konsepsyon ki fè yon paj ajiste layout li selon gwosè ekran an."
+                "term": "Media query",
+                "def": "Règ CSS ki aplike sèlman lè ekran an satisfè yon kondisyon espesifik (egzanp anba yon sèten lajè)."
               },
               {
-                "term": "Media query",
-                "def": "Yon reg CSS ki aplike sèlman lè ekran an gen yon sèten gwosè."
+                "term": "Meta viewport",
+                "def": "Tag HTML esansyèl ki kontwole kijan yon navigatè mobil afiche/zoum sou yon sit."
               }
             ],
-            "example": "Yon media query tankou `@media (max-width: 600px) { ... }` ka chanje yon layout 3 kolòn an yon sèl kolòn lè moun gade sit la sou telefòn.",
-            "summary": "Yon sit responsive garanti bon eksperyans pou tout vizitè, kèlkeswa aparèy yo itilize.",
-            "question": {
-              "q": "Kisa yon \"media query\" pèmèt fè nan CSS?",
-              "options": [
-                "Aplike reg estil diferan selon gwosè ekran an",
-                "Konekte ak yon sèvè video",
-                "Kreye yon bazdone",
-                "Chanje lang paj la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sit biznis ak yon meni navigasyon orizontal sou òdinatè ka itilize yon media query pou transfòme meni sa a an yon meni 'anbègè' (icon twa liy) ki louvri vètikalman lè ekran an anba 600px lajè, adapte a tay telefòn.\n\nEgzanp anplis: yon sit san tag meta viewport ka parèt trè piti sou yon telefòn (navigatè a 'zoum deyò' jan li ta fè pou yon ekran òdinatè pi gwo), fòse itilizatè a zoum manyèlman pou li tèks la, yon eksperyans fristran.",
+            "pitfalls": [
+              "Teste yon sit sèlman sou ekran òdinatè san janm verifye kijan li parèt sou yon vrè telefòn — yon sit ki sanble pafè sou òdinatè ka gen pwoblèm siyifikatif (tèks tou piti, bouton difisil touche) sèlman vizib sou yon telefòn vrè."
+            ],
+            "summary": "Design responsive ajiste aparans otomatikman selon tay ekran, itilize media queries ak yon meta viewport tag esansyèl; apwòch mobile-first ak Flexbox/Grid fasilite aranjman adaptatif; tès sou vrè telefòn esansyèl pou konfime rezilta."
           }
         },
         {
@@ -7666,30 +7674,30 @@
           "title": "Kreye animasyon bouton.",
           "ready": true,
           "content": {
-            "icon": "css",
-            "intro": "Animasyon bouton (tankou chanjman koulè lè w pase sourit sou li) fè yon sit parèt pi vivan e bay itilizatè yo yon siyal klè lè yo entèraji ak yon eleman.",
+            "icon": "buttonanimation",
+            "intro": "Animasyon bouton (efè vizyèl lè yon itilizatè sòti sourit la sou yon bouton, oswa klike sou li) amelyore eksperyans itilizatè, bay yon reyaksyon vizyèl imedya ki konfime enteraksyon an te rekonèt.",
+            "theory": [
+              "CSS 'transition' pèmèt yon chanjman propriete (tankou koulè oswa tay) fèt pwogresivman sou yon ti peryòd tan (egzanp 0.3 segond) olye chanje enstantaneman, kreye yon efè plis fliyid e pwofesyonèl.",
+              "Selektè ':hover' aplike style espesifik sèlman lè sourit la pozisyone sou yon eleman (pa aplikab sou telefòn san sourit, men toujou itil pou itilizatè òdinatè) — konbine ak 'transition' kreye yon efè animasyon dous.",
+              "Chanjman komen pou bouton enkli koulè fon (background-color), echèl (transform: scale, fè bouton an parèt vin pi gwo), ak ombraj (box-shadow, kreye yon efè 'elevasyon' vizyèl lè sourit la sou li).",
+              "Animasyon ta dwe sibtil e rapid (souvan 0.1-0.3 segond) — animasyon twò dramatik oswa twò lan ka distrè olye amelyore eksperyans itilizatè a, youn nan prensip konsepsyon nou te touche nan Modil 17.",
+              "Pou aparèy touch (telefòn, tablèt, san sourit), eta ':active' (pandan w ap touche/klike, olye ':hover' ki pa egziste san sourit) bay reyaksyon vizyèl similè, asire eksperyans kòrèk atravè diferan tip aparèy."
+            ],
             "terms": [
               {
-                "term": "Transition CSS",
-                "def": "Reg ki fè yon chanjman vizyèl pase dousman olye brit."
+                "term": "CSS transition",
+                "def": "Propriete ki fè yon chanjman vizyèl fèt pwogresivman sou tan olye enstantaneman."
               },
               {
-                "term": "Hover",
-                "def": "Eta yon eleman lè sourit la pase sou li san klike."
+                "term": ":hover",
+                "def": "Selektè CSS ki aplike style sèlman lè sourit la pozisyone sou yon eleman."
               }
             ],
-            "example": "Yon reg `button:hover { background: darkblue; transition: 0.3s; }` fè bouton an chanje koulè dousman lè sourit la pase sou li.",
-            "summary": "Yon ti animasyon sou bouton bay itilizatè yon reyaksyon vizyèl ki fè sit la santi l plis vivan.",
-            "question": {
-              "q": "Kisa règ CSS \"hover\" pèmèt ou kontwole?",
-              "options": [
-                "Aparans yon eleman lè sourit la pase sou li",
-                "Vitès koneksyon entènèt la",
-                "Kantite moun ki vizite sit la",
-                "Kote sèvè a ye"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon bouton 'Kontakte Nou' ak 'transition: background-color 0.3s;' ak yon règ ':hover' ki chanje koulè fon an ka gradyèlman chanje koulè (olye enstantaneman) lè yon vizitè sòti sourit la sou li, bay yon reyaksyon vizyèl dous.\n\nEgzanp anplis: yon bouton ak 'transform: scale(1.05)' sou ':hover' parèt 'grandi' lejèman lè sourit la sou li, yon siyal vizyèl klè ke bouton an enteraktif e prè pou klike.",
+            "pitfalls": [
+              "Kreye animasyon twò dramatik oswa twò lan (egzanp yon chanjman koulè ki pran 2 segond konplè) — sa fè entèfas la parèt lan e fristran olye amelyore eksperyans, kontrèman ak objektif animasyon sibtil ak rapid."
+            ],
+            "summary": "CSS transition fè chanjman vizyèl fèt pwogresivman; ':hover' deklannche style lè sourit sou yon eleman; chanjman komen (koulè, echèl, ombraj) bay reyaksyon vizyèl; animasyon ta dwe sibtil e rapid; ':active' jere eta pou aparèy touch san sourit."
           }
         },
         {
@@ -7697,30 +7705,30 @@
           "title": "Konprann varyab JavaScript.",
           "ready": true,
           "content": {
-            "icon": "javascript",
-            "intro": "Varyab JavaScript estoke valè (nimewo, tèks, elatriye) pou itilize pita nan yon paj entènèt, tankou yon ti bwat ki gen yon non ak yon kontni.",
+            "icon": "jsvariable",
+            "intro": "Varyab JavaScript kenbe enfòmasyon ke yon sit entènèt ka itilize ak manipile, transfòmman yon sit estatik (HTML/CSS sèlman) an yon eksperyans dinamik e enteraktif.",
+            "theory": [
+              "Yon varyab se yon non (etikèt) ki reprezante yon valè stoke an memwa — kreye ak 'let' (valè ka chanje pita) oswa 'const' (valè fiks, pa ka chanje apre kreyasyon), egzanp 'let non = \"Jan\";' oswa 'const PI = 3.14;'.",
+              "JavaScript sipòte plizyè tip done nan varyab: 'string' (tèks, ant kòt), 'number' (nimewo, san kòt), 'boolean' (vrè/fo), ak tip plis konplèks tankou 'array' (lis) ak 'object' (koleksyon pwopriyete).",
+              "Operasyon sou varyab (adisyon nimewo, konkatenasyon tèks ak '+', konparezon ak '===') pèmèt manipile ak konbine valè yo pou kreye rezilta nouvo, baz pou nenpòt lojik pwogram pi konplèks.",
+              "Varyab ka modifye apre kreyasyon (si kreye ak 'let') — egzanp 'let total = 0; total = total + 10;' chanje valè 'total' soti nan 0 a 10, yon konsèp fondalnatal pou kalkil ak swiv eta nan yon pwogram.",
+              "Konvansyon non klè ak deskriptif pou varyab (egzanp 'kantiteProdwi' olye 'x') amelyore lizibilite kòd la konsiderableman, fasilite konpreyansyon pou lòt devlopè (oswa pwòp tèt ou pita) ki li kòd la."
+            ],
             "terms": [
               {
-                "term": "Varyab",
-                "def": "Yon kontenè ki estoke yon valè ak yon non pou itilize l pita."
+                "term": "Varyab (Variable)",
+                "def": "Non ki reprezante yon valè stoke an memwa, ki ka manipile ak itilize nan yon pwogram."
               },
               {
-                "term": "let / const",
-                "def": "Mo kle JavaScript pou deklare yon varyab."
+                "term": "let vs const",
+                "def": "let kreye yon varyab ak valè ki ka chanje; const kreye yon varyab ak valè fiks apre kreyasyon."
               }
             ],
-            "example": "`let non = \"Mari\";` kreye yon varyab ki gen valè \"Mari\", ou ka itilize `non` pita nan kòd la pou afiche oswa modifye valè sa a.",
-            "summary": "Varyab se baz tout pwogramasyon JavaScript — yo estoke done pou itilize nan kalkil oswa afichaj.",
-            "question": {
-              "q": "Ki itilite yon varyab nan JavaScript?",
-              "options": [
-                "Estoke yon valè pou itilize l pita",
-                "Chanje koulè paj la dirèkteman",
-                "Kreye yon koneksyon entènèt",
-                "Enprime yon dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kalkilatris sou entènèt (gade leson annapre) ta itilize varyab pou kenbe chak nimewo itilizatè a antre ('let premyeNimewo = 5;'), epi kalkile e stoke rezilta a nan yon lòt varyab ('let rezilta = premyeNimewo + dezyèmNimewo;').\n\nEgzanp anplis: yon varyab 'const TAKS = 0.10;' (ki pa dwe chanje) pou yon to taks fiks, konpare ak 'let total = 0;' (ki chanje souvan pandan kalkil kontinye) montre itilizasyon apwopriye 'const' vs 'let' selon si valè a ta dwe rete fiks oswa chanje.",
+            "pitfalls": [
+              "Eseye modifye yon varyab kreye ak 'const' apre kreyasyon li — JavaScript ap jenere yon erè, paske 'const' espesyalman konsevwa pou anpeche modifikasyon apre valè inisyal la defini."
+            ],
+            "summary": "Varyab JavaScript ('let' pou modifyab, 'const' pou fiks) kenbe enfòmasyon (tèks, nimewo, ak plis) an memwa pou yon sit entènèt dinamik; non klè ak deskriptif amelyore lizibilite; operasyon sou varyab kreye lojik ak kalkil pou enteraktivite."
           }
         },
         {
@@ -7728,30 +7736,30 @@
           "title": "Konprann kondisyon ak fonksyon.",
           "ready": true,
           "content": {
-            "icon": "javascript",
-            "intro": "Kondisyon (if/else) pèmèt pwogram nan pran desizyon, pandan fonksyon yo gwoupe yon seri enstriksyon anba yon non pou itilize ankò pita.",
+            "icon": "jsconditionfunction",
+            "intro": "Kondisyon ak fonksyon se de konsèp fondalnatal JavaScript ki pèmèt yon pwogram pran desizyon e òganize kòd an blòk reyitilizab — konsèp ki transfòme yon sit estatik an yon aplikasyon vrèman enteraktif.",
+            "theory": [
+              "Kondisyon 'if/else' (menm lojik ak IF Excel, gade Modil 22, leson 170) pèmèt kòd la egzekite diferamman selon si yon kondisyon vrè oswa fo — 'if (laj >= 18) { ... } else { ... }' egzekite yon blòk oswa lòt la selon valè laj.",
+              "Yon fonksyon se yon blòk kòd reyitilizab, defini yon sèl fwa epi rele (itilize) plizyè fwa san repete kòd la — 'function kalkileTotal(pri, kantite) { return pri * kantite; }' defini yon operasyon reyitilizab.",
+              "Paramèt fonksyon (valè ant parantèz lè defini fonksyon an) pèmèt fonksyon an fonksyone ak diferan valè chak fwa li rele, kòm 'kalkileTotal(10, 5)' ak 'kalkileTotal(20, 3)' bay rezilta diferan ak menm fonksyon an.",
+              "Mo kle 'return' bay valè yon fonksyon pwodwi tounen bay kòd ki te rele fonksyon an — san 'return', fonksyon an ka fè operasyon men pa bay okenn rezilta itilizab pou lòt pati kòd la.",
+              "Konbinezon kondisyon ak fonksyon (yon fonksyon ki gen lojik kondisyonèl andan l) kreye konpòtman sofistike — pa egzanp, yon fonksyon ki aplike yon rabè diferan selon kantite acha, itilize if/else andan l."
+            ],
             "terms": [
               {
-                "term": "Kondisyon (if/else)",
-                "def": "Estrikti ki egzekite yon bout kòd si yon kondisyon vre, yon lòt si l fo."
+                "term": "Fonksyon (Function)",
+                "def": "Blòk kòd reyitilizab, defini yon fwa epi rele plizyè fwa ak diferan paramèt."
               },
               {
-                "term": "Fonksyon",
-                "def": "Yon gwoup enstriksyon ou ka rele plizyè fwa ak yon sèl non."
+                "term": "return",
+                "def": "Mo kle ki bay valè yon fonksyon pwodwi tounen bay kòd ki rele l la."
               }
             ],
-            "example": "Yon fonksyon `verifyeAj(aj)` ka itilize `if (aj >= 18)` pou di \"Majè\" oswa \"Minè\", e w ka rele l plizyè fwa ak diferan aj.",
-            "summary": "Kondisyon ak fonksyon se zouti debaz ki fè yon paj entènèt enteraktif e dinamik.",
-            "question": {
-              "q": "Ki avantaj yon fonksyon ofri nan pwogramasyon?",
-              "options": [
-                "Ou ka rele l plizyè fwa san repete menm kòd la",
-                "Li otomatikman pi rapid pase tout lòt kòd",
-                "Li elimine bezwen varyab",
-                "Li chanje koulè tèks otomatikman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon fonksyon 'function verifyeAj(ane) { if (ane >= 18) { return \"Majè\"; } else { return \"Minè\"; } }' ka rele ak diferan ane ('verifyeAj(25)' bay 'Majè', 'verifyeAj(10)' bay 'Minè') san repete menm lojik la chak fwa.\n\nEgzanp anplis: yon kalkilatris (gade leson annapre) ta itilize yon fonksyon separe pou chak operasyon (adisyon, soustraksyon, elatriye), chak ak yon non klè ('adisyone', 'soustrè'), fasilite li ak debogaj kòd la konpare ak tout lojik nan yon sèl blòk konfizyon.",
+            "pitfalls": [
+              "Ekri menm lojik plizyè fwa nan diferan kote nan yon pwogram (olye kreye yon fonksyon reyitilizab) — si yon chanjman nesesè nan lojik sa a, li mande modifye chak kopi separeman, siye a erè/enkonsistans konpare ak yon sèl fonksyon santralize."
+            ],
+            "summary": "Kondisyon if/else pèmèt pwogram nan pran desizyon selon sitiyasyon; fonksyon defini blòk kòd reyitilizab ak paramèt pou fleksibilite; 'return' bay rezilta yon fonksyon; konbine toulède kreye lojik sofistike e òganize kòd efikasman."
           }
         },
         {
@@ -7759,26 +7767,30 @@
           "title": "Kreye yon kalkilatris sou entènèt.",
           "ready": true,
           "content": {
-            "icon": "javascript",
-            "intro": "Yon kalkilatris sou entènèt konbine HTML (estrikti), CSS (aparans), ak JavaScript (lojik) pou kreye yon zouti enteraktif ki fè kalkil an tan reyèl.",
+            "icon": "calculator",
+            "intro": "Kreye yon kalkilatris sou entènèt konbine HTML (estrikti), CSS (aparans), ak JavaScript (lojik kalkil) nan yon sèl pwojè konkrè, yon aplikasyon pratik ki konsolide tout konsèp aprann nan modil sa a.",
+            "theory": [
+              "Estrikti HTML gen ladan chan antre pou itilizatè a antre nimewo yo ('<input type=\"number\">'), bouton pou chak operasyon (adisyon, soustraksyon, elatriye), ak yon zòn pou afiche rezilta final la.",
+              "JavaScript 'koute' (listen) evènman klike sou bouton yo (atravè yon 'event listener') — lè yon bouton klike, yon fonksyon espesifik (gade leson anvan) rele pou fè kalkil korespondan an.",
+              "Fonksyon JavaScript li valè chan antre yo (souvan kòm tèks, konvèti an nimewo ak 'parseFloat()' oswa 'Number()'), fè kalkil apwopriye (adisyon, soustraksyon, elatriye selon bouton klike a), epi afiche rezilta a.",
+              "Jesyon erè debaz (tankou verifye si chan antre yo gen vrèman valè valab anvan kalkile, gade leson sou kondisyon) anpeche kòd la 'kraze' oswa bay rezilta san sans si itilizatè a antre done ensiy (egzanp tèks olye nimewo).",
+              "Sa a se yon ekzanp konkrè 'MVP' (gade Modil 17) — yon kalkilatris senp ak operasyon debaz (adisyon, soustraksyon, miltiplikasyon, divizyon) ka grandi pita ak plis fonksyonalite (memwa, operasyon plis avanse)."
+            ],
             "terms": [
               {
-                "term": "Evènman (event)",
-                "def": "Yon aksyon itilizatè fè (klike, tape) ki deklanche yon reyaksyon nan kòd la."
+                "term": "Event listener",
+                "def": "Mekanism JavaScript ki 'koute' yon aksyon itilizatè (tankou klike) pou deklannche yon fonksyon."
+              },
+              {
+                "term": "parseFloat()",
+                "def": "Fonksyon JavaScript ki konvèti yon tèks an nimewo desimal, nesesè paske chan antre bay tèks pa default."
               }
             ],
-            "example": "Lè itilizatè klike sou bouton \"=\" nan yon kalkilatris, yon evènman \"click\" deklanche yon fonksyon JavaScript ki kalkile ak afiche rezilta a.",
-            "summary": "Yon kalkilatris sou entènèt se yon bon pwojè pratik ki konbine toule twa teknoloji baz web devlopman an.",
-            "question": {
-              "q": "Kisa yon \"evènman\" (event) reprezante nan JavaScript?",
-              "options": [
-                "Yon aksyon itilizatè fè ki deklanche yon reyaksyon",
-                "Yon kalite fichye CSS",
-                "Yon adrès IP",
-                "Yon kategori imaj"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kalkilatris senp ak de chan antre ak yon bouton '+' ta itilize JavaScript pou li valè de chan yo, konvèti yo an nimewo ak parseFloat(), adisyone yo, epi afiche rezilta a nan yon zòn tèks dedye lè bouton an klike.\n\nEgzanp anplis: yon kalkilatris ki verifye si chan antre yo vid oswa gen tèks ki pa nimerik anvan eseye kalkile ka afiche yon mesaj erè klè ('Tanpri antre nimewo valab') olye bay yon rezilta konfizyon tankou 'NaN' (Not a Number).",
+            "pitfalls": [
+              "Eseye fè operasyon matematik dirèkteman sou valè chan antre yo san konvèti yo an nimewo (ak parseFloat oswa Number) anvan — JavaScript trete valè chan antre kòm tèks pa default, sa ka mennen nan konkatenasyon tèks olye adisyon matematik atann lan."
+            ],
+            "summary": "Yon kalkilatris sou entènèt konbine HTML (chan antre, bouton), CSS (aparans), ak JavaScript (lojik: event listener, konvèsyon nimewo, kalkil, afichaj rezilta); jesyon erè debaz anpeche konpòtman ensiy ak done itilizatè pa valab."
           }
         },
         {
@@ -7786,26 +7798,26 @@
           "title": "Kreye yon katalòg pwodwi.",
           "ready": true,
           "content": {
-            "icon": "html",
-            "intro": "Yon katalòg pwodwi afiche lis atik yon biznis vann, ak imaj, pri, ak deskripsyon pou chak, souvan ranje an griy pou fasil pou navige.",
+            "icon": "catalogsite",
+            "intro": "Kreye yon katalòg pwodwi sou entènèt aplike konsèp HTML/CSS/JavaScript yo nan yon kontèks biznis konkrè, konplemante konsèp katalòg Excel nou te wè nan Modil 22 ak yon vèsyon entènèt enteraktif.",
+            "theory": [
+              "Estrikti HTML tipikman repete yon 'gabarit' pou chak pwodui (imaj, non, pri, deskripsyon kout) nan yon konteneur ('div' oswa 'article'), itilizan CSS Grid oswa Flexbox (gade leson anvan yo) pou aranje plizyè pwodui kòrèkteman.",
+              "JavaScript ka ajoute enteraktivite — egzanp yon chan rechèch ki filtre pwodui an tan reyèl pandan itilizatè a tape, oswa bouton pou filtre pa kategori, amelyore eksperyans konpare ak yon lis estatik san enteraksyon.",
+              "Pou katalòg ak anpil pwodui, jenere HTML dinamikman soti nan yon lis done JavaScript (yon 'array' oswa 'object' ak enfòmasyon chak pwodui) pi efikas pase ekri HTML manyèlman pou chak pwodui separeman.",
+              "Imaj pwodui optimize (rezolisyon apwopriye, gade Modil 15 ak leson 198) kritik pou vitès chajman yon katalòg ak anpil imaj — yon katalòg ak imaj twò gwo ka chaje trè lantman, fristran vizitè yo.",
+              "Design responsive (gade leson 204) esansyèl pou yon katalòg, paske anpil kliyan ap gade l sou telefòn — yon gri pwodui ki adapte (3-4 kolòn sou òdinatè, 1-2 sou telefòn) amelyore eksperyans sou tout aparèy."
+            ],
             "terms": [
               {
-                "term": "Katalòg pwodwi",
-                "def": "Yon lis vizyèl atik yon biznis ofri, ak imaj, pri, ak deskripsyon."
+                "term": "Gabarit pwodui",
+                "def": "Estrikti HTML repete pou chak atik nan yon katalòg, ak imaj/non/pri nan yon fòma konsistan."
               }
             ],
-            "example": "Yon boutik sou entènèt ka itilize CSS Grid pou afiche 20 pwodwi an 4 kolòn, chak kat pwodwi ak foto, non, ak pri.",
-            "summary": "Yon katalòg pwodwi byen konsevwa fè kliyan jwenn e konpare atik yo ap gade yo fasilman.",
-            "question": {
-              "q": "Ki eleman yo souvan mete nan yon kat pwodwi nan yon katalòg?",
-              "options": [
-                "Imaj, non, ak pri atik la",
-                "Adrès IP sèvè a",
-                "Istorik navigasyon itilizatè a",
-                "Kòd sous HTML la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis ak 20 pwodui ta ka kreye yon katalòg HTML/CSS/JS senp ak yon gri Grid (3 kolòn), chak pwodui ak yon imaj, non, ak pri, ak yon chan rechèch JavaScript ki filtre pwodui an tan reyèl pandan kliyan an tape.\n\nEgzanp anplis: yon katalòg ki jenere kat pwodui dinamikman soti nan yon lis JavaScript ('const pwodui = [{non: \"...\", pri: ...}, ...]') ka fasilman ajoute nouvo pwodui senpleman ajoute yon antre nan lis la, olye ekri nouvo HTML manyèlman chak fwa.",
+            "pitfalls": [
+              "Ekri HTML manyèlman pou chak pwodui endividyèlman (olye jenere yo dinamikman soti nan done JavaScript) pou yon katalòg ak anpil pwodui — sa mande travay repetitif konsiderab e difisil pou mete ajou lè pwodui chanje souvan."
+            ],
+            "summary": "Yon katalòg pwodwi sou entènèt konbine HTML (gabarit pwodui), CSS Grid/Flexbox (aranjman responsive), ak JavaScript (rechèch/filtraj enteraktif, jenerasyon dinamik soti nan done); optimizasyon imaj ak design responsive kritik pou eksperyans sou tout aparèy."
           }
         },
         {
@@ -7813,30 +7825,30 @@
           "title": "Pibliye yon sit sou GitHub Pages.",
           "ready": true,
           "content": {
-            "icon": "hosting",
-            "intro": "GitHub Pages se yon sèvis gratis ki pèmèt ou pibliye yon sit statik (HTML/CSS/JS) dirèkteman soti nan yon depo GitHub, ak yon lyen piblik tout moun ka vizite.",
+            "icon": "githubpages",
+            "intro": "GitHub Pages ofri yon fason gratis e senp pou pibliye yon sit entènèt estatik (HTML/CSS/JavaScript) an liy, transfòmman fichye lokal sou yon òdinatè an yon sit vivan ak yon URL pataje ak lemonn antye.",
+            "theory": [
+              "GitHub Pages sèvi dirèkteman kontni yon repo GitHub kòm yon sit entènèt — senpleman ajoute yon fichye 'index.html' (ak lòt fichye sit la) nan yon repo epi aktive GitHub Pages nan paramèt repo a piblikasyon an fèt otomatikman.",
+              "Chak fwa yon chanjman mete (push) nan repo a (gade konsèp git/GitHub itilize toutan Dam's Tech nan pwosesis travay), sit la mete ajou otomatikman apre kèk minit, san bezwen okenn pwosesis piblikasyon separe manyèl.",
+              "URL default GitHub Pages swiv yon fòma estanda (egzanp 'non-itilizatè.github.io/non-repo'), men yon non domèn pèsonalize (egzanp 'monsit.com') ka konfigire si yon moun posede yon non domèn epi konekte l ak GitHub Pages.",
+              "Limit GitHub Pages: li sèvi sèlman kontni estatik (HTML/CSS/JS ki pa mande yon backend/sèvè aktif, gade Modil 17) — pwojè ki mande lojik sèvè (bazdone, trètman fòm, gade leson 199) mande yon lòt solisyon deplwaman tankou Cloudflare Workers (itilize pou Dam's Tech).",
+              "GitHub Pages patikilyèman itil pou pòtfolyo pèsonèl (gade Modil 20), dokimantasyon pwojè, oswa demonstrasyon senp, ofri yon fason gratis ak pwofesyonèl pataje travay san depans ospitaj chè."
+            ],
             "terms": [
               {
                 "term": "GitHub Pages",
-                "def": "Sèvis ebèjman gratis pou sit entènèt statik, dirèkteman nan yon depo GitHub."
+                "def": "Sèvis gratis GitHub ki sèvi kontni yon repo kòm yon sit entènèt estatik piblik."
               },
               {
-                "term": "Depo (repository)",
-                "def": "Yon espas sou GitHub kote kòd yon pwojè estoke."
+                "term": "Sit estatik",
+                "def": "Sit HTML/CSS/JS san bezwen backend/sèvè aktif — kontrèman ak aplikasyon ki mande trètman sèvè."
               }
             ],
-            "example": "Apre w fin bati yon sit HTML senp, ou ka aktive GitHub Pages nan paramèt depo a, e sit la vin aksesib sou yon lyen tankou monnon.github.io.",
-            "summary": "GitHub Pages fè l posib pou nenpòt moun pibliye yon sit entènèt gratis, san bezwen peye pou ebèjman.",
-            "question": {
-              "q": "Ki kalite sit GitHub Pages ka ebèje gratis?",
-              "options": [
-                "Sit statik (HTML/CSS/JS)",
-                "Sèlman aplikasyon mobil",
-                "Bazdone gwo echèl",
-                "Videyo HD sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun ki fini yon pòtfolyo senp (gade Modil 20, leson 143) ka pibliye l gratis sou GitHub Pages, jwenn yon URL pataje ('jan.github.io/pòtfolyo') ke yo ka mete sou CV yo oswa pataje ak anplwayè potansyèl.\n\nEgzanp anplis: yon moun k ap aprann devlopman web ka pibliye chak pwojè pratik (kalkilatris, katalòg pwodwi, gade leson anvan yo) sou GitHub Pages separe, kreye yon koleksyon egzanp travay vizib piblikman san okenn depans.",
+            "pitfalls": [
+              "Eseye pibliye yon pwojè ki mande lojik backend (tretman fòm kontak reyèl, bazdone) dirèkteman sou GitHub Pages san konprann limit li (sèlman kontni estatik) — sa pwojè a pa ap fonksyone konplètman, mande yon solisyon deplwaman altènatif pou pati backend la."
+            ],
+            "summary": "GitHub Pages sèvi kontni yon repo GitHub kòm yon sit entènèt estatik gratis, mete ajou otomatikman chak push; ideyal pou pòtfolyo, demonstrasyon, ak pwojè san backend; limite a kontni estatik, pwojè ak lojik sèvè mande yon lòt solisyon deplwaman."
           }
         }
       ]
