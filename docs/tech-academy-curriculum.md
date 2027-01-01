@@ -51,7 +51,9 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 > - ✅ **Modil 20 — Karyè ak inovasyon teknolojik** (10 leson): deja nan
 >   nouvo fòma v2 a, ~2,400 karaktè an mwayèn pou chak leson. Sa fini
 >   tout Modil 11-20 (gwoup 10-leson yo).
-> - ⏳ **Modil 21-30** (150 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 21 — Word ak dokiman pwofesyonèl** (15 leson): deja nan
+>   nouvo fòma v2 a, ~2,250 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 22-30** (135 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >

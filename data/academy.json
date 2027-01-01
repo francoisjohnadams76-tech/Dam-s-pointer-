@@ -6043,30 +6043,30 @@
           "title": "Kreye yon lèt administratif.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Yon lèt administratif swiv yon estrikti fòmèl presi (dat, destinatè, objè, kò, siyati) ki fè l rekonèt kòm yon dokiman ofisyèl serye.",
+            "icon": "letter",
+            "intro": "Yon lèt administratif byen fòmate kominike pwofesyonalis ak serye, kit se pou yon demand ofisyèl, yon plent, oswa yon korespondans biznis — konprann estrikti estanda li ede kreye dokiman ki kominike efikasman e ki pran oserye.",
+            "theory": [
+              "Yon lèt administratif estanda gen yon estrikti rekonèt: antèt (enfòmasyon ekspeditè), dat, enfòmasyon destinatè, objè lèt la (yon fraz kout ki rezime sijè a), kò lèt la, ak fòmil politès fen (egzanp 'Resevwa, Mesye/Madam, ekspresyon salitasyon mwen yo').",
+              "Objè lèt la (subject line) kritik — li pèmèt destinatè a konprann rapidman sijè lèt la san bezwen li tout kò a, espesyalman enpòtan nan kontèks administratif kote anpil lèt yo trete chak jou.",
+              "Ton pwofesyonèl ak respektye (menm pou yon plent oswa yon demand iject) amelyore chans resevwa yon repons pozitif — yon lèt ekri ak frustrasyon vizib souvan mwens efikas pase youn ki rete pwofesyonèl men klè sou pwoblèm nan.",
+              "Zouti trètman tèks modèn (tankou Word) ofri modèl (templates) prekonstwi pou lèt administratif ki swiv konvansyon estanda yo, ekonomize tan e asire yon fòma apwopriye san bezwen rekòmanse estrikti a chak fwa.",
+              "Relèkti anvan voye (verifye òtograf, gramè, ak egzatitid enfòmasyon tankou dat ak non) kritik — yon lèt administratif ak erè ka diminye kredibilite mesaj la, menm si kontni a fondalnatal kòrèk."
+            ],
             "terms": [
               {
-                "term": "Objè (sijè lèt la)",
-                "def": "Yon ti liy kout ki rezime poukisa w ap ekri lèt la."
+                "term": "Objè (Subject line)",
+                "def": "Fraz kout ki rezime sijè yon lèt, pèmèt destinatè a konprann rapidman poukisa lèt la voye."
               },
               {
-                "term": "Fòmil politès",
-                "def": "Fraz estanda pou kòmanse/fini yon lèt fòmèl respektye."
+                "term": "Modèl (Template)",
+                "def": "Dokiman prekonstwi ki swiv yon estrikti estanda, ekonomize tan kreyasyon dokiman nouvo."
               }
             ],
-            "example": "Yon lèt pou mande yon sètifika travay dwe gen dat, non/tit destinatè a, yon objè klè (\"Demann sètifika travay\"), ak yon siyati konplè.",
-            "summary": "Yon lèt administratif byen estriktire (dat, objè, kò, siyati) parèt pwofesyonèl e fasil pou trete.",
-            "question": {
-              "q": "Kisa \"objè\" yon lèt administratif reprezante?",
-              "options": [
-                "Yon rezime kout sou poukisa w ap ekri lèt la",
-                "Non moun ki resevwa lèt la",
-                "Dat lèt la ekri",
-                "Siyati moun k ap ekri a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap ekri yon lèt demand sètifika ta itilize yon objè klè tankou 'Demand Sètifika Rezidans', epi swiv estrikti estanda a (antèt, dat, destinatè, kò, fòmil politès) pou yon lèt ki parèt pwofesyonèl e konplè.\n\nEgzanp anplis: yon lèt plent ekri ak yon ton frustrasyon vizib ('Sa fè twò lontan m ap tann, sa pa nòmal ditou!') souvan resevwa mwens atansyon pozitif pase yon lèt ki eksprime menm frustrasyon an men ak yon ton pwofesyonèl e respektye.",
+            "pitfalls": [
+              "Voye yon lèt administratif san relekti final pou erè òtograf, gramè, oswa enfòmasyon enkòrèk (dat, non) — erè sa yo ka diminye kredibilite mesaj la menm si kontni fondalnatal la kòrèk."
+            ],
+            "summary": "Yon lèt administratif swiv yon estrikti estanda (antèt, dat, destinatè, objè klè, kò, fòmil politès), kenbe yon ton pwofesyonèl menm pou plent, itilize modèl pou efikasite, e mande relekti final anvan voye pou evite erè ki diminye kredibilite."
           }
         },
         {
@@ -6074,30 +6074,30 @@
           "title": "Prepare yon rapò pwofesyonèl.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Yon rapò pwofesyonèl byen prepare gen yon estrikti klè: entwodiksyon, kò ak seksyon, ak konklizyon — ki fè l fasil pou swiv menm pou yon lektè prese.",
+            "icon": "report",
+            "intro": "Yon rapò pwofesyonèl kominike enfòmasyon, analiz, oswa rekòmandasyon bay yon odyans espesifik nan yon fòma estriktire e fasil swiv — yon zouti kominikasyon esansyèl nan prèske nenpòt kontèks travay oswa biznis.",
+            "theory": [
+              "Yon rapò byen estriktire gen sektyon klè: yon entwodiksyon (ki prezante objektif rapò a), yon kò (ki prezante done, analiz, oswa konstatasyon yo), ak yon konklizyon (ki rezime pwen kle ak si aplikab, rekòmandasyon).",
+              "Yon rezime egzekitif (executive summary, souvan yon paragraf oswa de nan kòmansman) pèmèt lektè okipe yo sezi pwen prensipal yo rapidman san li tout rapò a, patikilyèman itil pou lidè ki gen tan limite.",
+              "Itilizasyon tab, gwafik, ak lis (olye paragraf dans plen ak enfòmasyon) amelyore lizibilite ak konpreyansyon rapid, espesyalman pou done nimerik ki pi fasil konprann vizyèlman (gade leson sou dashboard/vizyalizasyon).",
+              "Sitasyon sous (lè rapò a itilize enfòmasyon/done ki soti nan lòt plas) bay kredibilite e pèmèt lektè yo verifye enfòmasyon si yo vle, yon pratik ki montre rigè ak transparans nan travay la.",
+              "Fòmataj konsistan (menm style tit, menm polis, espas konsistan) atravè tout dokiman an kreye yon aparans pwofesyonèl e fasilite lekti, olye yon melanj style diferan ki ka parèt dezòganize."
+            ],
             "terms": [
               {
-                "term": "Plan rapò",
-                "def": "Lis seksyon prensipal yon rapò ap genyen, deside anvan w kòmanse ekri."
+                "term": "Rezime egzekitif",
+                "def": "Yon oswa de paragraf nan kòmansman yon rapò ki rezime pwen prensipal yo pou lekti rapid."
               },
               {
-                "term": "Rezime egzekitif",
-                "def": "Yon kout paragraf nan kòmansman ki rezime pwen prensipal rapò a."
+                "term": "Sitasyon sous",
+                "def": "Referans ki montre ki kote enfòmasyon/done nan yon rapò soti, bay kredibilite ak transparans."
               }
             ],
-            "example": "Yon rapò sou aktivite yon mwa ta ka gen: rezime egzekitif, rezilta prensipal, defi rankontre, ak rekòmandasyon — chak nan pwòp seksyon.",
-            "summary": "Yon bon rapò swiv yon plan klè, ak yon rezime ki pèmèt konprann pwen kle yo san li tout dokiman an.",
-            "question": {
-              "q": "Ki wòl yon \"rezime egzekitif\" jwe nan yon rapò?",
-              "options": [
-                "Li rezime pwen prensipal yo pou lektè prese",
-                "Li ranplase tout rès rapò a",
-                "Li se sèlman tit rapò a",
-                "Li gen lis moun ki patisipe yo sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon rapò sou pèfòmans vant yon biznis ta kòmanse ak yon rezime egzekitif kout ('Vant ogmante 15% mwa sa a'), swiv pa done detaye ak gwafik, epi fini ak rekòmandasyon konkrè pou mwa k ap vini an.\n\nEgzanp anplis: yon rapò ki prezante tout done nimerik yo nan gwo paragraf tèks (san tab oswa gwafik) pi difisil pou lektè konprann rapidman pase menm done yo prezante nan yon tab byen òganize oswa yon gwafik senp.",
+            "pitfalls": [
+              "Kreye yon rapò san rezime egzekitif kout pou lektè okipe yo — moun ki gen sèlman kèk minit pou li rapò a ka pèdi enfòmasyon kle yo si yo oblije chèche nan tout dokiman an pou jwenn pwen prensipal yo."
+            ],
+            "summary": "Yon rapò pwofesyonèl estriktire ak entwodiksyon, kò, ak konklizyon, kòmanse ak yon rezime egzekitif pou lekti rapid, itilize tab/gwafik pou klè, site sous pou kredibilite, ak kenbe fòmataj konsistan pou yon aparans pwofesyonèl."
           }
         },
         {
@@ -6105,30 +6105,26 @@
           "title": "Kreye yon paj kouvèti.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Yon paj kouvèti byen fèt bay premye enpresyon pwofesyonèl yon dokiman — tit, non otè, dat, e pafwa logo, byen senn sou yon paj apa.",
+            "icon": "coverpage",
+            "intro": "Yon paj kouvèti bay yon dokiman long (rapò, tèz, pwopozisyon) yon premye enpresyon pwofesyonèl e fasilite idantifikasyon rapid kontni dokiman an anvan menm li kòmanse li l.",
+            "theory": [
+              "Eleman estanda yon paj kouvèti enkli: tit dokiman an, non otè(zantan), non enstitisyon (si aplikab), dat, ak pafwa yon logo oswa imaj reprezantatif — tout enfòmasyon ki idantifye dokiman an imedyatman.",
+              "Zouti trètman tèks modèn ofri modèl paj kouvèti prekonstwi ki ka senpleman ranpli ak enfòmasyon espesifik yon dokiman, ekonomize tan konsepsyon e asire yon rezilta pwofesyonèl san bezwen konpetans konsepsyon grafik avanse.",
+              "Chwa vizyèl (koulè, polis, aranjman) yon paj kouvèti ta dwe matche ak kontèks dokiman an — yon paj kouvèti trè koloré e dekore ka apwopriye pou yon pwojè kreyatif men mwens pou yon rapò finansye pwofesyonèl serye.",
+              "Konsistans ant paj kouvèti a ak rès dokiman an (menm koulè, menm style polis) kreye yon eksperyans koyeran, olye yon paj kouvèti ki sanble soti nan yon lòt dokiman konplètman diferan de rès la.",
+              "Pou dokiman long ak plizyè sektyon (gade leson annapre sou tab matyè), yon paj kouvèti byen fèt konplemante yon tab matyè otomatik pou bay lektè yo yon premye vi klè sou estrikti ak kontni dokiman an."
+            ],
             "terms": [
               {
-                "term": "Paj kouvèti",
-                "def": "Premye paj yon dokiman, ak tit ak enfòmasyon debaz, san kò tèks la."
-              },
-              {
-                "term": "Mizanpaj santre",
-                "def": "Fason eleman yo pozisyone nan mitan paj la pou yon bèl aparans."
+                "term": "Paj kouvèti (Cover page)",
+                "def": "Premye paj yon dokiman ki idantifye tit, otè, ak dat, bay yon premye enpresyon pwofesyonèl."
               }
             ],
-            "example": "Yon rapò pwojè pou yon kliyan ta dwe gen yon paj kouvèti ak tit pwojè a, non ekip la, ak dat — anvan menm kòmanse kò rapò a.",
-            "summary": "Yon paj kouvèti senp e byen aliye bay yon dokiman yon ton pwofesyonèl depi premye paj la.",
-            "question": {
-              "q": "Kisa yon paj kouvèti dwe genyen prensipalman?",
-              "options": [
-                "Tit, non otè/ekip, ak dat",
-                "Tout kò tèks rapò a",
-                "Sèlman imaj san tèks",
-                "Lis tout referans yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon tèz elèv ak yon paj kouvèti klè (tit pwojè, non elèv, non lekòl, dat) parèt pi pwofesyonèl e fasil idantifye pase yon dokiman ki kòmanse dirèkteman ak kontni san okenn paj idantifikasyon.\n\nEgzanp anplis: yon biznis ki prepare yon pwopozisyon pou yon kliyan ta chwazi yon paj kouvèti sobèr ak koulè mak biznis la (pou konsistans ak branding), olye yon style trè dekore ki pa matche ak ton pwofesyonèl pwopozisyon an.",
+            "pitfalls": [
+              "Chwazi yon design paj kouvèti ki pa matche ak ton oswa kontèks dokiman an (egzanp trè kolore pou yon rapò finansye serye) — sa ka kreye yon premye enpresyon ki pa koyeran ak rès kontni dokiman an."
+            ],
+            "summary": "Yon paj kouvèti bay yon premye enpresyon pwofesyonèl ak idantifikasyon rapid yon dokiman long, ak eleman estanda (tit, otè, dat); chwazi yon design ki matche kontèks dokiman an ak rete konsistan ak rès dokiman an."
           }
         },
         {
@@ -6136,30 +6132,26 @@
           "title": "Mete nimewo paj nan yon dokiman.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Mete nimewo paj otomatikman nan yon dokiman ede lektè yo navige e site yon pati espesifik pandan yon diskisyon oswa revizyon.",
+            "icon": "pagenumber",
+            "intro": "Nimewo paj fasilite referans ak navigasyon nan yon dokiman long — yon ti detay teknik senp men ki fè yon diferans enpòtan nan itilizabilite pwofesyonèl nenpòt dokiman ak plis pase kèk paj.",
+            "theory": [
+              "Zouti trètman tèks modèn ofri fonksyonalite nimewotasyon paj otomatik — yon fwa konfigire, chak nouvo paj ki ajoute oswa retire otomatikman ajiste nimewo yo san bezwen modifye manyèlman chak paj endividyèlman.",
+              "Pozisyon nimewo paj (anba, anwo, goch, dwat, oswa sant) se yon chwa konsepsyon ki depann de style dokiman an — majorite dokiman pwofesyonèl itilize yon pozisyon konsistan (souvan anba dwat oswa sant) nan tout dokiman an.",
+              "Eksklizyon nimewo paj sou sèten paj espesifik (tankou paj kouvèti a, ki pa konte souvan nan nimewotasyon vizib) mande yon konfigirasyon espesyal men posib nan zouti trètman tèks modèn yo.",
+              "Pou dokiman trè long ak plizyè sektyon (egzanp chapit yon liv), nimewotasyon ka ajiste pou kòmanse fre nan chak sektyon (1, 2, 3... pou chak chapit) olye kontinye nimewotasyon lineyè nan tout dokiman an.",
+              "Referans a nimewo paj nan yon tab matyè (gade leson annapre) oswa nan tèks dokiman an ('gade paj 15 pou plis detay') depann konplètman de nimewotasyon paj kòrèk ak ajou pou rete valab lè dokiman an modifye."
+            ],
             "terms": [
               {
-                "term": "Pye paj (footer)",
-                "def": "Zòn anba chak paj kote nimewo paj la souvan parèt."
-              },
-              {
                 "term": "Nimewotasyon otomatik",
-                "def": "Fonksyon Word ki ajoute/ajiste nimewo paj yo otomatikman lè dokiman an chanje."
+                "def": "Fonksyonalite ki ajiste nimewo paj otomatikman lè paj ajoute oswa retire nan yon dokiman."
               }
             ],
-            "example": "Nan yon rapò 20 paj, nimewo paj yo pèmèt yon lektè di \"gade paj 12\" pandan yon reyinyon, san konfizyon sou ki paj y ap pale de li.",
-            "summary": "Nimewotasyon otomatik fasilite referans ak navigasyon nan yon dokiman long.",
-            "question": {
-              "q": "Poukisa nimewo paj itil nan yon dokiman long?",
-              "options": [
-                "Yo fasilite referans ak navigasyon pou lektè yo",
-                "Yo chanje koulè dokiman an",
-                "Yo ranplase bezwen yon tit",
-                "Yo diminye gwosè fichye a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon rapò 20 paj ak nimewotasyon otomatik konfigire kòrèkteman kontinye montre nimewo kòrèk yo menm apre otè a ajoute 3 nouvo paj nan mitan dokiman an, san bezwen ajiste okenn nimewo manyèlman.\n\nEgzanp anplis: yon moun ki tape manyèlman '1', '2', '3' sou chak paj (olye itilize fonksyonalite otomatik la) oblije reparanimewote tout paj apre si yo ajoute oswa retire yon sèl paj nan mitan dokiman an, yon pwosesis long e siye a erè.",
+            "pitfalls": [
+              "Tape nimewo paj manyèlman olye itilize fonksyonalite nimewotasyon otomatik zouti a ofri — sa kreye yon pwoblèm konsiderab si dokiman an modifye pita, mande reparanimewote tout bagay manyèlman ankò."
+            ],
+            "summary": "Nimewotasyon paj otomatik fasilite referans ak navigasyon nan dokiman long, ajiste otomatikman lè paj chanje; konfigirasyon pèmèt eksklizyon sou sèten paj (kouvèti) ak rekòmansman pa sektyon pou dokiman trè long ak chapit."
           }
         },
         {
@@ -6167,30 +6159,30 @@
           "title": "Kreye yon tab matyè otomatik.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Yon tab matyè otomatik lis tout gwo seksyon yon dokiman ak nimewo paj yo, e li ajou tèt li lè w ajoute/retire kontni — li itilize tit ou te make nan dokiman an.",
+            "icon": "toc",
+            "intro": "Yon tab matyè otomatik jenere ak swiv estrikti tit yon dokiman pou kreye yon navigasyon rapid ak ajou, san bezwen rebati l manyèlman chak fwa kontni dokiman an chanje.",
+            "theory": [
+              "Yon tab matyè otomatik fonksyone lè otè a itilize style tit (Heading 1, Heading 2, elatriye) nan zouti trètman tèks la pou idantifye sektyon ak sou-sektyon — zouti a detekte tit sa yo e jenere tab matyè a ak nimewo paj kòrèk otomatikman.",
+              "Avantaj prensipal otomatizasyon sa a se mizajou fasil — si yon sektyon ajoute, retire, oswa deplase, yon sèl kòmand 'aktyalize tab matyè' ajiste tout enfòmasyon (tit ak nimewo paj) san bezwen modifye manyèlman chak antre.",
+              "Yerachi tit yo (Heading 1 pou sektyon prensipal, Heading 2 pou sou-sektyon, elatriye) kreye yon tab matyè ak endentasyon vizyèl ki reflete estrikti ak òganizasyon lojik dokiman an.",
+              "Yon tab matyè fèt manyèlman (tape chak tit ak nimewo paj a lamen) ka sanble fonksyone okòmansman, men vin yon chaj siyifikativman lè dokiman an modifye, paske chak chanjman mande verifye ak korije tout antre yo manyèlman.",
+              "Pou dokiman dijital (PDF, sou yon sit entènèt), antre tab matyè yo souvan ka klike dirèkteman pou ale nan sektyon sa a, yon fonksyonalite siplemantè ki mande itilizasyon bon style tit depi kòmansman kreyasyon dokiman an."
+            ],
             "terms": [
               {
-                "term": "Tab matyè (table of contents)",
-                "def": "Lis seksyon yon dokiman ak nimewo paj yo, souvan nan kòmansman."
+                "term": "Style tit (Heading style)",
+                "def": "Fòmataj espesyal ki idantifye yon tit/sou-tit, esansyèl pou jenerasyon tab matyè otomatik."
               },
               {
-                "term": "Estil tit (heading style)",
-                "def": "Fòma espesyal ou aplike sou tit yo pou Word rekonèt yo otomatikman."
+                "term": "Aktyalizasyon tab matyè",
+                "def": "Kòmand ki ajiste otomatikman tit ak nimewo paj yon tab matyè apre chanjman nan dokiman an."
               }
             ],
-            "example": "Si w make chak gwo tit ak estil \"Tit 1\" nan Word, lojisyèl la ka jenere yon tab matyè konplè otomatikman, san w pa bezwen tape l alamen.",
-            "summary": "Itilize estil tit kòrèkteman pèmèt Word jenere e mete ajou tab matyè a otomatikman.",
-            "question": {
-              "q": "Kisa Word bezwen pou jenere yon tab matyè otomatik?",
-              "options": [
-                "Tit yo make ak yon estil tit espesyal",
-                "Yon kat grafik pwisan",
-                "Yon koneksyon entènèt",
-                "Yon kle USB"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon otè ki itilize style 'Heading 1' pou chak tit chapit ak 'Heading 2' pou sou-sektyon nan yon liv long ka jenere yon tab matyè konplè an kèk segonn, ki aktyalize otomatikman chak fwa yo ajoute oswa reyòganize chapit yo.\n\nEgzanp anplis: yon moun ki tape yon tab matyè manyèlman pou yon dokiman 50 paj oblije korije tout nimewo paj yo si yo ajoute yon sèl paragraf nan mitan dokiman an ki deplase tout kontni apre li, pandan yon tab matyè otomatik jis bezwen yon sèl kòmand aktyalizasyon.",
+            "pitfalls": [
+              "Fòmate tit ak sou-tit manyèlman (gwosè polis, bold) san itilize vrè style tit entegre zouti a (Heading 1, Heading 2) — sa anpeche jenerasyon otomatik tab matyè a, ki mande style espesifik sa yo pou fonksyone."
+            ],
+            "summary": "Yon tab matyè otomatik mande itilizasyon style tit entegre (Heading 1, 2, elatriye) nan zouti trètman tèks la, epi jenere ak aktyalize tab matyè a otomatikman; pi efikas e fyab pase tape manyèlman, patikilyèman pou dokiman ki chanje souvan."
           }
         },
         {
@@ -6198,30 +6190,30 @@
           "title": "Mete imaj ak tèks ansanm.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Konbine imaj ak tèks byen (pozisyon, gwosè, espas) fè yon dokiman pi klè e pi atiran, olye kite imaj yo gaye san lojik.",
+            "icon": "textimage",
+            "intro": "Konbine imaj ak tèks efikas nan yon dokiman amelyore konpreyansyon ak angajman lektè — yon konpetans debaz nesesè pou kreye dokiman pwofesyonèl vizyèlman atiran ak enfòmatif.",
+            "theory": [
+              "Pozisyon yon imaj relatif a tèks ki antoure l (tèks ki antoure imaj la, tèks anwo/anba sèlman, oswa imaj ak tèks sou kote) afekte aparans final dokiman an — zouti modèn ofri divès opsyon 'wrapping' pou kontwole sa.",
+              "Tay ak rezolisyon imaj (gade Modil 15) enpòtan pou dokiman ki pral enprime — yon imaj ba rezolisyon ki parèt byen sou ekran ka parèt pikse lè enprime, patikilyèman si dokiman an agrandi imaj la pi gwo pase tay orijinal li.",
+              "Lejann (caption, yon kout tèks deskriptif anba oswa akote yon imaj) ede lektè yo konprann sa imaj la montre, patikilyèman itil pou gwafik oswa dyagram ki ka pa imedyatman evidan san kontèks siplemantè.",
+              "Alignman ak espasman konsistan ant imaj ak tèks atravè tout dokiman an kreye yon aparans pwofesyonèl òganize, olye pozisyonman ale-vini ki fè dokiman an parèt dezòganize oswa amatè.",
+              "Atansyon a dwa otè (copyright) enpòtan lè itilize imaj ki pa pwòp travay moun k ap kreye dokiman an — itilize imaj pwòp, imaj domèn piblik, oswa imaj ak lisans apwopriye evite pwoblèm legal potansyèl."
+            ],
             "terms": [
               {
-                "term": "Anvlopman tèks (text wrap)",
-                "def": "Fason tèks la ajiste l otou yon imaj — anwo/anba, otou, elatriye."
+                "term": "Tèks wrapping",
+                "def": "Opsyon ki kontwole kijan tèks pozisyone relatif a yon imaj ensere nan yon dokiman."
               },
               {
-                "term": "Lejann (caption)",
-                "def": "Yon ti tèks anba yon imaj ki eksplike sa l montre."
+                "term": "Lejann (Caption)",
+                "def": "Kout tèks deskriptif ki akonpaye yon imaj, ede lektè konprann sa li montre."
               }
             ],
-            "example": "Yon rapò ki montre yon grafik ta dwe mete yon lejann anba l (\"Grafik 1: Lavant pa mwa\") pou lektè a konprann rapid sa l ap gade.",
-            "summary": "Bon pozisyonman imaj ak lejann klè fè yon dokiman pi fasil pou konprann vizyèlman.",
-            "question": {
-              "q": "Kisa yon \"lejann\" anba yon imaj fè?",
-              "options": [
-                "Li eksplike/idantifye sa imaj la montre",
-                "Li chanje koulè imaj la",
-                "Li efase imaj la",
-                "Li ogmante rezolisyon imaj la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon rapò teknik ak yon dyagram ki gen yon lejann klè ('Figi 1: Estrikti bazdone pwojè a') ede lektè yo konprann imaj la imedyatman, pandan menm dyagram san lejann ka kite lektè yo konfonn sou sa li vrèman reprezante.\n\nEgzanp anplis: yon dokiman ki itilize yon ti imaj tire de entènèt ak rezolisyon ba, epi agrandi l pou ranpli yon paj konplè, ka parèt pikse ak amatè lè enprime, menm si menm imaj la te parèt byen sou ekran lòdinatè a.",
+            "pitfalls": [
+              "Agrandi yon imaj ba rezolisyon (tire de entènèt, pa egzanp) pi lwen pase tay orijinal li nan yon dokiman ki pral enprime — sa pwodwi yon rezilta pikse e mwens pwofesyonèl, menm si imaj la parèt byen sou ekran."
+            ],
+            "summary": "Konbine imaj ak tèks efikas mande konsidere pozisyon (wrapping), rezolisyon apwopriye (patikilyèman pou enpresyon), lejann klè, alignman konsistan, ak respè dwa otè — tout sa kontribye yon dokiman pwofesyonèl e fasil konprann."
           }
         },
         {
@@ -6229,30 +6221,30 @@
           "title": "Kreye yon modèl fakti.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Yon modèl fakti reyitilizab gen tout chan estanda (dat, kliyan, atik, pri, total) deja fòmate, pou ou jis ranpli enfòmasyon chak fwa san rekreye dokiman an de zewo.",
+            "icon": "invoice",
+            "intro": "Yon modèl fakti byen fèt fasilite kreyasyon fakti konsistan e pwofesyonèl pou yon biznis, elimine bezwen rekòmanse estrikti a chak fwa yon nouvo fakti nesesè.",
+            "theory": [
+              "Yon fakti estanda enkli: enfòmasyon biznis la (non, adrès, kontak), enfòmasyon kliyan an, yon nimewo fakti inik, dat, lis atik/sèvis ak pri respektif yo, total, ak enfòmasyon peman (kijan/kilè peye).",
+              "Yon modèl (template) reyitilizab pèmèt senpleman chanje enfòmasyon espesifik (kliyan, atik, pri) pou chak nouvo fakti, olye rekreye tout estrikti a chak fwa — ekonomize tan konsiderableman pou biznis ak anpil fakti pou kreye.",
+              "Nimewotasyon sistematik fakti yo (yon nimewo inik ak sekans pou chak fakti, egzanp FACT-2027-001) fasilite swiv ak referans pita, espesyalman enpòtan pou kontabilite ak rezolisyon disput potansyèl.",
+              "Kalkil otomatik (si modèl la kreye ak yon zouti ki sipòte fòmil, tankou Excel) redui risk erè nan kalkil total, taks, oswa rabè, konpare ak kalkil manyèl ki ka gen erè imen.",
+              "Konsistans vizyèl (logo, koulè, fòma) atravè tout fakti yon biznis ranfòse idantite mak la e parèt plis pwofesyonèl pase fakti ki chanje aparans chak fwa san okenn konsistans."
+            ],
             "terms": [
               {
-                "term": "Modèl (template)",
-                "def": "Yon dokiman pre-fòmate ou ka reyitilize plizyè fwa, chanje sèlman kontni an."
+                "term": "Nimewo fakti",
+                "def": "Idantifyan inik ak sekans ki asiyen a chak fakti, fasilite swiv ak referans pita."
               },
               {
-                "term": "Chan varyab",
-                "def": "Pati nan modèl la ki chanje chak fwa (dat, non kliyan, montan)."
+                "term": "Modèl reyitilizab",
+                "def": "Dokiman prekonstwi ak estrikti fiks, kote sèlman detay espesifik chanje chak fwa."
               }
             ],
-            "example": "Yon ti biznis ki itilize yon modèl fakti fiks sove tan chak fwa l vann yon bagay — li jis chanje non kliyan, atik, ak pri.",
-            "summary": "Yon modèl fakti byen fèt akselere travay repetitif e kenbe yon aparans konsistan ak pwofesyonèl.",
-            "question": {
-              "q": "Ki avantaj yon modèl fakti reyitilizab genyen?",
-              "options": [
-                "Li sove tan, w ap jis ranpli chan ki chanje yo",
-                "Li ranplase bezwen konnen pri yo",
-                "Li efase bezwen siyen fakti a",
-                "Li chanje non biznis la chak fwa"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis ki kreye yon modèl fakti yon sèl fwa (ak logo, enfòmasyon biznis, ak estrikti kalkil otomatik si nan Excel) ka jenere nouvo fakti an kèk minit pou chak nouvo vant, olye pase 20-30 minit rekreye tout estrikti a chak fwa.\n\nEgzanp anplis: yon biznis ki itilize nimewotasyon sistematik (FACT-001, FACT-002...) ka rapidman jwenn ak referans yon fakti espesifik lè yon kliyan mande yon kopi, olye chèche nan tout dosye san okenn sistèm klè pou idantifye yo.",
+            "pitfalls": [
+              "Kreye chak fakti soti nan zewo san modèl reyitilizab — sa pa sèlman pèdi tan, men ogmante risk enkonsistans (fòma diferan chak fwa) ak erè kalkil ki ka rive lè w rekalkile manyèlman chak fwa."
+            ],
+            "summary": "Yon modèl fakti reyitilizab ak enfòmasyon biznis, nimewotasyon sistematik, ak kalkil otomatik (si posib) ekonomize tan e redui erè pou chak nouvo fakti; konsistans vizyèl atravè tout fakti yo ranfòse idantite pwofesyonèl biznis la."
           }
         },
         {
@@ -6260,30 +6252,30 @@
           "title": "Prepare yon kontra sou Word.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Yon kontra ekri sou Word dwe klè sou kondisyon toude pati antann yo — dat, montan, sèvis, ak siyati — pou evite move konprann pita.",
+            "icon": "contract",
+            "intro": "Prepare yon kontra sou Word mande atansyon patikilyè a presizyon ak klète, paske dokiman sa yo gen konsekans legal — konprann bon pratik yo ede kreye kontra ki pwoteje toulède pati enplike yo.",
+            "theory": [
+              "Yon kontra byen estriktire idantifye klèman pati yo (ki moun/ki biznis), objektif kontra a (ki sèvis/pwodui/akò espesifik), tèm (dire, dat), ak obligasyon chak pati genyen nan akò a.",
+              "Klòz espesifik (tankou kondisyon peman, konsekans si yon pati pa respekte angajman yo, oswa pwosesis pou rezoud dezakò) pwoteje toulède pati ak bay klète sou sa k ap rive nan diferan senaryo posib.",
+              "Langaj klè e pwovab (olye langaj vag oswa ambigu) kritik nan yon kontra — fraz ki ka entèprete plizyè fason diferan ka mennen nan dezakò oswa konfli legal pita, menm si entansyon orijinal pati yo te klè.",
+              "Sèvis vokabilè estanda ki itilize repete nan anpil kontra menm tip (tankou kontra lwaye, kontra sèvis) ede asire klòz enpòtan pa bliye, men chak kontra dwe adapte ak presize pou sitiyasyon espesifik li a.",
+              "Pandan Word se yon zouti itil pou kreye dokiman kontra, konsiltasyon ak yon pwofesyonèl legal (avoka) rekòmande pou kontra enpòtan oswa konplèks, paske konsekans legal yo ka serye si yon kontra mal ekri oswa manke eleman kritik."
+            ],
             "terms": [
               {
-                "term": "Klòz (clause)",
-                "def": "Yon seksyon espesifik yon kontra ki defini yon kondisyon oswa obligasyon."
+                "term": "Klòz kontra",
+                "def": "Seksyon espesifik yon kontra ki adrese yon aspè patikilye akò a (peman, konsekans, rezolisyon konfli)."
               },
               {
-                "term": "Siyati de pati",
-                "def": "Siyen toude pati yo bay yon kontra valè legal/moral."
+                "term": "Langaj pwovab",
+                "def": "Ekriti klè e san ambigwite, evite entèpretasyon plizyè fason ki ka mennen nan dezakò."
               }
             ],
-            "example": "Yon kontra sèvis enstalasyon antèn ta dwe presize klèman pri total, dat enstalasyon, ak sa k enkli (materyèl, men d'œuv) pou evite konfizyon.",
-            "summary": "Yon kontra klè ak tout kondisyon byen presize pwoteje toude pati ki enplike yo.",
-            "question": {
-              "q": "Poukisa presizyon enpòtan nan yon kontra?",
-              "options": [
-                "Pou evite move konprann/konfli pita ant pati yo",
-                "Pou fè kontra a pi long",
-                "Paske lalwa mande anpil paj",
-                "Pou kache kondisyon yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kontra sèvis ant yon teknisyen ak yon kliyan ta presize klèman sèvis egzak yo (egzanp 'enstalasyon yon antèn satelit espesifik'), pri, ak sa k ap rive si yon pati anile dènye minit, olye yon akò vag san detay presize.\n\nEgzanp anplis: yon kontra lwaye ki di senpleman 'lokatè a responsab pou antretyen' san presize ki tip antretyen egzakteman (repare bagay ki kraze pa lokatè a, oswa tout antretyen menm pwoblèm estriktirèl) ka mennen nan dezakò sou responsabilite lè yon pwoblèm rive.",
+            "pitfalls": [
+              "Itilize langaj vag oswa ambigu nan klòz enpòtan yon kontra (responsabilite, peman, konsekans) — sa ka mennen nan entèpretasyon diferan pa chak pati e potansyèlman konfli legal pita ke yon langaj pi presi ta evite."
+            ],
+            "summary": "Yon kontra byen ekri idantifye klèman pati, objektif, tèm, ak obligasyon yo, ak klòz presize pou peman/konsekans/rezolisyon konfli; langaj klè e pwovab kritik, e konsiltasyon legal rekòmande pou kontra enpòtan/konplèks."
           }
         },
         {
@@ -6291,30 +6283,26 @@
           "title": "Kreye yon sètifika.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Yon sètifika rekonèt yon reyalizasyon oswa yon patisipasyon — li dwe gen yon design pwòp, non resevè a, ak rezon sètifika a byen vizib.",
+            "icon": "certificate",
+            "intro": "Yon sètifika rekonèt yon reyalizasyon, konplesyon yon fòmasyon, oswa yon kalifikasyon espesifik — konsepsyon yon sètifika pwofesyonèl e atiran ogmante valè pèsepte rekonesans sa a bay moun k ap resevwa l.",
+            "theory": [
+              "Yon sètifika estanda enkli: tit klè ('Sètifika Konplesyon', 'Sètifika Patisipasyon'), non destinatè a, deskripsyon espesifik sa sètifika a rekonèt, dat, ak siyati/otorizasyon (non enstitisyon oswa moun ki otorize l).",
+              "Design vizyèl (bordi dekoratif, koulè, polis eleganto) amelyore enpak pèsepte yon sètifika, fè l santi plis valab e memorizab pase yon senp dokiman tèks san okenn konsepsyon vizyèl.",
+              "Zouti trètman tèks ofri modèl sètifika prekonstwi ak design pwofesyonèl, pèmèt kreye sètifika ak aparans bèl san bezwen konpetans konsepsyon grafik avanse oswa lojisyèl espesyalize.",
+              "Pou sètifika ki bay an gwo kantite (egzanp pou tout elèv nan yon klas), fonksyonalite fizyon ak piblikasyon an seri (gade leson annapre) pèmèt jenere plizyè sètifika pèsonalize rapidman soti nan yon sèl modèl ak yon lis non.",
+              "Eleman otantifikasyon (yon nimewo sètifika inik, yon siyati, oswa yon tanp) ka ajoute pou kredibilite siplemantè, patikilyèman enpòtan si sètifika a gen valè pwofesyonèl siyifikatif (egzanp pou yon fòmasyon sètifye)."
+            ],
             "terms": [
               {
                 "term": "Sètifika",
-                "def": "Yon dokiman ki rekonèt ofisyèlman yon reyalizasyon oswa patisipasyon."
-              },
-              {
-                "term": "Fon dekoratif (background)",
-                "def": "Yon design ki anbeli yon sètifika san jennen lizibilite tèks la."
+                "def": "Dokiman ki rekonèt fòmèlman yon reyalizasyon, konplesyon, oswa kalifikasyon espesifik."
               }
             ],
-            "example": "Yon sètifika pou fini yon fòmasyon Tech Academy ta dwe gen non elèv la, non fòmasyon an, ak dat, ak yon bèl prezantasyon santre.",
-            "summary": "Yon bon sètifika konbine klète enfòmasyon ak yon design atiran ki fè l santi l valab.",
-            "question": {
-              "q": "Kisa yon sètifika dwe toujou gen klèman?",
-              "options": [
-                "Non resevè a ak rezon sètifika a",
-                "Yon gwo paragraf san espas",
-                "Sèlman yon dat san okenn lòt enfòmasyon",
-                "Yon lis pri sèvis yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ki fini yon pwogram fòmasyon pou 30 elèv ka itilize yon modèl sètifika ak fonksyonalite fizyon an seri pou jenere tout 30 sètifika pèsonalize (ak non chak elèv) an kèk minit, olye kreye chak youn manyèlman.\n\nEgzanp anplis: Dam's Tech limenm ta ka itilize konsèp sa yo pou jenere sètifika konplesyon pou itilizatè ki fini tout Tech Academy, ak design pwofesyonèl ki fè reyalizasyon sa a sanble vrèman valab e selebrab.",
+            "pitfalls": [
+              "Kreye yon sètifika ak sèlman tèks senp san okenn atansyon a design vizyèl — yon sètifika ki sanble yon dokiman tèks òdinè diminye enpak pèsepte rekonesans lan, menm si kontni li rekonèt gen vrèman valab."
+            ],
+            "summary": "Yon sètifika efikas gen tit klè, enfòmasyon espesifik rekonesans lan, ak design vizyèl pwofesyonèl ki ogmante enpak pèsepte l; modèl prekonstwi ak fizyon an seri fasilite kreyasyon sètifika an gwo kantite pou gwoup moun."
           }
         },
         {
@@ -6322,30 +6310,30 @@
           "title": "Itilize antèt ak pye paj.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Antèt ak pye paj se zòn anlè ak anba chak paj yon dokiman, itil pou repete enfòmasyon konstan (tit, non konpayi, nimewo paj) san retape yo chak fwa.",
+            "icon": "headerfooter",
+            "intro": "Antèt ak pye paj (header/footer) bay enfòmasyon konsistan atravè tout paj yon dokiman long — yon fonksyonalite senp men itil pou bay kontèks ak pwofesyonalis san repete enfòmasyon manyèlman chak paj.",
+            "theory": [
+              "Antèt (anwo chak paj) tipikman kenbe enfòmasyon tankou tit dokiman an, non otè, oswa non konpayi — enfòmasyon ki itil gade kèlkeswa ki paj ou ye nan dokiman an.",
+              "Pye paj (anba chak paj) souvan kenbe nimewo paj (gade leson anvan), dat, oswa lòt enfòmasyon referans tankou yon nimewo vèsyon dokiman pou dokiman ki pase pa plizyè revizyon.",
+              "Yon fwa konfigire, antèt/pye paj yo parèt otomatikman sou tout paj (oswa sèlman sou sèten paj selon konfigirasyon) san bezwen tape yo manyèlman chak paj endividyèlman.",
+              "Antèt/pye paj diferan pou diferan sektyon yon dokiman (egzanp chak chapit ak pwòp tit li nan antèt la) posib ak konfigirasyon pi avanse, itil pou dokiman trè long ak plizyè pati distenk.",
+              "Konsistans ant antèt/pye paj ak rès dokiman an (menm style polis, koulè) kenbe yon aparans pwofesyonèl inifye atravè tout dokiman an, olye eleman sa yo parèt detache de rès kontni an."
+            ],
             "terms": [
               {
-                "term": "Antèt (header)",
-                "def": "Zòn anlè chak paj, souvan ak tit dokiman an oswa logo."
+                "term": "Antèt (Header)",
+                "def": "Zòn anwo chak paj ki kenbe enfòmasyon konsistan tankou tit dokiman oswa non otè."
               },
               {
-                "term": "Pye paj (footer)",
-                "def": "Zòn anba chak paj, souvan ak nimewo paj oswa dat."
+                "term": "Pye paj (Footer)",
+                "def": "Zòn anba chak paj, souvan ak nimewo paj, dat, oswa enfòmasyon vèsyon dokiman."
               }
             ],
-            "example": "Yon rapò ofisyèl ka gen non konpayi a nan antèt chak paj, e nimewo paj nan pye paj la — tou de parèt otomatikman san retape yo.",
-            "summary": "Antèt ak pye paj kenbe enfòmasyon konstan vizib sou tout paj yon dokiman, otomatikman.",
-            "question": {
-              "q": "Ki kalite enfòmasyon souvan mete nan antèt yon dokiman?",
-              "options": [
-                "Tit dokiman an oswa logo konpayi a",
-                "Kò prensipal tèks la",
-                "Sèlman imaj dekoratif",
-                "Modpas dokiman an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon rapò biznis ak tit dokiman an nan antèt chak paj ('Rapò Anyèl 2027') ede lektè yo sonje ki dokiman y ap li si yo enprime e melanje paj ak lòt dokiman, olye yo ta bezwen gade premye paj la chak fwa pou sonje.\n\nEgzanp anplis: yon dokiman ak plizyè chapit ki konfigire antèt diferan pou chak chapit (non chapit la nan antèt la) ede lektè yo sonje ki chapit y ap li a, patikilyèman itil pou yon liv oswa manyèl long.",
+            "pitfalls": [
+              "Tape enfòmasyon antèt/pye paj manyèlman sou chak paj endividyèlman olye itilize fonksyonalite antèt/pye paj entegre zouti a — sa mande travay repetitif ak risk enkonsistans si yon enfòmasyon chanje pita."
+            ],
+            "summary": "Antèt ak pye paj bay enfòmasyon konsistan (tit, non, nimewo paj, dat) atravè tout dokiman an otomatikman; konfigirasyon pèmèt varyasyon pa sektyon pou dokiman long, e konsistans ak rès dokiman an kenbe aparans pwofesyonèl inifye."
           }
         },
         {
@@ -6353,30 +6341,30 @@
           "title": "Kreye yon dokiman ak plizyè kolòn.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Divize yon dokiman an plizyè kolòn (tankou yon jounal) ka fè kèk kalite kontni pi fasil pou li, espesyalman pou bilten oswa flyè.",
+            "icon": "columns",
+            "intro": "Dokiman ak plizyè kolòn (tankou bilten, flyer, oswa nouvèl) itilize yon aranjman vizyèl diferan de dokiman estanda yon sèl kolòn, amelyore lizibilite pou sèten tip kontni ak kreye yon aparans plis dinamik.",
+            "theory": [
+              "Aranjman plizyè kolòn (tipikman de oswa twa) redui longè liy tèks yo, ki ka amelyore lizibilite pou kontni ak anpil tèks (menm jan jounal yo itilize kolòn depi lontan) — liy tèks trè long yo ka difisil pou je swiv san pèdi plas.",
+              "Zouti trètman tèks modèn pèmèt konfigire kolòn fasilman (chwazi kantite kolòn, espas ant yo) san bezwen kreye tablo oswa estrikti manyèl konplike pou jwenn efè sa a.",
+              "Kontwòl kijan tèks deplase ant kolòn yo (kontinye otomatikman nan pwochen kolòn lè yon kolòn plen, oswa fòse yon sote kolòn manyèl nan yon pwen espesifik) pèmèt plis kontwòl sou aranjman final la.",
+              "Melanj kolòn ak lòt eleman (imaj, tit ki travèse tout lajè paj la malgre kolòn yo) kreye dokiman visuèlman enteresan e varye, komen nan bilten ak dokiman maketin.",
+              "Pa tout tip kontni benefisye de plizyè kolòn — dokiman ak anpil tab, gwo imaj, oswa fòmil konplèks souvan fonksyone pi byen ak yon sèl kolòn lajè, pandan tèks naratif dans benefisye plis de plizyè kolòn pi etwat."
+            ],
             "terms": [
               {
-                "term": "Kolòn (columns)",
-                "def": "Divizyon vètikal yon paj an plizyè seksyon tèks pawalèl."
+                "term": "Aranjman plizyè kolòn",
+                "def": "Fòma dokiman ki divize tèks an kolòn vètikal (souvan 2-3), redui longè liy tèks pou amelyore lizibilite."
               },
               {
-                "term": "Mizanpaj jounal",
-                "def": "Yon prezantasyon ak plizyè kolòn, popilè nan jounal ak bilten."
+                "term": "Sote kolòn (Column break)",
+                "def": "Kòmand ki fòse tèks kontinye nan pwochen kolòn nan yon pwen espesifik, olye otomatikman."
               }
             ],
-            "example": "Yon bilten enfòmasyon mansyèl ak 2 kolòn pèmèt mete plis kontni sou yon paj san l parèt twò plen oswa twò long.",
-            "summary": "Kolòn miltip itil pou kèk fòma espesifik, men yo pa toujou adapte pou dokiman fòmèl estanda.",
-            "question": {
-              "q": "Pou ki kalite dokiman mizanpaj ak plizyè kolòn popilè?",
-              "options": [
-                "Bilten ak jounal",
-                "Kontra legal fòmèl",
-                "Sètifika",
-                "Lèt administratif"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon bilten enstitisyon ak anpil atik kout ta benefisye de yon aranjman de kolòn, ki fè l sanble yon jounal e pèmèt plis kontni kab nan menm espas paj, pandan yon rapò finansye ak gwo tab ta rete pi klè ak yon sèl kolòn.\n\nEgzanp anplis: yon flyer pwomosyonèl ak twa kolòn etwat ka prezante twa sèvis diferan youn akote lòt, kreye yon aranjman vizyèl ki separe enfòmasyon klèman san bezwen plizyè paj separe.",
+            "pitfalls": [
+              "Itilize plizyè kolòn pou kontni ki pa apwopriye pou fòma sa a (gwo tab, fòmil konplèks, imaj trè laj) — sa ka kreye yon rezilta konfizyon oswa move fòmate olye amelyore lizibilite jan plizyè kolòn ta dwe fè."
+            ],
+            "summary": "Plizyè kolòn redui longè liy tèks pou amelyore lizibilite, konfigirab fasilman nan zouti modèn; itil pou bilten ak kontni naratif dans, men pa tout tip kontni (gwo tab, imaj laj) benefisye de fòma sa a — chwazi selon tip kontni an."
           }
         },
         {
@@ -6384,30 +6372,30 @@
           "title": "Itilize koreksyon òtograf.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Koreksyon òtograf otomatik Word la idantifye erè posib pandan w ap tape, men li pa toujou pafè — li enpòtan pou relire tèks la tou menm.",
+            "icon": "spellcheck",
+            "intro": "Koreksyon òtograf ak gramè otomatik idantifye erè potansyèl nan yon dokiman pandan w ap ekri, yon zouti itil pou amelyore kalite final nenpòt dokiman, menm pou ekriven eksperimante yo.",
+            "theory": [
+              "Zouti koreksyon òtograf konpare chak mo nan dokiman an ak yon diksyonè entegre, siyale mo ki pa rekonèt (souvan ak yon liy koule anba yo) kòm posib erè oswa mo nouvo ki pa nan diksyonè a.",
+              "Koreksyon gramè (plis avanse pase senp òtograf) analize estrikti fraz pou idantifye pwoblèm tankou akò sijè-vèb, itilizasyon enkòrèk tan vèb, oswa estrikti fraz konfizyon, byenke li mwens fyab pase koreksyon òtograf pou lang ak gramè konplèks.",
+              "Zouti sa yo pa enfayib — yo ka pa rekonèt mo espesyalize, non pwòp, oswa ekspresyon idyomatik nan yon lang espesifik, e yo ka pafwa sigjere koreksyon ki pa apwopriye nan kontèks espesifik yon fraz.",
+              "Ajoute mo espesyalize oswa non pwòp itilize souvan nan yon diksyonè pèsonèl (fonksyonalite disponib nan majorite zouti modèn) redui fo pozitif (erè fo) pou vokabilè espesifik a yon domèn oswa moun.",
+              "Relekti manyèl rete esansyèl menm apre koreksyon otomatik — zouti yo detekte anpil erè men pa tout, e yon je imen ka idantifye pwoblèm kontèks, klète, oswa ton ke yon zouti otomatik pa ka jije."
+            ],
             "terms": [
               {
-                "term": "Koreksyon òtograf",
-                "def": "Fonksyon ki idantifye otomatikman erè posib ekri nan yon tèks."
+                "term": "Koreksyon gramè",
+                "def": "Analiz estrikti fraz pou idantifye pwoblèm gramatikal, plis konplèks e mwens fyab pase koreksyon òtograf."
               },
               {
-                "term": "Faz grammatikal",
-                "def": "Erè ki gen rapò ak estrikti fraz la, pa sèlman ortograf mo yo."
+                "term": "Diksyonè pèsonèl",
+                "def": "Lis mo espesyalize/non pwòp ajoute pa itilizatè a pou redui fo detekte erè sou vokabilè espesifik."
               }
             ],
-            "example": "Koreksyon otomatik la ka pa remake si w itilize \"li\" olye \"lit\" pa aksidan, paske toude se mo ki egziste — se poutèt sa relekti imèn rete enpòtan.",
-            "summary": "Koreksyon otomatik se yon bon premye èd, men relekti atantif rete nesesè pou kenbe yon dokiman san erè.",
-            "question": {
-              "q": "Poukisa relekti manyèl rete enpòtan menm ak koreksyon otomatik aktive?",
-              "options": [
-                "Paske koreksyon otomatik pa ka detekte tout kalite erè",
-                "Paske koreksyon otomatik toujou gen rezon",
-                "Paske li ogmante vitès entènèt la",
-                "Paske sa chanje koulè tèks la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon moun k ap ekri yon rapò teknik ak vokabilè espesyalize (tèm teknik ki pa nan diksyonè estanda) ka ajoute mo sa yo nan diksyonè pèsonèl li pou zouti a sispann siyale yo kòm erè a chak fwa yo parèt nan dokiman an.\n\nEgzanp anplis: yon zouti koreksyon gramè ka sigjere yon chanjman ki pa apwopriye nan kontèks yon fraz espesifik (egzanp nan lang kreyòl ak estrikti diferan de lang li te prensipalman antrene pou li), montrann enpòtans relekti manyèl menm apre koreksyon otomatik.",
+            "pitfalls": [
+              "Konte eksklizivman sou koreksyon otomatik san relekti manyèl final — zouti yo detekte anpil erè men pa tout, e pwoblèm kontèks, klète, oswa ton pa ka jije pa yon zouti otomatik, mande toujou yon je imen final."
+            ],
+            "summary": "Koreksyon òtograf/gramè otomatik idantifye erè potansyèl pandan ekriti, men pa enfayib — yo ka pa rekonèt vokabilè espesyalize oswa sigjere koreksyon ki pa apwopriye; relekti manyèl final rete esansyèl pou yon rezilta vrèman pwòp."
           }
         },
         {
@@ -6415,30 +6403,30 @@
           "title": "Fè fizyon ak piblikasyon an seri.",
           "ready": true,
           "content": {
-            "icon": "word",
-            "intro": "Fizyon ak piblikasyon an seri (mail merge) pèmèt kreye plizyè vèsyon pèsonalize yon menm dokiman (egzanp lèt) soti nan yon sèl modèl, konbine ak yon lis non.",
+            "icon": "mailmerge",
+            "intro": "Fizyon ak piblikasyon an seri (mail merge) konbine yon modèl dokiman ak yon lis done (egzanp non ak adrès) pou jenere otomatikman plizyè vèsyon pèsonalize yon menm dokiman — yon zouti trè pwisan pou kominikasyon gwo echèl.",
+            "theory": [
+              "Fizyon an seri mande de eleman: yon dokiman modèl (ak 'espas rezève' kote enfòmasyon pèsonalize ap ale, egzanp '[Non]') ak yon sous done (tipikman yon tab Excel oswa lis ki gen enfòmasyon chak destinatè).",
+              "Zouti a konekte espas rezève nan modèl la ak kolòn korespondan nan sous done a, epi jenere yon dokiman separe ak pèsonalize pou chak liy nan sous done a (egzanp chak kliyan, chak elèv).",
+              "Aplikasyon komen enkli lèt pèsonalize (gade leson 151), sètifika (gade leson 159) pou yon gwoup moun, envitasyon evènman, oswa etikèt adrès pou anpil destinatè diferan.",
+              "Efikasite gwo ekonomi tan pou kominikasyon gwo echèl — jenere 100 lèt pèsonalize ak fizyon an seri pran kèk minit, konpare ak èdtan travay manyèl si chak lèt kreye separeman.",
+              "Verifikasyon sous done anvan fizyon final (asire non, adrès, ak lòt enfòmasyon kòrèk nan lis la) kritik — erè nan sous done a ap repete otomatikman nan tout dokiman jenere yo, amplifye enpak yon sèl erè."
+            ],
             "terms": [
               {
-                "term": "Fizyon ak piblikasyon (mail merge)",
-                "def": "Teknik pou jenere plizyè dokiman pèsonalize soti nan yon modèl ak yon lis done."
+                "term": "Fizyon an seri (Mail merge)",
+                "def": "Teknik ki konbine yon modèl dokiman ak yon sous done pou jenere otomatikman plizyè vèsyon pèsonalize."
               },
               {
-                "term": "Lis sous (data source)",
-                "def": "Tablo (egzanp Excel) ak enfòmasyon pou ranpli chak vèsyon dokiman an."
+                "term": "Espas rezève (Placeholder)",
+                "def": "Mak nan yon modèl dokiman ki endike kote enfòmasyon pèsonalize ap ranplase otomatikman."
               }
             ],
-            "example": "Yon lekòl ka jenere 200 sètifika pèsonalize (youn pou chak elèv) soti nan yon sèl modèl ak yon lis non elèv, olye ekri chak sètifika alamen.",
-            "summary": "Fizyon ak piblikasyon an seri sove anpil tan lè w bezwen jenere menm dokiman an ak enfòmasyon diferan pou plizyè moun.",
-            "question": {
-              "q": "Pou ki sitiyasyon mail merge pi itil?",
-              "options": [
-                "Lè w bezwen jenere menm dokiman an pou plizyè moun diferan",
-                "Lè w ap ekri yon sèl lèt pou yon sèl moun",
-                "Lè w ap kreye yon grafik Excel",
-                "Lè w ap chanje koulè yon dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ki bezwen voye lèt pèsonalize bay 200 paran (chak ak non elèv ak enfòmasyon nòt espesifik) ka itilize fizyon an seri pou jenere tout 200 lèt an kèk minit, olye anplwaye yo pase jou konplè tape chak lèt separeman.\n\nEgzanp anplis: yon erè nan sous done (egzanp non yon elèv ekri mal nan Excel la) ap repete nan lèt pèsonalize sa a espesifik la, ki montre poukisa verifye sous done a anvan fizyon final trè enpòtan.",
+            "pitfalls": [
+              "Fè fizyon final san verifye sous done a pou erè (non mal ekri, enfòmasyon manke) — erè nan sous done a ap repete otomatikman nan tout dokiman jenere yo, amplifye enpak yon sèl erè sou anpil destinatè."
+            ],
+            "summary": "Fizyon an seri konbine yon modèl dokiman ak yon sous done pou jenere otomatikman plizyè vèsyon pèsonalize, gwo ekonomi tan pou kominikasyon gwo echèl (lèt, sètifika, envitasyon); verifye sous done a anvan fizyon final kritik pou evite erè repete."
           }
         },
         {
@@ -6447,29 +6435,25 @@
           "ready": true,
           "content": {
             "icon": "pdf",
-            "intro": "Konvèti yon dokiman Word an PDF kenbe fòmataj la egzakteman menm jan sou tout aparèy, e anpeche moun modifye kontni an fasil.",
+            "intro": "Konvèti yon dokiman an PDF (Portable Document Format) garanti aparans li rete konsistan kèlkeswa aparèy oswa lojisyèl moun k ap louvri l itilize, yon etap enpòtan anvan pataje nenpòt dokiman final.",
+            "theory": [
+              "PDF se yon fòma 'fiks' ki prezève egzakteman aparans yon dokiman (aranjman, polis, imaj) menm jan li te parèt nan lojisyèl orijinal la, diferan de yon fichye Word ki ka parèt diferan selon vèsyon lojisyèl oswa aparèy k ap louvri l.",
+              "Konvèsyon an PDF souvan fèt ak yon senp kòmand 'Sovgad kòm' oswa 'Ekspòte' nan zouti trètman tèks modèn yo, fè pwosesis la rapid e aksesib san bezwen lojisyèl espesyalize siplemantè.",
+              "PDF souvan pi fasil pou enprime konsistan pase fòma orijinal la, patikilyèman enpòtan lè dokiman an gen yon aranjman presi (tankou yon fakti oswa sètifika) kote nenpòt dekalaj ka pwoblematik.",
+              "Pwoteksyon siplemantè disponib pou PDF (mo pas pou louvri, limit sou modifikasyon oswa kopi tèks) itil pou dokiman sansib ki pa dwe fasilman modifye pa moun k ap resevwa yo.",
+              "PDF souvan prefere pou dokiman final ki pral pataje an liy (email, telechajman) oswa enprime, pandan fòma orijinal (Word, Excel) ka rete pi apwopriye pou vèsyon k ap toujou modifye oswa kolabore sou li."
+            ],
             "terms": [
               {
-                "term": "PDF",
-                "def": "Fòma dokiman ki kenbe menm aparans sou nenpòt aparèy, difisil pou modifye."
-              },
-              {
-                "term": "Konvèsyon fichye",
-                "def": "Chanje yon dokiman soti nan yon fòma (docx) pou ale nan yon lòt (PDF)."
+                "term": "PDF (Portable Document Format)",
+                "def": "Fòma dokiman fiks ki prezève aparans egzak kèlkeswa aparèy/lojisyèl k ap louvri l."
               }
             ],
-            "example": "Yon kontra voye an PDF asire kliyan an wè egzakteman menm prezantasyon ou te kreye a, san risk yon lòt lojisyèl deplase tèks la pa aksidan.",
-            "summary": "Konvèti an PDF se bon pratik pou pataje dokiman final ki pa dwe modifye, e ki dwe parèt menm jan pou tout moun.",
-            "question": {
-              "q": "Ki avantaj PDF genyen pou pataje yon dokiman final?",
-              "options": [
-                "Li kenbe fòmataj la egzakteman menm sou tout aparèy",
-                "Li fè dokiman an pi fasil pou modifye",
-                "Li toujou pi piti pase yon fichye Word",
-                "Li elimine bezwen enprime l"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon fakti kreye nan Word konvèti an PDF anvan voye bay yon kliyan asire aranjman fakti a (pozisyon tèks, lojo, tab) rete egzakteman menm jan lè kliyan an louvri l, kèlkeswa si yo gen Word oswa pa gen li menm.\n\nEgzanp anplis: yon moun ki voye yon dokiman Word (olye PDF) bay yon lòt moun ak yon vèsyon Word diferan ka wè dokiman an parèt diferan (polis ranplase, aranjman deplase), pwoblèm ki pa rive ak yon fichye PDF.",
+            "pitfalls": [
+              "Pataje yon dokiman final enpòtan (fakti, sètifika, kontra) nan fòma orijinal li (Word) olye konvèti an PDF anvan — sa riske aparans dokiman an chanje selon lojisyèl/aparèy destinatè a itilize pou louvri l."
+            ],
+            "summary": "PDF prezève aparans egzak yon dokiman kèlkeswa aparèy/lojisyèl k ap louvri l, ideyal pou dokiman final pou pataje oswa enprime (fakti, sètifika, kontra); konvèsyon rapid ak senp, ak opsyon pwoteksyon siplemantè disponib pou dokiman sansib."
           }
         },
         {
@@ -6478,29 +6462,25 @@
           "ready": true,
           "content": {
             "icon": "ebook",
-            "intro": "Yon liv dijital (e-book) se yon dokiman konplè ki ka li sou telefòn/tablèt/òdinatè — li ka kreye nan Word e ekspòte an PDF oswa lòt fòma pou lekti dijital.",
+            "intro": "Kreye yon liv dijital (e-book) konbine anpil konsèp aprann nan modil sa a (estrikti, tab matyè, imaj, PDF) nan yon sèl pwojè konplè, transfòmman konesans oswa kontni kreyatif an yon dokiman pataje ak laj.",
+            "theory": [
+              "Yon liv dijital byen estriktire swiv prensip menm jan ak nenpòt dokiman long (paj kouvèti, tab matyè otomatik, antèt/pye paj, nimewotasyon paj) men ak atansyon siplemantè a eksperyans lekti kontinye atravè plizyè chapit.",
+              "Divizyon an chapit klè (ak style tit kòrèk pou jenerasyon tab matyè otomatik) òganize kontni long an seksyon jerab, fasilite navigasyon pou lektè yo atravè yon dokiman ki ka gen anpil paj.",
+              "Fòma final (PDF souvan prefere pou distribisyon laj, gade leson anvan) asire aparans konsistan kèlkeswa aparèy lektè a itilize pou li liv la (òdinatè, tablèt, telefòn).",
+              "Design kouvèti (gade leson 153) patikilyèman enpòtan pou yon liv dijital, paske li souvan premye bagay yon lektè potansyèl wè e ki enfliyanse desizyon yo li kontinye oswa pa kontinye.",
+              "Pou distribisyon, yon liv dijital ka pataje atravè divès kanal (email, sit entènèt, rezo sosyal) san depans enpresyon fizik ak distribisyon ki ta nesesè pou yon liv tradisyonèl, fè l yon opsyon aksesib pou anpil kreyatè kontni."
+            ],
             "terms": [
               {
-                "term": "E-book",
-                "def": "Yon liv ki disponib nan fòma dijital pou li sou yon aparèy ekran."
-              },
-              {
-                "term": "Estrikti chapit",
-                "def": "Divizyon kontni an chapit/seksyon klè, itil pou yon liv dijital long."
+                "term": "Liv dijital (E-book)",
+                "def": "Liv nan fòma elektwonik (souvan PDF), pataje ak li atravè aparèy dijital san bezwen vèsyon fizik."
               }
             ],
-            "example": "Yon moun ki konn byen sou yon sijè ka ekri yon gid pratik kout sou Word, ekspòte l an PDF, e pataje l kòm yon e-book gratis oswa peye bay lòt moun.",
-            "summary": "Kreye yon liv dijital se yon fason pou pataje konesans an gwo echèl, nan yon fòma fasil pou distribye.",
-            "question": {
-              "q": "Kisa yon \"e-book\" ye?",
-              "options": [
-                "Yon liv disponib nan fòma dijital pou li sou yon ekran",
-                "Yon kalite kab elektrik",
-                "Yon lojisyèl pou fè kalkil",
-                "Yon kalite enprimant"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon otè k ap pibliye yon ti gid pratik (egzanp 'Gid Teknisyen Antèn') ka itilize tout konsèp Modil sa a (paj kouvèti, tab matyè, style tit, konvèsyon PDF final) pou kreye yon dokiman pwofesyonèl pataje ak kominote l gratis oswa pou vann.\n\nEgzanp anplis: yon moun k ap konvèti nòt pèsonèl sou yon sijè espesifik (kreye pandan plizyè mwa) an yon liv dijital òganize ak chapit klè, tab matyè, ak yon kouvèti atiran transfòme yon koleksyon nòt dezòganize an yon rezous pataj byen prezante.",
+            "pitfalls": [
+              "Kreye yon liv dijital long san divizyon chapit klè ak style tit apwopriye — sa anpeche jenerasyon tab matyè otomatik e fè navigasyon nan dokiman an difisil pou lektè yo, menm si kontni li ka gen valè."
+            ],
+            "summary": "Kreye yon liv dijital konbine estrikti dokiman solid (kouvèti, tab matyè, chapit klè ak style tit) ak yon fòma final konsistan (souvan PDF) pou distribisyon laj; yon pwojè konplè ki aplike prèske tout konsèp Word/dokiman pwofesyonèl Modil sa a."
           }
         }
       ]
