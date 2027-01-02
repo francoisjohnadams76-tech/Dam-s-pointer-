@@ -7863,30 +7863,30 @@
           "title": "Konprann estrikti yon aplikasyon.",
           "ready": true,
           "content": {
-            "icon": "appmake",
-            "intro": "Yon aplikasyon byen bati gen yon estrikti klè: yon meni prensipal, ekran diferan pou chak fonksyon, ak yon fason pou pase ant yo san pèdi kote w ye.",
+            "icon": "appstructure",
+            "intro": "Konprann estrikti jeneral yon aplikasyon enteraktif (plis pase yon sit senp) se fondasyon pou bati zouti tankou dashboard, sistèm jesyon, oswa platfòm aprantisaj — yon nivo konpleksite siplemantè konpare ak paj sit estatik Modil 24.",
+            "theory": [
+              "Yon aplikasyon enteraktif tipikman gen plizyè 'vi' oswa 'ekran' (egzanp yon akèy, yon dashboard, yon paj detay) ke itilizatè a navige ant yo, kontrèman ak yon sit senp ak kèk paj estatik fiks.",
+              "Jesyon eta (state management — swiv enfòmasyon tankou ki ekran aktyèl, ki done itilizatè a antre) vin pi enpòtan nan yon aplikasyon konplèks, paske plizyè pati aplikasyon an bezwen rete sinkwonize ak menm enfòmasyon an.",
+              "Separasyon lojik an modil/fonksyon klè (gade Modil 24, leson 207 sou fonksyon) vin kritik pou jere konpleksite k ap grandi — yon aplikasyon ak tout kòd nan yon sèl gwo blòk vin difisil pou konprann ak modifye sou tan.",
+              "Estrikti done (gade leson annapre sou JSON) ki reprezante enfòmasyon aplikasyon an (itilizatè, pwodui, leson, elatriye) bezwen panse soti nan kòmansman, paske yon estrikti done ki pa byen planifye ka limite fonksyonalite posib pita.",
+              "Pou yon aplikasyon tankou Dam's Tech Academy limenm (ak modil, leson, pwogrè, elatriye), panse sou estrikti done ak navigasyon ant vi diferan (lis modil → lis leson → detay leson) se egzakteman konsèp aprann nan leson sa a."
+            ],
             "terms": [
               {
-                "term": "Estrikti aplikasyon",
-                "def": "Jan ekran ak fonksyon yon app yo òganize ak konekte youn ak lòt."
+                "term": "Jesyon eta (State management)",
+                "def": "Swiv ak sinkwonize enfòmasyon ki chanje (ekran aktyèl, done itilizatè) atravè yon aplikasyon."
               },
               {
-                "term": "Navigasyon",
-                "def": "Fason itilizatè deplase ant diferan ekran nan yon app."
+                "term": "Vi/Ekran (View)",
+                "def": "Yon sektyon distenk nan yon aplikasyon ke itilizatè a navige nan li, diferan de lòt vi yo."
               }
             ],
-            "example": "Dam's Tech gen yon estrikti ak yon meni prensipal ki mennen nan diferan seksyon (Satellite Explorer, Tech Academy, elatriye), chak ak pwòp ekran yo.",
-            "summary": "Yon estrikti klè fè yon aplikasyon fasil pou itilize e fasil pou devlopè ogmante pita.",
-            "question": {
-              "q": "Poukisa yon estrikti klè enpòtan nan yon aplikasyon?",
-              "options": [
-                "Li fè l fasil pou itilize ak pou ogmante pita",
-                "Li otomatikman diminye gwosè fichye yo",
-                "Li elimine bezwen yon meni",
-                "Li ranplase bezwen tès"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aplikasyon tankou Dam's Tech Academy gen plizyè vi (lis modil, lis leson nan yon modil, detay yon leson espesifik), ak eta ki swiv ki modil/leson aktyèlman afiche, transfòmman yon konsèp abstrè an yon aplikasyon reyèl itilizatè yo konnen.\n\nEgzanp anplis: yon aplikasyon jesyon tach ta gen yon vi 'lis tach', yon vi 'detay tach', ak yon vi 'ajoute nouvo tach' — chak vi ak lojik espesifik li, men tout pataje yon estrikti done komen (lis tach yo) ki rete sinkwonize ant vi diferan yo.",
+            "pitfalls": [
+              "Kòmanse bati yon aplikasyon konplèks san okenn planifikasyon estrikti done oswa vi yo anvan ekri kòd — sa souvan mennen nan yon kòd dezòganize ki vin trè difisil jere lè aplikasyon an grandi pi konplèks sou tan."
+            ],
+            "summary": "Yon aplikasyon enteraktif gen plizyè vi ak yon eta ki swiv enfòmasyon chanjan; separasyon lojik an fonksyon klè ak yon estrikti done byen planifye depi kòmansman esansyèl pou jere konpleksite k ap grandi, kontrèman ak sit estatik senp ak kèk paj fiks."
           }
         },
         {
@@ -7894,26 +7894,26 @@
           "title": "Kreye yon meni prensipal.",
           "ready": true,
           "content": {
-            "icon": "appmake",
-            "intro": "Yon meni prensipal se premye ekran itilizatè wè, ak bouton oswa kat ki mennen nan diferan fonksyon oswa seksyon aplikasyon an.",
+            "icon": "mainmenu",
+            "intro": "Yon meni prensipal se pwen antre santral yon aplikasyon, ki gide itilizatè a vè diferan fonksyonalite/sektyon disponib — premye bagay itilizatè a wè souvan, fè konsepsyon li patikilyèman enpòtan.",
+            "theory": [
+              "Yon meni prensipal efikas prezante opsyon yo klèman e òganize (souvan ak icon ak tèks kout pou chak opsyon), pèmèt itilizatè a konprann rapidman ki fonksyonalite disponib san bezwen eksplore chak youn pou konprann.",
+              "Navigasyon soti nan meni prensipal la a yon sektyon espesifik (egzanp klike 'Tech Academy' mennen a lis modil) mande yon mekanism chanjman vi (gade leson anvan), souvan atravè JavaScript ki kache/montre diferan sektyon HTML selon chwa itilizatè a.",
+              "Òganizasyon lojik opsyon meni yo (gwoupman fonksyonalite ki relasyone ansanm, priyorite vizyèl pou fonksyonalite ki pi itilize) amelyore eksperyans itilizatè, olye yon lis san okenn lojik oswa priyorizasyon.",
+              "Pou aplikasyon ak anpil fonksyonalite, yon meni ka bezwen plizyè nivo (yon meni prensipal ak sou-meni pou chak gwo sektyon) — byenke senplisite toujou preferab lè posib, paske twò plizyè nivo ka konfonn itilizatè yo.",
+              "Design konsistan (menm style icon, koulè, espasman) atravè tout opsyon meni an kreye yon aparans pwofesyonèl e koyeran, olye chak opsyon ak yon style konplètman diferan ki fè meni an parèt dezòganize."
+            ],
             "terms": [
               {
-                "term": "Meni prensipal (dashboard)",
-                "def": "Ekran santral ki bay aksè rapid a tout gwo fonksyon yon app."
+                "term": "Meni prensipal",
+                "def": "Pwen antre santral yon aplikasyon ki gide itilizatè a vè diferan fonksyonalite/sektyon disponib."
               }
             ],
-            "example": "Yon meni prensipal pou yon app lekòl ka gen bouton pou \"Nòt\", \"Orè\", \"Mesaj Pwofesè\", chak mennen nan seksyon ki koresponn.",
-            "summary": "Yon bon meni prensipal fè itilizatè jwenn nenpòt fonksyon rapid san konfizyon.",
-            "question": {
-              "q": "Ki wòl yon meni prensipal jwe nan yon aplikasyon?",
-              "options": [
-                "Li bay aksè rapid a tout gwo fonksyon yo",
-                "Li estoke done itilizatè yo",
-                "Li konekte ak entènèt otomatikman",
-                "Li tradwi lang aplikasyon an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Meni prensipal Dam's Tech gen opsyon klè (Vizè Antèn, Sky View, Tech Academy, Katalòg Aparèy), chak ak yon icon rekonèsab, pèmèt itilizatè a chwazi imedyatman ki fonksyonalite yo vle itilize san konfizyon.\n\nEgzanp anplis: yon meni ak 15 opsyon san okenn gwoupman lojik (tout nan yon sèl gwo lis) ta plis difisil navige pase menm 15 opsyon gwoupe an 3-4 kategori klè (egzanp 'Zouti', 'Aprantisaj', 'Referans'), menm ak menm kantite fonksyonalite total.",
+            "pitfalls": [
+              "Kreye yon meni ak twòp opsyon prezante an menm tan san okenn gwoupman oswa priyorizasyon — itilizatè yo ka santi yo debòde e pa konnen ki kote kòmanse, menm si chak opsyon endividyèl fè sans pou kont li."
+            ],
+            "summary": "Yon meni prensipal gide itilizatè a vè fonksyonalite disponib yon aplikasyon, ak opsyon klè/òganize e icon rekonèsab; gwoupman lojik opsyon relasyone, priyorizasyon fonksyonalite enpòtan, ak design konsistan amelyore eksperyans navigasyon jeneral la."
           }
         },
         {
@@ -7921,26 +7921,30 @@
           "title": "Kreye yon dashboard administratè.",
           "ready": true,
           "content": {
-            "icon": "dashboard",
-            "intro": "Yon dashboard administratè bay moun ki jere yon aplikasyon yon vi santral sou done ak aktivite — itilizatè, estatistik, kontni — pou yo ka siveye e jere tout bagay.",
+            "icon": "admindashboard",
+            "intro": "Yon dashboard administratè bay moun k ap jere yon aplikasyon (olye itilizatè regilye yo) yon vi santral ak zouti pou siveye ak kontwole kontni/done aplikasyon an — yon konsèp konplemantè ak dashboard estatistik jeneral Modil 16.",
+            "theory": [
+              "Yon dashboard administratè tipikman mande otantifikasyon separe (yon login distenk de itilizatè regilye, gade Modil 17, leson 115) pou asire sèlman moun otorize ka aksè a zouti ak enfòmasyon sansib administratè yo.",
+              "Fonksyonalite komen enkli: wè estatistik itilizasyon jeneral (konbyen itilizatè, ki kontni pi popilè), jere kontni (ajoute/modifye/efase atik, leson, pwodui), ak wè/jere kont itilizatè yo.",
+              "Separasyon klè ant entèfas itilizatè regilye (senp, fokalize sou itilizasyon kotidyen) ak entèfas administratè (plis konplèks, ak plis opsyon/kontwòl, men mwens itilize souvan) amelyore eksperyans pou toulède gwoup itilizatè yo.",
+              "Pèmisyon granilè (kèk administratè ka gen plis aksè pase lòt, egzanp yon 'sipè administratè' konpare ak yon 'modèrate' ak aksè limite) itil pou aplikasyon ak plizyè moun k ap ede jere kontni/itilizatè yo.",
+              "Pou yon pwojè senp san vre 'backend' sèvè (tankou yon PWA estatik), yon 'dashboard administratè' ka senpleman siyifi yon fichye/zouti separe pou modifye done aplikasyon an manyèlman (egzanp modifye fichye JSON), olye yon entèfas konplè an liy."
+            ],
             "terms": [
               {
                 "term": "Dashboard administratè",
-                "def": "Yon ekran rezève pou moun ki jere yon aplikasyon, ak kontwòl ak estatistik."
+                "def": "Vi santral ak zouti espesyal pou moun k ap jere kontni/itilizatè yon aplikasyon, separe de itilizatè regilye."
+              },
+              {
+                "term": "Pèmisyon granilè",
+                "def": "Nivo aksè diferan selon wòl (sipè administratè vs modèrate), limite sa chak moun ka fè."
               }
             ],
-            "example": "Yon dashboard administratè pou yon app lekòl ka montre kantite elèv enskri, dènye aktivite yo, ak bouton pou ajoute oswa modifye kontni.",
-            "summary": "Yon dashboard administratè bay moun ki responsab aplikasyon an kontwòl total sou jesyon li.",
-            "question": {
-              "q": "Pou ki moun yon dashboard administratè sipoze rezève?",
-              "options": [
-                "Moun ki jere/administre aplikasyon an",
-                "Tout itilizatè san eksepsyon",
-                "Sèlman vizitè nouvo yo",
-                "Pèsonn, li dekoratif sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aplikasyon tankou yon rezo sosyal ta gen yon dashboard administratè separe kote anplwaye konpayi a ka wè rapò kontni siyale, jere kont itilizatè pwoblematik, ak wè estatistik itilizasyon jeneral — tout enfòmasyon itilizatè regilye yo pa wè.\n\nEgzanp anplis: pou Dam's Tech, ajoute nouvo leson nan Tech Academy fèt aktyèlman atravè modifye dirèkteman fichye JSON done yo (gade leson annapre) nan kòd la, yon fòm 'dashboard administratè' senp ki pa mande yon entèfas an liy dedye, konsistan ak achitekti estatik aplikasyon an.",
+            "pitfalls": [
+              "Bati yon dashboard administratè konplèks ak otantifikasyon pwòp li ak anpil fonksyonalite pou yon aplikasyon estatik senp ki pa reyèlman bezwen sa a — konplèksite siplemantè sa a ka pa jistifye pou yon pwojè ki pa gen plizyè moun k ap jere kontni regilyèman."
+            ],
+            "summary": "Yon dashboard administratè bay moun k ap jere yon aplikasyon zouti pou siveye/kontwole kontni ak itilizatè, separe de entèfas itilizatè regilye; nivo konpleksite apwopriye (otantifikasyon konplè ak pèmisyon granilè, oswa senpleman modifye fichye done) depann de echèl ak bezwen pwojè espesifik la."
           }
         },
         {
@@ -7948,26 +7952,30 @@
           "title": "Kreye yon sistèm rechèch.",
           "ready": true,
           "content": {
-            "icon": "ui-logic",
-            "intro": "Yon sistèm rechèch pèmèt itilizatè jwenn rapid sa yo chèche nan yon gwo lis kontni, tape kèk mo e wè rezilta ki koresponn.",
+            "icon": "searchsystem",
+            "intro": "Yon sistèm rechèch pèmèt itilizatè yo jwenn rapidman kontni espesifik nan yon aplikasyon ak anpil enfòmasyon, transfòmman yon eksperyans navigasyon manyèl lan an yon aksè rapid e dirèk.",
+            "theory": [
+              "Yon rechèch debaz konpare tèks antre itilizatè a (souvan an tan reyèl, chak fwa yo tape yon karaktè) ak done disponib (tit leson, non pwodui, elatriye) pou idantifye rezilta ki matche, filtre aparèy pou montre sèlman sa yo.",
+              "Rechèch 'insensib a ka' (case-insensitive — 'Antèn' ak 'antèn' trete menm jan) ak ki ignore espas siplemantè amelyore eksperyans itilizatè, olye mande yo tape egzakteman san okenn diferans menm ti erè tipografik.",
+              "Rechèch ka senp (matche sèlman si tèks la parèt egzakteman) oswa plis sofistike (matche pasyèl, matche plizyè mo nan nenpòt lòd, tolerans pou ti erè òtograf) — nivo sofistikasyon depann de bezwen ak tan disponib pou devlopman.",
+              "Rezilta vizyèl klè (siyale vizyèlman ki rezilta matche, afiche kantite rezilta jwenn) ede itilizatè a konprann imedyatman si rechèch yo a te reyisi e konbyen opsyon yo genyen pou eksplore.",
+              "Jesyon ka 'okenn rezilta' (lè rechèch la pa jwenn anyen ki matche) ak yon mesaj klè (olye yon ekran vid konfizyon) ede itilizatè a konprann sa k pase e posiblman ajiste rechèch yo."
+            ],
             "terms": [
               {
-                "term": "Sistèm rechèch (search)",
-                "def": "Fonksyon ki filtre yon lis selon mo itilizatè antre."
+                "term": "Rechèch an tan reyèl",
+                "def": "Filtraj rezilta pandan itilizatè a ap tape, san bezwen klike yon bouton 'rechèch' separe."
+              },
+              {
+                "term": "Matche pasyèl",
+                "def": "Idantifye rezilta ki kontyen tèks rechèch la kèlkeswa pozisyon, olye sèlman matche egzak konplè."
               }
             ],
-            "example": "Nan Tech Academy, yon sistèm rechèch ka pèmèt itilizatè tape \"Excel\" e imedyatman wè tout leson ki gen rapò ak Excel.",
-            "summary": "Yon bon sistèm rechèch sove tan itilizatè yo lè gen anpil kontni nan yon aplikasyon.",
-            "question": {
-              "q": "Ki objektif yon sistèm rechèch nan yon aplikasyon?",
-              "options": [
-                "Pèmèt itilizatè jwenn rapid kontni espesifik yo chèche",
-                "Chanje lang aplikasyon an",
-                "Kreye nouvo kont itilizatè",
-                "Konekte ak rezo sosyal"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sistèm rechèch nan Tech Academy ta pèmèt yon itilizatè tape 'bazdone' e wè imedyatman tout leson ki gen mo sa a nan tit yo (egzanp 'Kisa yon bazdone ye', 'Konprann tab, kolòn ak liy'), san bezwen navige manyèlman atravè tout 30 modil yo.\n\nEgzanp anplis: yon katalòg pwodwi ak rechèch ki ignore diferans majuskil/minuskil pèmèt yon itilizatè tape 'telefòn' (tout minuskil) e toujou jwenn pwodui ak 'Telefòn' (premye lèt majuskil) nan tit yo, san fristrasyon pou yon diferans ki pa ta dwe enpòtan pou itilizatè a.",
+            "pitfalls": [
+              "Kreye yon sistèm rechèch ki sansib a majuskil/minuskil (case-sensitive) san okenn rezon teknik ki mande sa — itilizatè yo souvan pa panse a majuskil/minuskil lè yo tape, e yon rechèch ki echwe pou yon rezon sa a parèt kòm yon bug olye yon karakteristik entansyonèl."
+            ],
+            "summary": "Yon sistèm rechèch filtre done an tan reyèl selon tèks antre itilizatè a, ideyalman insensib a majuskil/minuskil ak tolerans pou ti varyasyon; rezilta vizyèl klè ak jesyon ka 'okenn rezilta' amelyore eksperyans jeneral jwenn kontni rapidman nan yon gwo aplikasyon."
           }
         },
         {
@@ -7975,26 +7983,30 @@
           "title": "Kreye yon sistèm kategori.",
           "ready": true,
           "content": {
-            "icon": "ui-logic",
-            "intro": "Yon sistèm kategori òganize gwo kantite kontni an gwoup lojik, pou itilizatè ka navige dirèkteman nan sa ki enterese yo san chèche nan tout lis la.",
+            "icon": "categorysystem",
+            "intro": "Yon sistèm kategori òganize kontni an gwoup lojik, fasilite navigasyon ak konpreyansyon estrikti jeneral yon aplikasyon ak anpil kontni diferan — konplemante yon sistèm rechèch (gade leson anvan) ak yon apwòch navigasyon altènatif.",
+            "theory": [
+              "Kategori gwoupe atik similè ansanm (egzanp 'Rezo', 'Pwogramasyon', 'Biwotik' pou leson Tech Academy) pèmèt itilizatè yo navige pa sijè enterè olye eksplore tout kontni san okenn estrikti.",
+              "Yon atik ka pafwa apatyen a plizyè kategori (egzanp yon leson ki touche toulède pwogramasyon AK AI) — sistèm yo ka konsevwa pou pèmèt sa a (plizyè 'tag' pa atik) oswa limite chak atik a yon sèl kategori prensipal pou senplisite.",
+              "Filtraj pa kategori (montre sèlman kontni nan yon kategori chwazi) ka enplemante similè ak filtè Excel (gade Modil 22, leson 171) — kache atik ki pa matche kategori chwazi a, san efase done yo.",
+              "Vizyalizasyon kategori yo (yon lis senp, bouton, oswa yon meni deroulan) depann de kantite kategori ak kontèks aplikasyon an — anpil kategori ka bezwen yon prezantasyon diferan pase sèlman kèk.",
+              "Estrikti kategori Tech Academy limenm (30 modil, chak ak yon tèm espesifik) se yon egzanp konkrè sistèm kategori aplike — chak modil gwoupe leson similè ansanm, fasilite navigasyon atravè 300 leson total yo."
+            ],
             "terms": [
               {
                 "term": "Kategori",
-                "def": "Yon gwoup kontni ki pataje yon tèm komen."
+                "def": "Gwoup lojik atik similè, fasilite navigasyon ak konpreyansyon estrikti kontni yon aplikasyon."
+              },
+              {
+                "term": "Tag",
+                "def": "Etikèt ki pèmèt yon atik apatyen a plizyè kategori, olye yon sèl kategori prensipal fiks."
               }
             ],
-            "example": "Tech Academy òganize 300 leson yo an 30 modil (kategori), pou itilizatè ka ale dirèkteman nan \"Excel\" olye chèche nan tout 300 yo.",
-            "summary": "Yon sistèm kategori byen panse fè gwo kantite kontni parèt jere e fasil pou navige.",
-            "question": {
-              "q": "Ki avantaj yon sistèm kategori bay nan yon aplikasyon ak anpil kontni?",
-              "options": [
-                "Li òganize kontni an gwoup lojik pou fasil navige",
-                "Li diminye kalite kontni an",
-                "Li ranplase bezwen yon meni prensipal",
-                "Li efase ansyen kontni"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Tech Academy limenm itilize modil kòm kategori (30 total, chak ak 5-15 leson), pèmèt itilizatè yo navige dirèkteman a yon sijè espesifik enterè yo (egzanp 'Excel ak analiz estatistik') olye defile atravè tout 300 leson.\n\nEgzanp anplis: yon katalòg pwodwi ak kategori (Elektwonik, Rad, Akseswa) pèmèt yon kliyan ki enterese sèlman nan akseswa filtre dirèkteman a kategori sa a, olye eksplore tout pwodui biznis la gen pou vann.",
+            "pitfalls": [
+              "Kreye yon sistèm kategori ak twò plizyè kategori trè spesifik (egzanp 50 kategori pou 100 atik total) — sa pa senplifye navigasyon reyèlman, paske itilizatè yo toujou bezwen navige atravè anpil opsyon kategori pou jwenn sa yo chèche."
+            ],
+            "summary": "Yon sistèm kategori gwoupe kontni similè pou fasilite navigasyon pa sijè enterè, ak filtraj similè ak Excel; chwa ant yon sèl kategori pa atik oswa plizyè tag, ak kantite kategori apwopriye (pa twò piti, pa twò gwo) enpòtan pou yon sistèm vrèman itil."
           }
         },
         {
@@ -8002,26 +8014,26 @@
           "title": "Kreye yon lis favori.",
           "ready": true,
           "content": {
-            "icon": "ui-logic",
-            "intro": "Yon lis favori pèmèt itilizatè make kontni yo renmen oswa itilize souvan, pou yo ka jwenn yo rapid san chèche ankò chak fwa.",
+            "icon": "favoritelist",
+            "intro": "Yon lis favori pèmèt itilizatè yo make ak retounen fasilman a kontni yo patikilyèman enterese nan li, yon fonksyonalite pèsonalizasyon ki amelyore eksperyans itilizatè pou itilizasyon repete.",
+            "theory": [
+              "Yon bouton 'favori' (souvan yon icon kè oswa zetwal) asosye ak chak atik pèmèt itilizatè a make l ak yon sèl klik, ajoute l nan yon lis pèsonèl separe pou aksè rapid pita.",
+              "Estokaj lis favori yo mande konsève enfòmasyon sa a ant sesyon (itilizatè a ferme e re-ouvri aplikasyon an) — gade leson annapre sou localStorage pou yon teknik estokaj lokal senp itil pou sa a.",
+              "Vi dedye 'Favori mwen' (ki montre sèlman atik make favori) bay itilizatè a yon chemen rapid a kontni enpòtan pou yo, san bezwen navige/chèche chak fwa pou jwenn menm kontni yo itilize souvan.",
+              "Endikasyon vizyèl klè sou si yon atik deja favori (koulè diferan, icon ranpli olye vid) pèmèt itilizatè a wè rapidman eta aktyèl chak atik san bezwen tcheke lis favori a separeman.",
+              "Pou aplikasyon ak plizyè aparèy (yon itilizatè konekte sou telefòn AK òdinatè), favori estoke sèlman lokalman (gade leson annapre) pa ap senkwonize ant aparèy — yon limit enpòtan pou konsidere selon bezwen aplikasyon an."
+            ],
             "terms": [
               {
-                "term": "Favori (bookmark)",
-                "def": "Yon mak itilizatè mete sou yon kontni pou jwenn li rapid pita."
+                "term": "Lis favori",
+                "def": "Koleksyon pèsonèl atik yon itilizatè make pou aksè rapid, separe de kontni jeneral aplikasyon an."
               }
             ],
-            "example": "Yon elèv ka make leson \"Fonksyon IF\" kòm favori paske l vle retounen gade l plizyè fwa, san chèche nan tout modil 22 la chak fwa.",
-            "summary": "Yon lis favori amelyore eksperyans itilizatè lè l pèmèt aksè rapid a kontni enpòtan pou yo.",
-            "question": {
-              "q": "Ki itilite yon lis favori nan yon aplikasyon?",
-              "options": [
-                "Pèmèt jwenn rapid kontni itilizatè make kòm enpòtan",
-                "Efase otomatikman ansyen kontni",
-                "Kreye nouvo itilizatè",
-                "Chanje lang aplikasyon an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon itilizatè Tech Academy ki konsidere kèk leson patikilyèman itil (egzanp leson sou DNS ak DHCP) ka mete yo nan favori pou retounen rapidman a yo pou revizyon, san bezwen navige atravè tout 30 modil chak fwa.\n\nEgzanp anplis: yon katalòg pwodwi an liy ak yon sistèm favori pèmèt yon kliyan ki ap konsidere plizyè pwodui (men ki poko pare pou achte) sove yo nan yon lis pou konpare pita, olye sonje manyèlman ki pwodui yo te enterese nan yo.",
+            "pitfalls": [
+              "Kreye yon sistèm favori san estokaj pèsistan (gade leson annapre) — si lis favori a disparèt chak fwa itilizatè a ferme aplikasyon an, fonksyonalite a pèdi valè li anpil, paske itilizatè a ta oblije remake favori yo chak sesyon."
+            ],
+            "summary": "Yon lis favori pèmèt itilizatè yo make kontni enterese pou aksè rapid pita, ak estokaj pèsistan (localStorage) esansyèl pou itilite reyèl; vi dedye 'Favori mwen' ak endikasyon vizyèl klè amelyore eksperyans pèsonalizasyon aplikasyon an."
           }
         },
         {
@@ -8029,26 +8041,30 @@
           "title": "Kreye yon sistèm nòt ak evalyasyon.",
           "ready": true,
           "content": {
-            "icon": "stats",
-            "intro": "Yon sistèm nòt ak evalyasyon pèmèt itilizatè bay oswa resevwa yon nòt (egzanp sou 5 etwal) ki rezime kalite oswa pèfòmans yon bagay.",
+            "icon": "ratingsystem",
+            "intro": "Yon sistèm nòt ak evalyasyon pèmèt itilizatè yo bay ak wè opinyon sou kalite kontni (leson, pwodui, sèvis) — yon fonksyonalite komen ki ajoute yon dimansyon kominotè e enfòmatif a yon aplikasyon.",
+            "theory": [
+              "Yon sistèm nòt ka senp (yon echèl 1-5 zetwal, oswa pous anlè/anba) oswa plis detaye (yon nòt ak kòmantè tèks siplemantè) — nivo konpleksite depann de objektif ak resous disponib pou enplemante l.",
+              "Mwayèn tout nòt yo resevwa (gade Modil 22, leson 168 sou AVERAGE) bay yon mezi jeneral kalite pèsepte yon atik, itil pou lòt itilizatè k ap deside si yo enterese nan atik sa a.",
+              "Kantite nòt resevwa (pa sèlman mwayèn an) se kontèks enpòtan — yon atik ak 5 zetwal men sèlman 2 evalyasyon mwens fyab pase yon atik ak 4.5 zetwal men 500 evalyasyon.",
+              "Validasyon ak modèrasyon (anpeche evalyasyon fo oswa abizif, gade Modil 17, leson 119 sou tès) ka nesesè pou aplikasyon piblik ak anpil itilizatè, pou evite manipilasyon sistèm nòt la.",
+              "Pou kontèks edikatif (tankou Tech Academy), yon sistèm evalyasyon ka pi sou konpreyansyon (yon leson te klè/itil?) pase sou 'kalite' jeneral, bay fidbak itil pou amelyore kontni nan lavni."
+            ],
             "terms": [
               {
-                "term": "Evalyasyon (rating)",
-                "def": "Yon nòt ki rezime opinyon oswa pèfòmans sou yon kontni oswa yon moun."
+                "term": "Sistèm nòt (Rating system)",
+                "def": "Mekanism ki pèmèt itilizatè yo evalye kalite kontni, souvan ak yon echèl zetwal oswa similè."
+              },
+              {
+                "term": "Modèrasyon evalyasyon",
+                "def": "Pwosesis kontwole pou evite evalyasyon fo/abizif, enpòtan pou fyabilite sistèm nan."
               }
             ],
-            "example": "Yon app ka itilize yon sistèm 5 etwal pou itilizatè evalye yon pwodwi, e lòt itilizatè wè mwayèn nòt la anvan yo achte.",
-            "summary": "Sistèm nòt ak evalyasyon bay yon fason rapid pou mezire ak montre kalite yon bagay.",
-            "question": {
-              "q": "Ki objektif yon sistèm evalyasyon (rating)?",
-              "options": [
-                "Rezime opinyon oswa pèfòmans ak yon nòt senp",
-                "Chanje done itilizatè otomatikman",
-                "Konekte ak yon routé",
-                "Kreye paj HTML otomatikman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sistèm nòt nan Tech Academy ta pèmèt itilizatè yo evalye chak leson (1-5 zetwal) sou klète/itilite, ede kreyatè kontni yo idantifye ki leson bezwen amelyorasyon baze sou fidbak kolektif itilizatè yo.\n\nEgzanp anplis: yon katalòg pwodui ak yon pwodui ki gen nòt mwayèn 4.8 zetwal men sèlman 3 evalyasyon total mwens fyab pase yon lòt pwodui ak 4.3 zetwal men 200 evalyasyon, menm si premye a gen yon chif mwayèn ki parèt pi wo.",
+            "pitfalls": [
+              "Prezante sèlman mwayèn nòt la san montre kantite evalyasyon total yo — sa ka kache enfòmasyon enpòtan sou fyabilite mwayèn nan (yon mwayèn baze sou 2 evalyasyon pa gen menm fyabilite ak youn baze sou 500)."
+            ],
+            "summary": "Yon sistèm nòt pèmèt itilizatè yo evalye kalite kontni (senp zetwal oswa ak kòmantè); mwayèn AK kantite nòt toulède enpòtan pou kontèks; modèrasyon nesesè pou evite abi; adapte a objektif espesifik (kalite jeneral vs klète pedagojik pou edikasyon)."
           }
         },
         {
@@ -8056,26 +8072,26 @@
           "title": "Kreye yon sistèm pwogrè pou leson.",
           "ready": true,
           "content": {
-            "icon": "stats",
-            "intro": "Yon sistèm pwogrè pou leson swiv konbyen leson yon elèv fin fè, e montre sa kòm yon pousantaj oswa yon kantite (egzanp \"8/15 leson fini\").",
+            "icon": "progresssystem",
+            "intro": "Yon sistèm pwogrè pou leson swiv ak afiche avansman yon itilizatè atravè kontni edikatif, bay motivasyon e yon vi klè sou sa ki fèt ak sa ki rete — yon fonksyonalite esansyèl pou platfòm aprantisaj tankou Tech Academy.",
+            "theory": [
+              "Swiv pwogrè mande sovgad enfòmasyon sou ki leson/modil yon itilizatè te fini deja (souvan ak localStorage, gade leson annapre, pou yon aplikasyon san backend sèvè), pèmèt sistèm nan sonje eta apre itilizatè a ferme e re-ouvri aplikasyon an.",
+              "Vizyalizasyon pwogrè (yon ba pwogrè, yon pousantaj, oswa mak vizyèl 'fini' sou leson konplete) ankouraje itilizatè yo kontinye, bay yon siyal konkrè avansman olye yon eksperyans san okenn rekonesans pwogrè.",
+              "Swiv pwogrè ka nan plizyè nivo (pa leson endividyèl, pa modil konplè, pou tout aplikasyon an antye) — chak nivo bay yon tip enfòmasyon diferan itil pou itilizatè a konprann kote yo ye nan vwayaj aprantisaj yo.",
+              "Pou motivasyon siplemantè, sèten sistèm pwogrè ajoute eleman 'gamifikasyon' (zetwal, badj, nivo, gade Modil 8 sou gamifikasyon nan kontèks chatbot) ki selebre etap enpòtan nan pwogrè a.",
+              "Pèsistans done pwogrè kritik — yon itilizatè ki pèdi tout pwogrè yo chak fwa yo ferme aplikasyon an ap trè dekouraje, fè estokaj fyab (gade leson annapre) yon konsiderasyon tekik esansyèl pou sistèm sa a."
+            ],
             "terms": [
               {
-                "term": "Swiv pwogrè (progress tracking)",
-                "def": "Fonksyon ki anrejistre ak montre avansman yon itilizatè nan yon pwogram."
+                "term": "Ba pwogrè (Progress bar)",
+                "def": "Reprezantasyon vizyèl ki montre pousantaj konplesyon nan yon tach oswa kou."
               }
             ],
-            "example": "Tech Academy montre \"3/5 leson fini\" pou chak modil, sa ankouraje elèv yo kontinye jiskaske yo fini tout modil la.",
-            "summary": "Yon sistèm pwogrè bay itilizatè motivasyon lè yo wè avansman yo klèman.",
-            "question": {
-              "q": "Ki benefis yon sistèm pwogrè bay yon elèv ki ap swiv leson?",
-              "options": [
-                "Li montre klèman konbyen li deja fini e motive l kontinye",
-                "Li elimine bezwen pou l fè egzamen",
-                "Li chanje tit leson yo",
-                "Li efase leson li deja fini"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Tech Academy swiv konbyen leson nan chak modil yon itilizatè fini, montre yon pousantaj oswa yon ba pwogrè pou chak modil, pèmèt itilizatè a wè imedyatman ki modil yo deja konplete ak ki yo ki rete pou fè.\n\nEgzanp anplis: yon itilizatè ki fini 180 sou 300 leson total ta wè yon endikasyon pwogrè jeneral (60%), ansanm ak pwogrè detaye pa modil (egzanp Modil 1-20 konplè 100%, Modil 21 konplè 50%), bay yon vi konplè nan diferan nivo detay.",
+            "pitfalls": [
+              "Swiv pwogrè sèlman an memwa tanporè (ki disparèt lè aplikasyon an ferme) olye estoke l yon fason pèsistan (localStorage) — itilizatè yo ta bezwen rekòmanse soti nan zewo chak sesyon, trè dekourajan pou yon platfòm aprantisaj long tèm."
+            ],
+            "summary": "Yon sistèm pwogrè swiv ak afiche avansman itilizatè atravè kontni, ak vizyalizasyon klè (ba pwogrè, pousantaj) ak nivo detay diferan (pa leson, pa modil, jeneral); pèsistans done (estokaj fyab) kritik pou evite pèt pwogrè fristran ant sesyon."
           }
         },
         {
@@ -8083,26 +8099,26 @@
           "title": "Kreye yon sistèm egzamen.",
           "ready": true,
           "content": {
-            "icon": "test",
-            "intro": "Yon sistèm egzamen teste konesans itilizatè ak yon seri kesyon, souvan ak yon nòt final ki montre si yo reyisi oswa bezwen revize ankò.",
+            "icon": "examsystem",
+            "intro": "Konprann kijan konsepsyon yon sistèm egzamen fonksyone se yon konpetans teknik jeneral itil, menm si Tech Academy limenm te chwazi pa gen okenn kesyon evalyasyon pou bay plis plas a kontni edikatif pwofon.",
+            "theory": [
+              "Yon sistèm egzamen tipikman gen yon seri kesyon (chwa miltip, vre/fo, repons kout) estoke nan yon estrikti done (gade leson annapre sou JSON), ak yon mekanism pou konpare repons itilizatè a ak bon repons yo.",
+              "Jesyon eta pandan yon egzamen (ki kesyon aktyèl, ki repons itilizatè a deja bay) swiv prensip jesyon eta jeneral aplikasyon (gade leson 211), ak yon konsiderasyon siplemantè pou kenbe entegrite (anpeche manipile repons apre soumèt).",
+              "Kalkil nòt final (konbyen repons kòrèk sou total kesyon, souvan konvèti an pousantaj, gade Modil 22 leson 176) rezime pèfòmans itilizatè a nan yon chif konpreyansib.",
+              "Fidbak apre chak kesyon (oswa sèlman apre tout egzamen an) se yon chwa konsepsyon enpòtan — fidbak imedya itil pou aprantisaj, pandan fidbak sèlman nan fen ka apwopriye pou evalyasyon fòmèl ki pa dwe enfliyanse pa repons anvan yo.",
+              "Tech Academy te espesifikman retire fonksyonalite egzamen li te genyen orijinèlman, chwazi konsantre espas/efò sou kontni teyorik pi pwofon (teyori, egzanp, pyèj) olye kesyon evalyasyon — yon desizyon konsepsyon entansyonèl, pa yon limit teknik."
+            ],
             "terms": [
               {
-                "term": "Egzamen (quiz/test)",
-                "def": "Yon seri kesyon ki evalye konesans oswa konpreyansyon yon moun sou yon sijè."
+                "term": "Sistèm egzamen",
+                "def": "Estrikti ki prezante kesyon, kolekte repons itilizatè, ak kalkile yon nòt final baze sou kòrèksyon."
               }
             ],
-            "example": "Apre yon modil Tech Academy, yon egzamen final ka gen 10 kesyon chwa miltip ki kouvri tout leson modil la, ak yon nòt sou 10 alafen.",
-            "summary": "Yon sistèm egzamen bay yon fason objektif pou verifye si yon moun byen aprann yon kontni.",
-            "question": {
-              "q": "Ki objektif yon sistèm egzamen nan yon app edikatif?",
-              "options": [
-                "Evalye konesans itilizatè sou yon sijè",
-                "Chanje lang aplikasyon an",
-                "Ranplase bezwen leson yo",
-                "Kreye nouvo kont"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sistèm egzamen tipik ta estoke kesyon nan yon fòma tankou '{question: \"...\", options: [...], correct: 2}', afiche chak kesyon youn apre lòt, epi kalkile yon pousantaj final baze sou konbyen repons matche 'correct' la.\n\nEgzanp anplis: Tech Academy, olye genyen yon sistèm egzamen, itilize espas sa a pou 'pyèj pou evite' ak 'egzanp pratik detaye' nan chak leson, yon chwa ki reflete priyorite aprantisaj pwofon sou evalyasyon fòmèl pou platfòm sa a espesifikman.",
+            "pitfalls": [
+              "Ajoute yon sistèm egzamen konplèks san konsidere si li vrèman sèvi objektif aprantisaj la — pou sèten kontèks edikatif, plis kontni esplikatif pwofon ka gen plis valè pase yon egzamen ki ka senpleman teste memorizasyon san vrè konpreyansyon."
+            ],
+            "summary": "Yon sistèm egzamen estoke kesyon/repons, swiv eta pandan tès la, ak kalkile yon nòt final; fidbak imedya vs diferye se yon chwa konsepsyon enpòtan; Tech Academy chwazi pa genyen egzamen entansyonèlman, priyorize kontni teyorik pwofon olye evalyasyon fòmèl."
           }
         },
         {
@@ -8110,26 +8126,30 @@
           "title": "Kreye yon sistèm sètifika dijital.",
           "ready": true,
           "content": {
-            "icon": "cv",
-            "intro": "Yon sèvifika dijital se yon dokiman elektwonik ki rekonèt yon moun te fini oswa reyisi yon pwogram, itilizatè ka telechaje oswa pataje l.",
+            "icon": "digitalcertificate",
+            "intro": "Yon sistèm sètifika dijital jenere otomatikman yon sètifika pèsonalize lè yon itilizatè fini yon kou oswa pwogram, konplemante sètifika Word manyèl nou te wè nan Modil 21 ak yon vèsyon otomatize e dijital.",
+            "theory": [
+              "Yon sistèm sètifika dijital verifye kondisyon konplesyon (egzanp tout modil/leson fini, gade leson 218 sou sistèm pwogrè) anvan pèmèt jenerasyon yon sètifika, asire sètifika a reprezante yon reyalizasyon vrèman konplete.",
+              "Jenerasyon dinamik (itilize non itilizatè a ak dat konplesyon pou ranpli yon modèl sètifika, similè ak fizyon an seri Word, gade Modil 21 leson 163, men fèt nan kòd olye yon lojisyèl trètman tèks) kreye yon sètifika pèsonalize otomatikman.",
+              "Fòma final sètifika a (PDF pou enpresyon/pataj, oswa yon imaj/paj HTML pou afichaj an liy sèlman) depann de objektif — yon sètifika pou mete sou LinkedIn (gade Modil 20) ka rete dijital sèlman, pandan youn pou ankadre ta bezwen fòma enprimab.",
+              "Kòd verifikasyon inik (yon idantifyan ke lòt moun ka itilize pou verifye yon sètifika vrèman otantik, pa fo) ajoute kredibilite siplemantè, patikilyèman itil si sètifika a gen valè pwofesyonèl siyifikatif.",
+              "Pou yon platfòm tankou Tech Academy, yon sètifika 'Konplesyon Total' (tout 300 leson fini) ta reprezante yon reyalizasyon siyifikatif, itil pou itilizatè yo ki vle montre konpetans yo devlope bay anplwayè potansyèl."
+            ],
             "terms": [
               {
-                "term": "Sètifika dijital",
-                "def": "Yon dokiman elektwonik ki prouve yon moun te konplete yon fòmasyon oswa pwogram."
+                "term": "Jenerasyon dinamik sètifika",
+                "def": "Kreyasyon otomatik yon sètifika pèsonalize baze sou done itilizatè (non, dat) lè kondisyon konplesyon ranpli."
+              },
+              {
+                "term": "Kòd verifikasyon",
+                "def": "Idantifyan inik ki pèmèt konfime otantisite yon sètifika, anpeche fo sètifika."
               }
             ],
-            "example": "Apre yon elèv fini tout 30 modil Tech Academy, app la ka jenere yon sètifika dijital ak non elèv la ak dat li fini pwogram nan.",
-            "summary": "Yon sètifika dijital bay rekonesans ofisyèl e motive itilizatè fini yon pwogram konplè.",
-            "question": {
-              "q": "Kisa yon sètifika dijital prouve?",
-              "options": [
-                "Yon moun te konplete yon fòmasyon oswa pwogram",
-                "Yon moun gen yon adrès IP espesifik",
-                "Yon aparèy konekte ak Wi-Fi",
-                "Yon sit entènèt pibliye"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon itilizatè Tech Academy ki fini tout 300 leson ta ka resevwa otomatikman yon sètifika dijital pèsonalize ('Sètifika Konplesyon Tech Academy — [Non Itilizatè] — [Dat]'), jenere san entèvansyon manyèl, itil pou montre sou yon pòtfolyo pwofesyonèl.\n\nEgzanp anplis: yon sistèm sètifika ak yon kòd verifikasyon inik pèmèt yon anplwayè potansyèl verifye (atravè yon sit oswa lyen) ke yon sètifika yon kandida montre reyèlman otantik, pa yon fo kreye manyèlman pa kandida a limenm.",
+            "pitfalls": [
+              "Pèmèt jenerasyon yon sètifika san verifye reyèlman kondisyon konplesyon yo ranpli (egzanp pa verifye pwogrè reyèl itilizatè a) — sa diminye valè ak kredibilite sètifika a, paske li pa reprezante yon reyalizasyon vrèman verifye."
+            ],
+            "summary": "Yon sistèm sètifika dijital jenere otomatikman yon sètifika pèsonalize apre verifikasyon kondisyon konplesyon, ak fòma apwopriye (PDF/dijital) selon itilizasyon; kòd verifikasyon ajoute kredibilite, itil pou itilizatè montre reyalizasyon yo pwofesyonèlman."
           }
         },
         {
@@ -8137,26 +8157,30 @@
           "title": "Konprann localStorage.",
           "ready": true,
           "content": {
-            "icon": "offline",
-            "intro": "localStorage se yon espas memwa nan navigatè a kote yon aplikasyon ka sove done (tankou pwogrè, favori) ki rete menm si moun fèmen e re-louvri app la.",
+            "icon": "localstorage",
+            "intro": "localStorage se yon teknoloji navigatè ki pèmèt yon sit/aplikasyon estoke done dirèkteman sou aparèy itilizatè a, rete disponib menm apre fèmen e re-ouvri navigatè a — zouti kle pou aplikasyon ki mande pèsistans san backend sèvè.",
+            "theory": [
+              "localStorage estoke done kòm pè kle-valè (egzanp 'localStorage.setItem(\"non\", \"Jan\")') dirèkteman nan navigatè a, aksesib ak JavaScript pou li ('getItem'), ekri ('setItem'), oswa efase ('removeItem') done yo.",
+              "Kontrèman ak memwa varyab JavaScript nòmal (ki disparèt lè yon paj rechaje, gade Modil 24 leson 206), done nan localStorage pèsiste atravè fèmen/re-ouvri navigatè a, fè l apwopriye pou pwogrè (gade leson 218), favori (leson 216), ak lòt done pèsistan.",
+              "localStorage limite a valè tèks (string) — done plis konplèks (objè, lis) bezwen konvèti an tèks ak JSON (gade leson annapre) anvan estoke, epi konvèti tounen lè li yo pita.",
+              "Done nan localStorage espesifik a yon navigatè ak yon aparèy espesifik — yon itilizatè ki itilize toulède telefòn ak òdinatè ap gen de ansanm done separe, san sinkwonizasyon otomatik ant yo (kontrèman ak yon backend sèvè ki ta sinkwonize).",
+              "Espas estokaj localStorage limite (tipikman plizyè megabit, varye pa navigatè) — sifi pou majorite itilizasyon tipik (pwogrè, preferans, ti kantite done) men pa apwopriye pou gwo kantite done (gwo fichye, imaj)."
+            ],
             "terms": [
               {
                 "term": "localStorage",
-                "def": "Memwa nan navigatè a ki sove done yon sit/app sove menm apre fèmen li."
+                "def": "Teknoloji navigatè ki estoke done kòm pè kle-valè dirèkteman sou aparèy itilizatè a, pèsistan atravè sesyon."
+              },
+              {
+                "term": "setItem/getItem",
+                "def": "Metòd JavaScript pou ekri ('setItem') ak li ('getItem') done nan localStorage."
               }
             ],
-            "example": "Dam's Tech itilize localStorage pou sove ki leson yon itilizatè deja fè, pou l pa pèdi pwogrè l lè l fèmen app la.",
-            "summary": "localStorage pèmèt yon aplikasyon sonje enfòmasyon itilizatè san bezwen yon sèvè oswa koneksyon entènèt.",
-            "question": {
-              "q": "Ki avantaj localStorage ofri pou yon app web?",
-              "options": [
-                "Li sove done ki rete menm apre fèmen app la",
-                "Li otomatikman konekte ak entènèt",
-                "Li chanje koulè tèks la",
-                "Li anpeche viris"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Tech Academy itilize localStorage pou sovgad ki leson yon itilizatè fini deja — lè yo re-ouvri aplikasyon an apre plizyè jou, sistèm nan li done sa yo nan localStorage e montre pwogrè yo egzakteman kote yo te kite l.\n\nEgzanp anplis: yon lis favori (gade leson 216) estoke nan localStorage kòm yon lis idantifyan atik favori yo — chak fwa itilizatè a ajoute/retire yon favori, lis la mete ajou nan localStorage, epi li tounen lè aplikasyon an chaje ankò.",
+            "pitfalls": [
+              "Konte sou localStorage pou done kritik ki dwe disponib sou plizyè aparèy (egzanp pwogrè yon itilizatè ki itilize toulède telefòn ak òdinatè) — localStorage espesifik a yon sèl aparèy/navigatè, san sinkwonizasyon ant aparèy diferan san yon backend sèvè adisyonèl."
+            ],
+            "summary": "localStorage estoke done kòm pè kle-valè dirèkteman sou aparèy itilizatè a, pèsistan atravè sesyon (kontrèman ak varyab JavaScript nòmal); limite a valè tèks (mande JSON pou done konplèks) ak espesifik a yon sèl aparèy/navigatè san sinkwonizasyon otomatik."
           }
         },
         {
@@ -8164,26 +8188,30 @@
           "title": "Konprann JSON.",
           "ready": true,
           "content": {
-            "icon": "data",
-            "intro": "JSON se yon fòma senp pou òganize done an estrikti (lis, objè) ki fasil pou òdinatè li ak ekri — li itilize toupatou nan devlopman aplikasyon.",
+            "icon": "json",
+            "intro": "JSON (JavaScript Object Notation) se yon fòma estanda pou estriktire ak echanje done, itilize toupatou nan devlopman web modèn — konprann li esansyèl pou travay ak done nan prèske nenpòt aplikasyon enteraktif.",
+            "theory": [
+              "JSON reprezante done ak yon sentaks senp ak lizib: objè ant akolad ({}) ak pè 'kle: valè', ak lis ant kwochè ([]) — egzanp '{\"non\": \"Jan\", \"laj\": 25}' reprezante enfòmasyon sou yon moun.",
+              "JSON sipòte plizyè tip valè: tèks (ant kòt doub), nimewo (san kòt), boolean (true/false), null, ak menm objè/lis anbwate (yon objè oswa lis andan yon lòt), pèmèt reprezante estrikti done trè konplèks.",
+              "JavaScript gen fonksyon entegre pou konvèti ant JSON (tèks) ak objè JavaScript reyèl: 'JSON.parse()' konvèti tèks JSON an objè itilizab, pandan 'JSON.stringify()' fè operasyon envès (objè an tèks JSON).",
+              "Done academy.json Tech Academy limenm se yon egzanp konkrè gwo echèl JSON — 30 modil, chak ak leson, chak leson ak teyori/egzanp/pyèj, tout estriktire kòm yon sèl gwo objè/lis JSON anbwate.",
+              "JSON se fòma inivèsèl itilize pa anpil API (gade Modil 17, leson 113) pou echanj done ant sistèm diferan — konprann JSON itil menm deyò devlopman web, nan prèske nenpòt kontèks entegrasyon teknik modèn."
+            ],
             "terms": [
               {
-                "term": "JSON (JavaScript Object Notation)",
-                "def": "Yon fòma tèks pou òganize done an estrikti kle-valè ak lis."
+                "term": "JSON",
+                "def": "Fòma estanda lizib pou estriktire ak echanje done, itilize toupatou nan devlopman web modèn."
+              },
+              {
+                "term": "JSON.parse()/stringify()",
+                "def": "Fonksyon JavaScript ki konvèti ant tèks JSON ak objè JavaScript itilizab, nan de direksyon."
               }
             ],
-            "example": "Done Tech Academy yo estoke nan yon fichye JSON kote chak modil se yon objè ak yon lis leson ladan, fasil pou pwogram lis e modifye.",
-            "summary": "JSON se yon fason estanda pou òganize ak echanje done ant diferan pati yon aplikasyon.",
-            "question": {
-              "q": "Pou ki objektif JSON itil nan devlopman aplikasyon?",
-              "options": [
-                "Òganize done an estrikti fasil pou li ak ekri",
-                "Kreye koulè CSS",
-                "Konekte ak yon routé Wi-Fi",
-                "Enprime dokiman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sèl leson nan academy.json ta reprezante tankou '{\"number\": 1, \"title\": \"Kisa yon òdinatè ye\", \"content\": {\"intro\": \"...\", \"theory\": [...], ...}}' — yon objè ak plizyè pè kle-valè, kèk ak valè konplèks (lis, lòt objè).\n\nEgzanp anplis: lè Tech Academy sove pwogrè yon itilizatè nan localStorage (gade leson anvan), li konvèti yon lis nimewo leson fini (yon objè JavaScript) an tèks JSON ak JSON.stringify() pou estokaj, epi konvèti tounen ak JSON.parse() lè li lè aplikasyon an chaje.",
+            "pitfalls": [
+              "Eseye estoke yon objè JavaScript dirèkteman nan localStorage san konvèti l an JSON anvan (ak JSON.stringify()) — localStorage sèlman aksepte tèks, kidonk eseye estoke yon objè dirèkteman ka pwodwi yon rezilta ensiy tankou '[object Object]' olye done reyèl yo."
+            ],
+            "summary": "JSON estriktire done ak objè ({}) ak lis ([]), lizib pa moun ak machin; JSON.parse()/stringify() konvèti ant tèks JSON ak objè JavaScript; itilize toupatou (fichye done aplikasyon, estokaj localStorage, API) fè l yon konsèp fondalnatal pou devlopman web modèn."
           }
         },
         {
@@ -8191,30 +8219,30 @@
           "title": "Kreye yon manifest PWA.",
           "ready": true,
           "content": {
-            "icon": "pwa",
-            "intro": "Yon manifest PWA se yon fichye ki bay enfòmasyon sou yon aplikasyon web (non, icon, koulè) pou l ka enstale tankou yon app natif sou telefòn.",
+            "icon": "manifest",
+            "intro": "Yon manifest PWA se yon fichye konfigirasyon ki bay enfòmasyon esansyèl pou yon sit entènèt konpòte tankou yon aplikasyon enstalab — konplemante konsèp PWA jeneral nou te wè nan Modil 17, leson 116.",
+            "theory": [
+              "Fichye manifest (tipikman 'manifest.json') espesifye enfòmasyon tankou non aplikasyon an, icon yo (nan plizyè tay pou diferan kontèks afichaj), koulè tèm, ak mòd afichaj (plen ekran, oswa ak ba navigatè vizib).",
+              "Non ak icon defini nan manifest la se sa ki parèt lè yon itilizatè 'enstale' PWA a sou ekran akèy telefòn yo — san yon manifest byen konfigire, sit la pa ka ofri eksperyans enstalasyon sa a.",
+              "Mòd afichaj 'standalone' (valè komen pou 'display' nan manifest la) fè aplikasyon an parèt san ba adrès navigatè vizib, kreye yon eksperyans ki sanble plis ak yon aplikasyon natif pase yon sit entènèt nan navigatè.",
+              "Koulè tèm (theme_color, background_color) defini nan manifest la afekte aparans ekran demaraj (splash screen) ak ba estati sistèm operasyon an pandan itilizasyon aplikasyon an, kreye yon entegrasyon vizyèl pi koyeran ak sistèm lan.",
+              "Lyen ant fichye HTML ak manifest la fèt ak yon balise '<link rel=\"manifest\" href=\"manifest.json\">' nan '<head>' paj la, se sa ki pèmèt navigatè a jwenn ak itilize konfigirasyon manifest la."
+            ],
             "terms": [
               {
                 "term": "Manifest PWA",
-                "def": "Fichye JSON ki dekri yon aplikasyon web progresif (non, icon, koulè, elatriye)."
+                "def": "Fichye konfigirasyon (manifest.json) ki defini non, icon, ak konpòtman yon PWA pou enstalasyon."
               },
               {
-                "term": "PWA (Progressive Web App)",
-                "def": "Yon sit entènèt ki ka enstale e itilize tankou yon aplikasyon natif."
+                "term": "display: standalone",
+                "def": "Paramèt manifest ki fè yon PWA parèt san ba adrès navigatè, tankou yon app natif."
               }
             ],
-            "example": "Grasa a yon manifest, Dam's Tech ka parèt sou ekran prensipal yon telefòn ak yon icon, tankou nenpòt lòt app telechaje.",
-            "summary": "Yon manifest PWA se sa ki fè yon sit entènèt kapab enstale tankou yon vrè aplikasyon.",
-            "question": {
-              "q": "Ki wòl yon fichye manifest jwe pou yon PWA?",
-              "options": [
-                "Li bay enfòmasyon pou l ka enstale tankou yon app natif",
-                "Li estoke done itilizatè yo",
-                "Li konekte ak yon bazdone",
-                "Li tradwi lang aplikasyon an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Manifest Dam's Tech defini non aplikasyon an, icon yo nan plizyè tay (pou diferan modèl telefòn), ak 'display: standalone', ki fè aplikasyon an parèt tankou yon app natif konplè lè enstale sou ekran akèy yon telefòn, san ba adrès navigatè vizib.\n\nEgzanp anplis: yon moun k ap kreye yon PWA ak yon manifest ki gen sèlman yon icon trè piti/ba rezolisyon ta wè yon icon flou oswa pikse sou ekran akèy telefòn apre enstalasyon, montre enpòtans founi icon nan plizyè tay/rezolisyon apwopriye nan manifest la.",
+            "pitfalls": [
+              "Kreye yon PWA san yon fichye manifest byen konfigire (oswa san lyen kòrèk nan HTML la vè fichye sa a) — san manifest apwopriye, navigatè a pa ofri opsyon 'enstale sou ekran akèy', privan itilizatè yo de youn nan avantaj prensipal yon PWA."
+            ],
+            "summary": "Yon manifest PWA (manifest.json) defini non, icon, koulè tèm, ak mòd afichaj ki pèmèt yon sit enstale e konpòte tankou yon aplikasyon natif; 'display: standalone' kache ba navigatè a, ak icon apwopriye nesesè pou yon eksperyans enstalasyon pwofesyonèl."
           }
         },
         {
@@ -8222,26 +8250,30 @@
           "title": "Konprann fonksyònman service worker.",
           "ready": true,
           "content": {
-            "icon": "offline",
-            "intro": "Service worker se yon ti pwogram ki travay an background pou kenbe fichye aplikasyon an disponib menm san koneksyon entènèt, e pèmèt notifikasyon.",
+            "icon": "serviceworkerfunction",
+            "intro": "Konprann pi an detay kijan yon service worker fonksyone (olye sèlman konsèp jeneral li, gade Modil 17 leson 116 ak 117) ede konprann pi byen mekanism teknik ki fè fonksyonalite san entènèt Dam's Tech posib.",
+            "theory": [
+              "Yon service worker se yon script JavaScript ki egzekite separeman de paj prensipal la, nan yon 'fil' background, pèmèt li kontinye fonksyone menm lè paj la fèmen oswa pa aktif.",
+              "Pwosesis 'enstalasyon' yon service worker (premye fwa yon itilizatè vizite sit la) tipikman enkli 'kachte' (mete nan memwa lokal) fichye kle aplikasyon an (HTML, CSS, JS, done JSON) pou itilizasyon san entènèt pita.",
+              "Lè yon paj fè yon demand (egzanp chaje yon imaj oswa fichye done), service worker la ka 'entèsepte' demand sa a e deside si li reponn ak vèsyon kachte lokal la (pi rapid, fonksyone san entènèt) oswa ale chèche yon vèsyon fre sou entènèt.",
+              "Estrateji 'cache-first' (gade sw.js Dam's Tech) priyorize toujou vèsyon lokal kachte a, ki vle di yon chanjman nan done sou entènèt pa parèt otomatikman jiskaske yon mekanism mizajou (chanjman non vèsyon cache, gade nòt teknik pwojè sa a) deklannche yon rafrechisman.",
+              "Sik vi yon service worker (enstale → aktive → koute demand) ak evènman JavaScript espesifik ('install', 'activate', 'fetch') ki korespon ak chak etap, chak ak kòd espesifik ki egzekite pandan etap sa a."
+            ],
             "terms": [
               {
-                "term": "Service worker",
-                "def": "Yon script ki travay an background nan navigatè a pou jere kach ak fonksyone san entènèt."
+                "term": "Entèsepsyon demand (Fetch interception)",
+                "def": "Kapasite yon service worker pou 'atrape' demand yon paj e deside reponn ak kach lokal oswa entènèt."
+              },
+              {
+                "term": "Estrateji cache-first",
+                "def": "Apwòch ki priyorize toujou repons kachte lokal anvan (oswa olye) chèche sou entènèt."
               }
             ],
-            "example": "Grasa a yon service worker, Dam's Tech ka kontinye fonksyone menm lè telefòn nan an mòd avyon, paske fichye yo deja anrejistre lokalman.",
-            "summary": "Service worker se teknoloji ki fè yon aplikasyon web ka travay san entènèt (offline-first).",
-            "question": {
-              "q": "Ki fonksyon prensipal yon service worker ofri?",
-              "options": [
-                "Fè aplikasyon an fonksyone menm san entènèt",
-                "Chanje koulè aplikasyon an",
-                "Kreye nouvo itilizatè",
-                "Konekte telefòn ak Bluetooth"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè Dam's Tech chaje, sw.js (fichye service worker la) premye enstale e kachte tout fichye kle yo (HTML, CSS, app.js, academy.json), pèmèt aplikasyon an kontinye fonksyone menm si itilizatè a pèdi koneksyon entènèt apre premye vizit la.\n\nEgzanp anplis: lè yon nouvo vèsyon Dam's Tech pibliye ak yon chanjman nan academy.json, si non 'CACHE' nan sw.js pa bimpe (chanje), service worker la ap kontinye sèvi ansyen vèsyon kachte a, yon egzanp konkrè bug cache-busting nou te rankontre ak korije pandan devlopman pwojè sa a.",
+            "pitfalls": [
+              "Chanje kontni done (egzanp academy.json) san bimpe non vèsyon 'CACHE' nan service worker la — ak estrateji cache-first, service worker la ap kontinye sèvi ansyen vèsyon kachte a, fè chanjman yo envizib pou itilizatè yo malgre deplwaman reyisi."
+            ],
+            "summary": "Yon service worker egzekite background, kachte fichye kle pandan enstalasyon, e entèsepte demand pou deside repon kachte lokal oswa fre; estrateji cache-first priyorize lokal men mande bimpe non vèsyon cache pou fòse mizajou lè kontni chanje."
           }
         },
         {
@@ -8249,26 +8281,26 @@
           "title": "Kreye yon aplikasyon pou itilize san entènèt.",
           "ready": true,
           "content": {
-            "icon": "offline",
-            "intro": "Yon aplikasyon ki fèt pou itilize san entènèt konbine done lokal (JSON), localStorage, ak service worker pou l toujou fonksyone kèlkeswa koneksyon an.",
+            "icon": "offlineappfinal",
+            "intro": "Kreye yon aplikasyon pou itilize san entènèt konbine tout konsèp PWA/service worker aprann nan modil sa a (manifest, localStorage, service worker) nan yon aplikasyon konplè e konkrè, youn nan objektif teknik pi enpòtan Dam's Tech limenm.",
+            "theory": [
+              "Yon aplikasyon vrèman san entènèt mande toulède: fichye estatik kachte (HTML/CSS/JS/done, atravè service worker, gade leson anvan) AK yon fason pou kenbe/modifye eta itilizatè a (pwogrè, favori, gade leson 221 sou localStorage) san depann de sèvè distan.",
+              "Tès regilye an 'mòd avyon' (gade Modil 17 leson 117) pandan devlopman konfime fonksyonalite san entènèt la vrèman fonksyone jan planifye a, olye senpleman sipoze sa fonksyone san verifikasyon konkrè.",
+              "Endikasyon klè pou itilizatè a sou eta koneksyon (si jwenn sa itil, gade Modil 17 leson 117) ede jere atant — byenke pou yon aplikasyon ki fonksyone konplètman san entènèt (tankou Dam's Tech, ki sèlman bezwen entènèt pou premye vizit/mizajou), sa ka mwens kritik.",
+              "Done ki ta bezwen senkwonizasyon ak yon sèvè (si gen youn) apre yon peryòd san entènèt mande yon estrateji espesifik — men pou yon aplikasyon konplètman estatik (tankou Dam's Tech), pa gen okenn 'senkwonizasyon sèvè' nesesè, sèlman done lokal itilizatè a.",
+              "Dam's Tech limenm se yon egzanp konkrè reyisi konplè konsèp sa a — aplikasyon an antye (vizè antèn, Tech Academy, katalòg aparèy) fonksyone san entènèt apre premye vizit, yon rezilta dirèk de tout konsèp teknik modil sa a konbine ansanm."
+            ],
             "terms": [
               {
-                "term": "Offline-first",
-                "def": "Apwòch konsepsyon kote yon app fèt pou fonksyone san entènèt an premye."
+                "term": "Aplikasyon konplètman san entènèt",
+                "def": "Aplikasyon ki fonksyone antyèman san bezwen koneksyon entènèt apre premye vizit/enstalasyon."
               }
             ],
-            "example": "Dam's Tech fèt pou teknisyen ki travay nan zòn san bon koneksyon entènèt — tout fonksyon prensipal li yo (konpa, GPS) travay san wifi oswa done mobil.",
-            "summary": "Apwòch offline-first enpòtan anpil pou itilizatè ki nan zòn ak koneksyon limite oswa pa gen ditou.",
-            "question": {
-              "q": "Poukisa apwòch \"offline-first\" itil pou yon app tankou Dam's Tech?",
-              "options": [
-                "Paske teknisyen yo ka travay nan zòn san bon koneksyon entènèt",
-                "Paske li ranplase bezwen GPS",
-                "Paske li diminye gwosè ekran an",
-                "Paske li obligatwa pou tout app"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap itilize Dam's Tech nan yon zòn mòn san siyal ka kontinye itilize Vizè Antèn (GPS/bousòl lokal a aparèy la), li leson Tech Academy deja chaje, ak gade Katalòg Aparèy — tout sa san okenn koneksyon entènèt aktif, gras a konbinezon service worker/manifest/localStorage.\n\nEgzanp anplis: yon moun k ap li leson Tech Academy nan yon avyon (mòd avyon aktive) ka kontinye wè pwogrè yo mete ajou kòrèkteman (sovgade nan localStorage) menm san okenn koneksyon entènèt pandan tout vòl la.",
+            "pitfalls": [
+              "Bati yon aplikasyon ki depann de apèl sèvè/API pou fonksyonalite kle san okenn plan altènatif san entènèt — sa limite fonksyonalite san entènèt reyèl, menm ak yon service worker ak manifest byen konfigire pou pati estatik aplikasyon an."
+            ],
+            "summary": "Yon aplikasyon konplètman san entènèt konbine service worker (kachte fichye estatik), manifest (enstalasyon), ak localStorage (eta itilizatè), teste regilyèman ak mòd avyon; Dam's Tech se yon egzanp konkrè reyisit konplè konsèp sa a, fonksyonèl antyèman san entènèt apre premye vizit."
           }
         }
       ]

@@ -59,7 +59,9 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 >   nouvo fòma v2 a, ~2,330 karaktè an mwayèn pou chak leson.
 > - ✅ **Modil 24 — Kreyasyon sit entènèt** (15 leson): deja nan nouvo
 >   fòma v2 a, ~2,290 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 25-30** (90 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 25 — Devlopman aplikasyon enteraktif** (15 leson): deja nan
+>   nouvo fòma v2 a, ~2,414 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 26-30** (75 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >
