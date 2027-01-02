@@ -8315,26 +8315,31 @@
           "title": "Istwa entèlijans atifisyèl.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Entèlijans atifisyèl (AI) kòmanse kòm yon ide syantifik nan ane 1950 yo, pase ane de deba ak pwogrè, jiska rive nan aplikasyon pwisan jodi a tankou chatbot ak rekonesans imaj.",
+            "icon": "🤖",
+            "intro": "Entèlijans atifisyèl (AI) pa yon envansyon dènye ane yo — li gen rasin ki rive jiska ane 1950 yo. Konnen istwa sa a ede w konprann poukisa AI vin tèlman popilè kounye a, e sa k fè diferans ant vye teknoloji a ak sa n genyen jodi a.",
+            "theory": [
+              "An 1950, matematisyen britanik Alan Turing te pwopoze yon tès pou konnen si yon machin ka 'panse': si yon moun pa ka fè diferans ant repons yon machin ak repons yon moun, machin nan reyisi tès la. Sa te louvri pòt pou tout rechèch ki vin apre.",
+              "Nan ane 1960 ak 1970, chèchè yo te eseye kreye 'sistèm ekspè' — pwogram ki swiv règ fiks pou rezoud pwoblèm. Yo te limite anpil paske yo pa t ka aprann pou kont yo, yon moun te oblije ekri chak règ alamen.",
+              "Nan ane 1990 ak 2000, lide 'aprantisaj otomatik' (machine learning) vin pi fò: olye pou yon moun ekri chak règ, yo bay machin nan anpil done epi li dekouvri modèl yo pou kont li.",
+              "Depi 2012, ak pwogrè nan pisans kalkil (GPU) ak gwosè done ki disponib sou entènèt, 'aprantisaj pwofon' (deep learning) fè yon gwo sote. Rezo newòn yo vin kapab rekonèt imaj, konprann vwa, e menm ekri tèks.",
+              "An 2022-2023, modèl lang jeneratif tankou ChatGPT rann AI aksesib pou tout moun atravè yon chat senp. Sa mache chanje fason moun itilize teknoloji nan travay yo, edikasyon, ak lavi chak jou."
+            ],
             "terms": [
               {
                 "term": "Entèlijans atifisyèl (AI)",
-                "def": "Kapasite yon machin pou fè tach ki nòmalman mande entèlijans imen."
+                "def": "Kapasite yon machin pou fè bagay ki mande entèlijans imen — tankou rekonèt, konprann, deside."
+              },
+              {
+                "term": "Aprantisaj otomatik",
+                "def": "Yon apwòch kote machin nan aprann modèl dirèkteman nan done olye pou yon moun ekri chak règ."
               }
             ],
-            "example": "Soti nan premye pwogram echèk yo nan ane 1950 yo jiska asistan vokal modèn jodi a, AI te evolye anpil atravè dè deseni rechèch ak inovasyon.",
-            "summary": "Konprann istwa AI ede situye jan teknoloji modèn yo soti nan dè deseni rechèch ak eksperimantasyon.",
-            "question": {
-              "q": "Depi ki epòk envestigasyon sou entèlijans atifisyèl te kòmanse?",
-              "options": [
-                "Depi ane 1950 yo",
-                "Depi ane 2020 sèlman",
-                "Depi 100 ane anvan nesans òdinatè",
-                "Li pa gen istwa, li parèt sibitman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Si w ap itilize yon aplikasyon tradiksyon jodi a, li itilize modèl ki te antrene sou milyon de tèks pou li ka bay yon tradiksyon ki pi natirèl pase ansyen tradiktè ki te baze sou règ gramè sèlman.\n\nEgzanp anplis: Yon teknisyen ki enstale antèn ka itilize yon AI pou li tradui yon manyèl teknik ki ekri an anglè pou l konprann li an fransè oswa kreyòl pi vit.\n\nEgzanp anplis: Yon teknisyen k ap swiv fòmasyon Tech Academy ka wè pwogrè sa a tankou yon echèl — chak etap (sistèm ekspè, aprantisaj otomatik, aprantisaj pwofon) bati sou sa ki te vini anvan l, menm jan konpetans yon teknisyen bati pa etap.",
+            "pitfalls": [
+              "Pa konfonn 'AI' ak 'robo fizik' — pifò AI se lojisyèl ki travay san okenn kò, menm jan ak yon app sou telefòn ou.",
+              "Pa sipoze tout teknoloji AI yo itilize jodi a rive nan yon sèl etap — yo konbine plizyè apwòch ki devlope pandan plizyè deseni."
+            ],
+            "summary": "AI gen yon istwa ki kòmanse nan ane 1950 ak tès Turing, pase pa sistèm ekspè, rive nan aprantisaj otomatik ak aprantisaj pwofon, e kounye a aksesib pou tout moun gras ak modèl jeneratif tankou ChatGPT."
           }
         },
         {
@@ -8342,26 +8347,31 @@
           "title": "Konprann aprantisaj otomatik.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Aprantisaj otomatik (machine learning) se yon branch AI kote òdinatè \"aprann\" modèl apati gwo kantite done, olye yon moun pwograme chak reg yon pa yon.",
+            "icon": "📊",
+            "intro": "Aprantisaj otomatik (machine learning) se kè anpil sistèm AI modèn. Olye pou pwograme chak règ alamen, yo bay machin nan anpil done pou li dekouvri modèl yo pou kont li.",
+            "theory": [
+              "Gen twa gwo kategori aprantisaj otomatik: siveye (supervised), san sivey (unsupervised), ak ranfòsman (reinforcement). Chak youn gen yon fason diferan pou machin nan aprann.",
+              "Nan aprantisaj siveye, ou bay machin nan done ki deja gen repons kòrèk yo (egzanp: foto chat ak etikèt 'chat'). Machin nan aprann fè lyen ant antre a ak repons lan, epi li ka predi pou nouvo done.",
+              "Nan aprantisaj san sivey, ou bay machin nan done san okenn etikèt, epi li dekouvri pou kont li gwoup oswa modèl ki kache nan done yo — pa egzanp, gwoupe kliyan ki gen menm abitid acha.",
+              "Nan aprantisaj pa ranfòsman, machin nan aprann atravè esè ak erè: li fè yon aksyon, li resevwa yon 'rekonpans' oswa yon 'penalite', epi li ajiste konpòtman li pou maksimize rekonpans lan avèk tan.",
+              "Chak kategori gen itilizasyon diferan: siveye pou klasifikasyon ak prediksyon, san sivey pou dekouvèt modèl, ranfòsman pou jwèt ak robotik ki oblije pran desizyon an sekans."
+            ],
             "terms": [
               {
-                "term": "Aprantisaj otomatik (machine learning)",
-                "def": "Branch AI kote yon pwogram aprann modèl apati done, san reg eksplisit pwograme."
+                "term": "Done antrènman",
+                "def": "Ansanm egzanp yo itilize pou anseye yon modèl aprantisaj otomatik."
+              },
+              {
+                "term": "Prediksyon",
+                "def": "Repons yon modèl bay lè li resevwa yon nouvo done li pa t janm wè anvan."
               }
             ],
-            "example": "Yon sistèm ki aprann rekonèt chat nan foto pa gade dè milye imaj chat, jiskaske l ka idantifye yon chat nan yon nouvo foto li poko janm wè.",
-            "summary": "Aprantisaj otomatik pèmèt òdinatè amelyore pèfòmans yo apati eksperyans (done), menm jan moun aprann.",
-            "question": {
-              "q": "Kisa ki diferansye aprantisaj otomatik de pwogramasyon tradisyonèl?",
-              "options": [
-                "Pwogram nan aprann modèl apati done, pa reg pwograme pa yon moun",
-                "Li pa itilize okenn done",
-                "Li toujou pi rapid pase tout lòt kalite pwogram",
-                "Li mande pa gen okenn òdinatè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon sistèm ki predi si yon imèl se spam oswa pa se yon egzanp aprantisaj siveye: li antrene ak mil imèl ki deja make 'spam' oswa 'pa spam', epi apre sa li ka klase nouvo imèl pou kont li.\n\nEgzanp anplis: Yon konpayi ki jere antèn Starlink ka itilize aprantisaj siveye pou predi ki kliyan gen plis chans gen yon pwoblèm siyal, baze sou done istorik enstalasyon yo.",
+            "pitfalls": [
+              "Si done antrènman yo gen yon bò ki pa byen reprezante (pa egzanp, sèlman yon kalite kliyan), modèl la ka fè erè sistematik pou lòt kalite moun.",
+              "Pa mete tout done antrènman san trye yo — done ki gen erè oswa ki pa koyeran ka anpeche modèl la aprann byen."
+            ],
+            "summary": "Aprantisaj otomatik gen twa gwo kategori — siveye, san sivey, ak ranfòsman — chak youn ede machin nan dekouvri modèl nan done san yon moun pa oblije ekri chak règ alamen."
           }
         },
         {
@@ -8369,26 +8379,31 @@
           "title": "Konprann rezo newòn.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Rezo newòn se yon estrikti enspirire pa sèvo imen, ak \"koush\" nœud konekte ki trete enfòmasyon pou rekonèt modèl nan done.",
+            "icon": "🧠",
+            "intro": "Rezo newòn atifisyèl se yon estrikti kalkil ki enspire nan fason sèvo imen travay. Yo se fondasyon pifò gwo pwogrè resan nan AI, espesyalman pou rekonesans imaj ak tèks.",
+            "theory": [
+              "Yon rezo newòn konpoze ak 'koud' (neurons) ki òganize an kouch: yon kouch antre, youn oswa plizyè kouch kache, ak yon kouch sòti. Chak koud konekte ak koud kouch swivan an.",
+              "Chak koneksyon gen yon 'pwa' (weight) ki detèmine konbyen enfliyans yon sinal genyen. Pandan antrènman, rezo a ajiste pwa sa yo pou diminye erè li yo.",
+              "Yon rezo ki gen plizyè kouch kache rele yon rezo 'pwofon' — se kote tèm 'deep learning' (aprantisaj pwofon) soti. Plis kouch yo genyen, plis rezo a ka aprann modèl konplèks.",
+              "Pandan antrènman, yon algorit rele 'backpropagation' konpare repons rezo a bay ak repons kòrèk la, epi li ajiste chak pwa yon ti jan nan direksyon ki diminye erè a — yon pwosesis ki repete milyon fwa.",
+              "Rezo newòn espesyalize egziste pou diferan travay: rezo konvolisyonèl (CNN) pou imaj, rezo rekiran (RNN) ak transformè pou tèks ak lang."
+            ],
             "terms": [
               {
-                "term": "Rezo newòn (neural network)",
-                "def": "Yon modèl matematik enspirire pa sèvo imen, òganize an koush ki trete enfòmasyon."
+                "term": "Koud (neuron)",
+                "def": "Yon inite kalkil debaz nan yon rezo newòn ki resevwa antre, fè yon kalkil, epi voye yon sòti."
+              },
+              {
+                "term": "Pwa (weight)",
+                "def": "Yon valè ki detèmine fòs yon koneksyon ant de koud; se sa antrènman ajiste."
               }
             ],
-            "example": "Yon rezo newòn ka aprann rekonèt chif ekri alamen lè l analize dè milye egzanp chif 0-9 ekri ak diferan men.",
-            "summary": "Rezo newòn se baz tekik pou anpil sistèm AI modèn, ki rekonèt modèl konplèks nan done.",
-            "question": {
-              "q": "Kisa yon rezo newòn enspire pa?",
-              "options": [
-                "Fonksyonman sèvo imen",
-                "Estrikti yon rezo Wi-Fi",
-                "Yon tablo Excel",
-                "Yon dosye pataje"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon rezo konvolisyonèl ki antrene pou rekonèt antèn nan yon foto aprann dabò detekte fòm senp (liy, bò), epi nan kouch pi pwofon li konbine fòm sa yo pou rekonèt antye antèn nan.\n\nEgzanp anplis: Lè yon app rekonèt otomatikman ki modèl antèn ki nan yon foto, se paske yon rezo konvolisyonèl te antrene ak dè milye foto diferan modèl anvan li ka fè bon prediksyon an.",
+            "pitfalls": [
+              "Yon rezo ak twòp kouch pa toujou pi bon — li ka 'aprann pa kè' done antrènman yo olye pou l jeneralize, yon pwoblèm yo rele 'overfitting'.",
+              "Pa sipoze yon rezo pi gwo otomatikman pi rapid — plis koud ak kouch mande plis pisans kalkil ak tan pou antrene."
+            ],
+            "summary": "Rezo newòn konpoze ak koud òganize an kouch ki konekte ant yo ak pwa ajistab; antrènman sèvi ak backpropagation pou ajiste pwa yo jiskaske rezo a bay bon repons."
           }
         },
         {
@@ -8396,26 +8411,31 @@
           "title": "Konprann modèl lang.",
           "ready": true,
           "content": {
-            "icon": "chatbot",
-            "intro": "Yon modèl lang se yon kalite AI ki antrene sou gwo kantite tèks pou l ka konprann ak jenere lang imen natirèl, tankou reponn kesyon oswa ekri tèks.",
+            "icon": "📝",
+            "intro": "Modèl lang (Large Language Models, oswa LLM) se kalite AI ki kapab konprann ak jenere tèks ki sanble ak sa yon moun ekri. Yo se teknoloji dèyè ChatGPT, Claude, ak lòt asistan konvèsasyon.",
+            "theory": [
+              "Yon modèl lang antrene sou yon gwo kantite tèks (liv, sit entènèt, atik) pou li aprann estrikti lang lan — ki mo ki souvan vin apre lòt mo, ki jan fraz yo konstwi.",
+              "Arkitekti 'transformè' (transformer), envante an 2017, se sa ki pèmèt modèl lang modèn yo trete tèks pi efikasman, paske yo ka gade tout yon fraz an menm tan olye pou yo li mo pa mo.",
+              "Yon modèl lang jenere tèks yon mo (oswa yon moso mo, rele 'token') alafwa, chak fwa l chwazi mo ki gen pi gwo pwobabilite dapre kontèks la, repete pwosesis sa a pou konstwi fraz antye.",
+              "Gwosè yon modèl mezire an 'paramèt' — milya konbinezon pwa ki estoke konesans li. Plis paramèt, souvan (men pa toujou) plis modèl la ka konprann bagay konplèks.",
+              "Menm si yo sanble 'konprann', modèl lang yo fonksyone sou estatistik ak modèl — yo pa gen konsyans, e yo ka pwodwi enfòmasyon ki fo avèk konfyans si done antrènman yo pa t konplè oswa kòrèk."
+            ],
             "terms": [
               {
-                "term": "Modèl lang (language model)",
-                "def": "Yon sistèm AI ki antrene pou konprann ak jenere tèks nan lang imen."
+                "term": "Token",
+                "def": "Yon ti moso tèks (souvan yon mo oswa yon pati mo) ki se inite debaz yon modèl lang trete."
+              },
+              {
+                "term": "Transformè",
+                "def": "Yon arkitekti rezo newòn ki pèmèt trete yon fraz antye an menm tan, fondasyon modèl lang modèn yo."
               }
             ],
-            "example": "Yon modèl lang ka li yon kesyon an Kreyòl, konprann sans li, e jenere yon repons koerant, menm si li poko janm wè menm kesyon an egzakteman anvan.",
-            "summary": "Modèl lang se baz teknoloji ki fè chatbot ak asistan vokal yo ka kominike ak moun yon fason natirèl.",
-            "question": {
-              "q": "Pou ki objektif yon modèl lang antrene?",
-              "options": [
-                "Konprann ak jenere tèks nan lang imen",
-                "Konekte aparèy sou yon rezo",
-                "Kreye imaj sèlman",
-                "Mezire vitès entènèt"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè w poze yon modèl lang yon kesyon sou kijan pou enstale yon antèn Starlink, li jenere repons lan mo pa mo, chwazi chak fwa mo ki pi pwobab dapre tout sa w te ekri anvan ak tout sa l te aprann nan antrènman li.\n\nEgzanp anplis: Yon teknisyen ka mande yon modèl lang eksplike yon tèm teknik konplèks ak mo senp, epi modèl la jenere yon eksplikasyon adapte san yon moun pa t bezwen ekri l alamen.",
+            "pitfalls": [
+              "Pa janm sipoze yon repons modèl lang bay se 100% egzak san verifye — yo ka 'envante' enfòmasyon ki sanble kòrèk men ki fo, yon fenomèn yo rele 'ilizyon' (hallucination).",
+              "Pa konfonn gwosè yon modèl ak enteligans li — yon gwo modèl ka toujou fè erè debaz si kesyon an soti nan yon domèn li pa t antrene byen."
+            ],
+            "summary": "Modèl lang se sistèm AI ki antrene sou gwo kantite tèks pou jenere repons natirèl, grasa arkitekti transformè a, men yo rete zouti estatistik ki mande verifikasyon imen."
           }
         },
         {
@@ -8423,26 +8443,31 @@
           "title": "Konprann AI jeneratif.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "AI jeneratif se yon kalite AI ki ka kreye nouvo kontni (tèks, imaj, mizik) orijinal, olye jis analize oswa klase done ki deja egziste.",
+            "icon": "🎨",
+            "intro": "AI jeneratif se yon kategori AI ki kapab kreye nouvo kontni — tèks, imaj, son, oswa videyo — olye pou li sèlman klase oswa analize done ki egziste deja.",
+            "theory": [
+              "Diferans prensipal ant AI jeneratif ak lòt kalite AI se objektif la: yon AI klasifikasyon di si yon bagay se 'A' oswa 'B', pandan yon AI jeneratif pwodwi yon bagay nèf ki pa t egziste anvan.",
+              "Pou tèks, modèl lang jeneratif (tankou GPT, Claude) jenere fraz ak paragraf konplè. Pou imaj, modèl 'difizyon' (diffusion models) tankou DALL-E oswa Midjourney jenere foto apati yon deskripsyon tèks.",
+              "Modèl difizyon travay nan sans envès: yo kòmanse ak yon imaj ki plen 'bwi' (anyen klè), epi pa etap yo retire bwi a jiskaske yon imaj klè parèt ki matche ak deskripsyon an.",
+              "Pou odyo, AI jeneratif ka kreye vwa sentetik ki sanble ak yon moun reyèl, oswa konpoze mizik nèf. Pou videyo, teknoloji yo ap devlope rapid pou jenere kout videyo apati tèks.",
+              "AI jeneratif louvri anpil posibilite (kreyasyon kontni rapid, pwototip), men li poze kesyon etik: dwa otè, 'deepfake' (videyo/foto fo ki sanble reyèl), ak risk manipilasyon enfòmasyon."
+            ],
             "terms": [
               {
-                "term": "AI jeneratif",
-                "def": "AI ki kreye nouvo kontni (tèks, imaj, son) olye jis analize done ki egziste."
+                "term": "Modèl difizyon",
+                "def": "Yon kalite modèl AI jeneratif ki kreye imaj lè li retire 'bwi' pa etap jiskaske yon imaj klè parèt."
+              },
+              {
+                "term": "Deepfake",
+                "def": "Yon imaj, vwa, oswa videyo kreye ak AI ki fè parèt tankou yon moun reyèl di oswa fè yon bagay li pa t janm fè."
               }
             ],
-            "example": "Yon zouti AI jeneratif ka kreye yon imaj nouvo apati yon deskripsyon tèks, oswa ekri yon paragraf apati yon sèl fraz enstriksyon.",
-            "summary": "AI jeneratif reprezante yon gwo etap paske li ka pwodui kontni nouvo e orijinal, pa sèlman analize sa ki egziste deja.",
-            "question": {
-              "q": "Kisa AI jeneratif kapab fè ki diferan de lòt kalite AI?",
-              "options": [
-                "Kreye nouvo kontni orijinal (tèks, imaj, son)",
-                "Sèlman kalkile adisyon senp",
-                "Sèlman konekte aparèy sou rezo",
-                "Sèlman estoke fichye"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antreprenè ann Ayiti ka itilize yon zouti AI jeneratif pou kreye yon afich pou biznis li apati yon sèl fraz deskripsyon, olye pou li peye yon graphis pou chak ti pwojè.\n\nEgzanp anplis: Yon ti biznis lokal ka itilize AI jeneratif pou kreye plizyè vèsyon yon deskripsyon pwodwi rapid, epi chwazi pi bon an pou site entènèt li san bezwen anplwaye yon ekriven.",
+            "pitfalls": [
+              "Pa itilize imaj oswa videyo AI jeneratif pou fè moun kwè yon bagay fo san yo pa konnen sa — sa ka gen konsekans etik ak legal grav.",
+              "Pa pataje kontni AI jeneratif kòm si se te travay yon moun san di sa klèman, sitou nan kontèks akademik oswa pwofesyonèl kote sa ka konsidere tankou plajya."
+            ],
+            "summary": "AI jeneratif kreye nouvo kontni (tèks, imaj, son) olye pou l sèlman analize, grasa teknik tankou modèl lang ak modèl difizyon, men li mande itilizasyon responsab akòz risk tankou deepfake."
           }
         },
         {
@@ -8450,26 +8475,31 @@
           "title": "Kreye bon enstriksyon pou AI.",
           "ready": true,
           "content": {
-            "icon": "chatbot",
-            "intro": "Pou jwenn bon repons nan men yon AI, ou dwe bay enstriksyon klè ak presi — di egzakteman sa w vle, ki fòma, e ki kontèks, olye yon demann vag.",
+            "icon": "✍️",
+            "intro": "Fason w ekri yon enstriksyon (prompt) pou yon AI gen yon gwo enfliyans sou kalite repons li bay. Konnen kijan pou byen fòmile demand ou se yon konpetans yo rele 'prompt engineering'.",
+            "theory": [
+              "Yon bon enstriksyon klè e presi. Olye di 'ekri yon bagay sou antèn', di 'ekri yon gid 5 etap pou yon debitan enstale yon antèn Starlink sou yon do kay, an kreyòl senp'.",
+              "Bay kontèks ede AI a konprann sitiyasyon an: kiyès w ap ekri pou li, nan ki objektif, ak ki longè oswa fòma ou vle. Plis kontèks presi, plis repons lan pral byen vize.",
+              "Ou ka montre AI a egzanp sa ou vle (yo rele sa 'few-shot prompting') — lè w bay yon oswa de egzanp fòma ou vle, AI a gen pi gwo chans swiv menm fòma a pou rès repons lan.",
+              "Demann konplèks yo benefisye lè w mande AI a 'panse etap pa etap' — divize yon gwo pwoblèm an ti etap ede modèl la rezone pi byen olye pou l sote dirèkteman nan yon konklizyon.",
+              "Toujou revize e ajiste: si premye repons lan pa satisfè w, ou ka klarifye, korije, oswa bay plis detay nan yon dezyèm mesaj — se yon dyalòg, pa yon sèl eseye san posibilite korije."
+            ],
             "terms": [
               {
-                "term": "Enstriksyon (prompt)",
-                "def": "Tèks ou ekri pou mande yon AI fè oswa reponn yon bagay."
+                "term": "Prompt",
+                "def": "Enstriksyon oswa kesyon yon itilizatè bay yon AI pou jwenn yon repons oswa yon aksyon."
+              },
+              {
+                "term": "Prompt engineering",
+                "def": "Ladrès pou fòmile enstriksyon ki bay AI a pi bon chans pwodwi repons ki itil."
               }
             ],
-            "example": "Olye mande \"ekri yon bagay sou chen\", yon pi bon enstriksyon ta \"ekri 3 fraz sou avantaj gen yon chen pou sekirite yon kay\" — pi presi, pi bon rezilta.",
-            "summary": "Kalite enstriksyon ou bay yon AI gen gwo enpak sou kalite repons ou resevwa.",
-            "question": {
-              "q": "Kisa ki fè yon bon enstriksyon (prompt) pou yon AI?",
-              "options": [
-                "Li klè, presi, e bay kontèks",
-                "Li pi kout posib san detay",
-                "Li toujou an angle sèlman",
-                "Li pa gen okenn enpòtans sou rezilta a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Olye poze 'ede m ak biznis mwen', yon bon prompt ta: 'Mwen gen yon ti biznis ki enstale antèn Starlink ann Ayiti. Ekri m 3 lide pou atire plis kliyan nan zòn riral, chak lide 2-3 fraz.'\n\nEgzanp anplis: Yon teknisyen ki mande AI a 'ekri yon lis kout pwen kle' jwenn yon repons pi fasil pou itilize pase lè l mande yon 'eksplikasyon' ki ka rive twò long ak twò jeneral.",
+            "pitfalls": [
+              "Pa sipoze AI a 'devine' sa w vle — si w pa presi sou fòma, longè, ak odyans lan, ou ka jwenn yon repons ki twò jeneral pou itilize dirèkteman.",
+              "Pa ekri yon sèl gwo prompt konfonn ak plizyè demand diferan — pi bon pou separe yo an plizyè mesaj klè pou jwenn repons ki pi presi."
+            ],
+            "summary": "Yon bon enstriksyon klè, ak kontèks, egzanp, ak yon demand pou rezone etap pa etap lè sa nesesè, amelyore anpil kalite repons yon AI bay, e prompt engineering se yon konpetans yo ka devlope."
           }
         },
         {
@@ -8477,26 +8507,31 @@
           "title": "Itilize AI pou prepare dokiman.",
           "ready": true,
           "content": {
-            "icon": "docs",
-            "intro": "AI ka ede prepare dokiman — rezime tèks long, korije erè, oswa ekri yon premye vèsyon yon lèt oswa rapò, pou sove tan ekriti.",
+            "icon": "📄",
+            "intro": "AI ka fè travay redaksyon dokiman pi rapid — rapò, lèt, manyèl, oswa kontra debaz. Li enpòtan konprann kijan pou itilize l kòrèkteman san w pa pèdi kontwòl sou kontni a.",
+            "theory": [
+              "Yon AI ka jenere yon premye bouyon (draft) pou yon dokiman rapid, pa egzanp yon rapò vizit kliyan oswa yon lèt pwofesyonèl, lè w bay li pwen kle yo vle mete ladan.",
+              "AI ka ede rezime yon dokiman long an kèk paragraf, sa itil lè w bezwen byen vit konprann yon manyèl teknik oswa yon kontra san li tout paj yo.",
+              "AI ka korije gramè, òtograf, ak estrikti fraz nan yon dokiman deja ekri, ede moun ki pa gen tan oswa konfyans pou ekri pwofesyonèlman.",
+              "AI ka ede fòme dokiman nan yon estrikti konsistan (tit, soutit, lis) ki fè l pi fasil li, espesyalman lè w gen anpil enfòmasyon pou òganize.",
+              "Toujou revize sa AI a jenere anvan voye yon dokiman ofisyèl — verifye chif, non, dat, ak tout detay enpòtan, paske AI a ka fè erè san l pa di w."
+            ],
             "terms": [
               {
-                "term": "Asistans ekriti AI",
-                "def": "Itilize yon zouti AI pou ede redije, korije oswa rezime dokiman."
+                "term": "Bouyon (draft)",
+                "def": "Premye vèsyon yon dokiman, souvan pa fini, ki bezwen revizyon anvan li fini."
+              },
+              {
+                "term": "Rezime",
+                "def": "Yon vèsyon kout yon dokiman ki kenbe sèlman pwen ki pi enpòtan yo."
               }
             ],
-            "example": "Yon antreprenè ka itilize AI pou jenere yon premye vèsyon yon lèt pwopozisyon biznis, apre l ajiste detay espesifik li menm.",
-            "summary": "AI se yon zouti itil pou akselere preparasyon dokiman, men revizyon imen rete enpòtan.",
-            "question": {
-              "q": "Ki kalite èd AI ka bay pou prepare dokiman?",
-              "options": [
-                "Rezime, korije, oswa jenere yon premye vèsyon tèks",
-                "Enprime dokiman an otomatikman",
-                "Voye dokiman an pa lapòs",
-                "Konekte ak yon bazdone"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon jesyonè biznis antèn ka bay AI a notasyon rapid sou yon vizit kliyan, epi mande l transfòme sa an yon rapò byen òganize pou voye bay sipèvizè a.\n\nEgzanp anplis: Yon manadjè ka bay AI a kèk fraz sou yon pwoblèm teknik, epi mande l transfòme sa an yon imèl pwofesyonèl pou voye bay yon founisè san li pèdi tan ekri l nèt alamen.",
+            "pitfalls": [
+              "Pa janm voye yon dokiman ofisyèl oswa legal san w pa li l antyèman premye — AI ka mete enfòmasyon ki pa egzat san w pa remake l si w pa verifye.",
+              "Pa kite AI a ranplase konpreyansyon pwòp ou sou yon sijè — itilize l kòm yon asistan, pa yon otorite final."
+            ],
+            "summary": "AI ka akselere kreyasyon, rezime, ak koreksyon dokiman, men responsabilite final pou egzaktitid ak kalite rete nan men moun ki revize e voye dokiman an."
           }
         },
         {
@@ -8504,26 +8539,31 @@
           "title": "Itilize AI pou tradiksyon.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Zouti AI pou tradiksyon konvèti tèks soti nan yon lang pou ale nan yon lòt rapidman, itil pou kominike ak moun ki pale lòt lang.",
+            "icon": "🌐",
+            "intro": "Tradiksyon AI fè kominikasyon ant lang posib rapidman, yon zouti trè itil nan yon peyi kote plizyè lang ak dyalèk ka parèt nan menm konvèsasyon yon teknisyen.",
+            "theory": [
+              "Zouti tradiksyon modèn itilize modèl lang ki antrene sou milyon de pè fraz nan plizyè lang, sa pèmèt yo bay tradiksyon ki pi natirèl pase ansyen sistèm ki te baze sou diksyonè mo pa mo.",
+              "Yo ka tradui pa sèlman mo, men kontèks ak ton — menm si yo pa toujou kenbe nyans kiltirèl oswa espresyon lokal yon lang tankou kreyòl ayisyen.",
+              "Kèk zouti pèmèt tradiksyon an tan reyèl pandan yon konvèsasyon oswa yon apèl videyo, itil lè w ap travay ak founisè oswa teknisyen ki pale yon lòt lang.",
+              "Tradiksyon dokiman teknik (manyèl, gid enstalasyon) espesyalman itil pou teknisyen ann Ayiti k ap li dokimantasyon ki souvan ekri an anglè oswa fransè.",
+              "Pou tèks ki gen anpil jagon teknik oswa espresyon lokal, li toujou bon pou yon moun ki konnen toude lang yo verifye tradiksyon an anvan li itilize pou yon bagay enpòtan."
+            ],
             "terms": [
               {
                 "term": "Tradiksyon machin",
-                "def": "Itilize yon pwogram AI pou konvèti tèks soti nan yon lang pou ale nan yon lòt."
+                "def": "Pwosesis kote yon lojisyèl oto-tradui tèks soti nan yon lang pou ale nan yon lòt san entèvansyon imen dirèk."
+              },
+              {
+                "term": "Nyans kiltirèl",
+                "def": "Siyifikasyon ki depann de kontèks kilti yon lang, ki souvan difisil pou yon machin tradui kòrèkteman."
               }
             ],
-            "example": "Yon antrepriz ka itilize AI pou tradui yon kontra soti nan Kreyòl pou ale nan angle, anvan l voye l bay yon patnè entènasyonal.",
-            "summary": "Tradiksyon AI fasilite kominikasyon ant moun ki pale diferan lang, byenke revizyon imen rekòmande pou dokiman ofisyèl.",
-            "question": {
-              "q": "Pou ki objektif zouti tradiksyon AI itil?",
-              "options": [
-                "Konvèti tèks soti nan yon lang pou ale nan yon lòt",
-                "Chanje koulè yon dokiman",
-                "Kreye yon sit entènèt",
-                "Konekte ak yon routé"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ka tradui yon manyèl Starlink ki ekri an anglè pou konprann etap enstalasyon yo an fransè oswa kreyòl anvan l ale sou teren an.\n\nEgzanp anplis: Yon antreprenè ka itilize yon app tradiksyon pou konprann rapid yon kontra an anglè anvan l mande yon avoka verifye pati ki pi enpòtan yo.",
+            "pitfalls": [
+              "Pa konte 100% sou tradiksyon machin pou dokiman legal oswa kontra — erè nan tradiksyon ka chanje siyifikasyon yon kloz enpòtan.",
+              "Pa sipoze yon tradiksyon machin ap kenbe menm nivo fòmalite oswa politès yon lang — verifye ton an avan voye yon mesaj enpòtan."
+            ],
+            "summary": "Zouti tradiksyon AI itilize modèl lang pou bay tradiksyon rapid ak natirèl, trè itil pou dokimantasyon teknik, men yo mande verifikasyon imen pou kontni enpòtan oswa sansib."
           }
         },
         {
@@ -8531,26 +8571,31 @@
           "title": "Itilize AI pou aprann lang.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "AI ka ede moun aprann yon lòt lang atravè egzèsis pèsonalize, korije pwononsyasyon, oswa konvèsasyon pratik ak yon chatbot.",
+            "icon": "🗣️",
+            "intro": "AI vin yon zouti enpòtan pou aprann lang etranje, ofri pratik entèaktif, korije pwononsyasyon, ak eksplikasyon gramè adapte a nivo chak moun.",
+            "theory": [
+              "Kèk aplikasyon AI pèmèt ou fè konvèsasyon sou kèlkeswa sijè a nan lang w ap aprann nan, ba w fidbak imedya sou erè gramè oswa vokabilè.",
+              "Rekonesans vwa konbine ak AI ka evalye pwononsyasyon ou e di w ki son ou bezwen pratike plis, yon bagay ki difisil jwenn san yon pwofesè prive.",
+              "AI ka ajiste nivo difikilte eksplikasyon yo dapre sa w deja konnen — li ka repete yon konsèp ak pi senp mo si w poko konprann li.",
+              "Zouti sa yo itil tou pou pratike vokabilè teknik espesifik — pa egzanp aprann tèm angle yo itilize nan telekominikasyon ak enstalasyon antèn.",
+              "Limit yo genyen: yo pa ka ranplase totalman pratik ak yon moun reyèl, espesyalman pou konprann ton, emosyon, ak kontèks sosyal nan yon konvèsasyon natirèl."
+            ],
             "terms": [
               {
-                "term": "Aprantisaj lang ak AI",
-                "def": "Itilize zouti AI pou pratike ak amelyore konesans yon lang nouvo."
+                "term": "Fidbak imedya",
+                "def": "Repons rapid yon sistèm bay sou yon erè oswa yon pwogrè, san pou w tann yon pwofesè."
+              },
+              {
+                "term": "Pwononsyasyon",
+                "def": "Fason yon moun pale yon mo oswa yon son nan yon lang."
               }
             ],
-            "example": "Yon elèv ka pratike konvèsasyon angle ak yon chatbot AI ki korije erè gramatikal li an tan reyèl, san l pa bezwen yon pwofesè prezan.",
-            "summary": "AI ofri yon fason aksesib ak flekxib pou moun pratike ak amelyore yon lòt lang nenpòt lè.",
-            "question": {
-              "q": "Kijan AI ka ede nan aprantisaj lang?",
-              "options": [
-                "Atravè egzèsis pèsonalize ak konvèsasyon pratik",
-                "Lè l elimine bezwen pratike lang lan",
-                "Lè l chanje adrès IP itilizatè a",
-                "Lè l enstale nouvo lojisyèl otomatikman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap aprann anglè teknik ka itilize yon app AI pou pratike fraz tankou 'The signal strength is weak' e resevwa fidbak sou pwononsyasyon li.\n\nEgzanp anplis: Yon elèv ka pratike chak maten 10 minit ak yon app AI pou amelyore vokabilè teknik li an anglè, san li bezwen peye yon pwofesè prive chak jou.",
+            "pitfalls": [
+              "Pa sispann pratike ak moun reyèl nèt — konvèsasyon natirèl gen eleman (ton, kontèks, imè) AI pa toujou ka anseye byen.",
+              "Pa depann sèlman sou yon app pou kòmès oral — pratike tou ak moun ki pale lang lan depi w ka, pou devlope konfyans nan yon vre konvèsasyon."
+            ],
+            "summary": "AI ofri pratik entèaktif, korije pwononsyasyon, ak eksplikasyon adapte pou aprann lang, yon bon konpleman men pa yon ranplasman total pou pratik imen."
           }
         },
         {
@@ -8558,26 +8603,31 @@
           "title": "Itilize AI pou konsepsyon grafik.",
           "ready": true,
           "content": {
-            "icon": "design",
-            "intro": "Zouti AI pou konsepsyon grafik ka jenere logo, afich, oswa imaj apati yon deskripsyon tèks, sove tan pou kreyatè yo nan premye etap travay la.",
+            "icon": "🖌️",
+            "intro": "AI transfòme fason moun kreye eleman grafik — logo, afich, ilistrasyon — lè l jenere imaj apati yon senp deskripsyon tèks, san bezwen gwo konpetans nan desen.",
+            "theory": [
+              "Zouti konsepsyon grafik AI pèmèt ou dekri sa w vle wè (koulè, estil, sijè) epi yo jenere plizyè opsyon imaj ou ka chwazi ladan oswa ajiste.",
+              "Yo itil pou kreye bouyon rapid yon lide vizyèl anvan peye yon graphis pwofesyonèl pou vèsyon final la, oswa pou ti pwojè kote gwo bidjè pa disponib.",
+              "Gen zouti ki espesyalize nan kreye logo, lòt nan afich rezo sosyal, e lòt toujou nan modifye foto (retire fon, ajoute eleman, chanje style).",
+              "Presizyon rezilta a depann anpil de deskripsyon w bay la — menm jan ak prompt tèks, plis detay presi (koulè, pozisyon, estil) plis rezilta a pral sanble ak sa w vle.",
+              "Atansyon ak dwa otè: imaj AI jenere ka enspire de style atis ki egziste, e gen diskisyon legal toujou ap kontinye sou pwopriyete imaj sa yo — verifye kondisyon itilizasyon zouti a anvan w itilize rezilta a pou biznis."
+            ],
             "terms": [
               {
-                "term": "AI pou grafik",
-                "def": "Zouti AI ki jenere oswa ede kreye kontni vizyèl (imaj, logo, afich)."
+                "term": "Bouyon vizyèl",
+                "def": "Yon premye vèsyon rapid yon desen oswa konsepsyon ki bezwen afine apre."
+              },
+              {
+                "term": "Estil (style)",
+                "def": "Karakteristik vizyèl yon imaj — pa egzanp reyalis, karikati, minimalis."
               }
             ],
-            "example": "Yon antreprenè ka itilize yon zouti AI pou jenere plizyè ide logo apati yon deskripsyon senp, e chwazi pi bon an pou amelyore ak yon designer.",
-            "summary": "AI pou grafik akselere pwosesis kreyatif, byenke jijman ak gou imen rete enpòtan pou rezilta final la.",
-            "question": {
-              "q": "Ki avantaj yon zouti AI pou grafik ka ofri yon kreyatè?",
-              "options": [
-                "Li jenere ide vizyèl rapid apati yon deskripsyon",
-                "Li ranplase bezwen pou gen gou vizyèl",
-                "Li otomatikman enprime afich yo",
-                "Li konekte ak yon rezo sosyal"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon ti biznis antèn ka jenere plizyè opsyon logo ak yon zouti AI lè yo dekri 'yon logo modèn ak yon antèn satelit ak koulè ble ak blan', epi chwazi pi bon opsyon an pou afine ak yon graphis.\n\nEgzanp anplis: Yon gwoup jèn antreprenè ka teste plizyè estil logo ak yon zouti AI anvan yo envesti lajan nan yon graphis pwofesyonèl pou vèsyon final la.",
+            "pitfalls": [
+              "Pa itilize yon imaj AI jenere ki sanble twòp ak yon logo oswa mak ki deja egziste — sa ka kreye pwoblèm legal pou biznis ou.",
+              "Pa itilize yon imaj AI jenere san verifye si li pa twò sanble ak yon lòt mak ki deja depoze ofisyèlman."
+            ],
+            "summary": "AI pèmèt kreye eleman grafik rapid apati deskripsyon tèks, itil pou bouyon ak ti pwojè, men mande atansyon sou orijinalite ak dwa otè anvan itilizasyon biznis."
           }
         },
         {
@@ -8585,26 +8635,31 @@
           "title": "Konprann rekonesans imaj.",
           "ready": true,
           "content": {
-            "icon": "camera",
-            "intro": "Rekonesans imaj se kapasite yon pwogram AI pou idantifye objè, moun, oswa sèn nan yon foto oswa videyo, tankou rekonèt yon figi oswa yon plak machin.",
+            "icon": "👁️",
+            "intro": "Rekonesans imaj se kapasite yon AI pou 'wè' ak idantifye sa ki nan yon foto oswa videyo — yon teknoloji ki itilize nan anpil aplikasyon, soti nan sekirite rive nan dyagnostik medikal.",
+            "theory": [
+              "Yon sistèm rekonesans imaj antrene sou milye (souvan milyon) imaj ki make ak sa yo reprezante, pou li ka aprann rekonèt menm kalite objè nan nouvo imaj li pa t janm wè.",
+              "Rezo konvolisyonèl (CNN) se arkitekti ki pi itilize pou rekonesans imaj, paske yo kapab detekte fòm, kontou, ak tekstur nan plizyè nivo detay.",
+              "Aplikasyon konkrè gen ladan: rekonesans fasyal pou deklanche telefòn, deteksyon defo nan pwodiksyon izin, ak gwo kategori 'kontwòl kalite' pou enspekte materyèl oswa ekipman.",
+              "Nan kontèks antèn ak ekipman telekominikasyon, rekonesans imaj ka ede idantifye modèl yon antèn oswa detekte domaj fizik (fisi, rouy) nan yon foto.",
+              "Presizyon yon sistèm rekonesans imaj depann anpil de kalite ak divèsite done antrènman li; yon sistèm ki antrene sèlman ak yon kalite kondisyon limyè ka echwe nan lòt kondisyon."
+            ],
             "terms": [
               {
-                "term": "Rekonesans imaj",
-                "def": "Kapasite AI pou idantifye objè oswa kontni nan yon imaj."
+                "term": "Rezo konvolisyonèl (CNN)",
+                "def": "Yon kalite rezo newòn espesyalman adapte pou trete ak rekonèt eleman nan imaj."
+              },
+              {
+                "term": "Deteksyon objè",
+                "def": "Kapasite yon sistèm AI pou lokalize e idantifye plizyè objè diferan nan yon sèl imaj."
               }
             ],
-            "example": "Yon sistèm sekirite ka itilize rekonesans imaj pou detekte otomatikman lè yon machin antre nan yon pakin, e li plak li.",
-            "summary": "Rekonesans imaj se yon teknoloji AI ki itilize nan anpil domèn, soti nan sekirite rive nan medsin.",
-            "question": {
-              "q": "Kisa rekonesans imaj pèmèt yon sistèm AI fè?",
-              "options": [
-                "Idantifye objè oswa kontni nan yon imaj/videyo",
-                "Chanje koulè yon paj entènèt",
-                "Konekte ak Wi-Fi otomatikman",
-                "Kreye yon tablo Excel"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon app ka itilize rekonesans imaj pou idantifye ki modèl antèn parabolik yon teknisyen pran foto l, epi otomatikman montre l spesifikasyon teknik kòrèk yo.\n\nEgzanp anplis: Yon izin ki fabrike pyès elektwonik ka itilize rekonesans imaj pou detekte otomatikman pyès ki gen yon defo vizyèl, san yon moun pa bezwen egzamine chak pyès alamen.",
+            "pitfalls": [
+              "Pa depann sèlman sou yon rekonesans imaj otomatik pou desizyon kritik san verifikasyon imen — li ka fè erè si imaj la pa klè oswa nan yon kondisyon li pa abitye wè.",
+              "Pa sipoze yon sistèm rekonesans imaj ap travay menm jan nan tout kondisyon limyè — teste l nan kondisyon reyèl anvan w fè l konfyans nèt."
+            ],
+            "summary": "Rekonesans imaj itilize rezo konvolisyonèl antrene sou gwo kantite imaj pou idantifye objè, ak aplikasyon pratik nan sekirite, kontwòl kalite, ak idantifikasyon ekipman."
           }
         },
         {
@@ -8612,26 +8667,31 @@
           "title": "Konprann sentèz vokal.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Sentèz vokal se teknoloji AI ki konvèti tèks ekri an vwa pale, itilize nan asistan vokal ak zouti aksesibilite pou moun ki pa wè byen.",
+            "icon": "🔊",
+            "intro": "Sentèz vokal (text-to-speech) se teknoloji ki transfòme tèks ekri an vwa pale, pèmèt AI 'pale' ak yon moun nan plizyè kontèks — soti nan asistan vokal rive nan liv odyo.",
+            "theory": [
+              "Ansyen sistèm sentèz vokal te sone metalik ak robotik, paske yo te konstwi son yo pa konbine ti moso pre-anrejistre. Sistèm modèn yo itilize rezo newòn pou jenere vwa ki pi natirèl.",
+              "Modèl sentèz vokal modèn yo ka repwodui entonasyon, ritm, ak menm emosyon nan yon vwa, fè l sone pi pre yon vwa moun reyèl pale.",
+              "Kèk sistèm ka 'klonnen' yon vwa espesifik lè yo antrene sou anrejistreman vwa yon moun — sa gen itilizasyon itil (aksesibilite) men tou risk (itilizasyon san konsantman).",
+              "Sentèz vokal itil pou aksesibilite: moun ki gen pwoblèm vizyon ka 'tande' tèks sou yon sit entènèt oswa yon app olye pou yo li l.",
+              "Li itil tou pou kreye kontni odyo rapid (anons, gid vokal) san bezwen anrejistre ak yon vwa imen chak fwa w chanje yon tèks."
+            ],
             "terms": [
               {
-                "term": "Sentèz vokal (text-to-speech)",
-                "def": "Teknoloji ki konvèti tèks ekri an vwa pale otomatikman."
+                "term": "Tèks-a-vwa (text-to-speech)",
+                "def": "Teknoloji ki konvèti tèks ekri an son vwa pale."
+              },
+              {
+                "term": "Klonnaj vwa",
+                "def": "Pwosesis kreye yon vwa sentetik ki imite vwa yon moun espesifik."
               }
             ],
-            "example": "Yon aplikasyon pou moun ki gen pwoblèm vizyon ka itilize sentèz vokal pou li tèks sou ekran an a wot vwa, san bezwen li li yo menm.",
-            "summary": "Sentèz vokal amelyore aksesibilite e pèmèt kominikasyon ak machin atravè vwa.",
-            "question": {
-              "q": "Kisa sentèz vokal (text-to-speech) fè?",
-              "options": [
-                "Li konvèti tèks ekri an vwa pale",
-                "Li konvèti vwa an tèks ekri",
-                "Li chanje lang yon dokiman",
-                "Li detekte objè nan yon imaj"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon app Tech Academy ka ajoute yon fonksyon pou 'li' chak leson alawotvwa ak sentèz vokal, ede teknisyen ki pi alèz ak koute pase li.\n\nEgzanp anplis: Yon sit entènèt gouvènman ka ofri yon opsyon 'tande paj la' ak sentèz vokal, pou moun ki pa konfòtab ak lekti long ka swiv enfòmasyon an pi fasil.",
+            "pitfalls": [
+              "Pa itilize klonnaj vwa yon moun san pèmisyon li — sa ka itilize pou twonpe moun e gen gwo konsekans etik ak legal.",
+              "Pa itilize yon vwa sentetik pou reprezante yon moun espesifik san konsantman li, menm pou yon ti pwojè ki sanble san konsekans."
+            ],
+            "summary": "Sentèz vokal konvèti tèks an vwa pale natirèl grasa rezo newòn, ak aplikasyon itil nan aksesibilite ak kreyasyon kontni, men mande atansyon etik sou klonnaj vwa."
           }
         },
         {
@@ -8639,26 +8699,31 @@
           "title": "Konprann transkripsyon odyo.",
           "ready": true,
           "content": {
-            "icon": "ai",
-            "intro": "Transkripsyon odyo se pwosesis konvèti pawòl pale an tèks ekri otomatikman, itil pou sòti nòt yon reyinyon oswa soutitraj yon videyo.",
+            "icon": "🎙️",
+            "intro": "Transkripsyon odyo se pwosesis envès sentèz vokal la: konvèti yon son pale an tèks ekri. Li itil pou transkri reyinyon, entèvyou, oswa nòt vokal rapid.",
+            "theory": [
+              "Sistèm transkripsyon AI 'koute' yon fichye odyo oswa yon vwa an dirèk, epi yo konvèti son an mo ekri lè yo konpare modèl son ak modèl lang yo te aprann pandan antrènman.",
+              "Presizyon yon transkripsyon depann de kalite son an (bwi fon, kalite mikwofòn), aksan moun k ap pale a, ak si lang lan se youn AI a byen antrene ladan.",
+              "Kèk zouti ka idantifye diferan moun k ap pale nan yon menm anrejistreman (yo rele sa 'diarizasyon lokitè'), itil pou transkri yon reyinyon ak plizyè moun.",
+              "Transkripsyon rapid itil pou kreye nòt apati yon vizit kliyan, yon fòmasyon vokal, oswa pou jwenn yon rezime tèks yon videyo san bezwen gade l antye.",
+              "Menm pi bon sistèm yo ka fè erè, espesyalman ak jagon teknik, non pwòp, oswa lè plizyè moun pale anmenmtan — toujou revize yon transkripsyon enpòtan."
+            ],
             "terms": [
               {
-                "term": "Transkripsyon odyo (speech-to-text)",
-                "def": "Konvèsyon otomatik pawòl pale an tèks ekri."
+                "term": "Transkripsyon",
+                "def": "Konvèsyon yon son pale an tèks ekri."
+              },
+              {
+                "term": "Diarizasyon lokitè",
+                "def": "Kapasite yon sistèm pou idantifye ak separe diferan moun k ap pale nan yon anrejistreman."
               }
             ],
-            "example": "Apre yon reyinyon anrejistre, yon zouti AI ka transkri tout konvèsasyon an tèks otomatikman, sove tan moun ta pran pou ekri l alamen.",
-            "summary": "Transkripsyon odyo fasilite kreyasyon nòt, soutit, ak dokiman soti nan anrejistreman vokal.",
-            "question": {
-              "q": "Kisa transkripsyon odyo konvèti?",
-              "options": [
-                "Pawòl pale an tèks ekri",
-                "Tèks ekri an imaj",
-                "Imaj an videyo",
-                "Tèks an kòd HTML"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ka anrejistre nòt vokal apre chak enstalasyon antèn, epi itilize yon zouti transkripsyon pou transfòme yo an tèks pou achiv rapid san l pa oblije tape.\n\nEgzanp anplis: Yon jounalis ka anrejistre yon entèvyou konplè epi itilize transkripsyon AI pou jwenn yon premye vèsyon ekri rapid anvan li korije detay yo alamen.",
+            "pitfalls": [
+              "Pa depann 100% sou yon transkripsyon otomatik pou yon dokiman ofisyèl oswa legal — toujou verifye egzaktitid li, sitou pou chif ak non.",
+              "Pa sipoze yon transkripsyon ap kaptire tout mo kòrèkteman lè gen bwi fon oswa plizyè moun k ap pale anmenmtan."
+            ],
+            "summary": "Transkripsyon AI konvèti son pale an tèks rapid, itil pou nòt, reyinyon, ak achiv, men presizyon li depann de kalite son an e mande verifikasyon pou kontni enpòtan."
           }
         },
         {
@@ -8666,26 +8731,31 @@
           "title": "Kreye yon asistan pou yon aplikasyon.",
           "ready": true,
           "content": {
-            "icon": "chatbot",
-            "intro": "Kreye yon asistan AI pou yon aplikasyon mande konekte yon modèl lang ak kontni espesifik aplikasyon an, pou l reponn kesyon ki gen rapò ak sèvis la sèlman.",
+            "icon": "💬",
+            "intro": "Kreye yon asistan AI pèsonalize pou yon aplikasyon espesifik pèmèt itilizatè yo jwenn èd rapid ak kontèks, san bezwen chèche nan gwo manyèl oswa kontakte yon moun.",
+            "theory": [
+              "Yon asistan AI nan yon app souvan baze sou yon modèl lang egziste (tankou sa k dèyè ChatGPT oswa Claude) ke w 'konekte' ak aplikasyon w lan atravè yon API.",
+              "Ou ka 'espesyalize' yon asistan jeneral lè w bay li enstriksyon debaz (system prompt) ki di l ki wòl li genyen — pa egzanp 'ou se yon asistan ki ede teknisyen antèn rezoud pwoblèm teknik'.",
+              "Ou ka bay asistan an aksè a enfòmasyon espesifik app ou a (pa egzanp done aparèy, leson Tech Academy) pou li ka reponn kesyon ki pi presi pase yon AI jeneral.",
+              "Yon bon asistan dwe gen yon entèfas senp pou itilizatè poze kesyon, ak yon fason pou montre l pa toujou gen repons pafè — toujou bay opsyon pou kontakte yon moun si nesesè.",
+              "Teste asistan an ak vre kesyon itilizatè yo ta ka poze, pou verifye li bay repons ki itil e li pa repete menm erè souvan."
+            ],
             "terms": [
               {
-                "term": "Asistan AI entegre",
-                "def": "Yon chatbot konekte espesyalman ak kontni/sèvis yon aplikasyon espesifik."
+                "term": "API",
+                "def": "Yon fason pou yon aplikasyon kominike ak yon sèvis oswa modèl AI ki deja egziste, san bezwen rebati li."
+              },
+              {
+                "term": "System prompt",
+                "def": "Enstriksyon debaz yo bay yon asistan AI pou defini wòl ak konpòtman li anvan konvèsasyon ak itilizatè a kòmanse."
               }
             ],
-            "example": "Dam's Tech ta ka gen yon asistan ki reponn sèlman kesyon sou enstalasyon antèn, san li pa eseye reponn kesyon jeneral san rapò.",
-            "summary": "Yon asistan AI byen entegre bay itilizatè yon fason rapid pou jwenn èd espesyalize nan yon app espesifik.",
-            "question": {
-              "q": "Ki avantaj yon asistan AI espesyalize pou yon aplikasyon espesifik?",
-              "options": [
-                "Li reponn kesyon ki gen rapò ak sèvis aplikasyon an espesifikman",
-                "Li ranplase tout lòt fonksyon aplikasyon an",
-                "Li otomatikman pi vit pase nenpòt lòt AI",
-                "Li elimine bezwen pou gen dokimantasyon"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Dam's Tech ta ka gen yon ti asistan ki reponn kesyon debaz sou aparèy nan Device Knowledge Center lan, itilize enfòmasyon ki deja nan app la pou bay repons presi.\n\nEgzanp anplis: Yon app lokal pou lwe kay ka gen yon asistan ki reponn kesyon debaz sou zòn, pri, ak disponiblite, itilize enfòmasyon ki deja nan baz done app la.",
+            "pitfalls": [
+              "Pa kite yon asistan AI bay konsèy kritik (sekirite, sante, lajan) san avètisman ki di itilizatè a verifye ak yon pwofesyonèl si nesesè.",
+              "Pa kite yon asistan AI bay enfòmasyon ki pa egzat sou app la san yon fason pou itilizatè a siyale erè a oswa kontakte yon moun reyèl."
+            ],
+            "summary": "Yon asistan AI nan yon app konekte ak yon modèl lang atravè yon API, espesyalize ak enstriksyon ak done app la, epi teste byen anvan li ede itilizatè yo efikasman."
           }
         },
         {
@@ -8693,26 +8763,31 @@
           "title": "Verifye presizyon repons AI yo.",
           "ready": true,
           "content": {
-            "icon": "test",
-            "intro": "Repons yon AI pa toujou san erè — verifye presizyon yo (konpare ak sous serye, bon sans) rete yon etap enpòtan anvan w fè konfyans total nan yon repons AI.",
+            "icon": "✅",
+            "intro": "Paske AI ka jenere repons ki sone konfyan menm lè yo fo, li esansyèl aprann verifye presizyon repons yon AI bay anvan ou fè l konfyans pou desizyon enpòtan.",
+            "theory": [
+              "Fenomèn 'ilizyon' (hallucination) se lè yon AI envante enfòmasyon ki sanble kòrèk ak konfyan men ki pa vre — sa ka rive ak chif, dat, non, oswa menm referans ki pa egziste.",
+              "Yon metòd debaz pou verifye se konpare repons lan ak yon sous fyab — yon dokiman ofisyèl, yon sit entènèt verifye, oswa konesans pwòp ou genyen sou sijè a.",
+              "Pou kesyon teknik oswa syantifik, chèche si AI a bay referans oswa sous; si li pa ka site yonn, sa dwe fè w pi prekosyon avan w aksepte repons lan san verifikasyon.",
+              "Poze menm kesyon an yon lòt fason oswa nan yon lòt sesyon ka ede detekte enkonsistans — si repons yo chanje anpil, sa endike AI a pa gen yon bon baz pou kesyon sa a.",
+              "Pou desizyon enpòtan (sante, lajan, sekirite, konstriksyon), pa janm sèvi ak sèl repons yon AI san validasyon yon moun ki ekspè nan domèn nan."
+            ],
             "terms": [
               {
-                "term": "Verifikasyon (fact-checking)",
-                "def": "Pwosesis konfime si yon enfòmasyon kòrèk anvan w fè konfyans ladan l."
+                "term": "Ilizyon (hallucination)",
+                "def": "Lè yon AI pwodwi enfòmasyon fo men ki prezante ak yon ton konfyan, tankou si se te verite."
+              },
+              {
+                "term": "Sous fyab",
+                "def": "Yon referans verifye ak serye yon moun ka itilize pou konfime yon enfòmasyon."
               }
             ],
-            "example": "Si yon AI bay yon chif estatistik enpòtan pou yon rapò ofisyèl, li saj verifye chif sa a nan yon sous ofisyèl anvan l enkli nan dokiman an.",
-            "summary": "Toujou verifye enfòmasyon enpòtan yon AI bay, espesyalman pou desizyon enpòtan oswa dokiman ofisyèl.",
-            "question": {
-              "q": "Poukisa li enpòtan pou verifye presizyon repons yon AI bay?",
-              "options": [
-                "Paske AI ka pafwa fè erè oswa bay enfòmasyon ki pa egzat",
-                "Paske AI pa janm bay okenn repons",
-                "Paske sa diminye vitès pwogram nan",
-                "Paske lalwa mande sa pou tout aplikasyon"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Si yon AI di w yon modèl antèn espesifik sipòte yon frekans ki sanble etranj, verifye sa sou sit ofisyèl fabrikan an anvan w enstale yon ekipman baze sou enfòmasyon sa a.\n\nEgzanp anplis: Yon etidyan ki resevwa yon repons AI sou yon dat istorik ta dwe konpare l ak yon liv oswa sit edikatif ofisyèl anvan li itilize l nan yon devwa.",
+            "pitfalls": [
+              "Pa janm aksepte yon repons AI kòm verite final san kesyone l, menm lè li ekri ak anpil detay e konfyans — detay yo ka pafètman envante.",
+              "Pa sipoze yon repons ki long ak detaye otomatikman pi kòrèk — longè yon repons pa gen rapò dirèk ak egzaktitid li."
+            ],
+            "summary": "Verifikasyon rete endispansab lè w itilize AI: konpare ak sous fyab, chèche referans, ak toujou fè validasyon imen anvan desizyon enpòtan, paske AI ka envante enfòmasyon ak konfyans."
           }
         }
       ]
