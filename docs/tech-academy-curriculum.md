@@ -65,7 +65,9 @@ referans, menm si sèlman yon pati ladan l bati nan app la kounye a.
 >   nan nouvo fòma v2 a, ~1,973 karaktè an mwayèn pou chak leson.
 > - ✅ **Modil 27 — Antretyen ak jesyon aparèy** (15 leson): deja nan nouvo
 >   fòma v2 a, ~1,970 karaktè an mwayèn pou chak leson.
-> - ⏳ **Modil 28-30** (45 leson): toujou nan ansyen fòma kout (v1,
+> - ✅ **Modil 28 — Komès ak antreprenarya dijital** (15 leson): deja nan
+>   nouvo fòma v2 a, ~1,957 karaktè an mwayèn pou chak leson.
+> - ⏳ **Modil 29-30** (30 leson): toujou nan ansyen fòma kout (v1,
 >   ~384 karaktè an mwayèn, ak yon kesyon ki pa parèt nan app la
 >   ankò). Y ap konvèti nan nouvo fòma a pa gwoup.
 >

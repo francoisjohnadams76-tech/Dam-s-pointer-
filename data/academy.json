@@ -9289,26 +9289,31 @@
           "title": "Konprann ekonomi dijital.",
           "ready": true,
           "content": {
-            "icon": "ecommerce",
-            "intro": "Ekonomi dijital refere a tout aktivite ekonomik ki fèt atravè entènèt ak teknoloji dijital — vant sou entènèt, sèvis an liy, travay a distans.",
+            "icon": "🌐",
+            "intro": "Ekonomi dijital se fason biznis ak echanj lajan transfòme atravè entènèt ak teknoloji nimerik. Konprann li ede yon teknisyen oswa antreprenè wè nouvo opòtinite pou devlope biznis li.",
+            "theory": [
+              "Ekonomi dijital gen ladan tout aktivite ekonomik ki fèt atravè entènèt oswa teknoloji dijital — vant sou entènèt, sèvis nimerik, aplikasyon mobil, ak platfòm k ap konekte moun ak sèvis.",
+              "Diferans prensipal ak ekonomi tradisyonèl se redwiksyon baryè antre: yon moun ka kòmanse yon biznis dijital ak mwens kapital pase yon biznis fizik tradisyonèl (pa gen lokal pou lwe, pa gen envantè gwo pou achte davans).",
+              "Platfòm dijital (rezo sosyal, app peman mobil, sit komès elektwonik) pèmèt menm ti antreprenè yo rive jwenn kliyan byen lwen de zòn fizik yo, yon bagay ki te enposib anvan.",
+              "Ann Ayiti, ekonomi dijital ap grandi ak adopsyon telefòn entelijan, peman mobil, ak aksè entènèt k ap amelyore, louvri pòt pou antreprenarya nan domèn tankou enstalasyon teknoloji, fòmasyon, ak sèvis dijital.",
+              "Sepandan, defi yo genyen tou: aksè entènèt pa toujou fyab, enfrastrikti peman dijital limite nan kèk zòn, ak bezwen fòmasyon pou anpil moun konprann byen zouti dijital yo."
+            ],
             "terms": [
               {
                 "term": "Ekonomi dijital",
-                "def": "Aktivite ekonomik ki depann de teknoloji dijital ak entènèt."
+                "def": "Tout aktivite ekonomik ki fèt atravè entènèt ak teknoloji nimerik olye metòd tradisyonèl fizik."
+              },
+              {
+                "term": "Baryè antre",
+                "def": "Obstak (kapital, konesans, enfrastrikti) yon moun dwe simonte anvan li ka kòmanse yon biznis nan yon sektè."
               }
             ],
-            "example": "Yon moun ki vann atizay li sou rezo sosyal, oswa yon pwofesè ki bay kou an liy, toulède fè pati ekonomi dijital la.",
-            "summary": "Ekonomi dijital louvri nouvo opòtinite biznis ki pa t egziste anvan entènèt.",
-            "question": {
-              "q": "Kisa ekonomi dijital reprezante?",
-              "options": [
-                "Aktivite ekonomik ki depann de teknoloji dijital ak entènèt",
-                "Sèlman lajan kach tradisyonèl",
-                "Sèlman biznis gwo konpayi entènasyonal",
-                "Yon kalite lajan vityèl espesifik"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen antèn ki kreye yon paj rezo sosyal pou montre travay li ap patisipe nan ekonomi dijital — li jwenn kliyan atravè entènèt olye sèlman bouch-a-zòrèy tradisyonèl.\n\nEgzanp anplis: Yon jèn ann Ayiti ki ofri sèvis fòmasyon teknik atravè WhatsApp ak peman mobil patisipe nan ekonomi dijital san li pa bezwen okenn lokal fizik oswa gwo kapital depa.",
+            "pitfalls": [
+              "Pa sipoze ekonomi dijital vle di biznis fizik pa gen valè ankò — pifò biznis ki reyisi konbine prezans dijital ak bon sèvis fizik/reyèl.",
+              "Pa sipoze yon prezans sèlman sou rezo sosyal san okenn estrikti biznis solid ase pou kreye yon antrepriz dirab — prezans dijital se yon zouti, pa yon biznis konplè pou kont li."
+            ],
+            "summary": "Ekonomi dijital reprezante tout aktivite ekonomik ki fèt atravè entènèt, li redwi baryè antre pou antreprenè men mande adaptasyon ak defi enfrastrikti ki egziste nan kontèks Ayisyen an."
           }
         },
         {
@@ -9316,26 +9321,31 @@
           "title": "Kreye yon mak komèsyal.",
           "ready": true,
           "content": {
-            "icon": "logo",
-            "intro": "Yon mak komèsyal (brand) se idantite yon antrepriz — non, logo, koulè, ak valè ki fè l rekonèt e diferan de konkiran yo.",
+            "icon": "🏷️",
+            "intro": "Yon mak komèsyal (brand) se plis pase yon non ak yon logo — se fason yon biznis fè moun rekonèt li e fè konfyans nan li. Kreye yon bon mak ede yon antreprenè diferansye l de konkirans lan.",
+            "theory": [
+              "Yon mak solid kòmanse ak yon idantite klè: ki valè biznis la reprezante, ki pwoblèm li rezoud pou kliyan, e ki kalite li pwomèt bay moun ki chwazi li.",
+              "Eleman vizyèl yo (non, logo, koulè, font) dwe koyeran ak senp, fasil pou rekonèt e sonje — yon logo twò konplèks oswa yon non difisil pou pwononse ka fè moun bliye biznis la.",
+              "Konsistans se kle: itilize menm logo, koulè, ak ton vwa sou tout platfòm (kat biznis, rezo sosyal, fakti) bati rekonesans ak konfyans sou tan.",
+              "Yon mak pa sèlman vizyèl — se tou fason biznis la kominike ak kliyan li yo: ton vwa (fòmèl oswa kazyèl), fason li reponn kesyon, e valè li montre nan chak entèraksyon.",
+              "Yon bon mak evolye ak tan san pèdi idantite debaz li — yon biznis ka amelyore logo li oswa mesaj li san chanje konplètman sa ki fè moun rekonèt li."
+            ],
             "terms": [
               {
-                "term": "Mak komèsyal (brand)",
-                "def": "Idantite vizyèl ak valè ki idantifye yon antrepriz ak sa li reprezante."
+                "term": "Idantite mak",
+                "def": "Ansanm karakteristik (valè, ton, vizyèl) ki defini kijan yon biznis prezante tèt li bay piblik la."
+              },
+              {
+                "term": "Konsistans",
+                "def": "Itilizasyon menm eleman vizyèl ak mesaj sou tout platfòm pou bati rekonesans."
               }
             ],
-            "example": "Yon ti biznis boulanjri ka chwazi yon non memorab, yon logo senp, ak koulè kalm pou kreye yon mak ki fè kliyan rekonèt yo fasilman.",
-            "summary": "Yon mak byen panse ede yon antrepriz rete nan tèt kliyan yo e diferansye l de konkiran yo.",
-            "question": {
-              "q": "Ki eleman ki fè pati yon mak komèsyal?",
-              "options": [
-                "Non, logo, koulè, ak valè antrepriz la",
-                "Sèlman pri pwodwi yo",
-                "Sèlman adrès biznis la",
-                "Sèlman kantite anplwaye"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ki enstale antèn ka chwazi koulè ble ak blan (ki evoke syèl ak teknoloji) pou logo li, epi itilize menm koulè sa yo sou kat biznis, paj Facebook, ak machin travay li pou kreye yon idantite rekonèt.\n\nEgzanp anplis: De biznis ki ofri egzakteman menm sèvis ka gen siksè trè diferan selon ki youn gen yon mak ki fè moun fè konfyans ak sonje l pi fasil.",
+            "pitfalls": [
+              "Pa chanje logo ak estil biznis ou twò souvan — chanjman konstan anpeche kliyan yo devlope yon rekonesans solid pou mak ou.",
+              "Pa kopye mak yon lòt biznis ki gen siksè — yon mak ki pa otantik ka sanble fo e fè moun pèdi konfyans pi vit pase yon mak orijinal men ki pi senp."
+            ],
+            "summary": "Yon mak komèsyal solid bati sou yon idantite klè, eleman vizyèl senp e konsistan, ak yon ton kominikasyon ki reflete valè biznis la sou tout platfòm."
           }
         },
         {
@@ -9343,26 +9353,31 @@
           "title": "Kreye yon plan biznis.",
           "ready": true,
           "content": {
-            "icon": "entrepreneur",
-            "intro": "Yon plan biznis dekri objektif, sèvis, mache sib, ak estrateji yon antrepriz — li itil pou gide desizyon ak konvenk envestisè.",
+            "icon": "📈",
+            "intro": "Yon plan biznis se dokiman ki dekri kijan yon antrepriz pral fonksyone, ki mache l vize, ak kijan li pral jwenn siksè finansye. Li esansyèl menm pou yon ti biznis senp.",
+            "theory": [
+              "Yon plan biznis kòmanse ak yon deskripsyon kout biznis la: ki sèvis oswa pwodwi li ofri, ki pwoblèm li rezoud, e pou kiyès (odyans sib la).",
+              "Analiz mache a egzamine konkirans lan (ki lòt biznis ofri menm bagay la), demand pou sèvis la nan zòn nan, ak prix moun dispoze peye.",
+              "Seksyon finansye a gen ladan depans estime pou kòmanse (ekipman, lokal si nesesè), depans kourant (materyèl, transpò), ak previzyon revni pou premye ane yo.",
+              "Yon plan oparasyonèl eksplike kijan travay chak jou a pral fèt: ki etap pou sèvi yon kliyan, ki zouti ou bezwen, e konbyen moun (si genyen) k ap travay.",
+              "Menm yon plan senp ekri sou yon sèl paj itil anpil — li fòse antreprenè a panse atravè detay enpòtan anvan l envesti lajan ak tan, e li itil pou montre bank oswa envestisè si nesesè."
+            ],
             "terms": [
               {
-                "term": "Plan biznis",
-                "def": "Dokiman ki dekri objektif, sèvis, mache, ak estrateji yon antrepriz."
+                "term": "Odyans sib",
+                "def": "Gwoup espesifik kliyan yon biznis vize atire ak sèvis oswa pwodwi li."
+              },
+              {
+                "term": "Previzyon revni",
+                "def": "Estimasyon lajan yon biznis espere fè pandan yon peryòd espesifik, baze sou ipotèz rezonab."
               }
             ],
-            "example": "Yon plan biznis pou yon sèvis livrezon ta dekri kliyan sib yo, zòn sèvis, pri, ak kijan yo pral jwenn premye kliyan yo.",
-            "summary": "Yon plan biznis klè se yon zouti esansyèl pou lanse e dirije yon antrepriz san pèdi direksyon.",
-            "question": {
-              "q": "Ki objektif yon plan biznis?",
-              "options": [
-                "Dekri objektif, mache, ak estrateji antrepriz la",
-                "Enprime kat vizit",
-                "Chanje lwa sou taks yo",
-                "Kreye yon sit entènèt otomatikman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki vle kòmanse pwòp biznis enstalasyon antèn li ka ekri yon plan ki montre: sèvis li ofri, konbyen lòt teknisyen ki gen nan zòn li, pri li pral chaje, ak depans li bezwen kouvri chak mwa.\n\nEgzanp anplis: Yon plan biznis ki montre klèman ki kantite kliyan yon teknisyen bezwen chak mwa pou kouvri depans li ede l konnen si yon ofri pri ba vrèman rantab.",
+            "pitfalls": [
+              "Pa kòmanse yon biznis san yon plan, menm senp — san planifikasyon, fasil soti lajan san konprann ki kote l ale oswa si biznis la reyèlman rantab.",
+              "Pa fè yon plan biznis yon sèl fwa epi janm retounen gade l — revize l regilyèman pandan sitiyasyon biznis la chanje."
+            ],
+            "summary": "Yon plan biznis — menm senp — dekri biznis la, mache a, finans yo, ak operasyon chak jou, e li se yon zouti esansyèl pou planifikasyon ak pou konvenk lòt moun envesti."
           }
         },
         {
@@ -9370,26 +9385,31 @@
           "title": "Konprann depans ak benefis.",
           "ready": true,
           "content": {
-            "icon": "chart",
-            "intro": "Konprann diferans ant depans (lajan ki sòti) ak benefis (sa ki rete apre depans) esansyèl pou konnen si yon antrepriz ap pwofitab.",
+            "icon": "💰",
+            "intro": "Konprann depans ak benefis (pèt ak pwofi) yon biznis ede antreprenè a pran bon desizyon finansye e evite siprann move.",
+            "theory": [
+              "Depans divize an de kategori prensipal: depans fiks (lwaye, abònman ki pa chanje chak mwa) ak depans varyab (materyèl, karant, ki chanje selon kantite travay fèt).",
+              "Benefis (revni) se lajan ki antre nan biznis la apati vant sèvis oswa pwodwi — li enpòtan kalkile revni brit (total lajan antre) separe de benefis nèt (apre tout depans retire).",
+              "Yon biznis ka gen bon revni brit men fèb benefis nèt si depans yo twò wo — se poutèt sa swiv toude mezi yo esansyèl, pa sèlman konbyen lajan antre.",
+              "Kalkil 'pwen ekilib' (break-even point) montre konbyen vant yon biznis bezwen fè pou kouvri tout depans li anvan li kòmanse fè pwofi reyèl.",
+              "Swiv depans ak benefis regilyèman (chak semèn oswa chak mwa) pèmèt yon antreprenè idantifye rapid si yon pati nan biznis la pa rantab e ajiste anvan pwoblèm nan vin twò gwo."
+            ],
             "terms": [
               {
-                "term": "Benefis (profit)",
-                "def": "Diferans ant revni ak depans total yon antrepriz."
+                "term": "Depans fiks",
+                "def": "Depans ki rete menm chak mwa kèlkeswa kantite travay fèt, tankou lwaye oswa abònman."
+              },
+              {
+                "term": "Pwen ekilib (break-even)",
+                "def": "Nivo vant kote revni yon biznis egal depans li, san pèt ni pwofi."
               }
             ],
-            "example": "Yon biznis ki fè $1000 lavant ak $700 depans gen yon benefis $300 — konnen chif sa a ede konnen si biznis la vrèman pwofitab.",
-            "summary": "Swiv depans ak benefis regilyèman ede yon antreprenè pran bon desizyon sou direksyon biznis li.",
-            "question": {
-              "q": "Kijan ou kalkile benefis yon antrepriz?",
-              "options": [
-                "Revni total mwens depans total",
-                "Depans total sèlman",
-                "Revni total plis depans",
-                "Kantite kliyan sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki swiv depans li (materyèl, gaz, telefòn) chak mwa kont lajan li resevwa pou chak enstalasyon ka kalkile egzakteman konbyen enstalasyon li bezwen fè pou kouvri tout depans ak kòmanse fè pwofi.\n\nEgzanp anplis: Yon biznis ki fè 10 enstalasyon pa mwa men ki pa kalkile pri gaz ak izi zouti kòrèkteman ka sipran wè yo ap pèdi lajan malgre yo sanble okipe tout tan.",
+            "pitfalls": [
+              "Pa konte revni brit kòm pwofi — yon biznis ki fè anpil vant men ki gen depans ki pi wo toujou ka pèdi lajan si yo pa kalkile benefis nèt la kòrèkteman.",
+              "Pa mele depans pèsonèl ak depans biznis nan menm kont oswa kalkil — sa fè difisil konnen vrè sante finansye biznis la."
+            ],
+            "summary": "Konprann depans fiks ak varyab, diferans ant revni brit ak benefis nèt, ak pwen ekilib ede yon antreprenè jere finans biznis li yo ak konesans, pa sèlman espwa."
           }
         },
         {
@@ -9397,26 +9417,31 @@
           "title": "Prepare yon bidjè antrepriz.",
           "ready": true,
           "content": {
-            "icon": "chart",
-            "intro": "Yon bidjè antrepriz planifye davans konbyen lajan pral antre ak sòti chak mwa, pou evite sipriz ak jere resous yo byen.",
+            "icon": "📊",
+            "intro": "Yon bidjè antrepriz se yon plan ki montre kijan yon biznis pral jere lajan li pandan yon peryòd espesifik — li ede evite depans initil ak prepare pou depans enpòtan kap vini.",
+            "theory": [
+              "Yon bidjè kòmanse ak estimasyon revni atandu pou peryòd la (chak mwa, chak trimès), baze sou done istorik si yo disponib oswa estimasyon rezonab pou yon nouvo biznis.",
+              "Chak kategori depans (materyèl, transpò, mentenans ekipman, peman pèsonèl si genyen) dwe gen yon montan estime ale avèk li, baze sou depans pase oswa rechèch pri aktyèl.",
+              "Yon bon bidjè gen yon 'rezèv' oswa fon ijans pou depans initil yo pa t planifye — pàn ekipman, reparasyon ijan, oswa yon peryòd kote vant yo pi ba pase nòmal.",
+              "Konpare bidjè planifye a ak depans reyèl chak mwa idantifye eka yo — si yon kategori depase lajan planifye a regilyèman, sa mande ajisteman swa nan bidjè a oswa nan konpòtman depans lan.",
+              "Zouti senp tankou yon fèy kalkil (tablo) oswa menm yon kaye ka sifi pou swiv yon bidjè pou yon ti biznis — pa oblije gen lojisyèl konplèks pou kòmanse byen jere lajan yon biznis."
+            ],
             "terms": [
               {
-                "term": "Bidjè antrepriz",
-                "def": "Plan finansye ki prevwa revni ak depans yon antrepriz sou yon peryòd."
+                "term": "Bidjè",
+                "def": "Yon plan ki estime revni ak depans yon biznis pou yon peryòd espesifik, pou gide desizyon finansye."
+              },
+              {
+                "term": "Fon ijans",
+                "def": "Yon rezèv lajan mete sou kote pou depans initil oswa ijan ki pa t planifye."
               }
             ],
-            "example": "Yon bidjè mansyèl ka prevwa $500 pou materyèl, $200 pou piblisite, ak $300 pou lòt depans, pou konnen alavans si lajan an ap sifi.",
-            "summary": "Yon bidjè byen prepare ede yon antreprenè evite depans san kontwòl e planifye kwasans.",
-            "question": {
-              "q": "Ki objektif yon bidjè antrepriz?",
-              "options": [
-                "Planifye davans revni ak depans yo",
-                "Chanje non antrepriz la",
-                "Kreye yon logo otomatikman",
-                "Konekte ak rezo sosyal"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antreprenè antèn ka prepare yon bidjè mansyèl ki gen yon liy pou 'mentenans zouti' menm si li pa depanse l chak mwa — lè yon zouti kase, li gen lajan deja prevwa pou ranplase l san sa pa afekte rès biznis la.\n\nEgzanp anplis: Yon antreprenè ki mete kòb sou kote chak mwa nan yon 'fon ekipman' ka ranplase yon zouti enpòtan ki kase san bezwen sispann travay pou chèche lajan ijan.",
+            "pitfalls": [
+              "Pa kreye yon bidjè ki twò rijid ak okenn espas pou ajisteman — yon biznis reyèl toujou gen depans initil, e yon bidjè ki pa flekzib ka lakòz frustrasyon san itilite.",
+              "Pa bliye enkli depans ki pa chak mwa (tankou asirans anyèl oswa mentenans gwo ekipman) nan bidjè a — divize yo sou 12 mwa pou yon estimasyon mansyèl pi egzat."
+            ],
+            "summary": "Yon bidjè byen planifye ak estimasyon revni, depans pa kategori, ak yon fon ijans ede yon antreprenè swiv e kontwole finans biznis li ak konfyans."
           }
         },
         {
@@ -9424,26 +9449,31 @@
           "title": "Kreye yon katalòg sèvis.",
           "ready": true,
           "content": {
-            "icon": "catalog",
-            "intro": "Yon katalòg sèvis prezante kleman tout sa yon antrepriz ofri, ak deskripsyon ak pri, pou kliyan konprann byen opsyon yo genyen.",
+            "icon": "📋",
+            "intro": "Yon katalòg sèvis se yon dokiman klè ki prezante tout sa yon biznis ofri, ak pri yo. Li ede kliyan konprann opsyon yo genyen e fasilite pwosesis vann nan.",
+            "theory": [
+              "Yon katalòg byen fèt dekri chak sèvis klèman: sa li enkli, konbyen tan li pran, ak ki materyèl (si genyen) kliyan an dwe founi oswa ki enkli nan pri a.",
+              "Òganize sèvis yo an kategori (pa egzanp: enstalasyon debaz, reparasyon, antretyen) ede kliyan jwenn rapid sa yo ap chèche san yo pa pèdi nan yon long lis san estrikti.",
+              "Gen de apwòch pou pri: pri fiks pou sèvis estanda (tankou yon enstalasyon debaz) ak estimasyon varyab pou travay ki pi konplèks (tankou yon reparasyon ki mande dyagnostik anvan).",
+              "Ajoute foto oswa egzanp travay anvan/apre nan katalòg la (si posib) ogmante konfyans kliyan potansyèl yo nan kalite travay biznis la ofri.",
+              "Yon katalòg dwe mete ajou regilyèman — lè w ajoute nouvo sèvis oswa chanje pri, asire w tout vèsyon (enprime, dijital, sou rezo sosyal) kòrèk e kòyeran."
+            ],
             "terms": [
               {
                 "term": "Katalòg sèvis",
-                "def": "Lis klè tout sèvis yon antrepriz ofri ak deskripsyon ak pri yo."
+                "def": "Yon dokiman ki liste tout sèvis yon biznis ofri ansanm ak deskripsyon ak pri."
+              },
+              {
+                "term": "Pri fiks",
+                "def": "Yon pri predetèmine pou yon sèvis estanda ki pa chanje selon sitiyasyon."
               }
             ],
-            "example": "Yon teknisyen reparasyon ka kreye yon katalòg ak twa sèvis: \"Dyagnostik - $20\", \"Chanje ekran - $80\", \"Netwayaj konplè - $30\".",
-            "summary": "Yon katalòg sèvis klè evite konfizyon ak ede kliyan deside pi fasil.",
-            "question": {
-              "q": "Ki itilite yon katalòg sèvis genyen pou yon antrepriz?",
-              "options": [
-                "Li montre kleman sèvis ak pri yo bay kliyan",
-                "Li ranplase bezwen pou gen kliyan",
-                "Li otomatikman ogmante pri yo",
-                "Li konekte ak yon routé"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis enstalasyon antèn ka kreye yon katalòg senp ak twa sèvis: 'Enstalasyon debaz Starlink — pri fiks', 'Reparasyon antèn — apati yon pri, selon dyagnostik', ak 'Antretyen anyèl — pri fiks pou yon vizit'.\n\nEgzanp anplis: Yon katalòg ki montre foto anvan/apre yon enstalasyon antèn ede kliyan potansyèl wè kalite travay la anvan menm yo rele pou yon estimasyon.",
+            "pitfalls": [
+              "Pa kite pri yo flou oswa inegzat nan katalòg la san yon rezon klè — sa ka kreye frustrasyon kliyan lè pri final la diferan anpil de sa yo te tann.",
+              "Pa mete pri ki twò ba nan katalòg la jis pou atire kliyan san kalkile si pri sa a kouvri tout depans — yon pri ki pa rantab pa itil menm si li atire anpil moun."
+            ],
+            "summary": "Yon katalòg sèvis klè, byen òganize ak pri presi (fiks oswa estimasyon klè) fasilite desizyon kliyan ak bay yon imaj pwofesyonèl biznis la."
           }
         },
         {
@@ -9451,26 +9481,31 @@
           "title": "Konprann maketing dijital.",
           "ready": true,
           "content": {
-            "icon": "social",
-            "intro": "Maketing dijital se fè piblisite ak pwomosyon yon antrepriz atravè entènèt — rezo sosyal, imèl, oswa motè rechèch — pou touche plis kliyan.",
+            "icon": "📣",
+            "intro": "Maketing dijital itilize entènèt ak zouti nimerik pou fè moun konnen yon biznis ak sèvis li ofri. Li ofri opsyon aksesib menm pou ti antreprenè ak bidjè limite.",
+            "theory": [
+              "Diferan kanal maketing dijital gen ladan: rezo sosyal (Facebook, Instagram, WhatsApp), mesaj tèks/email, ak prezans sou motè rechèch (si biznis la gen yon sit entènèt).",
+              "Kontni ki pèfòme byen souvan montre rezilta konkrè (anvan/apre, temwayaj kliyan satisfè) olye sèlman pale sou sèvis la an jeneral — moun fè konfyans sa yo wè plis pase sa yo tande.",
+              "Sible odyans lan enpòtan: yon biznis lokal pa bezwen pale ak tout peyi a, men ak moun nan zòn espesifik li sèvi — sa redwi depans piblisite si w peye pou sa.",
+              "Konsistans pibliye (pa egzanp 2-3 fwa pa semèn) pi bon pase pibliye anpil yon sèl fwa epi disparèt pandan mwa — sa kenbe biznis la nan lespri kliyan yo.",
+              "Mezire rezilta (konbyen moun wè, konbyen kontakte biznis la) ede konnen ki kalite kontni ak ki kanal ki mache pi byen, pou ajiste estrateji a ak tan."
+            ],
             "terms": [
               {
-                "term": "Maketing dijital",
-                "def": "Fè piblisite ak pwomosyon yon biznis atravè zouti ak platfòm dijital."
+                "term": "Kanal maketing",
+                "def": "Yon platfòm oswa metòd espesifik yon biznis itilize pou rive jwenn kliyan potansyèl (egzanp: Facebook, WhatsApp)."
+              },
+              {
+                "term": "Odyans sib",
+                "def": "Gwoup espesifik moun yon mesaj maketing fèt pou atire."
               }
             ],
-            "example": "Yon ti biznis ka itilize paj Facebook li pou pataje foto pwodwi, pri, ak temwayaj kliyan satisfè pou atire plis moun achte.",
-            "summary": "Maketing dijital ofri yon fason ekonomik pou touche plis moun pase piblisite tradisyonèl.",
-            "question": {
-              "q": "Kisa maketing dijital itilize pou fè piblisite?",
-              "options": [
-                "Zouti ak platfòm dijital (rezo sosyal, imèl, entènèt)",
-                "Sèlman radyo ak televizyon",
-                "Sèlman afich sou mi",
-                "Sèlman kat vizit enprime"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ka pibliye 2 fwa pa semèn sou Facebook: yon fwa ak yon foto enstalasyon li fèk fini, yon lòt fwa ak yon ti konsèy teknik gratis ki montre ekspètiz li.\n\nEgzanp anplis: Yon biznis ki pibliye yon konsèy teknik gratis chak semèn bati konfyans ak yon odyans ki fini vin kliyan lè yo bezwen yon sèvis pi konplèks.",
+            "pitfalls": [
+              "Pa eseye itilize tout kanal maketing posib an menm tan san bidjè ak tan sifizan — pi bon fè byen de ou twa kanal ki byen adapte a odyans ou pase yon prezans fèb sou anpil platfòm.",
+              "Pa itilize menm mesaj egzat sou tout kanal san adapte l pou fòma chak platfòm — sa ka fè kontni an parèt kopye-kole san atansyon."
+            ],
+            "summary": "Maketing dijital itilize rezo sosyal ak lòt kanal nimerik pou atire kliyan, ak siksè depann de kontni ki montre rezilta reyèl, konsistans pibliye, ak bon siblaj odyans lan."
           }
         },
         {
@@ -9478,26 +9513,31 @@
           "title": "Kreye yon kanpay piblisite.",
           "ready": true,
           "content": {
-            "icon": "social",
-            "intro": "Yon kanpay piblisite se yon seri aksyon pwomosyon òganize otou yon objektif espesifik, tankou lanse yon nouvo pwodwi oswa ogmante vant pandan yon peryòd.",
+            "icon": "📢",
+            "intro": "Yon kanpay piblisite se yon efò planifye pou pwomouvwa yon biznis, yon sèvis, oswa yon evènman espesifik pandan yon peryòd limite, ak yon objektif klè.",
+            "theory": [
+              "Yon kanpay reyisi kòmanse ak yon objektif presi: ogmante kantite kliyan, lanse yon nouvo sèvis, oswa fè moun konnen yon pwomosyon espesyal pou yon peryòd limite.",
+              "Mesaj kanpay la dwe klè e repete atravè tout materyèl (pòs rezo sosyal, flaye, mesaj vokal) pou kenbe yon sèl ide prensipal nan tèt moun ki wè li.",
+              "Detèmine yon dat kòmansman ak fen pou kanpay la bay yon sans ijans ('jiska fen mwa a') ki ankouraje moun aji pi vit olye retade desizyon yo.",
+              "Chwazi kanal ki pi adapte a odyans lan — pou yon zòn riral, flaye fizik ak bouch-a-zòrèy ka pi efikas pase yon kanpay Facebook sèlman; pou yon zòn iben, rezo sosyal ka pi efikas.",
+              "Apre kanpay la fini, evalye rezilta a (konbyen nouvo kliyan, konbyen moun kontakte) pou konprann si li te valab e si estrateji a dwe repete oswa ajiste pou pwochen fwa."
+            ],
             "terms": [
               {
                 "term": "Kanpay piblisite",
-                "def": "Yon seri aksyon pwomosyon òganize pou yon objektif ak peryòd espesifik."
+                "def": "Yon efò planifye, limite nan tan, pou pwomouvwa yon biznis oswa yon ofri espesifik."
+              },
+              {
+                "term": "Sans ijans",
+                "def": "Yon santiman ki ankouraje moun aji vit, souvan kreye ak yon dat limit klè."
               }
             ],
-            "example": "Yon boutik ka òganize yon kanpay \"Bon Fèt\" ak rabè 15% pandan de semèn, ak piblikasyon chak jou sou rezo sosyal pou anonse li.",
-            "summary": "Yon kanpay byen planifye konsantre efò pwomosyon yo sou yon objektif klè ak limite nan tan.",
-            "question": {
-              "q": "Kisa ki karakterize yon kanpay piblisite?",
-              "options": [
-                "Yon objektif espesifik ak yon peryòd limite",
-                "Yon sèl piblikasyon san okenn plan",
-                "Yon pri ki pa janm chanje",
-                "Yon logo nouvo chak jou"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis antèn ka kreye yon kanpay 'Enstalasyon gratis si w rele nan mwa sa a' ak yon dat fen klè, pibliye sou Facebook ak imprime kèk flaye pou distribye nan zòn nan.\n\nEgzanp anplis: Yon kanpay ki ofri '10% rabè pou 5 premye moun ki rele semèn sa a' kreye yon ijans ki fè moun aji vit olye tann san fen.",
+            "pitfalls": [
+              "Pa kreye yon pwomosyon ki pa rantab finansyèman jis pou atire kliyan — kalkile byen si yon ofri espesyal toujou kite yon maj pwofi sifizan.",
+              "Pa kreye yon kanpay san yon fason pou mezire si li te efikas — san swivi, difisil konnen si lajan ak tan envesti a te vo lapèn."
+            ],
+            "summary": "Yon kanpay piblisite reyisi gen yon objektif klè, yon mesaj repete, yon dat limite ki kreye ijans, ak yon evalyasyon apre pou mezire si li te efikas."
           }
         },
         {
@@ -9505,26 +9545,31 @@
           "title": "Jesyon kominote sou rezo sosyal.",
           "ready": true,
           "content": {
-            "icon": "social",
-            "intro": "Jesyon kominote sou rezo sosyal enkli reponn kòmantè, kreye kontni regilye, ak kenbe yon relasyon pozitif ak moun ki swiv paj ou a.",
+            "icon": "👥",
+            "intro": "Jesyon kominote sou rezo sosyal se pwosesis pou konstwi ak antreteni relasyon ak moun ki swiv yon biznis sou platfòm dijital — sa depase sèlman pibliye kontni.",
+            "theory": [
+              "Jesyon kominote gen ladan reponn kòmantè ak mesaj rapid, sa montre biznis la atantif ak bay yon eksperyans pozitif ki fè moun vle retounen.",
+              "Kreye entèraksyon (poze kesyon, fè sondaj kout) ankouraje moun k ap swiv yo patisipe olye sèlman gade kontni an pase san yo pa reyaji.",
+              "Jere kòmantè negatif oswa plent avèk pwofesyonalis — reponn ak kal, ofri rezoud pwoblèm nan prive si nesesè, montre lòt moun k ap gade kijan biznis la jere sitiyasyon difisil.",
+              "Idantifye ak rekonèt kliyan fidèl (moun ki souvan kòmante, pataje, oswa rekòmande biznis la) ka ranfòse relasyon yo e ankouraje yo kontinye sipòte biznis la.",
+              "Yon kominote ki santi li valorize vin pi fidèl e pi anvi rekòmande biznis la bay lòt moun — sa se yon fòm maketing gratis ki vin natirèlman ak bon jesyon kominote."
+            ],
             "terms": [
               {
-                "term": "Jesyon kominote (community management)",
-                "def": "Pwosesis entèraji ak kenbe relasyon ak moun ki swiv yon mak sou rezo sosyal."
+                "term": "Jesyon kominote",
+                "def": "Pwosesis konstwi ak antreteni relasyon ak moun ki swiv yon biznis sou rezo sosyal."
+              },
+              {
+                "term": "Fidelite kliyan",
+                "def": "Tandans yon kliyan kontinye chwazi ak sipòte yon biznis sou tan."
               }
             ],
-            "example": "Yon antrepriz ki reponn rapid ak amikal kòmantè ak kesyon kliyan sou Facebook bati konfyans e fidelite pi fò pase youn ki inyore yo.",
-            "summary": "Bon jesyon kominote transfòme swivè yo an kliyan fidèl e defansè mak la.",
-            "question": {
-              "q": "Ki enpòtans reponn kòmantè ak kesyon kliyan sou rezo sosyal?",
-              "options": [
-                "Li bati konfyans ak fidelite kliyan yo",
-                "Li otomatikman ogmante pri yo",
-                "Li ranplase bezwen yon katalòg",
-                "Li chanje non antrepriz la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki reponn chak kòmantè sou pòs Facebook li yo, menm pou ti kesyon senp, bati yon repitasyon pou bon sèvis kliyan ki fè moun fè l plis konfyans pase konkirans ki pa reponn ditou.\n\nEgzanp anplis: Yon biznis ki pran tan reponn yon kòmantè kritik ak kalm e pwofesyonalis ka vin jwenn plis konfyans pase si yo pa t janm gen okenn kritik ditou.",
+            "pitfalls": [
+              "Pa neglije oswa efase kòmantè negatif san reponn yo — sa souvan fè sitiyasyon an parèt pi mal pase si w te reponn ak pwofesyonalis.",
+              "Pa reponn ak kòlè oswa defansif menm lè yon kòmantè sanble enjis — yon repons pwofesyonèl pwoteje imaj biznis la pi byen pase yon diskisyon piblik."
+            ],
+            "summary": "Jesyon kominote efikas mande reponn rapid, kreye entèraksyon, jere kritik ak pwofesyonalis, ak rekonèt kliyan fidèl pou bati yon relasyon solid ak piblik la."
           }
         },
         {
@@ -9532,26 +9577,31 @@
           "title": "Prepare yon kalandriye piblikasyon.",
           "ready": true,
           "content": {
-            "icon": "schedule",
-            "intro": "Yon kalandriye piblikasyon planifye davans ki kontni pral pibliye ki jou, pou kenbe yon prezans konsistan san eskanpwè chak jou.",
+            "icon": "🗓️",
+            "intro": "Yon kalandriye piblikasyon planifye davans sa yon biznis pral pataje sou rezo sosyal, ki fè kontni pi konsistan e diminye estrès pou envante yon pòs dènye minit.",
+            "theory": [
+              "Yon kalandriye senp ka gen ladan: dat, platfòm (Facebook, Instagram), kalite kontni (foto travay, konsèy teknik, pwomosyon), ak yon ti nòt sou mesaj prensipal la.",
+              "Planifye yon melanj kalite kontni — pa sèlman piblisite pou sèvis, men tou konsèy gratis, koulis travay (behind the scenes), ak kontni ki montre pèsonalite biznis la — kenbe odyans lan enterese.",
+              "Idantifye bon moman pou pibliye (jou ak lè kote odyans sib la pi aktif sou rezo sosyal) ogmante chans moun wè ak reyaji ak kontni an.",
+              "Yon kalandriye pèmèt planifye kontni pou evènman espesifik (fèt, sezon) davans, olye eseye envante yon bon pòs dènye minit lè evènman an deja rive.",
+              "Revize pèfòmans chak pòs regilyèman (ki kalite kontni jwenn plis reyaksyon) ede ajiste kalandriye a ak tan pou konsantre sou sa ki vrèman mache ak odyans lan."
+            ],
             "terms": [
               {
                 "term": "Kalandriye piblikasyon",
-                "def": "Plan ki organize alavans ki kontni pibliye ki jou sou rezo sosyal."
+                "def": "Yon plan ki òganize davans kisa ak kilè yon biznis pral pibliye sou rezo sosyal."
+              },
+              {
+                "term": "Koulis travay (behind the scenes)",
+                "def": "Kontni ki montre pwosesis travay yon biznis, pa sèlman rezilta final la."
               }
             ],
-            "example": "Yon antrepriz ka planifye pibliye yon kontni edikatif lendi, yon pwomosyon mèkredi, ak yon temwayaj kliyan vandredi, chak semèn.",
-            "summary": "Yon kalandriye planifye byen kenbe yon prezans regilye e konsistan san estrès dènye minit.",
-            "question": {
-              "q": "Ki objektif yon kalandriye piblikasyon?",
-              "options": [
-                "Planifye davans kontni pou kenbe prezans regilye",
-                "Chanje logo mak la chak semèn",
-                "Efase ansyen piblikasyon yo",
-                "Konekte ak yon bazdone kliyan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ka planifye: lendi yon konsèy teknik, mèkredi yon foto enstalasyon resan, vandredi yon ti videyo koulis travay — kreye yon varyete ki kenbe moun enterese pandan semèn nan.\n\nEgzanp anplis: Yon teknisyen ki planifye pòs li yo yon mwa davans pou sezon lapli a ka prepare kontni sou 'poukisa antèn ou bezwen pwoteksyon kont lapli' anvan sezon an menm rive.",
+            "pitfalls": [
+              "Pa planifye yon kalandriye twò rijid ki pa kite espas pou reyaji a bagay aktyèl oswa opòtinite enpòtan ki parèt san prevwa.",
+              "Pa planifye yon kalandriye ki gen sèlman kontni pwomosyonèl — moun vin fatige wè sèlman 'achte sèvis mwen' san okenn valè anplis."
+            ],
+            "summary": "Yon kalandriye piblikasyon ak varyete kontni, bon moman pou pibliye, ak revizyon regilye ede yon biznis kenbe yon prezans konsistan ak efikas sou rezo sosyal san estrès dènye minit."
           }
         },
         {
@@ -9559,26 +9609,31 @@
           "title": "Kreye yon sistèm kòmand.",
           "ready": true,
           "content": {
-            "icon": "app-data",
-            "intro": "Yon sistèm kòmand swiv demann kliyan yo soti nan kòmann jiska livrezon, ede antrepriz jere stock ak livrezon san konfizyon.",
+            "icon": "🛒",
+            "intro": "Yon sistèm kòmand byen òganize asire demand kliyan yo trete san erè, nan lòd, e san pèdi tras okenn demand pandan biznis la ap grandi.",
+            "theory": [
+              "Yon sistèm kòmand senp ka kòmanse ak yon kaye oswa yon fèy kalkil ki anrejistre: non kliyan, sèvis mande, dat, ak estati (an atant, an pwogrè, fini).",
+              "Pou biznis ki grandi, yon sistèm dijital (menm yon fòmilè Google Forms senp oswa yon app jesyon) ka ranplase kaye a pou fasilite swivi ak evite pèt enfòmasyon.",
+              "Chak kòmand dwe gen yon idantifyan inik (yon nimewo) ki fasilite referans rapid si kliyan an rele pou swiv kòmand li oswa si gen yon kesyon sou li pita.",
+              "Yon bon sistèm kòmand montre klèman priyorite — ki kòmand ki pi ijan oswa ki gen yon dat limit pi pre, pou teknisyen yo ka planifye travay yo efikasman.",
+              "Notifikasyon otomatik (menm senp tankou yon mesaj WhatsApp) bay kliyan lè yo konfime kòmand yo resevwa ak lè travay la fini ogmante konfyans ak satisfaksyon kliyan yo."
+            ],
             "terms": [
               {
-                "term": "Sistèm kòmand",
-                "def": "Zouti ki swiv demann kliyan soti nan kòmann jiska livrezon konplete."
+                "term": "Idantifyan kòmand",
+                "def": "Yon nimewo inik ki idantifye yon demand espesifik pou referans rapid."
+              },
+              {
+                "term": "Estati kòmand",
+                "def": "Etap aktyèl yon kòmand ye (an atant, an pwogrè, fini)."
               }
             ],
-            "example": "Yon restoran ka itilize yon sistèm kòmand senp pou swiv ki kòmann an preparasyon, ki pare pou livrezon, ak ki deja livre.",
-            "summary": "Yon sistèm kòmand byen jere diminye erè ak amelyore satisfaksyon kliyan.",
-            "question": {
-              "q": "Pou ki objektif yon sistèm kòmand itil?",
-              "options": [
-                "Swiv demann kliyan soti nan kòmann jiska livrezon",
-                "Chanje adrès kliyan an otomatikman",
-                "Kreye logo pou antrepriz la",
-                "Enstale lojisyèl sou òdinatè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis ak twa teknisyen ka itilize yon fèy kalkil pataje ki montre chak kòmand ak estati li, pou tout moun nan ekip la wè ki travay ki rete fè san bezwen rele youn lòt chak fwa.\n\nEgzanp anplis: Yon biznis ki itilize yon fòmilè Google senp pou kòmand ka wè tout demand yo nan yon sèl kote, san risk pèdi yon nimewo telefòn ekri sou yon ti papye.",
+            "pitfalls": [
+              "Pa kenbe kòmand yo sèlman nan memwa san okenn dokimantasyon — ak plis kliyan, fasil bliye oswa melanje demand diferan san yon sistèm ekri.",
+              "Pa kite plizyè moun modifye menm dosye kòmand san kowòdinasyon — sa ka kreye konfizyon si de moun panse yo ap okipe menm kliyan an."
+            ],
+            "summary": "Yon sistèm kòmand byen òganize ak idantifyan inik, estati klè, ak notifikasyon bay kliyan evite erè e ogmante efikasite ak satisfaksyon pandan biznis la grandi."
           }
         },
         {
@@ -9586,26 +9641,31 @@
           "title": "Kreye yon sistèm fakti dijital.",
           "ready": true,
           "content": {
-            "icon": "chart",
-            "intro": "Yon sistèm fakti dijital kreye ak estoke fakti elektwonik pou kliyan, pi fasil pou swiv pase fakti papye e redui erè kalkil.",
+            "icon": "🧾",
+            "intro": "Yon sistèm fakti dijital ranplase resi papye trase alamen ak yon apwòch pi pwofesyonèl e pi fasil swiv pou biznis ak kliyan tou de.",
+            "theory": [
+              "Yon fakti dijital ka kreye ak yon sèl modèl (template) senp nan yon pwogram tankou Google Docs oswa yon app espesyalize, ranpli ak enfòmasyon chak kòmand.",
+              "Yon fakti pwofesyonèl dwe genyen: non biznis la, dat, deskripsyon sèvis yo, pri chak youn, total, ak enfòmasyon kontak pou kesyon.",
+              "Nimewote chak fakti (F-001, F-002, elatriye) fasilite swiv istwa tranzaksyon ak biznis la, e itil anpil si gen yon odit oswa yon kesyon sou yon peman pase.",
+              "Sove yon kopi chak fakti (dijital oswa enprime) kreye yon istwa konplè tranzaksyon biznis la, itil pou swiv revni ak pou deklarasyon fiskal si sa aplikab.",
+              "Voye fakti a bay kliyan rapid (menm jou a, pa plizyè semèn apre) amelyore chans peman rapid e montre pwofesyonalis biznis la."
+            ],
             "terms": [
               {
                 "term": "Fakti dijital",
-                "def": "Yon dokiman fakti kreye ak jere elektwonikman olye sou papye."
+                "def": "Yon dokiman nimerik ki detaye sèvis fèt, pri, ak total yon tranzaksyon, ranplasan yon resi papye."
+              },
+              {
+                "term": "Nimewote fakti",
+                "def": "Sistèm pou bay chak fakti yon idantifyan inik ki fasilite swivi ak referans."
               }
             ],
-            "example": "Yon antrepriz ka itilize yon tablo Excel oswa yon zouti espesyalize pou jenere fakti otomatikman ak total ak taks kalkile san erè.",
-            "summary": "Yon sistèm fakti dijital akselere pwosesis fakti e diminye risk erè kalkil manyèl.",
-            "question": {
-              "q": "Ki avantaj yon sistèm fakti dijital genyen konpare ak fakti papye?",
-              "options": [
-                "Pi fasil pou swiv ak diminye erè kalkil",
-                "Li ranplase bezwen pou gen kliyan",
-                "Li otomatikman diminye pri pwodwi",
-                "Li elimine bezwen taks"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ka kreye yon modèl fakti senp nan Google Docs ak non biznis li, epi chak fwa li fè yon enstalasyon, li kopye modèl la, ranpli detay yo, e voye l bay kliyan atravè WhatsApp oswa email.\n\nEgzanp anplis: Yon kliyan ki resevwa yon fakti kle e pwofesyonèl pi anvi fè konfyans biznis la ak rekòmande l pase si yo te resevwa sèlman yon chif ekri sou yon ti papye chifonnen.",
+            "pitfalls": [
+              "Pa bliye mete yon dat ak nimewo inik sou chak fakti — san sa, difisil konfime ak kliyan an si gen yon diskisyon sou yon peman ki te fèt deja.",
+              "Pa bliye espesifye kondisyon peman (kilè, ki metòd) sou fakti a — mank enfòmasyon sa a ka lakòz reta nan peman san rezon klè."
+            ],
+            "summary": "Yon sistèm fakti dijital senp ak modèl konsistan, nimewote, ak enfòmasyon klè ogmante pwofesyonalis biznis la e fasilite swivi tranzaksyon yo sou tan."
           }
         },
         {
@@ -9613,26 +9673,31 @@
           "title": "Konprann eksperyans kliyan.",
           "ready": true,
           "content": {
-            "icon": "service",
-            "intro": "Eksperyans kliyan se tout santiman yon kliyan genyen lè l entèraji ak yon antrepriz — soti nan premye kontak jiska sèvis apre vant.",
+            "icon": "😊",
+            "intro": "Eksperyans kliyan se tout santiman ak enpresyon yon moun genyen lè yo fè afè ak yon biznis — soti nan premye kontak rive apre sèvis la fini.",
+            "theory": [
+              "Eksperyans kliyan kòmanse anvan menm premye vant lan — fason yon moun jwenn enfòmasyon sou biznis la, fasilite pou kontakte li, ak vitès repons lan tout konte.",
+              "Pandan sèvis la, kominikasyon klè (eksplike sa k ap fèt, konbyen tan li pral pran, ki pri) diminye enkyetid kliyan an e bati konfyans menm si gen yon ti reta oswa difikilte.",
+              "Apre sèvis la fini, yon ti swiv (mesaj pou konfime tout bagay ap mache byen kèk jou apre) montre kliyan an biznis la enterese nan satisfaksyon li, pa sèlman nan peman an.",
+              "Yon move eksperyans (menm ak yon bon travay teknik) ka fè yon kliyan pa tounen — pa egzanp si teknisyen an te ann reta san avèti oswa pa t eksplike byen sa k ap fèt.",
+              "Kliyan satisfè pa sèlman tounen yo menm — yo rekòmande biznis la bay lòt moun, sa kreye yon sik pozitif ki fè biznis la grandi san depans piblisite anplis."
+            ],
             "terms": [
               {
-                "term": "Eksperyans kliyan (customer experience)",
-                "def": "Tout enpresyon ak santiman yon kliyan genyen nan relasyon l ak yon antrepriz."
+                "term": "Eksperyans kliyan",
+                "def": "Tout enpresyon ak santiman yon kliyan genyen pandan tout entèraksyon li ak yon biznis."
+              },
+              {
+                "term": "Swiv apre sèvis",
+                "def": "Yon kontak ak kliyan apre yon sèvis fini pou konfime satisfaksyon ak rezoud nenpòt pwoblèm."
               }
             ],
-            "example": "Yon kliyan ki resevwa yon repons rapid, yon sèvis koutwa, ak yon pwodwi ki byen anbale gen yon bon eksperyans, menm si pwodwi a senp.",
-            "summary": "Yon bon eksperyans kliyan fè moun retounen e rekòmande antrepriz la bay lòt moun.",
-            "question": {
-              "q": "Kisa \"eksperyans kliyan\" reprezante?",
-              "options": [
-                "Tout santiman kliyan genyen nan relasyon l ak antrepriz la",
-                "Sèlman pri pwodwi a",
-                "Sèlman kantite pwodwi disponib",
-                "Sèlman lokal fizik biznis la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki voye yon mesaj senp 'Bonjou, antèn nan ap mache byen toujou?' yon semèn apre yon enstalasyon montre kliyan an li pa sèlman te vle lajan an, li te vle asire bon sèvis.\n\nEgzanp anplis: Yon kliyan ki te gen yon ti pwoblèm pandan enstalasyon an men ki te wè teknisyen an eksplike tout bagay ak pasyans ka rete pi fidèl pase yon kliyan ki pa t gen okenn pwoblèm men ki pa t resevwa bon kominikasyon.",
+            "pitfalls": [
+              "Pa konsantre sèlman sou kalite teknik travay la san konsidere fason w kominike ak kliyan an — de bagay yo ansanm fòme eksperyans total la.",
+              "Pa sipoze yon sèl move eksperyans pa gen konsekans — yon kliyan ensatisfè ka pataje eksperyans negatif ak plis moun pase yon kliyan satisfè pataje pozitif."
+            ],
+            "summary": "Eksperyans kliyan gen ladan tout etap — avan, pandan, ak apre sèvis — e yon bon eksperyans total bati fidelite ak rekòmandasyon, menm plis pase sèlman kalite teknik travay la."
           }
         },
         {
@@ -9640,26 +9705,31 @@
           "title": "Kreye yon plan devlopman antrepriz.",
           "ready": true,
           "content": {
-            "icon": "entrepreneur",
-            "intro": "Yon plan devlopman antrepriz dekri etap konkrè pou yon biznis grandi — nouvo sèvis, nouvo mache, oswa plis anplwaye, sou yon peryòd tan defini.",
+            "icon": "🚀",
+            "intro": "Yon plan devlopman antrepriz dekri kijan yon biznis pral grandi sou tan — pi plis kliyan, nouvo sèvis, oswa ekspansyon nan nouvo zòn — olye rete menm gwosè pou tout tan.",
+            "theory": [
+              "Devlopman ka pran plizyè fòm: ogmante kantite kliyan nan menm zòn, ajoute nouvo sèvis ki konplete sa ki deja egziste, oswa elaji nan nouvo zòn jewografik.",
+              "Yon bon plan devlopman idantifye resous ki nesesè pou chak etap grandisman — plis zouti, plis moun k ap travay, oswa plis kapital — e kilè yo pral bezwen yo.",
+              "Prioritize etap devlopman yo dapre sa ki pi rantab ak pi fasil reyalize dabò, olye eseye fè tout bagay an menm tan e riske pa byen jere okenn nan yo.",
+              "Yon plan devlopman dwe flekzib — si yon opòtinite inatandi parèt (yon gwo kontra, yon patenarya) oswa si yon plan orijinal pa mache jan prevwa, plan an dwe ka ajiste.",
+              "Swiv endikatè kle (kantite kliyan, revni, satisfaksyon kliyan) ede konnen si biznis la prè pou pwochen etap devlopman an oswa si li bezwen konsolide sa li genyen deja anvan."
+            ],
             "terms": [
               {
-                "term": "Plan devlopman",
-                "def": "Etap konkrè yon antrepriz prevwa pou grandi sou tan."
+                "term": "Ekspansyon",
+                "def": "Pwosesis grandi yon biznis, swa nan kantite kliyan, sèvis, oswa zòn jewografik."
+              },
+              {
+                "term": "Endikatè kle",
+                "def": "Mezi enpòtan (revni, kliyan, satisfaksyon) ki montre sante ak pwogrè yon biznis."
               }
             ],
-            "example": "Yon ti biznis reparasyon ka gen yon plan devlopman: ane 1 sèvis lokal, ane 2 ouvri yon dezyèm pwen sèvis, ane 3 ofri fòmasyon pou lòt teknisyen.",
-            "summary": "Yon plan devlopman klè gide yon antreprenè pran desizyon estratejik olye reyaji san direksyon.",
-            "question": {
-              "q": "Ki objektif yon plan devlopman antrepriz?",
-              "options": [
-                "Dekri etap konkrè pou antrepriz la grandi",
-                "Chanje logo a chak ane",
-                "Elimine bezwen pou gen kliyan",
-                "Ranplase bezwen pou gen anplwaye"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon biznis antèn ki kòmanse nan yon sèl komin ka planifye elaji nan de komin vwazen apre li fin byen etabli kliyan fidèl nan premye zòn lan, olye eseye kouvri tout peyi a depi kòmansman.\n\nEgzanp anplis: Yon biznis ki kòmanse ofri sèlman enstalasyon Starlink ka grandi pita pou ajoute antretyen ak reparasyon lòt kalite antèn, itilize konpetans ak kliyan li deja genyen.",
+            "pitfalls": [
+              "Pa eseye grandi twò vit san resous ak sistèm sifizan pou jere ogmantasyon an — yon kwasans twò rapid san preparasyon ka lakòz move sèvis ak kliyan ensatisfè.",
+              "Pa grandi nan direksyon ki pa koresponn ak fòs ak enterè orijinal biznis la jis paske li sanble rantab — yon ekspansyon ki pa byen reflechi ka febli sa ki te mache byen deja."
+            ],
+            "summary": "Yon plan devlopman bon jere idantifye fòm grandisman apwopriye, resous nesesè, priyorite klè, ak flèksibilite, gide ak endikatè kle pou yon kwasans dirab."
           }
         },
         {
@@ -9667,26 +9737,31 @@
           "title": "Prezante yon pwojè devan envestisè.",
           "ready": true,
           "content": {
-            "icon": "entrepreneur",
-            "intro": "Prezante yon pwojè devan envestisè mande yon mesaj klè: pwoblèm w ap rezoud, solisyon w, mache sib, ak kijan w pral itilize lajan yo envesti.",
+            "icon": "🎤",
+            "intro": "Prezante yon pwojè devan envestisè (yon 'pitch') mande konpetans espesyal pou kominike valè yon biznis klèman e konvenk moun envesti tan oswa lajan ladan l.",
+            "theory": [
+              "Yon bon prezantasyon kòmanse ak yon rezime kout e klè: ki pwoblèm biznis la rezoud, pou kiyès, e poukisa solisyon sa a diferan oswa pi bon pase lòt opsyon ki egziste.",
+              "Montre done konkrè (kantite kliyan deja genyen, revni jiska prezan, kwasans sou tan) bay plis kredibilite pase sèlman pale de potansyèl san prèv.",
+              "Eksplike klèman ki kantite lajan w ap chèche, e egzakteman kijan w pral itilize l — envestisè yo vle konnen lajan an pral sèvi pou grandi biznis la, pa sèlman kouvri depans kouran.",
+              "Prepare repons pou kesyon difisil envestisè yo ka poze: risk biznis la fè fas ak yo, konkirans, ak kijan w planifye rezoud pwoblèm potansyèl yo.",
+              "Pratike prezantasyon an plizyè fwa davans, gade long li (souvan 5-10 minit pou yon premye prezantasyon), e kenbe l senp — twò detay ka pèdi atansyon envestisè a olye konvenk li."
+            ],
             "terms": [
               {
-                "term": "Pitch envestisè",
-                "def": "Prezantasyon kout ki konvenk envestisè sipòte yon pwojè oswa antrepriz."
+                "term": "Pitch",
+                "def": "Yon prezantasyon kout ak konvenkan sou yon biznis oswa yon pwojè, fèt pou atire envestisman oswa sipò."
+              },
+              {
+                "term": "Kredibilite",
+                "def": "Nivo konfyans ak moun genyen nan verasite ak kapasite yon moun oswa yon biznis."
               }
             ],
-            "example": "Yon pitch ka kòmanse ak pwoblèm (\"Anpil ti biznis pa gen aksè a kontabilite senp\"), apre solisyon (\"yon app senp pou swiv lavant/depans\"), epi demann envestisman an.",
-            "summary": "Yon bon pitch klè ak konsantre bay envestisè konfyans nan yon pwojè e nan moun k ap prezante l la.",
-            "question": {
-              "q": "Ki eleman kle yon pitch devan envestisè ta dwe genyen?",
-              "options": [
-                "Pwoblèm, solisyon, mache sib, ak itilizasyon lajan an",
-                "Sèlman non antrepriz la",
-                "Sèlman koulè logo a",
-                "Sèlman kantite anplwaye kounye a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antreprenè k ap chèche finansman pou elaji biznis enstalasyon antèn li ka prepare yon pitch 7 minit ki montre 50 kliyan deja sèvi, yon grafik kwasans, ak yon demand presi pou lajan pou achte plis ekipman.\n\nEgzanp anplis: Yon antreprenè ki prepare repons solid pou kesyon 'kisa k ap pase si yon gwo konkiran antre nan mache a' montre envestisè yo li panse davans sou risk yo.",
+            "pitfalls": [
+              "Pa prezante yon pitch ki sèlman chaje ak espwa ak rèv san done konkrè pou sipòte yo — envestisè yo chèche prèv, pa sèlman antouzyas.",
+              "Pa egzajere chif oswa pwomès nan yon pitch pou enpresyone envestisè yo — si verite a soti pita, sa detwi konfyans ak repitasyon biznis la pou lontan."
+            ],
+            "summary": "Yon pitch efikas kominike pwoblèm, solisyon, ak done konkrè yon biznis klèman, ak yon demand presi ak preparasyon solid pou kesyon difisil, pou konvenk envestisè yo."
           }
         }
       ]
