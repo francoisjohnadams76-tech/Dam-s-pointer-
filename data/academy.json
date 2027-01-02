@@ -8802,26 +8802,31 @@
           "title": "Konprann sik lavi yon òdinatè.",
           "ready": true,
           "content": {
-            "icon": "maintenance",
-            "intro": "Yon òdinatè gen yon sik lavi: achte/enstale, itilize ak antretyen, aparèy vin pi ansyen e pi lan, jiska l oblije ranplase — konprann sik sa a ede planifye depans ak antretyen.",
+            "icon": "🔄",
+            "intro": "Chak òdinatè gen yon 'sik lavi' — soti nan achte l nèf rive nan moman li vin twò vye pou sèvi. Konnen etap sik sa a ede yon teknisyen konseye kliyan byen sou kilè pou repare ak kilè pou ranplase.",
+            "theory": [
+              "Sik lavi a kòmanse ak achte a: yon aparèy nèf gen pi bon pèfòmans e garanti fabrikan. Pandan premye ane yo, pifò pwoblèm se erè konsepsyon oswa itilizasyon, pa izi.",
+              "Pandan peryòd 'matirite' a (anviwon ane 2 rive 4), aparèy la fonksyone byen men kòmanse mande plis antretyen — netwayaj, mizajou, ranplasman ti pyès tankou batri.",
+              "Apre anviwon 4-6 an, pyès mekanik yo (vantilatè, disk di) kòmanse izi vizib, lojisyèl yo mande plis resous pase sa aparèy la ka bay, e pèfòmans jeneral la bese.",
+              "Nan dènye etap la, kout reparasyon yo vin pi chè pase valè aparèy la, e pyès ranplasman yo vin pi difisil jwenn — se lè sa a li pi saj konseye yon ranplasman olye yon reparasyon.",
+              "Pou yon teknisyen, konnen nan ki etap yon aparèy ye ede decide si yon envestisman nan reparasyon gen sans ekonomik pou kliyan an, oswa si lajan an ta pi byen sèvi nan yon nouvo aparèy."
+            ],
             "terms": [
               {
-                "term": "Sik lavi yon aparèy",
-                "def": "Etap yon aparèy pase depi premye itilizasyon jiska ranplasman li."
+                "term": "Sik lavi (life cycle)",
+                "def": "Tout etap yon aparèy pase soti nan achte l jiska li pa itilizab ankò."
+              },
+              {
+                "term": "Izi (wear)",
+                "def": "Degradasyon gradyèl yon pyès akòz itilizasyon ak tan ki pase."
               }
             ],
-            "example": "Yon òdinatè biwo ka itilize 4-6 ane anvan li vin twò lan pou lojisyèl modèn, e li lè pou konsidere yon ranplasman oswa mizajou gwo pyès.",
-            "summary": "Konprann sik lavi yon aparèy ede planifye bidjè ak antretyen alavans olye tann yon pàn.",
-            "question": {
-              "q": "Poukisa li itil konprann sik lavi yon òdinatè?",
-              "options": [
-                "Pou planifye antretyen ak ranplasman alavans",
-                "Pou chanje adrès IP li otomatikman",
-                "Paske li obligatwa pou enstale lojisyèl",
-                "Pou konekte l ak Wi-Fi pi vit"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon laptop 6 lane ki kòmanse fè bri vantilatè fò e ki pran plis pase 5 minit pou l demare montre siy li nan dènye etap sik lavi li — yon bon moman pou konseye kliyan an sou yon ranplasman.\n\nEgzanp anplis: Yon teknisyen ki suiv sik lavi aparèy kliyan li yo sou tan ka pwopoze yon 'plan antretyen' ane pa ane, ki ede kliyan evite gwo sipriz finansye lè aparèy la rive nan dènye etap sik lavi li.",
+            "pitfalls": [
+              "Pa sipoze yon aparèy ki gen pwoblèm se toujou nan fen sik lavi li — kèk pwoblèm (yon lojisyèl, yon pyès ki fèb) ka rezoud fasil menm sou yon aparèy ki gen plizyè ane.",
+              "Pa pran yon desizyon ranplasman baze sèlman sou laj aparèy la san konsidere eta reyèl li — kèk aparèy ka dire pi lontan pase mwayèn si yo te byen antreteni."
+            ],
+            "summary": "Sik lavi yon òdinatè pase pa achte, matirite, izi, ak fen itilizasyon; konnen ki etap yon aparèy ye ede teknisyen bay bon konsèy sou reparasyon kont ranplasman."
           }
         },
         {
@@ -8829,30 +8834,31 @@
           "title": "Idantifye kalite laptop ak desktop.",
           "ready": true,
           "content": {
-            "icon": "hardware-software",
-            "intro": "Laptop (pòtab) ak desktop (fiks) gen chak yon seri avantaj — laptop pòtab e ekonomize espas, desktop pi fasil pou amelyore pyès ak souvan pi pwisan pou menm pri.",
+            "icon": "💻",
+            "intro": "Konnen diferans ant kalite laptop ak desktop ede yon teknisyen byen konseye kliyan dapre bezwen yo — pòtabilite, pèfòmans, oswa pri.",
+            "theory": [
+              "Desktop yo gen plis espas pou konpozan pi pwisan (pwosesè, kat grafik, memwa), yo pi fasil ranplase pyès, e yo kout mwens chofe akòz gwosè a — men yo pa pòtab.",
+              "Laptop yo konsepsyon pou pòtabilite: yo gen batri, ekran entegre, ak klavye entegre, men sa limite pisans yo ka jere (akòz chofe ak espas) ak fasilite pou ranplase pyès.",
+              "Gen sou-kategori laptop: 'ultrabook' (lejè, pèfòmans modès, batri long), laptop 'jwèt' (pwisan, lou, gwo batri ki kout vit), ak laptop biznis (solid, gen karakteristik sekirite).",
+              "Desktop yo genyen tou 'all-in-one' (tout konpozan yo nan yon sèl ekran) ak 'tour' (gwo bwat separe) — all-in-one pi konpak men pi difisil reparasyon pase yon tour.",
+              "Chwa ant laptop ak desktop depann de itilizasyon: yon moun ki deplase souvan bezwen laptop, yon moun ki travay nan yon sèl kote ak bezwen gwo pèfòmans ta benefisye de yon desktop."
+            ],
             "terms": [
               {
-                "term": "Laptop",
-                "def": "Òdinatè pòtab ki konbine tout pyès nan yon sèl bwat, ak batri entegre."
+                "term": "Ultrabook",
+                "def": "Yon kalite laptop lejè ak fen, fèt pou pòtabilite ak dirabilite batri, pa pou gwo chaj travay."
               },
               {
-                "term": "Desktop",
-                "def": "Òdinatè fiks ak pyès separe, souvan pi fasil pou amelyore."
+                "term": "All-in-one",
+                "def": "Yon desktop kote tout konpozan yo entegre dirèkteman nan kò ekran an."
               }
             ],
-            "example": "Yon moun k ap vwayaje souvan ta chwazi yon laptop pou pòtabilite, pandan yon biwo fiks ka prefere yon desktop pou pèfòmans ak pri pi avantajè.",
-            "summary": "Chwa ant laptop ak desktop depann de bezwen pòtabilite kont bezwen pèfòmans/pri.",
-            "question": {
-              "q": "Ki avantaj prensipal yon laptop genyen konpare ak yon desktop?",
-              "options": [
-                "Li pòtab e gen batri entegre",
-                "Li toujou pi pwisan pase nenpòt desktop",
-                "Li pa janm bezwen chaje",
-                "Li pi fasil pou amelyore pyès"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen antèn ki deplase chak jou pou vizit kliyan ta benefisye de yon laptop solid e lejè, pandan yon biznis ki fè konsepsyon grafik nan biwo a ta pito yon desktop pwisan.\n\nEgzanp anplis: Yon etidyan k ap vwayaje chak jou antre lekòl ak travay ta benefisye plis de yon ultrabook lejè pase yon laptop jwèt lou, menm si pri a ka sanble.",
+            "pitfalls": [
+              "Pa konseye yon laptop jwèt (gaming) bay yon kliyan ki sèlman bezwen fè travay biwo — li koute plis pou yon pèfòmans kliyan an pa bezwen.",
+              "Pa sipoze yon desktop toujou pi chè pase yon laptop ekivalan — pri a depann anpil de konfigirasyon espesifik yo chak genyen."
+            ],
+            "summary": "Desktop ofri plis pisans ak fasilite reparasyon pandan laptop ofri pòtabilite; chwa a depann de bezwen reyèl kliyan an, pa sèlman pri oswa apans."
           }
         },
         {
@@ -8860,26 +8866,31 @@
           "title": "Konprann modèl ak referans pyès.",
           "ready": true,
           "content": {
-            "icon": "parts",
-            "intro": "Chak pyès (RAM, pwosesè, disk) gen yon modèl ak referans espesifik ki endike karakteristik ak konpatibilite li ak lòt pyès.",
+            "icon": "🔩",
+            "intro": "Chak pyès elektwonik gen yon 'modèl' ak yon 'referans' (nimewo seri, kòd pwodwi) ki idantifye l presizeman. Konnen kijan pou li yo ede w jwenn egzakteman bon pyès ranplasman.",
+            "theory": [
+              "Modèl se non komèsyal yon pwodwi (pa egzanp 'Dell Latitude 5420'), pandan referans se souvan yon kòd plis presi ki idantifye vèsyon egzak, dat fabrikasyon, oswa konfigirasyon espesifik.",
+              "Referans yo jwenn anba aparèy la, sou yon etikèt, oswa nan paramèt sistèm lan (pou òdinatè). Pou pyès entèn (memwa, disk di), referans la souvan sou yon ti etikèt sou pyès la menm.",
+              "Lè w ap chèche yon pyès ranplasman, toujou itilize referans egzak la olye pou w fye sèlman sou non jeneral modèl la — de aparèy ak menm non ka gen diferan konpozan anndan selon dat fabrikasyon.",
+              "Sit fabrikan yo souvan gen yon zouti rechèch kote w ka antre referans lan pou jwenn dokimantasyon ak lis pyès konpatib egzak pou aparèy sa a.",
+              "Sonje ekri oswa pran foto referans lan anvan w demonte yon aparèy — sa ka ede anpil si w bezwen idantifye yon pyès apre w fin retire l."
+            ],
             "terms": [
               {
+                "term": "Nimewo seri",
+                "def": "Yon kòd inik ki idantifye yon aparèy espesifik, diferan de tout lòt menm modèl la."
+              },
+              {
                 "term": "Referans pyès",
-                "def": "Kòd oswa non espesifik ki idantifye yon modèl pyès egzak."
+                "def": "Yon kòd ki idantifye egzakteman ki vèsyon oswa konfigirasyon yon pyès espesifik."
               }
             ],
-            "example": "Konnen referans egzak yon kat RAM (egzanp DDR4-3200) ede w jwenn yon ranplasman konpatib si yon moso domaje.",
-            "summary": "Konnen modèl ak referans pyès yo ede w achte oswa ranplase pyès konpatib korèkteman.",
-            "question": {
-              "q": "Poukisa konnen referans egzak yon pyès enpòtan?",
-              "options": [
-                "Pou jwenn yon ranplasman konpatib",
-                "Pou chanje koulè ekran an",
-                "Pou konekte ak Wi-Fi pi vit",
-                "Pou efase viris otomatikman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Lè yon kliyan mande yon nouvo batri pou laptop li, gade referans ki anba aparèy la (pa sèlman non modèl la) pou jwenn batri ki konpatib egzak, paske menm modèl la ka gen plizyè vèsyon batri diferan.\n\nEgzanp anplis: De laptop ki pòte menm non komèsyal men ki fabrike nan de lane diferan ka itilize de modèl batri konplètman diferan — se poutèt sa referans egzak la pi enpòtan pase non jeneral la.",
+            "pitfalls": [
+              "Pa achte yon pyès ranplasman baze sèlman sou non jeneral modèl la — san referans egzak, pyès la ka pa konpatib.",
+              "Pa jete oswa pèdi etikèt referans yon aparèy anvan w fin idantifye tout enfòmasyon ou bezwen — kèk etikèt ka efase oswa vin ilizib ak tan."
+            ],
+            "summary": "Referans presi yon pyès (pa sèlman non modèl la) se kle pou jwenn egzakteman bon ranplasman; toujou verifye etikèt oswa paramèt sistèm pou jwenn enfòmasyon sa a."
           }
         },
         {
@@ -8887,26 +8898,31 @@
           "title": "Konprann konpatibilite RAM.",
           "ready": true,
           "content": {
-            "icon": "ram",
-            "intro": "Pa tout kat RAM konpatib ak tout kat mè — tip (DDR4, DDR5), vitès, ak fòma (desktop/laptop) dwe koresponn ak sa kat mè a aksepte.",
+            "icon": "🧮",
+            "intro": "Pa tout memwa RAM konpatib ak tout òdinatè. Konprann faktè konpatibilite ede evite achte yon pyès ki pa pral fonksyone nan aparèy kliyan an.",
+            "theory": [
+              "Premye faktè se 'tip' RAM lan — DDR3, DDR4, DDR5 — chak jenerasyon pa fizikman konpatib ak lòt akòz fòm koneksyon an diferan. Yon DDR4 pa antre nan yon slot DDR3.",
+              "Dezyèm faktè se 'vitès' (frekans, mezire an MHz) — pifò katmèb aksepte yon ran vitès, e mete yon RAM ki pi rapid pase sa katmèb la sipòte souvan redwi l otomatikman nan vitès maksimòm katmèb la sipòte.",
+              "Twazyèm faktè se fòma fizik: laptop itilize 'SO-DIMM' (pi piti), pandan desktop itilize 'DIMM' (pi gwo) — yo pa entèchanjab menm si tip ak vitès la menm jan.",
+              "Katriyèm faktè se kapasite maksimòm katmèb mèt la sipòte — menm si yon baton RAM fizikman antre, si katmèb la limite a yon sèten kapasite total, depase sa a pa fonksyone.",
+              "Pi bon pratik se toujou verifye spesifikasyon egzak katmèb mèt (motherboard) lan nan manyèl fabrikan an anvan achte nenpòt RAM, olye fye sou apwoksimasyon jeneral."
+            ],
             "terms": [
               {
-                "term": "Konpatibilite RAM",
-                "def": "Konkòdans ant tip, vitès, ak fòma yon kat RAM ak sa kat mè a sipòte."
+                "term": "DDR (Double Data Rate)",
+                "def": "Estanda teknik pou memwa RAM; chak jenerasyon (DDR3, DDR4, DDR5) pa konpatib ak lòt."
+              },
+              {
+                "term": "SO-DIMM",
+                "def": "Yon fòma RAM pi piti espesyalman fèt pou laptop ak aparèy konpak."
               }
             ],
-            "example": "Enstale yon kat RAM DDR5 nan yon kat mè ki sipòte sèlman DDR4 pa ap mache, menm si fòm fizik la sanble pre.",
-            "summary": "Verifye konpatibilite RAM anvan achte evite achte yon pyès ki pa ap mache nan machin lan.",
-            "question": {
-              "q": "Ki eleman ou dwe verifye anvan achte kat RAM pou yon machin?",
-              "options": [
-                "Tip, vitès, ak fòma kat mè a sipòte",
-                "Koulè kat la sèlman",
-                "Mak faktori a sèlman",
-                "Pri kat la sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki vle ogmante memwa laptop li dwe premye verifye si li itilize DDR4 oswa DDR5 ak si li sipòte SO-DIMM anvan achte nenpòt baton RAM, paske yon erè tip ap fè pyès la pa antre ditou.\n\nEgzanp anplis: Yon teknisyen ki pa verifye tip DDR anvan l achte yon baton RAM ka jwenn li pa ka menm antre fizikman nan katmèb kliyan an, lakòz yon pèt tan ak lajan.",
+            "pitfalls": [
+              "Pa sipoze tout RAM 'DDR4' konpatib san verifye vitès ak kapasite maksimòm katmèb la sipòte — sa ka lakòz pyès la pa rekonèt oswa travay nan yon vitès redwi.",
+              "Pa sipoze plis RAM otomatikman vle di plis vitès pou tout travay — kèk aplikasyon pa itilize memwa anplis nan yon fason ki amelyore pèfòmans jeneral."
+            ],
+            "summary": "Konpatibilite RAM depann de tip (DDR3/4/5), vitès, fòma fizik (DIMM/SO-DIMM), ak kapasite maksimòm katmèb la sipòte — toujou verifye tout kat faktè sa yo anvan achte."
           }
         },
         {
@@ -8914,26 +8930,31 @@
           "title": "Konprann konpatibilite depo.",
           "ready": true,
           "content": {
-            "icon": "storage",
-            "intro": "Menm jan ak RAM, depo (disk dur/SSD) gen konpatibilite ki depann de koneksyon (SATA, NVMe) kat mè a sipòte.",
+            "icon": "💾",
+            "intro": "Konprann diferan tip depo (stockage) ak konpatibilite yo ede yon teknisyen chwazi oswa ranplase yon disk ki pral fonksyone byen nan yon aparèy espesifik.",
+            "theory": [
+              "Gen de gwo kategori depo: disk di mekanik (HDD), ki itilize yon plak ki vire, ak disk solid (SSD), ki pa gen pyès k ap deplase e pi rapid anpil.",
+              "SSD yo ekziste nan plizyè fòma koneksyon: SATA (pi komen, itilize menm koneksyon ak HDD), M.2 (pi piti, konekte dirèkteman sou katmèb), ak NVMe (yon pwotokòl pi rapid souvan itilize ak M.2).",
+              "Yon aparèy ka sipòte sèlman sèten fòma: yon laptop ansyen ka gen sèlman yon slot SATA, pandan yon modèl pi resan ka gen yon slot M.2 NVMe ki pi rapid anpil pase SATA.",
+              "Lè w ranplase yon disk, verifye non sèlman fòma fizik la (2.5 pous, M.2) men tou kalite koneksyon (SATA oswa NVMe), paske de pyès ka gen menm fòma men pwotokòl diferan ki pa konpatib.",
+              "Migrasyon done soti nan yon ansyen disk pou ale nan yon nouvo (yo rele sa 'klonaj') posib ak zouti lojisyèl espesyal, ki evite kliyan an pèdi tout done li yo pandan yon chanjman disk."
+            ],
             "terms": [
               {
-                "term": "Konpatibilite depo",
-                "def": "Konkòdans ant tip koneksyon yon disk (SATA, NVMe) ak sa kat mè a sipòte."
+                "term": "SSD (Solid State Drive)",
+                "def": "Yon kalite depo san pyès mekanik k ap deplase, pi rapid e pi solid pase yon disk di tradisyonèl."
+              },
+              {
+                "term": "NVMe",
+                "def": "Yon pwotokòl koneksyon rapid pou SSD, souvan itilize ak fòma M.2."
               }
             ],
-            "example": "Yon SSD NVMe mande yon pò M.2 espesifik sou kat mè a — si machin lan pa gen pò sa a, SSD sa a pa ka enstale dirèkteman.",
-            "summary": "Verifye tip koneksyon depo (SATA vs NVMe) anvan achte evite yon achte ki pa konpatib.",
-            "question": {
-              "q": "Ki de tip koneksyon kouran pou disk/SSD yo site nan leson sa a?",
-              "options": [
-                "SATA ak NVMe",
-                "USB ak HDMI",
-                "Bluetooth ak Wi-Fi",
-                "RJ45 ak RJ11"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki vle amelyore yon laptop lan ka ranplase yon ansyen HDD SATA ak yon SSD SATA menm fòma pou yon amelyorasyon vitès enpòtan san chanje rès aparèy la.\n\nEgzanp anplis: Yon migrasyon soti nan yon HDD SATA pou ale nan yon SSD M.2 NVMe ka amelyore vitès demaraj yon laptop de plizyè fwa, men mande verifye katmèb la sipòte fòma NVMe anvan.",
+            "pitfalls": [
+              "Pa achte yon SSD M.2 NVMe pou yon laptop ki sèlman sipòte M.2 SATA — menm si yo antre fizikman nan menm slot la, yo ka pa fonksyone kòrèkteman oswa menm pa rekonèt ditou.",
+              "Pa fè migrasyon done san fè yon sovgad (backup) konplè anvan — yon erè pandan klonaj ka lakòz pèt done definitif."
+            ],
+            "summary": "Chwa yon disk ranplasman mande konnen tou de fòma fizik (2.5 pous, M.2) ak pwotokòl koneksyon (SATA, NVMe) aparèy la sipòte, pou evite achte yon pyès ki pa konpatib."
           }
         },
         {
@@ -8941,26 +8962,31 @@
           "title": "Konprann tanperati òdinatè.",
           "ready": true,
           "content": {
-            "icon": "cooling",
-            "intro": "Yon òdinatè ki two cho riske domaje pyès li yo oswa ralanti pèfòmans — konnen siy tanperati twò wo ede w entèveni anvan domaj grav.",
+            "icon": "🌡️",
+            "intro": "Tanperati yon òdinatè se yon endikatè enpòtan sou sante aparèy la. Yon aparèy ki chofe twòp ka pèdi pèfòmans, vin enstab, oswa menm domaje pyès enpòtan sou tan long.",
+            "theory": [
+              "Konpozan tankou pwosesè ak kat grafik pwodui chalè pandan yo ap travay; yon sistèm vantilasyon (vantilatè, pip chalè) gen wòl pou evakye chalè sa a pou kenbe tanperati nan yon zòn sekirize.",
+              "Lè yon aparèy chofe twòp, li souvan aktive yon mekanis pwoteksyon yo rele 'throttling' — li redwi vitès pwosesè a otomatikman pou diminye chalè, sa fè aparèy la vin pi lan.",
+              "Si tanperati kontinye monte san kontwòl, aparèy la ka fèmen otomatikman pou pwoteje pyès yo, oswa nan ka ekstrèm, sa ka domaje pyès yo pou tout tan.",
+              "Kòz kouran chofe twòp gen ladan: pousyè ki bloke vantilatè ak pasaj lè, pat tèmik (thermal paste) ki fin sèk ant pwosesè a ak radyatè a, oswa yon anviwònman travay ki cho (solèy dirèk, espas fèmen san sikilasyon lè).",
+              "Yon teknisyen ka verifye tanperati yon aparèy ak lojisyèl moniterin ki montre degre reyèl pwosesè ak kat grafik la pandan li ap travay, pou idantifye si chofe twòp se vrè pwoblèm nan."
+            ],
             "terms": [
               {
-                "term": "Surchofaj (overheating)",
-                "def": "Eta kote yon aparèy vin twò cho pou fonksyone kòrèkteman."
+                "term": "Throttling",
+                "def": "Redwiksyon otomatik vitès yon pwosesè pou anpeche li chofe twòp."
+              },
+              {
+                "term": "Pat tèmik (thermal paste)",
+                "def": "Yon sibstans ki transfere chalè ant yon pwosesè ak sistèm refwadisman li, ki bezwen ranplase pa tan an tan."
               }
             ],
-            "example": "Yon laptop ki toujou cho anpil ak vantilatè k ap fè bri fò souvan bezwen netwayaj enteryè pou retire pousyè ki bloke sikilasyon lè a.",
-            "summary": "Siveye tanperati yon aparèy ede evite pàn ki ta ka koute chè pou repare pita.",
-            "question": {
-              "q": "Ki konsekans posib yon òdinatè ki twò cho souvan?",
-              "options": [
-                "Domaj pyès ak ralantisman pèfòmans",
-                "Vitès entènèt ap monte otomatikman",
-                "RAM ap double gwosè li",
-                "Batri ap chaje pi vit"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon laptop ki vin fè bri fò e ki vin lan sèlman apre 20 minit itilizasyon entans montre siy chofe twòp — netwayaj vantilatè ak ranplasman pat tèmik ka rezoud pwoblèm sa a souvan.\n\nEgzanp anplis: Yon laptop ki rete poze sou yon kousen oswa sou kabann bloke pasaj lè anba l, sa ka lakòz chofe twòp menm si vantilatè yo an bon eta.",
+            "pitfalls": [
+              "Pa sipoze yon aparèy ki lan gen yon pwoblèm lojisyèl san premye verifye tanperati li — chofe twòp se youn nan kòz ki pi komen men ki pi fasil neglije.",
+              "Pa bloke pòt ekstraksyon lè yon aparèy ak objè oswa papye, menm tanporèman — sa ka lakòz yon monte tanperati rapid san kliyan an pa remake l."
+            ],
+            "summary": "Chofe twòp fè yon aparèy throttle, vin enstab, oswa fèmen; netwayaj regilye ak bon sistèm vantilasyon ede anpeche pwoblèm sa a ak pwolonje lavi aparèy la."
           }
         },
         {
@@ -8968,26 +8994,31 @@
           "title": "Idantifye siy yon aparèy bezwen antretyen.",
           "ready": true,
           "content": {
-            "icon": "troubleshoot",
-            "intro": "Siy tankou bri etranj, ralantisman sibit, ekran ble, oswa bri vantilatè fò anonse yon aparèy ka bezwen antretyen anvan yon pàn total.",
+            "icon": "⚠️",
+            "intro": "Rekonèt siy bonè ki montre yon aparèy bezwen antretyen ede yon teknisyen prevni pwoblèm pi grav anvan yo rive, epi sa ede kliyan ekonomize lajan sou tan.",
+            "theory": [
+              "Bri ki pa nòmal (vantilatè k ap vire fò, yon bri klik nan yon HDD mekanik) se souvan premye siy yon pwoblèm mekanik ki ka vin pi grav si yo pa trete yo.",
+              "Yon aparèy ki vin pi lan gradyèlman, ki pran plis tan pou demare, oswa ki jele souvan pandan itilizasyon nòmal endike swa yon pwoblèm materyèl (disk, memwa) oswa yon sistèm ki plen ak twòp aplikasyon ak fichye initil.",
+              "Batri ki pa kenbe chaj (fèmen rapid menm lè li 'chaje'), oswa ki gonfle fizikman, se yon siy ijan — batri gonfle ka danjere e dwe ranplase imedyatman.",
+              "Ekran ki gen liy, koulè ki pa nòmal, oswa zòn ki pa limen byen endike yon pwoblèm ekran ki ka soti nan koneksyon lach oswa yon pwoblèm nan panèl la menm.",
+              "Mesaj erè repetitif, 'ekran ble', oswa redemarraj san rezon yo tou se siy ki mande atansyon — yo ka soti nan lojisyèl men yo ka tou endike yon pwoblèm materyèl pi fon."
+            ],
             "terms": [
               {
-                "term": "Siy avètisman (warning sign)",
-                "def": "Yon endikasyon ki montre yon pwoblèm ap devlope anvan l vin grav."
+                "term": "Degradasyon gradyèl",
+                "def": "Yon bès pèfòmans ki rive piti piti pandan tan, souvan difisil pou kliyan remake li menm."
+              },
+              {
+                "term": "Batri gonfle",
+                "def": "Yon batri ki anfle fizikman akòz yon reyaksyon chimik entèn danjere, ki bezwen ranplase imedyatman."
               }
             ],
-            "example": "Yon òdinatè ki pran plis tan pase nòmal pou louvri menm lojisyèl li toujou louvri ka siyal yon disk ki kòmanse fè pàn.",
-            "summary": "Rekonèt siy avètisman bonè pèmèt prevansyon olye repare apre yon pàn total.",
-            "question": {
-              "q": "Ki youn nan siy ki ka montre yon aparèy bezwen antretyen?",
-              "options": [
-                "Ralantisman sibit oswa bri etranj",
-                "Yon chanjman koulè ekran dekoratif",
-                "Yon mizajou lojisyèl fèt san pwoblèm",
-                "Yon notifikasyon nòmal"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki plenyen aparèy li 'vin pi lan pandan kèk mwa' ka gen yon disk di ki kòmanse fè erè — yon teknisyen ki tcheke bonè ka sove done kliyan an anvan disk la tonbe nèt.\n\nEgzanp anplis: Yon teknisyen k ap fè vizit regilye ka idantifye yon batri k ap kòmanse gonfle anvan kliyan an menm remake l, e sa evite yon sitiyasyon danjere pita.",
+            "pitfalls": [
+              "Pa neglije yon batri ki gonfle menm si aparèy la sanble fonksyone nòmal — yon batri gonfle ka prezante yon risk ensandi oswa eklatman.",
+              "Pa retade yon reparasyon lè siy yo montre yon risk sekirite (batri gonfle, chofe eksesif) menm si kliyan an di pwoblèm nan 'pa konsène l twòp'."
+            ],
+            "summary": "Siy tankou bri etranj, pèt pèfòmans gradyèl, batri gonfle, oswa erè repetitif dwe detekte bonè pou evite pwoblèm pi grav ak danjere pou kliyan an."
           }
         },
         {
@@ -8995,26 +9026,31 @@
           "title": "Netwayaj ekstèn aparèy.",
           "ready": true,
           "content": {
-            "icon": "maintenance",
-            "intro": "Netwayaj ekstèn regilye (ekran, klavye, pò) kenbe yon aparèy pwòp e evite pousyè/salte afekte boutong ak koneksyon yo.",
+            "icon": "🧼",
+            "intro": "Netwayaj ekstèn regilye yon aparèy pa sèlman fè l parèt byen — li pwoteje konpozan entèn yo tou e pwolonje lavi aparèy la.",
+            "theory": [
+              "Pousyè ki akimile sou ekran, klavye, ak pò (ports) yon aparèy ka bloke ti twou vantilasyon yo oswa lakòz kontak ki pa bon nan koneksyon yo.",
+              "Pou netwaye ekstèryè a san domaje l, itilize yon twal mikwofib sèk oswa yon ti kantite alkòl izopwopil pou ekran ak sifas yo — evite likid dirèkteman sou aparèy la.",
+              "Pou klavye ak pò yo, yon ti bwòs swa oswa yon boul lè konprese ka retire pousyè ak ti patikil san w pa bezwen demonte aparèy la.",
+              "Vantilatè ekstèn (sou anba oswa sou kote laptop) ka netwaye ak yon ti bwòs oswa lè konprese, men toujou fè sa ak aparèy la etenn e dekonekte pou evite koudfoudr elektrik.",
+              "Yon orè netwayaj regilye (pa egzanp chak 3 mwa pou yon aparèy ki nan yon anviwònman pousyè) ede anpeche akimilasyon ki mennen nan chofe twòp ak lòt pwoblèm."
+            ],
             "terms": [
               {
-                "term": "Netwayaj ekstèn",
-                "def": "Pwosesis pou retire salte ak pousyè sou sifas ak pò yon aparèy."
+                "term": "Lè konprese",
+                "def": "Yon bonbòn ki soufle lè fòs pou retire pousyè san kontak dirèk ak aparèy la."
+              },
+              {
+                "term": "Alkòl izopwopil",
+                "def": "Yon likid netwayaj ki seche rapid e ki an sekirite pou itilize sou ekran ak sifas elektwonik."
               }
             ],
-            "example": "Itilize yon twal mikrofib sèk pou netwaye ekran ak yon ti bwòs pou retire pousyè nan klavye evite domaj sou sifas delika yo.",
-            "summary": "Netwayaj ekstèn regilye se yon antretyen senp ki pwolonje lavi yon aparèy e kenbe l pwòp.",
-            "question": {
-              "q": "Ki objektif netwayaj ekstèn regilye yon aparèy?",
-              "options": [
-                "Evite pousyè/salte afekte boutong ak koneksyon",
-                "Ogmante RAM aparèy la",
-                "Chanje adrès IP li",
-                "Pwolonje lisans lojisyèl la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen k ap fè yon vizit antretyen regilye pou yon biznis ka netwaye pousyè nan klavye ak vantilatè chak laptop biwo a ak yon boul lè konprese, sa ka anpeche pwoblèm chofe pi devan.\n\nEgzanp anplis: Yon atelye ki fè netwayaj regilye pou kliyan biznis li yo ka ofri sa kòm yon sèvis anplis, ki ede diferansye l de lòt atelye ki sèlman repare lè gen pàn.",
+            "pitfalls": [
+              "Pa janm vaporize likid dirèkteman sou yon klavye oswa ekran — toujou mete likid la sou twal la anvan, e pa janm netwaye yon aparèy pandan li limen.",
+              "Pa itilize yon aspiratè dirèkteman sou konpozan elektwonik san bonbòn lè konprese — kèk aspiratè ka kreye elektrisite estatik ki domaje pyès sansib."
+            ],
+            "summary": "Netwayaj ekstèn regilye ak bon zouti (twal mikwofib, lè konprese, alkòl izopwopil) evite akimilasyon pousyè ki ka domaje konpozan entèn yon aparèy ak tan."
           }
         },
         {
@@ -9022,26 +9058,31 @@
           "title": "Konprann mesaj erè sistèm.",
           "ready": true,
           "content": {
-            "icon": "troubleshoot",
-            "intro": "Mesaj erè sistèm bay endikasyon sou kisa ki pa mache — li e konprann yo (olye fèmen yo san li) ede idantifye kòz yon pwoblèm pi vit.",
+            "icon": "❗",
+            "intro": "Mesaj erè sistèm ba w enfòmasyon presye sou kisa k ap pase nan yon aparèy. Aprann li ak konprann yo akselere pwosesis dyagnostik yon teknisyen.",
+            "theory": [
+              "Chak sistèm opereasyon (Windows, macOS, Android) gen yon fason pou afiche erè — souvan yon kòd nimerik oswa yon mesaj tèks ki dekri kisa ki pa fonksyone.",
+              "Yon 'ekran ble' (BSOD) nan Windows parèt lè sistèm nan rankontre yon erè grav li pa ka rekipere; li souvan gen yon kòd (pa egzanp 'MEMORY_MANAGEMENT') ki endike zòn pwoblèm nan.",
+              "Chèche kòd erè a egzat sou entènèt (sou sit ofisyèl fabrikan an souvan pi fyab) ka bay enfòmasyon presi sou kòz ak solisyon pou erè espesifik sa a.",
+              "Kèk erè repete souvan gen orijin ki konnen: yon erè memwa repetitif ka endike yon baton RAM ki defektye, pandan yon erè disk repetitif ka endike yon SSD/HDD k ap tonbe.",
+              "Toujou pran nòt oswa foto mesaj erè a egzakteman jan li parèt la anvan w eseye rezoud li — sa itil pou rechèch ak pou dokimante pwoblèm nan si li repete."
+            ],
             "terms": [
               {
-                "term": "Mesaj erè (error message)",
-                "def": "Tèks sistèm oswa aplikasyon afiche pou endike yon pwoblèm espesifik."
+                "term": "Ekran ble (BSOD)",
+                "def": "Yon ekran erè Windows afiche lè sistèm nan rankontre yon erè grav li pa ka rekipere san redemarraj."
+              },
+              {
+                "term": "Kòd erè",
+                "def": "Yon idantifyan (nimewo oswa tèks) ki endike presizeman ki kalite pwoblèm sistèm nan rankontre."
               }
             ],
-            "example": "Yon mesaj erè ki site \"disk plen\" dirèkteman di w pwoblèm lan (pa gen plas), olye w chèche san direksyon nan tout sistèm nan.",
-            "summary": "Li ak konprann mesaj erè yo akselere pwosesis dyagnostik ak repare yon pwoblèm.",
-            "question": {
-              "q": "Poukisa li enpòtan li yon mesaj erè olye fèmen l san atansyon?",
-              "options": [
-                "Li souvan bay yon endikasyon dirèk sou kòz pwoblèm nan",
-                "Paske li toujou dekoratif san sans",
-                "Paske lalwa egzije sa",
-                "Paske li chanje koulè ekran an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon aparèy ki montre menm ekran ble ak menm kòd erè chak fwa li demare ka endike yon pwoblèm materyèl serye (memwa oswa disk), olye yon bug lojisyèl ki ta ka diferan chak fwa.\n\nEgzanp anplis: Yon teknisyen ki chèche yon kòd erè sou sit ofisyèl fabrikan an ka jwenn yon gid egzak pou rezoud pwoblèm nan, olye pase plizyè èdtan ap eseye diferan solisyon o aza.",
+            "pitfalls": [
+              "Pa ekri sou oswa efase yon mesaj erè san w pa note l premye — enfòmasyon ki nan mesaj la ka enpòtan pou idantifye kòz la.",
+              "Pa sèlman fè rechèch sou entènèt pou yon kòd erè san verifye sous la fyab — kèk sit bay enfòmasyon ki fo oswa ki mennen nan solisyon danjere."
+            ],
+            "summary": "Mesaj erè sistèm bay endikasyon presi sou kòz yon pwoblèm; aprann li kòd yo e chèche yo sou sous fyab akselere anpil pwosesis dyagnostik yon teknisyen."
           }
         },
         {
@@ -9049,26 +9090,31 @@
           "title": "Konprann jesyon aplikasyon.",
           "ready": true,
           "content": {
-            "icon": "maintenance",
-            "intro": "Jesyon aplikasyon enkli enstale, dezenstale, ak mete ajou lojisyèl regilyèman pou kenbe yon sistèm an bon sante e sekirize.",
+            "icon": "📱",
+            "intro": "Jesyon aplikasyon byen fèt — enstale, mete ajou, efase sa ki initil — kenbe yon aparèy fonksyone byen e evite li vin twò lan akòz twòp pwogram k ap sèvi an menm tan.",
+            "theory": [
+              "Chak aplikasyon enstale pran espas depo, memwa pandan li ap kouri, e souvan demare otomatikman ak sistèm lan, sa ralanti tan demaraj ak pèfòmans jeneral.",
+              "Yon bon pratik se regilyèman tcheke ki aplikasyon yon aparèy genyen e dezenstale sa ki pa itilize ankò, sitou sa ki te enstale san atansyon (ansanm ak lòt pwogram).",
+              "Jesyon 'aplikasyon demaraj' (startup apps) — sa k ap louvri otomatikman lè aparèy la limen — pèmèt redwi tan demaraj lè w dezaktive sa ki pa nesesè imedyatman.",
+              "Mete aplikasyon ajou regilyèman enpòtan pa sèlman pou nouvo fonksyonalite, men pou koreksyon sekirite — aplikasyon ki vye ka gen vilnerabilite li yo konnen.",
+              "Sou aparèy mobil, jesyon pèmisyon aplikasyon (aksè a kamera, lokalizasyon, kontak) enpòtan tou pou konfidansyalite ak sekirite kliyan an, pa sèlman pou pèfòmans."
+            ],
             "terms": [
               {
-                "term": "Jesyon aplikasyon",
-                "def": "Pwosesis kontwole ki lojisyèl enstale, itilize, ak mete ajou sou yon aparèy."
+                "term": "Aplikasyon demaraj (startup apps)",
+                "def": "Pwogram ki louvri otomatikman lè yon aparèy limen, ki ka ralanti demaraj la."
+              },
+              {
+                "term": "Dezenstale",
+                "def": "Retire konplètman yon aplikasyon ak fichye li yo nan yon aparèy."
               }
             ],
-            "example": "Dezenstale aplikasyon yon moun pa itilize ankò libere espas depo e diminye risk sekirite ki ka vini ak lojisyèl ki pa mete ajou.",
-            "summary": "Bon jesyon aplikasyon kenbe yon aparèy rapid, òganize, e pwoteje.",
-            "question": {
-              "q": "Ki avantaj dezenstale aplikasyon ou pa itilize ankò?",
-              "options": [
-                "Libere espas depo e diminye risk sekirite",
-                "Ogmante otomatikman vitès entènèt",
-                "Chanje adrès MAC aparèy la",
-                "Double gwosè RAM lan"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ki fè antretyen pou yon kliyan ka jwenn 5 aplikasyon ki louvri otomatikman nan demaraj san kliyan an pa menm konnen yo egziste — dezaktive yo ka amelyore tan demaraj la anpil.\n\nEgzanp anplis: Yon aparèy ki gen 15 aplikasyon k ap louvri nan demaraj ka pran 3 fwa plis tan pou fin demare pase menm aparèy la ak sèlman 3 aplikasyon esansyèl aktive.",
+            "pitfalls": [
+              "Pa dezenstale yon aplikasyon san w pa konnen si li esansyèl pou sistèm lan fonksyone — gen lojisyèl ki parèt initil men ki nesesè pou lòt pwogram mache.",
+              "Pa efase done aplikasyon (cache, paramèt) san w pa di kliyan an davans — sa ka lakòz pèt enfòmasyon enpòtan li pa t atann pèdi."
+            ],
+            "summary": "Jesyon aplikasyon mande tcheke regilyèman sa ki enstale, efase sa ki initil, kontwole aplikasyon demaraj yo, e kenbe tout bagay ajou pou pèfòmans ak sekirite."
           }
         },
         {
@@ -9076,26 +9122,31 @@
           "title": "Konprann jesyon batri.",
           "ready": true,
           "content": {
-            "icon": "battery",
-            "intro": "Jesyon batri enkli bon pratik chaje (pa kite l desann a 0% souvan, pa toujou kite l nan 100%) pou pwolonje lavi batri a sou tan.",
+            "icon": "🔋",
+            "intro": "Batri se youn nan pyès ki pi itilize e ki izi pi vit nan yon aparèy mobil. Konprann jesyon batri ede pwolonje lavi li ak bay bon konsèy a kliyan.",
+            "theory": [
+              "Batri lityòm (itilize nan pifò aparèy modèn) gen yon kantite limite 'sik chaj' (yon sik = soti 0% rive 100%) anvan kapasite total li kòmanse diminye senyifikativman.",
+              "Kenbe yon batri ant 20% ak 80% chaj pandan itilizasyon chak jou, olye toujou kite l desann nèt rive 0% oswa rete branche a 100% tout tan, ede pwolonje lavi li.",
+              "Chalè ekstrèm (kite aparèy la nan solèy dirèk oswa nan machin cho) akselere degradasyon batri pi vit pase fredi — jesyon tanperati a ede pwoteje batri a tou.",
+              "Sistèm opereasyon modèn yo genyen souvan yon zouti ki montre 'sante batri' (battery health) — yon pousantaj ki konpare kapasite aktyèl batri a ak kapasite orijinal li.",
+              "Lè sante batri a desann anba yon sèten sèy (souvan 80%), aparèy la ka kòmanse fèmen inatandi oswa pa kenbe chaj ase lontan pou sèvi yon jounen travay antye."
+            ],
             "terms": [
               {
                 "term": "Sik chaj",
-                "def": "Yon sik konplè chaj (0% a 100%) batri a fè sou tout lavi li."
+                "def": "Yon sik konplè chaj yon batri, soti 0% rive 100%, mezi prensipal pou izi batri."
+              },
+              {
+                "term": "Sante batri (battery health)",
+                "def": "Yon mezi ki konpare kapasite chaj aktyèl yon batri ak kapasite orijinal li lè li te nèf."
               }
             ],
-            "example": "Kenbe batri yon laptop ant 20% ak 80% pifò tan, olye toujou chaje l 0-100%, ka pwolonje lavi batri a sou plizyè ane.",
-            "summary": "Bon jesyon batri pwolonje lavi itil batri a e evite degradasyon twò rapid.",
-            "question": {
-              "q": "Ki youn nan bon pratik pou pwolonje lavi yon batri?",
-              "options": [
-                "Evite kite batri a toujou desann a 0% oswa rete 100%",
-                "Toujou kite l chaje 24/24",
-                "Toujou kite l desann a 0% anvan chaje l",
-                "Chaje l ak nenpòt chajè san enpòtans"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon teknisyen ka montre yon kliyan kijan pou tcheke sante batri laptop li nan paramèt sistèm lan, epi konseye l sou bon abitid chaj pou pwolonje lavi batri a si li deja nan bon kondisyon.\n\nEgzanp anplis: Yon kliyan ki kite laptop li branche tout lannuit chak swa pandan plizyè ane ka wè sante batri li desann pi vit pase yon kliyan ki swiv bon pratik chaj ant 20% ak 80%.",
+            "pitfalls": [
+              "Pa kite yon aparèy chaje tout lannuit chak jou san pwoteksyon otomatik — sa akselere izi batri a si aparèy la pa gen yon sistèm jesyon chaj entèlijan.",
+              "Pa sipoze tout batri gen menm kalite teknoloji jesyon chaj — kèk ansyen aparèy pa gen pwoteksyon entèlijan e mande plis atansyon manyèl."
+            ],
+            "summary": "Jesyon batri byen fèt — kenbe chaj ant 20-80%, evite chalè ekstrèm, e swiv sante batri — pwolonje lavi yon batri e prevni siprèz pèt pèfòmans."
           }
         },
         {
@@ -9103,26 +9154,31 @@
           "title": "Konprann mizajou sistèm.",
           "ready": true,
           "content": {
-            "icon": "update",
-            "intro": "Mizajou sistèm korije erè, fèmen twou sekirite, e pafwa ajoute nouvo fonksyon — enstale yo regilyèman kenbe yon aparèy an sekirite e stab.",
+            "icon": "⬆️",
+            "intro": "Mizajou sistèm se yon eleman esansyèl pou kenbe yon aparèy an sekirite ak byen fonksyone, men yo ka tou lakòz pwoblèm si yo pa byen jere.",
+            "theory": [
+              "Mizajou sistèm souvan gen ladan koreksyon sekirite (ki pwoteje kont vilnerabilite konnen), koreksyon bug, ak pafwa nouvo fonksyonalite oswa chanjman nan entèfas la.",
+              "Yon mizajou ki pa reyisi konplètman (akòz entèripsyon kouran, espas disk ensifizan, oswa pwoblèm koneksyon) ka kite yon sistèm nan yon eta enstab ki bezwen reparasyon.",
+              "Pou minimize risk, toujou verifye aparèy la gen ase chaj batri (oswa konekte a kouran) ak ase espas disk lib anvan kòmanse yon gwo mizajou.",
+              "Pou biznis ki jere plizyè aparèy, li souvan pi saj teste yon mizajou sou yon sèl aparèy anvan deplwaye l sou tout lòt yo, pou idantifye pwoblèm potansyèl anvan yo afekte tout moun.",
+              "Gen de kalite mizajou prensipal: mizajou sekirite (ti, fréquan, enpòtan aplike rapid) ak mizajou gwo vèsyon (majè, ka chanje anpil bagay, merite plis prekosyon anvan enstalasyon)."
+            ],
             "terms": [
               {
-                "term": "Mizajou sistèm",
-                "def": "Nouvo vèsyon lojisyèl sistèm ki korije erè oswa ajoute fonksyon."
+                "term": "Koreksyon sekirite",
+                "def": "Yon mizajou ki fèmen yon vilnerabilite espesifik nan yon sistèm oswa aplikasyon."
+              },
+              {
+                "term": "Deplwaye",
+                "def": "Pwosesis enstale yon mizajou oswa chanjman sou plizyè aparèy menm fwa a."
               }
             ],
-            "example": "Yon mizajou sekirite ka fèmen yon twou ki ta pèmèt yon atakan antre nan sistèm nan — enstale l rapid diminye risk sa a.",
-            "summary": "Mete sistèm ajou regilyèman se youn nan pi bon pwoteksyon kont pwoblèm sekirite ak enstabilite.",
-            "question": {
-              "q": "Poukisa li enpòtan enstale mizajou sistèm regilyèman?",
-              "options": [
-                "Yo korije erè e fèmen twou sekirite",
-                "Yo toujou diminye vitès aparèy la",
-                "Yo efase tout done itilizatè yo",
-                "Yo obligatwa chanje modpas chak fwa"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon antrepriz ki jere 10 laptop ka teste yon gwo mizajou Windows sou yon sèl aparèy pandan yon semèn anvan enstale l sou tout rès yo, pou evite yon pwoblèm afekte tout biznis la an menm tan.\n\nEgzanp anplis: Yon antrepriz ki aplike mizajou sekirite rapid men teste gwo mizajou sou yon sèl aparèy anvan redwi anpil risk pwoblèm k ap afekte tout anplwaye yo an menm tan.",
+            "pitfalls": [
+              "Pa kòmanse yon gwo mizajou sistèm lè batri a ba oswa lè w prèt pou vwayaje — entèripsyon pandan yon mizajou ka domaje sistèm lan grav.",
+              "Pa kite yon sistèm san okenn mizajou pandan plizyè mwa oswa ane pou 'evite pwoblèm' — sa kite aparèy la ekspoze a vilnerabilite sekirite serye."
+            ],
+            "summary": "Mizajou sistèm enpòtan pou sekirite ak stabilite, men yo mande prekosyon (chaj, espas disk, tès prealab pou plizyè aparèy) pou evite pwoblèm pandan enstalasyon."
           }
         },
         {
@@ -9130,26 +9186,31 @@
           "title": "Òganize yon atelye enfòmatik.",
           "ready": true,
           "content": {
-            "icon": "maintenance",
-            "intro": "Yon atelye enfòmatik byen òganize gen zouti ak pyès klase, yon espas travay klè, ak yon sistèm pou swiv aparèy ki antre pou reparasyon.",
+            "icon": "🗄️",
+            "intro": "Yon atelye enfòmatik byen òganize fè travay yon teknisyen pi efikas, diminye erè, e bay yon imaj pwofesyonèl bay kliyan ki vizite.",
+            "theory": [
+              "Separe espas travay an zòn klè: yon zòn pou dyagnostik (tès inisyal), yon zòn pou reparasyon aktif, ak yon zòn pou aparèy ki fini tann pou kliyan vin pran yo.",
+              "Zouti ak pyès ranplasman dwe rete byen klase ak etikete — ti bwat separe pou vis, pyès, ak kab diferan evite pèt tan ap chèche e evite melanje pyès ki sanble men ki diferan.",
+              "Yon sistèm antikatik (ESD - electrostatic discharge) tankou yon brasle ateraj ak yon tapi espesyal pwoteje konpozan elektwonik sansib kont domaj estatik pandan reparasyon.",
+              "Bon eklèraj ak yon espas travay ki pa ankonbre diminye risk erè, espesyalman pou travay fen tankou ranplasman ti pyès oswa soud sou yon katmèb.",
+              "Yon sistèm pou idantifye chak aparèy kliyan (etikèt ak non, dat, ak nimewo refeerans) anpeche konfizyon lè plizyè aparèy ap repare an menm tan nan atelye a."
+            ],
             "terms": [
               {
-                "term": "Atelye enfòmatik",
-                "def": "Espas travay espesyalize pou dyagnostik ak repare aparèy enfòmatik."
+                "term": "ESD (Electrostatic Discharge)",
+                "def": "Yon dechaj elektrisite estatik ki ka domaje konpozan elektwonik sansib san w pa menm santi l."
+              },
+              {
+                "term": "Brasle ateraj",
+                "def": "Yon braslè ki konekte teknisyen an ak tè pou evite dechaj estatik domaje konpozan pandan reparasyon."
               }
             ],
-            "example": "Yon ti biznis reparasyon ka òganize zouti yo (tounvis, pens, milti-mèt) sou yon tablo kote chak zouti gen pwòp plas li, pou jwenn yo rapid.",
-            "summary": "Yon atelye byen òganize ogmante efikasite ak pwofesyonalis sèvis reparasyon ou ofri.",
-            "question": {
-              "q": "Ki avantaj yon atelye enfòmatik byen òganize genyen?",
-              "options": [
-                "Efikasite pi wo ak travay pi pwofesyonèl",
-                "Li elimine bezwen zouti",
-                "Li otomatikman repare aparèy yo",
-                "Li ranplase bezwen klaye ak kliyan yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon atelye ki gen yon tapi ESD ak yon sistèm ti bwat etikete pou chak kliyan anpeche yon teknisyen melanje vis ant de laptop diferan k ap repare an menm tan.\n\nEgzanp anplis: Yon atelye ki envesti nan yon tapi ESD ak bon etikèt pou chak kliyan diminye anpil erè tankou melanje vis oswa pyès ant plizyè aparèy k ap repare an menm tan.",
+            "pitfalls": [
+              "Pa travay sou konpozan entèn sansib (katmèb, memwa) san pwoteksyon ESD — menm yon ti dechaj estatik ou pa ka santi ka domaje pyès yo pou tout tan.",
+              "Pa kite zouti ak pyès ranplasman gaye san klasman apre yon jounen okipe — dezòd akimile rapid e fè pwochen travay la pi difisil."
+            ],
+            "summary": "Yon atelye byen òganize ak zòn klè, zouti etikete, pwoteksyon ESD, ak bon eklèraj diminye erè, fè travay pi rapid, e pwojte yon imaj pwofesyonèl."
           }
         },
         {
@@ -9157,26 +9218,31 @@
           "title": "Kreye yon fich swivi reparasyon.",
           "ready": true,
           "content": {
-            "icon": "docs",
-            "intro": "Yon fich swivi reparasyon anrejistre istwa chak aparèy ki pase nan atelye a — dat, pwoblèm, solisyon, ak pri — itil pou referans ak kliyan.",
+            "icon": "📋",
+            "intro": "Yon fich swivi reparasyon dokimante istwa konplè yon aparèy pandan li nan atelye a — yon zouti esansyèl pou evite konfizyon e pwoteje ni teknisyen an ni kliyan an.",
+            "theory": [
+              "Yon fich swivi dwe genyen omwen: non kliyan, dat resepsyon, deskripsyon pwoblèm rapòte, modèl ak referans aparèy la, ak nenpòt akseswa kite avèk aparèy la (chajè, sak).",
+              "Pandan dyagnostik la, teknisyen an dwe note chak tès fèt ak rezilta yo — sa kreye yon istwa ki itil si yon lòt teknisyen bezwen pran swit travay la, oswa si yon diskisyon leve ak kliyan an.",
+              "Lè yon repasyon fini, fich la dwe mete ajou ak: pyès yo chanje, aksyon yo fèt, pri final la, ak dat aparèy la retounen bay kliyan an.",
+              "Yon siyati oswa konfimasyon kliyan lè l resevwa aparèy la retounen (ki konfime li satisfè oswa ki nòt pwoblèm ki rete) ede pwoteje biznis la kont reklamasyon apre kou.",
+              "Gade fich swivi kòm yon istwa medikal pou aparèy la — plis detay ki byen note, plis fasil pou swiv pwoblèm ki repete oswa konprann istwa konplè yon aparèy."
+            ],
             "terms": [
               {
-                "term": "Fich swivi reparasyon",
-                "def": "Dokiman ki anrejistre istorik enterasyon ak reparasyon yon aparèy espesifik."
+                "term": "Fich swivi",
+                "def": "Yon dokiman ki anrejistre tout enfòmasyon ak aksyon ki fèt sou yon aparèy pandan li nan reparasyon."
+              },
+              {
+                "term": "Dyagnostik",
+                "def": "Pwosesis pou idantifye kòz egzak yon pwoblèm nan yon aparèy anvan reparasyon."
               }
             ],
-            "example": "Si yon kliyan retounen ak menm aparèy la 2 mwa apre, fich swivi a montre rapid ki pwoblèm te deja trete e ki pyès te deja ranplase.",
-            "summary": "Yon fich swivi byen kenbe ede bay sèvis pi rapid e evite repete menm dyagnostik yo.",
-            "question": {
-              "q": "Ki enfòmasyon enpòtan yon fich swivi reparasyon ta dwe genyen?",
-              "options": [
-                "Dat, pwoblèm, solisyon, ak pri",
-                "Sèlman non kliyan an",
-                "Sèlman mak aparèy la",
-                "Sèlman adrès IP aparèy la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon kliyan ki retounen 2 semèn apre ak menm pwoblèm lan ka jwenn rezoud pi vit si teknisyen an gen yon fich ki montre egzakteman ki tès ak reparasyon ki te deja fèt premye fwa a.\n\nEgzanp anplis: Yon fich swivi ki montre kliyan an te deja refize yon reparasyon pi chè 6 mwa anvan ede teknisyen an konprann kontèks konplè lè menm kliyan an tounen ak yon nouvo pwoblèm.",
+            "pitfalls": [
+              "Pa kite yon aparèy san fich swivi asosye avè l nan atelye a — san dokimantasyon, li fasil pèdi tras de ki aparèy se pou ki kliyan, sitou lè gen plizyè aparèy menm jan.",
+              "Pa kite fich swivi yo enkonplè oswa ilizib — yon fich ki manke enfòmasyon pa itil pou pwochen teknisyen ki ta bezwen swiv travay la."
+            ],
+            "summary": "Yon fich swivi konplè (enfòmasyon kliyan, dyagnostik, aksyon, pri) pwoteje ni teknisyen ni kliyan, e fasilite swivi si menm pwoblèm lan repete pita."
           }
         },
         {
@@ -9184,26 +9250,31 @@
           "title": "Prepare yon rapò dyagnostik pou yon kliyan.",
           "ready": true,
           "content": {
-            "icon": "docs",
-            "intro": "Yon rapò dyagnostik pou yon kliyan eksplike kleman ki pwoblèm aparèy la genyen, ki tès yo fè, ak ki solisyon yo rekòmande, nan yon lang senp.",
+            "icon": "📑",
+            "intro": "Yon rapò dyagnostik byen ekri bay kliyan an konfyans nan travay teknisyen an, e li ede kliyan konprann egzakteman ki pwoblèm aparèy li genyen ak ki opsyon li genyen.",
+            "theory": [
+              "Yon bon rapò kòmanse ak yon rezime kout pwoblèm ki rapòte a (sa kliyan te di) konpare ak sa dyagnostik la jwenn reyèlman — pafwa yo menm bagay la, pafwa yo diferan.",
+              "Eksplike pwoblèm nan ak mo senp, san jagon twò teknik — pa egzanp, olye di 'GPU a echwe', di 'kat grafik la domaje e li bezwen ranplase pou ekran an mache kòrèkteman'.",
+              "Prezante opsyon kliyan an genyen klèman: pri reparasyon, tan li pral pran, e si gen yon altènativ (pa egzanp, ranplase aparèy la olye repare l si pri a twò wo).",
+              "Si gen plizyè pwoblèm yon aparèy genyen, klase yo pa priyorite — ki pwoblèm ki pi ijan (sekirite, fonksyonalite debaz) kont ki pwoblèm ki kosmetik oswa ka tann.",
+              "Yon rapò ki byen prezante (menm si senp, sou papye oswa nimerik) ogmante konfyans kliyan an nan pwofesyonalis atelye a, e diminye chans pou diskisyon sou travay ki te fèt."
+            ],
             "terms": [
               {
                 "term": "Rapò dyagnostik",
-                "def": "Dokiman ki rezime pwoblèm yon aparèy, tès fèt, ak solisyon rekòmande."
+                "def": "Yon dokiman ki eksplike rezilta tès yon teknisyen fè sou yon aparèy ak rekòmandasyon li."
+              },
+              {
+                "term": "Priyorite",
+                "def": "Klasman pwoblèm yo dapre enpòtans yo, pou kliyan konnen kisa ki pi ijan trete."
               }
             ],
-            "example": "Yon rapò ka di: \"Disk dur la ap fè bri etranj e pèdi done. Rekòmandasyon: ranplase ak yon SSD nouvo pou evite pèt done konplè.\"",
-            "summary": "Yon rapò dyagnostik klè bay kliyan konfyans e ede yo pran yon bon desizyon sou repare oswa ranplase.",
-            "question": {
-              "q": "Ki objektif yon rapò dyagnostik pou yon kliyan?",
-              "options": [
-                "Eksplike pwoblèm ak rekòmandasyon klèman",
-                "Kache enfòmasyon teknik yo nan men kliyan an",
-                "Ogmante pri reparasyon san rezon",
-                "Ranplase bezwen pou pale ak kliyan an"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon rapò ki di 'Batri a pa kenbe chaj ankò (ijan pou ranplase), e gen yon ti fisi sou kwen ekran an (kosmetik, ka tann)' ede kliyan an pran desizyon klè sou ki reparasyon fè dabò.\n\nEgzanp anplis: Yon rapò ki klase pwoblèm yo pa priyorite ede yon kliyan ak yon ti bidjè chwazi trete pwoblèm ki pi ijan an dabò, epi retounen pita pou rès yo.",
+            "pitfalls": [
+              "Pa prezante yon rapò plen ak jagon teknik san eksplikasyon senp — yon kliyan ki pa konprann rapò a ka pèdi konfyans nan travay la menm si dyagnostik la kòrèk.",
+              "Pa bay yon estimasyon pri vèbal san yon rapò ekri pou sipòte l — sa ka lakòz malkonprann oswa diskisyon si pri final la diferan de sa kliyan an te tann."
+            ],
+            "summary": "Yon rapò dyagnostik klè, ak mo senp, opsyon klè, ak priyorite byen defini, ogmante konfyans kliyan an e diminye risk malkonprann sou travay ki fèt sou aparèy li a."
           }
         }
       ]
