@@ -9776,26 +9776,31 @@
           "title": "Kreye yon rejis elèv dijital.",
           "ready": true,
           "content": {
-            "icon": "school",
-            "intro": "Yon rejis elèv dijital ranplase kaye papye tradisyonèl ak yon fichye oswa aplikasyon ki kenbe enfòmasyon chak elèv — non, klas, kontak paran, nòt.",
+            "icon": "🎓",
+            "intro": "Yon rejis elèv dijital ranplase ansyen kaye papye ak yon sistèm elektwonik ki estoke enfòmasyon chak elèv, fasilite rechèch ak evite pèt dokiman enpòtan.",
+            "theory": [
+              "Yon rejis dijital dwe gen ladan enfòmasyon debaz chak elèv: non konplè, dat nesans, kontak paran/gadyen, klas, ak nenpòt enfòmasyon medikal enpòtan (alèji, kondisyon espesyal si paran deklare yo).",
+              "Olye pou yon sèl gwo dokiman, òganize done a nan yon estrikti (yon fèy kalkil oswa yon ti baz done) pèmèt chèche yon elèv espesifik rapidman san pase tan chèche nan plizyè kaye.",
+              "Yon sistèm dijital fasilite tou jenerasyon rapò — pa egzanp, lis tout elèv nan yon klas espesifik, oswa konbyen elèv gen yon laj espesifik — san bezwen konte alamen.",
+              "Sekirite done elèv yo kritik: aksè a enfòmasyon sansib (dosye medikal, nòt) dwe limite a moun ki vrèman bezwen yo, e yon sistèm sovgad (backup) regilye evite pèt total si gen yon pwoblèm teknik.",
+              "Yon transisyon soti nan papye pou ale nan dijital ka fèt gradyèlman — kòmanse ak enfòmasyon debaz pou nouvo elèv yo pandan w ap antre done ansyen yo pa ti pa ti pa."
+            ],
             "terms": [
               {
-                "term": "Rejis elèv dijital",
-                "def": "Yon sistèm elektwonik ki estoke enfòmasyon chak elèv nan yon enstitisyon."
+                "term": "Rejis elèv",
+                "def": "Yon dosye ki kenbe enfòmasyon debaz ak akademik chak elèv nan yon enstitisyon."
+              },
+              {
+                "term": "Sovgad (backup)",
+                "def": "Yon kopi done ki sove apa pou pwoteje kont pèt si gen yon pwoblèm ak kopi prensipal la."
               }
             ],
-            "example": "Yon lekòl ka itilize yon tablo Excel ak yon liy pou chak elèv, kolòn pou non, klas, ak nimewo telefòn paran, pi fasil pou jwenn pase chèche nan kaye papye.",
-            "summary": "Yon rejis dijital byen bati fè jesyon enfòmasyon elèv pi rapid e pi fiyab pase sistèm papye.",
-            "question": {
-              "q": "Ki avantaj yon rejis elèv dijital genyen konpare ak yon kaye papye?",
-              "options": [
-                "Pi rapid pou jwenn ak jere enfòmasyon",
-                "Li elimine bezwen pou gen non elèv yo",
-                "Li otomatikman anseye kou yo",
-                "Li ranplase bezwen pwofesè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl primè ka kreye yon fèy kalkil senp ak yon liy pou chak elèv: non, klas, non paran, nimewo telefòn — sa fasilite jwenn rapid enfòmasyon kontak si gen yon ijans.\n\nEgzanp anplis: Yon lekòl ki transfere rejis li yo nan yon fèy kalkil ka jwenn enfòmasyon yon elèv an 5 segond, olye chèche 10 minit nan yon kaye papye pandan yon paran ap tann nan biwo a.",
+            "pitfalls": [
+              "Pa estoke enfòmasyon sansib (medikal, finansye) san okenn pwoteksyon — menm yon mo pas senp sou dosye a bay yon nivo baz pwoteksyon.",
+              "Pa pèmèt aksè total a rejis elèv yo bay tout anplwaye san distenksyon — limite aksè a enfòmasyon sansib selon bezwen reyèl chak wòl."
+            ],
+            "summary": "Yon rejis elèv dijital byen òganize, ak enfòmasyon debaz klè ak sekirite apwopriye, fasilite jesyon chak jou yon enstitisyon e diminye risk pèt dokiman enpòtan."
           }
         },
         {
@@ -9803,26 +9808,31 @@
           "title": "Kreye yon sistèm jesyon pwofesè.",
           "ready": true,
           "content": {
-            "icon": "hr",
-            "intro": "Yon sistèm jesyon pwofesè swiv enfòmasyon tankou matyè yo anseye, orè yo, ak dokiman administratif ki gen rapò ak chak pwofesè.",
+            "icon": "👩‍🏫",
+            "intro": "Yon sistèm jesyon pwofesè swiv enfòmasyon enpòtan sou kò anseyan yon enstitisyon — orè, matyè yo anseye, ak prezans — pou fasilite administrasyon chak jou.",
+            "theory": [
+              "Enfòmasyon debaz pou chak pwofesè gen ladan: non, matyè/klas yo responsab, orè travay, ak kontak ijans — tout enfòmasyon sa a itil pou administrasyon chak jou.",
+              "Yon sistèm ki swiv orè chak pwofesè ede administrasyon an rapid idantifye si gen yon konfli (de pwofesè pwograme pou menm sal, menm lè) oswa si yon klas rete san pwofesè yon jou espesifik.",
+              "Swiv prezans pwofesè yo (menm jan ak elèv) ede idantifye modèl (yon pwofesè ki souvan an reta oswa absan) ki ka bezwen diskisyon ak administrasyon an.",
+              "Yon sistèm ki kenbe dokiman chak pwofesè (diplòm, sètifika, kontra) nan yon sèl kote fasilite verifikasyon rapid si gen yon kesyon sou kalifikasyon oswa kondisyon travay.",
+              "Pou enstitisyon ki gen plizyè pwofesè, yon dashboard senp ki montre tout enfòmasyon enpòtan an yon kout je ede direktè a pran desizyon rapid san chèche nan plizyè dosye separe."
+            ],
             "terms": [
               {
-                "term": "Jesyon pwofesè",
-                "def": "Swivi enfòmasyon, orè, ak dokiman ki gen rapò ak kò pwofesoral yon enstitisyon."
+                "term": "Konfli orè",
+                "def": "Yon sitiyasyon kote de aktivite pwograme pou menm moman an ak menm resous, kreye yon pwoblèm lojistik."
+              },
+              {
+                "term": "Dashboard",
+                "def": "Yon ekran rezime ki montre enfòmasyon enpòtan yon kout je san bezwen chèche nan plizyè kote."
               }
             ],
-            "example": "Yon direktè lekòl ka itilize yon tablo ki montre ki pwofesè anseye ki matyè, ki jou, ak nan ki salklas, pou fasilman fè chanjman orè.",
-            "summary": "Yon bon sistèm jesyon pwofesè ede administrasyon yon lekòl òganize anseyman an efikasman.",
-            "question": {
-              "q": "Ki kalite enfòmasyon yon sistèm jesyon pwofesè ta ka swiv?",
-              "options": [
-                "Matyè yo anseye ak orè yo",
-                "Sèlman adrès IP telefòn yo",
-                "Sèlman koulè machin yo",
-                "Sèlman nòt elèv yo sèlman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon direktè lekòl ki gen yon sistèm jesyon pwofesè ka rapid idantifye ki pwofesè disponib pou ranplase yon kolèg malad, gade orè yo nan sistèm nan olye rele chak moun youn pa youn.\n\nEgzanp anplis: Yon sistèm ki swiv kilè chak pwofesè te kòmanse travay nan enstitisyon an ede administrasyon an planifye selebrasyon anivèsè oswa rekonesans pou sèvis long tan.",
+            "pitfalls": [
+              "Pa kite enfòmasyon kontak ijans pwofesè yo vye oswa pa verifye — sa ka gen konsekans grav si yon sitiyasyon ijans rive pandan lekòl la.",
+              "Pa kite dosye pwofesè enkonplè oswa pa mete ajou lè gen chanjman (nouvo matyè, nouvo orè) — enfòmasyon vye ka lakòz konfizyon administratif."
+            ],
+            "summary": "Yon sistèm jesyon pwofesè byen òganize swiv orè, prezans, ak dokiman chak anseyan, fasilite desizyon administratif rapid e diminye konfli orè oswa pwoblèm lojistik."
           }
         },
         {
@@ -9830,26 +9840,31 @@
           "title": "Kreye yon kanè dijital.",
           "ready": true,
           "content": {
-            "icon": "school",
-            "intro": "Yon kanè dijital ranplase kanè papye tradisyonèl, kenbe nòt, kòmantè, ak kondwit elèv yo nan yon fòma elektwonik paran ka gade.",
+            "icon": "📔",
+            "intro": "Yon kanè dijital ranplase kanè papye tradisyonèl pou swiv pwogrè akademik yon elèv — nòt, konduit, ak kòmantè pwofesè — dirèkteman aksesib pou paran yo.",
+            "theory": [
+              "Yon kanè dijital senp ka òganize pa matyè, ak yon espas pou chak evalyasyon (devwa, egzamen) ak nòt ki al avèk li, pèmèt swiv pwogrè yon elèv sou tan pandan yon semès.",
+              "Ajoute yon seksyon pou kòmantè pwofesè (konduit an klas, efò, zòn pou amelyore) bay paran yon pòtre pi konplè pase sèlman nimewo nòt yo.",
+              "Yon kanè dijital pataje ak paran atravè yon lyen oswa yon aplikasyon senp (menm PDF voye pa email oswa WhatsApp) redwi bezwen enprime ak distribye fizikman chak kanè.",
+              "Kalkil otomatik mwayèn (pou chak matyè ak mwayèn jeneral) diminye erè kalkil alamen e fè pwosesis la pi rapid pou pwofesè ak administrasyon.",
+              "Yon istwa kanè sou plizyè semès (aksesib nan sistèm nan) pèmèt swiv evolisyon yon elèv sou tan, idantifye si yon pwogrè oswa yon bès se yon tandans oswa yon ka izole."
+            ],
             "terms": [
               {
                 "term": "Kanè dijital",
-                "def": "Vèsyon elektwonik yon kanè lekòl ak nòt ak kòmantè elèv yo."
+                "def": "Yon vèsyon elektwonik yon kanè ki swiv nòt ak evalyasyon akademik yon elèv."
+              },
+              {
+                "term": "Mwayèn jeneral",
+                "def": "Yon kalkil ki konbine nòt plizyè matyè pou bay yon sèl chif ki reprezante pèfòmans jeneral yon elèv."
               }
             ],
-            "example": "Yon paran ka resevwa yon lyen pou gade kanè dijital pitit li chak trimès, san l pa bezwen ale lekòl la pou jwenn yon kopi papye.",
-            "summary": "Yon kanè dijital fasilite aksè paran yo a enfòmasyon akademik pitit yo nenpòt lè.",
-            "question": {
-              "q": "Ki avantaj yon kanè dijital genyen pou paran yo?",
-              "options": [
-                "Yo ka gade l san ale lekòl la fizikman",
-                "Li elimine bezwen pou gen nòt",
-                "Li otomatikman amelyore nòt elèv yo",
-                "Li ranplase bezwen pwofesè antyèman"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ka kreye yon modèl fèy kalkil ki kalkile otomatikman mwayèn chak elèv lè pwofesè antre nòt yo, epi jenere yon PDF pou chak elèv pou voye bay paran atravè WhatsApp.\n\nEgzanp anplis: Yon paran ki resevwa kanè pitit li dirèkteman sou telefòn li atravè WhatsApp pa bezwen tann pitit la pote kanè a lakay avan li konnen rezilta yo.",
+            "pitfalls": [
+              "Pa pataje kanè yon elèv ak paran yon lòt elèv pa erè — toujou double-verifye destinatè a anvan voye enfòmasyon akademik prive.",
+              "Pa voye kanè san verifye enfòmasyon yo kòrèk anvan — yon erè nan nòt ki rive jwenn paran ka kreye konfizyon ak bezwen koreksyon pita ki pèdi konfyans."
+            ],
+            "summary": "Yon kanè dijital ak kalkil otomatik, kòmantè detaye, ak yon istwa sou tan fasilite swivi pwogrè akademik e fasilite kominikasyon ak paran."
           }
         },
         {
@@ -9857,26 +9872,31 @@
           "title": "Kreye yon bibliyotèk dijital.",
           "ready": true,
           "content": {
-            "icon": "school",
-            "intro": "Yon bibliyotèk dijital bay aksè a liv, atik, ak resous edikatif an fòma elektwonik, san limit espas fizik yon bibliyotèk tradisyonèl.",
+            "icon": "📚",
+            "intro": "Yon bibliyotèk dijital bay elèv ak pwofesè aksè a liv ak resous edikatif san limit fizik yon sèl kopi papye, espesyalman itil nan zòn ki gen aksè limite a liv.",
+            "theory": [
+              "Yon bibliyotèk dijital ka gen ladan liv konplè an fòma PDF, atik, oswa lyen vè resous gratis ki egziste sou entènèt, òganize pa matyè oswa nivo pou fasilite jwenn yo.",
+              "Avantaj prensipal se aksè: plizyè elèv ka itilize menm resous an menm tan (pa gen limit 'yon sèl kopi disponib' tankou liv fizik), e aksè ka fèt menm lè lekòl la fèmen.",
+              "Pou kontèks kote entènèt limite, yon bibliyotèk dijital lokal (fichye estoke sou yon òdinatè oswa yon disk dikonekte) ka bay menm avantaj san depann de koneksyon entènèt stab.",
+              "Respekte dwa otè enpòtan: prefere resous ki gratis legal (domèn piblik, lisans louvri) oswa liv enstitisyon an gen dwa itilize, olye pataje kopi ki vyole copyright.",
+              "Yon sistèm ki swiv ki liv/resous ki pi itilize ede direksyon lekòl la konnen ki domèn elèv yo pi enterese ladan, itil pou planifye achte plis resous nan domèn sa a."
+            ],
             "terms": [
               {
-                "term": "Bibliyotèk dijital",
-                "def": "Koleksyon liv ak resous edikatif ki aksesib an fòma elektwonik."
+                "term": "Domèn piblik",
+                "def": "Zèv ki pa plis pwoteje pa dwa otè e ki disponib gratis pou tout moun itilize."
+              },
+              {
+                "term": "Lisans louvri",
+                "def": "Yon otorizasyon ki pèmèt itilize, pataje, oswa modifye yon zèv anba sèten kondisyon, olye dwa otè total."
               }
             ],
-            "example": "Yon lekòl ak ti espas ka ofri elèv yo aksè a dè santèn liv nan fòma PDF, san yo pa bezwen yon gwo salklas plen ak etajè.",
-            "summary": "Yon bibliyotèk dijital elaji aksè a resous edikatif menm kote espas fizik limite.",
-            "question": {
-              "q": "Ki avantaj yon bibliyotèk dijital konpare ak youn fizik?",
-              "options": [
-                "Pa gen limit espas fizik pou estoke resous",
-                "Li elimine bezwen li liv antyèman",
-                "Li toujou pi chè pase bibliyotèk fizik",
-                "Li ranplase bezwen pwofesè"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl riral ak koneksyon entènèt limite ka kreye yon bibliyotèk dijital lokal sou yon ansyen laptop, ak dè santèn liv domèn piblik chaje davans, pou elèv yo jwenn aksè san bezwen entènèt chak fwa.\n\nEgzanp anplis: Yon elèv ki pa gen aksè a yon bibliyotèk fizik nan zòn li ka itilize bibliyotèk dijital lekòl la pou fè rechèch pou yon devwa san bezwen vwayaje lwen.",
+            "pitfalls": [
+              "Pa distribye kopi dijital liv ki gen copyright san otorizasyon — sa ka gen konsekans legal pou enstitisyon an menm si entansyon an se ede elèv yo.",
+              "Pa ranpli yon bibliyotèk dijital ak resous ki pa verifye kalite oswa egzaktitid enfòmasyon yo — sa ka dezoryante elèv yo olye ede yo aprann kòrèkteman."
+            ],
+            "summary": "Yon bibliyotèk dijital bay aksè laj a resous edikatif san limit fizik, espesyalman itil nan kontèks aksè limite, men mande respè dwa otè ak bon òganizasyon pou jwenn rezilta yo."
           }
         },
         {
@@ -9884,26 +9904,31 @@
           "title": "Kreye yon kalandriye akademik.",
           "ready": true,
           "content": {
-            "icon": "schedule",
-            "intro": "Yon kalandriye akademik planifye tout dat enpòtan ane lekòl la — kòmansman, egzamen, vakans — pou tout moun konnen alavans.",
+            "icon": "📅",
+            "intro": "Yon kalandriye akademik òganize tout dat enpòtan yon ane lekòl — kòmansman klas, egzamen, vakans — bay elèv, paran, ak pwofesè yon referans klè pou tout ane a.",
+            "theory": [
+              "Yon kalandriye konplè gen ladan: dat kòmansman ak fen chak peryòd (trimès/semès), dat egzamen enpòtan, jou ferye/vakans, ak evènman espesyal (reyinyon paran, selebrasyon).",
+              "Pataje kalandriye a bonè (anvan oswa nan kòmansman ane a) bay fanmi yo tan planifye — pou vwayaj, randevou medikal, oswa lòt angajman ki ta ka kreye konfli ak dat lekòl yo.",
+              "Yon kalandriye dijital (pataje kòm yon fichye oswa sou yon app) pi fasil mete ajou si gen chanjman, konpare ak yon kalandriye enprime ki bezwen reenprime ak redistribye pou chak chanjman.",
+              "Kèk enstitisyon itilize yon sistèm notifikasyon (SMS, WhatsApp, email) ki voye rapèl otomatik kèk jou anvan yon dat enpòtan (egzamen, reyinyon) pou diminye moun ki bliye oswa manke yo.",
+              "Yon kalandriye akademik ki byen panse konsidere tou rit lokal ak kondisyon klimatik (pa egzanp sezon lapli/siklòn) ki ka afekte kapasite elèv yo vwayaje rive lekòl san danje."
+            ],
             "terms": [
               {
                 "term": "Kalandriye akademik",
-                "def": "Plan ki montre dat enpòtan ane lekòl la (egzamen, vakans, aktivite)."
+                "def": "Yon dokiman ki liste tout dat enpòtan yon ane lekòl, pou gide planifikasyon tout moun enplike."
+              },
+              {
+                "term": "Notifikasyon otomatik",
+                "def": "Yon mesaj ki voye pou kont li a yon dat oswa kondisyon predetèmine, san yon moun bezwen voye l manyèlman chak fwa."
               }
             ],
-            "example": "Yon kalandriye akademik ka montre \"Egzamen final: 15-20 jen\" e \"Vakans Nwèl: 20 desanm - 6 janvye\" pou tout paran ak elèv ka planifye alavans.",
-            "summary": "Yon kalandriye akademik klè evite konfizyon sou dat enpòtan pou tout moun nan yon enstitisyon.",
-            "question": {
-              "q": "Ki objektif yon kalandriye akademik?",
-              "options": [
-                "Montre dat enpòtan ane lekòl la alavans",
-                "Swiv prezans elèv yo chak jou",
-                "Kreye nòt egzamen yo",
-                "Jere peman kòb lekòl"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ka voye yon mesaj WhatsApp otomatik a tout paran 3 jou anvan chak egzamen enpòtan, ede diminye kantite elèv ki rive san yo pa prepare paske yo te bliye dat la.\n\nEgzanp anplis: Yon fanmi ki gen kalandriye akademik la byen davans ka planifye yon vwayaj pou vizite fanmi pandan peryòd vakans ofisyèl la san konfli ak dat lekòl yo.",
+            "pitfalls": [
+              "Pa chanje kalandriye a san avèti tout moun enplike davans — yon chanjman dènye minit san bon kominikasyon ka lakòz konfizyon ak elèv ki manke yon aktivite enpòtan.",
+              "Pa bliye enkli dat limit pou peman (si genyen) nan kalandriye akademik la — fanmi yo bezwen konnen tout dat enpòtan, pa sèlman sa ki akademik."
+            ],
+            "summary": "Yon kalandriye akademik klè, pataje bonè, ak notifikasyon rapèl bay tout moun enplike nan lekòl la yon referans fyab pou planifye tout ane a san sipriz."
           }
         },
         {
@@ -9911,26 +9936,31 @@
           "title": "Kreye yon sistèm prezans.",
           "ready": true,
           "content": {
-            "icon": "schedule",
-            "intro": "Yon sistèm prezans dijital swiv ki elèv prezan oswa absan chak jou, ka jenere rapò otomatik pou direksyon ak paran yo.",
+            "icon": "✅",
+            "intro": "Yon sistèm prezans swiv ki elèv ki prezan oswa absan chak jou — enfòmasyon esansyèl ni pou swiv pwogrè akademik ni pou idantifye pwoblèm potansyèl bonè.",
+            "theory": [
+              "Yon sistèm prezans dijital senp ka itilize yon fèy kalkil ak yon liy pa elèv ak yon kolòn pa jou, make ak yon senp senbòl (P pou prezan, A pou absan, R pou an reta).",
+              "Swiv prezans sou tan ede idantifye modèl enkyetan — yon elèv ki absan souvan oswa ki vin toujou an reta ka gen yon pwoblèm (sante, transpò, sitiyasyon lakay) ki merite atansyon.",
+              "Yon rapò mansyèl oswa trimès otomatik ki montre pousantaj prezans chak elèv fasilite kominikasyon ak paran sou yon pwoblèm prezans anvan li vin afekte nòt akademik yo grav.",
+              "Pou lekòl pi gwo, yon sistèm ki jenere otomatikman yon lis elèv absan chak jou (pou swiv rezon absans yo) pi efikas pase chèche manyèlman nan yon gwo dosye chak fwa.",
+              "Lyen ant prezans ak pèfòmans akademik souvan klè: swiv toude ansanm ede idantifye si yon bès nan nòt koresponn ak yon ogmantasyon nan absans, sa gide entèvansyon apwopriye."
+            ],
             "terms": [
               {
-                "term": "Sistèm prezans dijital",
-                "def": "Zouti elektwonik ki swiv prezans/absans elèv/anplwaye chak jou."
+                "term": "Pousantaj prezans",
+                "def": "Kantite jou yon elèv prezan divize pa total jou lekòl, eksprime an pousantaj."
+              },
+              {
+                "term": "Modèl enkyetan",
+                "def": "Yon tandans repetitif (absans, reta) ki ka endike yon pwoblèm pi fon ki merite atansyon."
               }
             ],
-            "example": "Yon lekòl ka itilize yon aplikasyon kote pwofesè make prezans sou telefòn yo, e sistèm nan jenere otomatikman yon rapò absans chak semèn.",
-            "summary": "Yon sistèm prezans dijital sove tan e diminye erè konpare ak liv prezans papye.",
-            "question": {
-              "q": "Ki avantaj yon sistèm prezans dijital ofri?",
-              "options": [
-                "Li sove tan e diminye erè konpare ak papye",
-                "Li elimine bezwen pou elèv yo vini lekòl",
-                "Li otomatikman amelyore nòt yo",
-                "Li chanje kalandriye akademik la"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ki remake yon elèv pase de absan chak semèn pou twa semèn youn apre lòt ka kontakte fanmi an bonè pou konprann sitiyasyon an, olye tann rive nan fen semès la lè sitiyasyon an vin pi grav.\n\nEgzanp anplis: Yon sistèm prezans ki jenere otomatikman yon rapò chak vandredi pèmèt direktè a gade byen vit ki elèv ki bezwen yon apèl telefòn ak fanmi yo anvan wikenn nan.",
+            "pitfalls": [
+              "Pa sèlman konte prezans san note rezon absans yo — konprann poukisa yon elèv absan ka revele pwoblèm ki bezwen sipò olye jis yon chif san kontèks.",
+              "Pa jije yon elèv sou sèl prezans san konsidere kontèks — kèk absans gen rezon valab (maladi, ijans fanmi) ki pa endike yon pwoblèm pi fon."
+            ],
+            "summary": "Yon sistèm prezans byen swiv, ak rapò regilye ak atansyon bay modèl enkyetan, ede idantifye pwoblèm bonè e sipòte elèv yo anvan sitiyasyon yo vin pi grav."
           }
         },
         {
@@ -9938,26 +9968,31 @@
           "title": "Kreye yon sistèm enskripsyon.",
           "ready": true,
           "content": {
-            "icon": "schedule",
-            "intro": "Yon sistèm enskripsyon dijital pèmèt paran enskri pitit yo nan yon lekòl an liy, ranpli fòm, e telechaje dokiman san ale fizikman.",
+            "icon": "📝",
+            "intro": "Yon sistèm enskripsyon byen òganize fasilite pwosesis anrejistreman nouvo elèv chak ane, diminye konfizyon ak retade pou fanmi yo ak administrasyon an.",
+            "theory": [
+              "Yon bon sistèm enskripsyon kòmanse ak yon lis klè dokiman nesesè (batistè, kanè ane pase, foto) pou evite fanmi yo retounen plizyè fwa paske yo manke yon dokiman.",
+              "Yon fòmilè enskripsyon estanda (papye oswa dijital) ki kolekte menm enfòmasyon pou tout elèv asire konsistans e fasilite antre done yo nan sistèm rejis la apre.",
+              "Pou lekòl ak plas limite, yon sistèm ki swiv kantite plas disponib pa klas an tan reyèl evite aksepte plis elèv pase kapasite reyèl klas yo ka jere byen.",
+              "Yon peryòd enskripsyon byen kominike (dat kòmansman ak fen) ak rapèl bay fanmi yo ki te enskri ane pase a diminye pwoblèm dènye minit ak fil datant long.",
+              "Konsève yon dosye konfimasyon (resi enskripsyon) pou chak fanmi pwoteje ni lekòl la ni fanmi an si gen yon kesyon pita sou si yon elèv te vrèman enskri ak kilè."
+            ],
             "terms": [
               {
-                "term": "Enskripsyon dijital",
-                "def": "Pwosesis enskri yon elèv/itilizatè atravè yon fòm elektwonik olye papye."
+                "term": "Dosye enskripsyon",
+                "def": "Ansanm dokiman ak enfòmasyon kolekte pou konfime yon elèv anrejistre nan yon enstitisyon."
+              },
+              {
+                "term": "Kapasite klas",
+                "def": "Kantite maksimòm elèv yon klas ka akeyi selon espas ak resous disponib."
               }
             ],
-            "example": "Yon paran ka ranpli yon fòm enskripsyon an liy pou pitit li, telechaje foto ak dokiman nesans, san yo pa bezwen fè liy nan biwo lekòl la.",
-            "summary": "Yon sistèm enskripsyon dijital fasilite pwosesis enskripsyon pou paran ak administrasyon lekòl.",
-            "question": {
-              "q": "Ki avantaj yon sistèm enskripsyon dijital genyen pou paran yo?",
-              "options": [
-                "Yo ka enskri san ale fizikman nan biwo a",
-                "Li elimine bezwen peye kòb lekòl",
-                "Li otomatikman akseptè tout elèv",
-                "Li ranplase bezwen dokiman nesans"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ka kreye yon lis kontwòl senp ki montre pou chak elèv si yo gen tout 4 dokiman obligatwa (batistè, foto, kanè, fòmilè siyen) anvan konfime enskripsyon final la.\n\nEgzanp anplis: Yon lekòl ki kòmanse peryòd enskripsyon 2 mwa davans ak yon rapèl pou fanmi ane pase yo ka konplete pwosesis la pi vit ak mwens estrès pou tout moun.",
+            "pitfalls": [
+              "Pa aksepte yon elèv san dokiman konplè ak yon plan klè pou konplete yo — sa ka kreye pwoblèm administratif pita nan ane a.",
+              "Pa chanje kondisyon enskripsyon (pri, dokiman mande) san avèti fanmi ki te deja kòmanse pwosesis la ak ansyen kondisyon yo."
+            ],
+            "summary": "Yon sistèm enskripsyon ak dokiman klè, fòmilè estanda, swivi kapasite klas, ak konfimasyon bay fanmi yo diminye konfizyon e fasilite pwosesis anrejistreman chak ane."
           }
         },
         {
@@ -9965,26 +10000,31 @@
           "title": "Kreye yon rejis dokiman administratif.",
           "ready": true,
           "content": {
-            "icon": "docs",
-            "intro": "Yon rejis dokiman administratif kenbe tras dokiman ofisyèl (kontra, sètifika, lèt ofisyèl) yon enstitisyon pwodwi oswa resevwa.",
+            "icon": "🗂️",
+            "intro": "Yon rejis dokiman administratif kenbe tras tout dokiman ofisyèl yon enstitisyon — kontra, lèt, rapò — byen klase pou jwenn yo rapid lè bezwen leve.",
+            "theory": [
+              "Yon bon rejis òganize dokiman yo pa kategori (resous imèn, finans, akademik, legal) ak pa dat, pou fasilite rechèch rapid kèlkeswa kilès ki chèche dokiman an.",
+              "Chak dokiman dwe gen yon etikèt klè ak non estanda (pa egzanp 'Kontra-Pwofesè-2024-NonPwofesè') pou evite konfizyon lè plizyè dokiman menm kalite egziste.",
+              "Yon sistèm dijital (menm ti dosye senp sou yon òdinatè, byen òganize) pi fasil pou chèche pase dokiman papye, espesyalman lè volim dokiman yo ogmante ak tan.",
+              "Kenbe ni yon kopi dijital ni yon kopi papye pou dokiman ki mande siyati ofisyèl oswa ki gen valè legal, paske sèten enstitisyon ka mande orijinal yo pou verifikasyon.",
+              "Yon politik klè sou konbyen tan kenbe chak kalite dokiman (kèk dwe kenbe pou tout tan, lòt ka detwi apre yon sèten peryòd) evite akimilasyon ekstrèm san rezon ak tou pwoteje enstitisyon an legalman."
+            ],
             "terms": [
               {
-                "term": "Rejis dokiman administratif",
-                "def": "Yon sistèm ki kenbe tras dokiman ofisyèl yon enstitisyon pwodwi oswa resevwa."
+                "term": "Klasifikasyon dokiman",
+                "def": "Sistèm pou òganize dokiman yo pa kategori ak kritè ki fasilite jwenn yo pita."
+              },
+              {
+                "term": "Politik konsèvasyon",
+                "def": "Règ ki detèmine konbyen tan yon enstitisyon dwe kenbe diferan kalite dokiman."
               }
             ],
-            "example": "Yon lekòl ka kenbe yon rejis dijital ak chak sètifika yo te pwodwi, ak dat ak non elèv la, pou jwenn yon kopi rapid si l pèdi orijinal la.",
-            "summary": "Yon rejis byen kenbe fasilite retwouv rapid nenpòt dokiman ofisyèl enstitisyon an te pwodwi.",
-            "question": {
-              "q": "Ki objektif yon rejis dokiman administratif?",
-              "options": [
-                "Kenbe tras dokiman ofisyèl pou retwouv yo fasil",
-                "Kreye nouvo elèv otomatikman",
-                "Chanje kalandriye akademik la",
-                "Swiv prezans chak jou"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ka òganize dosye dijital yo ak yon estrikti klè: Dosye/Kontra-Pwofesè/2024/, Dosye/Finans/Fakti/2024/, pou nenpòt anplwaye rapid jwenn dokiman yo chèche san fouye nan tout sistèm nan.\n\nEgzanp anplis: Yon administratè ki bezwen jwenn yon kontra pwofesè ki te siyen 3 ane pase ka jwenn li an 2 minit si dosye yo byen klase pa ane ak non, olye pase yon jounen ap chèche.",
+            "pitfalls": [
+              "Pa kenbe sèl yon kopi dijital san okenn sovgad — si sistèm lan tonbe an pàn, dokiman administratif enpòtan ka pèdi pou tout tan.",
+              "Pa kite dokiman sansib (kontra, enfòmasyon finansye) aksesib a nenpòt moun ki ka antre nan biwo a — mete yon nivo pwoteksyon apwopriye pou dokiman konfidansyèl."
+            ],
+            "summary": "Yon rejis dokiman administratif byen klase, ak non estanda ak yon politik konsèvasyon klè, fasilite jesyon chak jou e pwoteje enstitisyon an legalman ak operasyonèlman."
           }
         },
         {
@@ -9992,26 +10032,31 @@
           "title": "Kreye yon sistèm jesyon ekipman.",
           "ready": true,
           "content": {
-            "icon": "inventory",
-            "intro": "Yon sistèm jesyon ekipman swiv materyèl yon enstitisyon genyen (òdinatè, pwojektè, chèz) — kote yo ye, ki eta yo, ak kiyès ki responsab yo.",
+            "icon": "🖥️",
+            "intro": "Yon sistèm jesyon ekipman swiv tout materyèl yon enstitisyon genyen — òdinatè, pwojektè, mèb — pou konnen ki sa ki disponib, ki sa ki an repasyon, e ki sa ki bezwen ranplase.",
+            "theory": [
+              "Yon envantè debaz lis chak pyès ekipman ak enfòmasyon kle: deskripsyon, dat achte, kote li ye aktyèlman (ki sal), ak eta jeneral li (bon, bezwen repasyon, ranplase).",
+              "Etikèt fizik (yon nimewo oswa kòd) sou chak gwo pyès ekipman fasilite idantifikasyon rapid e fè lyen ant pyès fizik la ak antre li nan sistèm dijital la.",
+              "Swiv istwa mentenans chak pyès (kilè li te repare, ki pwoblèm) ede idantifye si yon pyès espesifik gen pwoblèm repetitif ki ta mande yon ranplasman olye kontinye repare.",
+              "Yon sistèm ki swiv ki moun ki responsab ki ekipman (pa egzanp, yon pwofesè ki gen yon pwojektè nan sal li) fasilite responsabilite si gen domaj oswa pèt.",
+              "Planifikasyon ranplasman baze sou laj ak eta ekipman yo (olye tann yo kraze konplètman) ede enstitisyon an bidjetize davans pou gwo depans previzib olye fè fas ak sipriz."
+            ],
             "terms": [
               {
-                "term": "Jesyon ekipman",
-                "def": "Swivi materyèl ak ekipman yon enstitisyon posede ak itilize yo."
+                "term": "Envantè ekipman",
+                "def": "Yon lis konplè tout materyèl ak ekipman yon enstitisyon posede, ak detay sou chak pyès."
+              },
+              {
+                "term": "Istwa mentenans",
+                "def": "Yon rejis tout reparasyon ak antretyen ki fèt sou yon pyès ekipman espesifik sou tan."
               }
             ],
-            "example": "Yon lekòl ka kenbe yon lis tout òdinatè li genyen, ki salklas yo ye, ak dat denye antretyen, pou planifye repare oswa ranplase alè.",
-            "summary": "Yon bon jesyon ekipman evite pèt materyèl e fasilite planifikasyon antretyen.",
-            "question": {
-              "q": "Ki objektif yon sistèm jesyon ekipman?",
-              "options": [
-                "Swiv materyèl yon enstitisyon genyen ak eta yo",
-                "Jere nòt elèv yo",
-                "Kreye kalandriye akademik",
-                "Swiv prezans pwofesè yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ki swiv envantè òdinatè li yo ka wè rapid ke 3 nan 10 laptop nan laboratwa enfòmatik la gen plis pase 6 ane, e planifye bidjè pou ranplase yo anvan yo kraze konplètman pandan yon klas.\n\nEgzanp anplis: Yon lekòl ki etikèt tout pwojektè li yo ak yon nimewo ka rapid idantifye ki pwojektè ki manke lè youn disparèt, epi konfime ak pwofesè ki te dènye itilize l.",
+            "pitfalls": [
+              "Pa kite ekipman san okenn etikèt oswa idantifikasyon — lè gen plizyè pyès menm kalite, fasil pèdi tras de ki youn ki kote e ki eta li ye.",
+              "Pa neglije fè envantè regilye — san verifikasyon peryodik, fasil pèdi tras de ekipman ki disparèt gradyèlman san pèsonn pa remake l imedyatman."
+            ],
+            "summary": "Yon sistèm jesyon ekipman ak envantè klè, etikèt fizik, istwa mentenans, ak responsabilite defini pèmèt yon enstitisyon jere materyèl li yo efikasman e planifye ranplasman davans."
           }
         },
         {
@@ -10019,26 +10064,31 @@
           "title": "Kreye yon sistèm jesyon stock.",
           "ready": true,
           "content": {
-            "icon": "inventory",
-            "intro": "Yon sistèm jesyon stock swiv kantite founiti (papye, kreyon, materyèl netwayaj) yon enstitisyon genyen, pou evite manke yo sanzatann.",
+            "icon": "📦",
+            "intro": "Yon sistèm jesyon stock swiv materyèl konsomab yon enstitisyon (papye, lank, founiti klas) pou evite rive a kout materyèl nan move moman.",
+            "theory": [
+              "Diferan de ekipman dirab (òdinatè, mèb), stock konsiste de atik ki konsome e bezwen ranplase regilyèman — papye, plim, materyèl netwayaj, founiti laboratwa.",
+              "Yon sistèm swivi senp note kantite chak atik nan depo a, ak yon 'nivo minimòm' ki deklanche yon rapèl pou re-kòmande anvan stock la fini konplètman.",
+              "Swiv konsomasyon sou tan (konbyen papye itilize pa mwa, pa egzanp) ede pi byen estime bezwen fiti ak evite ni twò peu ni twò plis achte ki blozke kapital initilman.",
+              "Yon sistèm ki idantifye ki depatman oswa klas itilize plis nan sèten founiti ede direksyon an konprann patisipasyon ak bezwen reyèl chak pati enstitisyon an.",
+              "Pou founiti ki gen yon dat ekspirasyon (pwodwi chimik laboratwa, pa egzanp), yon sistèm ki swiv dat sa yo evite itilize materyèl ki vin pa sekirize apre ekspirasyon."
+            ],
             "terms": [
               {
-                "term": "Jesyon stock",
-                "def": "Swivi kantite founiti ak materyèl yon enstitisyon genyen disponib."
+                "term": "Nivo minimòm stock",
+                "def": "Yon kantite seyil ki deklanche yon aksyon pou re-kòmande yon atik anvan li fini konplètman."
+              },
+              {
+                "term": "Konsomasyon",
+                "def": "Kantite yon materyèl itilize pandan yon peryòd espesifik."
               }
             ],
-            "example": "Yon lekòl ka swiv kantite kreyon ak kaye li genyen nan depo a, pou kòmande plis anvan yo fin fèt nèt nan mitan ane lekòl la.",
-            "summary": "Yon bon jesyon stock evite ka ijans kote founiti enpòtan fin manke sibitman.",
-            "question": {
-              "q": "Poukisa yon enstitisyon ta vle swiv stock founiti li yo?",
-              "options": [
-                "Pou evite manke materyèl enpòtan sanzatann",
-                "Pou chanje kalandriye akademik la",
-                "Pou kreye nouvo pwofesè",
-                "Pou jere adrès IP rezo a"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ki swiv kantite papye nan depo a ka resevwa yon rapèl otomatik lè stock la desann anba 2 rim, bay ase tan pou achte plis anvan pwofesè yo pa gen papye pou enprime egzamen.\n\nEgzanp anplis: Yon sekretè ki swiv stock materyèl enprimant chak semèn evite sitiyasyon kote lank fini pandan y ap enprime egzamen final yo.",
+            "pitfalls": [
+              "Pa achte an gwo kantite san konsidere espas depo oswa dat ekspirasyon — sa ka lakòz gaspiyaj si materyèl la domaje oswa ekspire anvan itilize l tout.",
+              "Pa kite youn sèl moun responsab pou tout jesyon stock san backup — si moun sa a absan, lòt moun dwe ka jwenn enfòmasyon yo fasil tou."
+            ],
+            "summary": "Yon sistèm jesyon stock ak swivi kantite, nivo minimòm, ak atansyon pou dat ekspirasyon evite rive a kout materyèl enpòtan e optimize depans sou founiti konsomab."
           }
         },
         {
@@ -10046,26 +10096,31 @@
           "title": "Kreye yon sistèm rapò aktivite.",
           "ready": true,
           "content": {
-            "icon": "project-mgmt",
-            "intro": "Yon sistèm rapò aktivite rezime sa k ap pase nan yon enstitisyon (evènman, pwojè, pwoblèm) pou direksyon ka pran desizyon enfòme.",
+            "icon": "📊",
+            "intro": "Yon sistèm rapò aktivite dokimante travay ak evènman yon enstitisyon fè sou tan, itil pou transparans, planifikasyon, ak kominikasyon ak pati ki enterese yo.",
+            "theory": [
+              "Yon rapò aktivite mansyèl oswa trimès ka rezime: evènman ki fèt, pwogrè akademik jeneral, nouvo inisyativ, ak defi ki rankontre pandan peryòd la.",
+              "Estrikti konsistan (menm fòma chak fwa) fasilite konpare peryòd pa peryòd e fè rapò yo pi rapid ekri paske gen yon modèl deja etabli pou swiv.",
+              "Enkli done konkrè (kantite elèv, pousantaj reyisit, evènman espesifik) bay plis valè pase deskripsyon jeneral san chif pou sipòte yo.",
+              "Pataje rapò ak pati ki enterese apwopriye (konsèy administrasyon, fanmi, patnè finansye si genyen) bati konfyans ak transparans sou operasyon enstitisyon an.",
+              "Achiv rapò ansyen yo (menm senp nan yon dosye òganize pa dat) kreye yon istwa itil pou gade evolisyon enstitisyon an sou plizyè ane e pou prepare rapò fiti pi rapid."
+            ],
             "terms": [
               {
                 "term": "Rapò aktivite",
-                "def": "Dokiman ki rezime aktivite ak evènman ki pase sou yon peryòd nan yon enstitisyon."
+                "def": "Yon dokiman ki rezime travay, evènman, ak pwogrè yon òganizasyon pandan yon peryòd espesifik."
+              },
+              {
+                "term": "Pati ki enterese (stakeholders)",
+                "def": "Moun oswa gwoup ki gen yon enterè oswa yon wòl nan siksè yon òganizasyon."
               }
             ],
-            "example": "Yon direktè lekòl ka resevwa yon rapò chak mwa ki montre kantite aktivite espesyal, ensidan, ak pwogrè pwojè an kou.",
-            "summary": "Rapò aktivite regilye ede direksyon rete enfòme san yo pa oblije siveye tout bagay yo menm chak jou.",
-            "question": {
-              "q": "Ki objektif yon rapò aktivite nan yon enstitisyon?",
-              "options": [
-                "Rezime sa k ap pase pou ede pran desizyon enfòme",
-                "Swiv prezans elèv yo sèlman",
-                "Kreye nouvo kalandriye",
-                "Jere stock materyèl yo"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon direktè lekòl ka prepare yon rapò trimès senp pou konsèy administrasyon an, ak chif konkrè sou pousantaj prezans, rezilta egzamen, ak nouvo pwojè ki kòmanse pandan peryòd la.\n\nEgzanp anplis: Yon rapò aktivite ki montre pousantaj reyisit ogmante apre yon nouvo pwogram sipò akademik ede konvenk patnè finansye kontinye sipòte pwojè a.",
+            "pitfalls": [
+              "Pa kreye yon rapò ki sèlman lis aktivite san analiz oswa konklizyon — yon rapò itil eksplike sa done yo vle di, pa sèlman prezante yo san kontèks.",
+              "Pa kache defi oswa pwoblèm nan rapò aktivite yo jis pou parèt byen — transparans sou difikilte yo bati plis konfyans pase yon rapò ki sanble twò pafè pou vre."
+            ],
+            "summary": "Yon sistèm rapò aktivite konsistan, ak done konkrè ak analiz klè, bati transparans ak pati ki enterese yo e kreye yon istwa itil pou swiv evolisyon enstitisyon an."
           }
         },
         {
@@ -10073,26 +10128,31 @@
           "title": "Kreye yon sistèm jesyon randevou.",
           "ready": true,
           "content": {
-            "icon": "schedule",
-            "intro": "Yon sistèm jesyon randevou òganize randevou (ak paran, founisè, vizitè) pou evite konfli orè ak bliye randevou enpòtan.",
+            "icon": "🗓️",
+            "intro": "Yon sistèm jesyon randevou òganize reyinyon ak vizit (paran, founisè, envite) pou evite konfli orè ak asire moun ki mande yon randevou jwenn yon repons klè.",
+            "theory": [
+              "Yon sistèm senp ka itilize yon kalandriye pataje (dijital oswa menm yon kaye santral) kote tout randevou nòte ak dat, lè, ak rezon vizit la.",
+              "Idantifye kreno (plaj tan) espesifik disponib pou diferan kalite randevou (pa egzanp, reyinyon paran sèlman nan apremidi) fasilite pwosesis planifikasyon an pou tout moun.",
+              "Yon sistèm konfimasyon (menm yon senp mesaj retou) asire moun ki mande randevou a konnen si li konfime, e diminye chans pou de moun parèt pou menm kreno a pa erè.",
+              "Rapèl otomatik (yon jou anvan) bay moun ki gen randevou diminye chans yo bliye, e ede enstitisyon an jere pi byen tan li lè moun reyèlman vini jan prevwa.",
+              "Swiv istwa randevou (kilès ki vin wè kilès, pou ki rezon) ka itil pou idantifye modèl, tankou yon paran ki vin souvan pou menm pwoblèm ki ka bezwen yon solisyon pi pèmanan."
+            ],
             "terms": [
               {
-                "term": "Jesyon randevou",
-                "def": "Òganizasyon ak swivi randevou pwograme ak moun deyò oswa anndan yon enstitisyon."
+                "term": "Kreno (plaj tan)",
+                "def": "Yon peryòd tan espesifik rezève pou yon aktivite oswa randevou."
+              },
+              {
+                "term": "Rapèl otomatik",
+                "def": "Yon mesaj ki voye pou kont li anvan yon evènman pou diminye chans moun bliye li."
               }
             ],
-            "example": "Yon dirèktè ka itilize yon kalandriye dijital pou planifye randevou ak paran yo, ak yon rapèl otomatik 1 jou anvan chak randevou.",
-            "summary": "Yon sistèm jesyon randevou byen fèt evite konfli orè e kenbe pwofesyonalis nan jesyon vizitè yo.",
-            "question": {
-              "q": "Ki avantaj yon sistèm jesyon randevou dijital genyen?",
-              "options": [
-                "Li evite konfli orè ak randevou bliye",
-                "Li otomatikman kreye nouvo elèv",
-                "Li ranplase bezwen pou gen biwo administratif",
-                "Li chanje kalandriye akademik"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ka rezève tout vandredi apremidi pou randevou paran, ak yon sistèm senp kote sekretè a make chak randevou sou yon kalandriye pataje ki vizib pou tout administrasyon an.\n\nEgzanp anplis: Yon sekretè ki gen yon kalandriye randevou klè ka rapid di yon paran kilè pwochen kreno disponib ye, olye mande l tann pandan y ap chèche nan plizyè kaye.",
+            "pitfalls": [
+              "Pa kite de randevou diferan pwograme pou menm kreno san yon sistèm pou detekte konfli — sa ka kreye yon sitiyasyon jenan pou tout moun enplike yo.",
+              "Pa bliye konfime yon randevou ankò jou anvan si li te pwograme lontan davans — moun ka bliye san yon ti rapèl dènye minit."
+            ],
+            "summary": "Yon sistèm jesyon randevou ak kreno klè, konfimasyon, ak rapèl otomatik òganize vizit ak reyinyon efikasman e evite konfli orè jenan."
           }
         },
         {
@@ -10100,30 +10160,31 @@
           "title": "Konprann achiv ak klasifikasyon dokiman.",
           "ready": true,
           "content": {
-            "icon": "docs",
-            "intro": "Achiv ak klasifikasyon dokiman enkli òganize dokiman ansyen ak aktyèl yo nan yon fason ki fasil pou jwenn yo pita, swa sou papye oswa dijital.",
+            "icon": "🗃️",
+            "intro": "Konprann prensip achiv ak klasifikasyon dokiman byen ede yon enstitisyon kenbe dokiman istorik ak aktyèl byen òganize pou jwenn yo fasil nenpòt ki lè.",
+            "theory": [
+              "Achiv se pwosesis kenbe dokiman ki pa nan itilizasyon chak jou ankò men ki gen valè istorik oswa legal — dosye elèv gradye, ansyen kontra, rapò ane pase yo.",
+              "Yon sistèm klasifikasyon byen panse gen yon estrikti klè (pa kategori, pa dat, oswa tou de konbine) ki rete menm jan sou tan, pou moun ki chèche konnen toujou kote gade.",
+              "Dokiman achiv ka kenbe dijital (eskane oswa kreye orijinalman dijital) oswa fizik — chak gen avantaj li: dijital pran mwens espas e fasil chèche, fizik ka nesesè pou valè legal ofisyèl.",
+              "Yon endèks oswa katalòg (yon lis ki montre kisa ki nan achiv la e kote) esansyèl — san li, yon gwo achiv vin initil paske pèsonn pa ka jwenn sa yo chèche ladan l.",
+              "Revize achiv regilyèman (chak ane, pa egzanp) pèmèt detwi dokiman ki pa gen plis valè selon politik konsèvasyon an, e sa anpeche achiv la vin twò gwo pou jere efikasman."
+            ],
             "terms": [
               {
-                "term": "Achivaj (archiving)",
-                "def": "Pwosesis kenbe dokiman ansyen ki ka toujou enpòtan pou referans fiti."
+                "term": "Achiv",
+                "def": "Yon koleksyon dokiman ki pa nan itilizasyon aktif men ki konsève pou valè istorik oswa legal."
               },
               {
-                "term": "Klasifikasyon",
-                "def": "Òganize dokiman an kategori lojik pou jwenn yo pi fasil."
+                "term": "Endèks (katalòg)",
+                "def": "Yon lis ki fasilite jwenn yon dokiman espesifik nan yon gwo koleksyon."
               }
             ],
-            "example": "Yon lekòl ka klase dosye elèv gradye yo pa ane ak lèt alfabè, pou jwenn yon ansyen dosye rapid si yon ansyen elèv mande yon dokiman.",
-            "summary": "Bon achivaj ak klasifikasyon fè l posib jwenn nenpòt ansyen dokiman rapid lè gen bezwen.",
-            "question": {
-              "q": "Ki objektif klasifikasyon dokiman nan yon enstitisyon?",
-              "options": [
-                "Fè l pi fasil jwenn dokiman yo pita",
-                "Efase ansyen dokiman yo otomatikman",
-                "Chanje kontni dokiman yo",
-                "Kreye nouvo elèv"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ka kenbe yon achiv dijital dosye tout elèv ki fin gradye, òganize pa ane gradyasyon, ak yon endèks senp ki pèmèt jwenn dosye yon ansyen elèv rapid si yo bezwen yon verifikasyon pita.\n\nEgzanp anplis: Yon ansyen elèv ki bezwen yon kopi diplòm li 10 ane apre gradyasyon ka jwenn li rapid si lekòl la gen yon achiv byen klase pa ane gradyasyon.",
+            "pitfalls": [
+              "Pa achiv dokiman san okenn sistèm pou jwenn yo pita — yon gwo pil dokiman san endèks se menm jan ak pa gen okenn achiv ditou, paske pèsonn pa ka jwenn anyen.",
+              "Pa detwi dokiman ki gen valè legal san verifye politik konsèvasyon an anvan — kèk dokiman dwe kenbe pou yon peryòd minimòm obligatwa pa lalwa."
+            ],
+            "summary": "Yon sistèm achiv efikas gen yon klasifikasyon klè, yon endèks pou jwenn dokiman rapid, ak revizyon regilye, pou konsève enfòmasyon istorik san kreye yon dezòd inutilizab."
           }
         },
         {
@@ -10131,26 +10192,31 @@
           "title": "Kreye yon dashboard pou yon enstitisyon.",
           "ready": true,
           "content": {
-            "icon": "dashboard",
-            "intro": "Yon dashboard pou yon enstitisyon konbine estatistik kle (kantite elèv, pousantaj prezans, pèfòmans akademik) nan yon sèl vi rapid pou dirijan yo.",
+            "icon": "📈",
+            "intro": "Yon dashboard pou yon enstitisyon rezime done enpòtan (prezans, nòt, finans) sou yon sèl ekran, bay direksyon an yon vi rapid sou sante jeneral òganizasyon an.",
+            "theory": [
+              "Yon bon dashboard chwazi sèlman 4-6 chif ki pi enpòtan (pa egzanp, pousantaj prezans jeneral, mwayèn akademik, kantite elèv enskri, sante finansye debaz) olye eseye montre tout bagay posib.",
+              "Itilize eleman vizyèl senp (gwo chif, ti grafik kout) olye tablo konplèks chaje ak done — yon direktè dwe ka gade dashboard la 10 segond e konprann sitiyasyon jeneral la.",
+              "Yon dashboard efikas mete ajou regilyèman (chak semèn oswa chak mwa selon kalite done a) pou rete yon refleksyon presi de sitiyasyon aktyèl la, pa yon foto vye de plizyè mwa pase.",
+              "Kòd koulè (vèt pou bon, jòn pou atansyon, wouj pou ijan) sou chif kle yo ede direksyon an idantifye rapid ki zòn bezwen atansyon san bezwen analize chak nimewo an detay.",
+              "Pou yon ti enstitisyon, yon dashboard ka senp tankou yon sèl paj nan yon fèy kalkil ak fòmil ki kalkile otomatikman chif yo apati done ki deja nan lòt fèy sistèm nan."
+            ],
             "terms": [
               {
-                "term": "Dashboard enstitisyonèl",
-                "def": "Yon ekran rezime ki montre estatistik kle sou fonksyonman yon enstitisyon."
+                "term": "Dashboard",
+                "def": "Yon ekran rezime ki montre endikatè kle pou bay yon vi rapid sou sitiyasyon jeneral yon òganizasyon."
+              },
+              {
+                "term": "Endikatè kle",
+                "def": "Yon mezi espesifik ki konsidere enpòtan pou evalye sante oswa pèfòmans yon òganizasyon."
               }
             ],
-            "example": "Yon dashboard pou yon lekòl ka montre kantite elèv total, pousantaj prezans jeneral, ak mwayèn nòt chak klas, tout sou yon sèl ekran.",
-            "summary": "Yon dashboard byen fèt bay dirijan yon enstitisyon yon vi rapid sou sante jeneral fonksyonman li.",
-            "question": {
-              "q": "Ki kalite enfòmasyon yon dashboard enstitisyonèl ta ka montre?",
-              "options": [
-                "Kantite elèv, pousantaj prezans, ak pèfòmans akademik",
-                "Sèlman adrès IP rezo a",
-                "Sèlman koulè mi klas yo",
-                "Sèlman lis founiti yo achte"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon direktè lekòl ka gade yon dashboard chak lendi maten ki montre pousantaj prezans semèn pase a ak yon ti grafik mwayèn akademik, pèmèt li idantifye rapid si gen yon pwoblèm ki mande atansyon.\n\nEgzanp anplis: Yon konsèy administrasyon ki gade yon dashboard senp anvan chak reyinyon trimès ka pran desizyon pi vit san bezwen tann yon rapò konplè 20 paj pou konprann sitiyasyon jeneral la.",
+            "pitfalls": [
+              "Pa chaje yon dashboard ak twòp enfòmasyon ki fè l difisil pou li — objektif la se yon vi rapid, pa yon rapò detaye konplè.",
+              "Pa itilize menm dashboard pou tout piblik san adaptasyon — sa yon konsèy administrasyon bezwen wè ka diferan de sa yon pwofesè endividyèl bezwen."
+            ],
+            "summary": "Yon dashboard efikas montre kèk endikatè kle ak kòd koulè sou yon sèl vi, mete ajou regilyèman, pou bay direksyon yon enstitisyon yon zouti rapid pou evalye sitiyasyon jeneral la."
           }
         },
         {
@@ -10158,26 +10224,31 @@
           "title": "Konprann transfòmasyon dijital yon òganizasyon.",
           "ready": true,
           "content": {
-            "icon": "decision",
-            "intro": "Transfòmasyon dijital yon òganizasyon se pwosesis entegre teknoloji nan tout aspè fonksyonman li — administrasyon, kominikasyon, ansèyman — pou vin pi efikas.",
+            "icon": "🔄",
+            "intro": "Transfòmasyon dijital se pwosesis kote yon òganizasyon adopte teknoloji pou chanje fason li fonksyone fondalman, pa sèlman ajoute zouti nimerik sou pwosesis ki pa chanje.",
+            "theory": [
+              "Transfòmasyon dijital depase senpman achte òdinatè oswa kreye yon sit entènèt — li mande repanse pwosesis yo pou pwofite nouvo posibilite teknoloji yo ofri.",
+              "Yon etap enpòtan se idantifye ki pwosesis ki ta benefisye plis de dijitalizasyon — souvan sa ki mande plis tan manyèl, ki gen plis erè, oswa ki difisil swiv san yon sistèm.",
+              "Chanjman reyisi yo fèt gradyèlman, ak fòmasyon pou moun k ap itilize nouvo sistèm yo — yon bon zouti san moun ki konn itilize l pa itil menm si teknoloji a solid.",
+              "Rezistans a chanjman nòmal e atann — moun abitye ak ansyen fason fè bagay yo, e yon transfòmasyon reyisi rekonèt sa e kominike byen benefis yo anvan fòse chanjman an.",
+              "Evalye rezilta transfòmasyon an sou tan (èske li vrèman fè travay pi efikas, èske moun satisfè) ede ajiste apwòch la e sèvi kòm prèv pou pwochen etap transfòmasyon yo."
+            ],
             "terms": [
               {
                 "term": "Transfòmasyon dijital",
-                "def": "Pwosesis adopte teknoloji pou chanje fason yon òganizasyon fonksyone fondalnatalman."
+                "def": "Pwosesis adopte teknoloji pou chanje fondalman fason yon òganizasyon fonksyone."
+              },
+              {
+                "term": "Rezistans a chanjman",
+                "def": "Tandans natirèl moun genyen pou prefere fason yo konnen deja olye yon nouvo apwòch, menm si li pi bon."
               }
             ],
-            "example": "Yon lekòl ki pase de kaye papye ak apèl telefòn a yon sistèm dijital konplè (rejis, kanè, kominikasyon paran) ap fè yon transfòmasyon dijital.",
-            "summary": "Transfòmasyon dijital se yon vwayaj pwogresif, pa yon chanjman total yon sèl jou, ki amelyore efikasite yon òganizasyon sou tan.",
-            "question": {
-              "q": "Kisa transfòmasyon dijital yon òganizasyon reprezante?",
-              "options": [
-                "Entegre teknoloji nan tout aspè fonksyonman li",
-                "Sèlman achte nouvo òdinatè",
-                "Sèlman chanje non òganizasyon an",
-                "Sèlman kreye yon paj Facebook"
-              ],
-              "answerIndex": 0
-            }
+            "example": "Yon lekòl ki transfòme jesyon prezans li soti nan kaye papye pou ale nan yon sistèm dijital pa sèlman chanje zouti a — li chanje kijan done prezans yo analize e itilize pou idantifye elèv ki bezwen sipò.\n\nEgzanp anplis: Yon lekòl ki kòmanse ak yon sèl chanjman senp (prezans dijital) anvan eseye transfòme tout lòt pwosesis yo gen plis chans siksè pase yon lekòl ki eseye chanje tout bagay yon sèl kou.",
+            "pitfalls": [
+              "Pa eseye transfòme tout pwosesis yon enstitisyon an menm fwa — chanjman twò rapid san bon preparasyon souvan lakòz konfizyon ak rezistans pi fò.",
+              "Pa konfonn achte nouvo teknoloji ak vrè transfòmasyon — san chanjman nan pwosesis ak panse, yon nouvo zouti ka rete inutilize oswa itilize menm jan ak ansyen metòd la."
+            ],
+            "summary": "Transfòmasyon dijital reyisi mande idantifye bon pwosesis pou chanje, fè sa gradyèlman ak fòmasyon, rekonèt rezistans natirèl, ak evalye rezilta pou ajiste aprwòch la sou tan."
           }
         }
       ]
